@@ -14,7 +14,11 @@ We use [react-data-grid](https://github.com/adazzle/react-data-grid) to display 
 cd webapp/
 yarn lerna run dev --stream --scope=@cloudbeaver/product-default -- -- --env server=localhost:8978
 ```
-to run Webpack dev server
+to run Webpack dev server. If you encounter issues with the proxy server, try running the script without the `--stream` flag or from the package itself:
+```
+cd packages/product-default
+yarn run dev -- --env server=http://localhost:8978
+```
 
 3. Open `localhost:3100` in web browser
 
