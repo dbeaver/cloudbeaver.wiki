@@ -8,6 +8,8 @@ To enable this feature, you need to
 The default values for the HTTP header fields are:
 1. Header User Name: `X-User`;
 2. Header Team Name: `X-Role`.
+3. Header User Firsts Name: `X-First-name`
+4. Header User Last Name: `X-Last-name`
 	
 The default teams for users in Cloudbeaver are "user" and "admin".
 The delimeter for teams is "|".
@@ -17,3 +19,5 @@ you need to set these HTTP headers when you send a request to your CB app:
 
 	X-User: newuser
 	X-Role: user|admin
+	X-First-name: First_name
+	X-Last-name: Last_name
