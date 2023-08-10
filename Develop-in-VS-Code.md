@@ -7,4 +7,4 @@ You need to follow next steps to setup dev environment for developing in VS Code
 5. Copy content of `cloudbeaver/deploy/cloudbeaver` to `opt/cbce`
 6. Specify workspace folder in Eclipse debug profile to `opt/cbce`
 7. Run debugging in Eclipse
-8. Now you can open cloudbeaver in VS Code and use debugging
+8. Now you can open `cloudbeaver` in VS Code and use debugging
