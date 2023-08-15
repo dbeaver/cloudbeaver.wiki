@@ -5,7 +5,7 @@
 - [[Administration]]
    - [[Overview]]
    - [[Server configuration|Server-configuration-administration]]
-   - [[Connection Management]]
+   - [[Templates Management]]
    - [[Access Management]]
      - [[Users]]
      - [[Teams]]
@@ -17,6 +17,8 @@
 - [[Theming]]
 - [[Localization]]
 - Features
+   - [[Connection Management]]
+     - [[Connection Form]]
    - [[Database navigator]]
      - [[DB Navigator toolbar]]
      - [[DB Navigator Settings menu]]
