@@ -17,8 +17,7 @@
 - [[Theming]]
 - [[Localization]]
 - Features
-   - [[Connection Management]]
-     - [[Connection Form]]
+   - [[Connection Form]]
    - [[Database navigator]]
      - [[DB Navigator toolbar]]
      - [[DB Navigator Settings menu]]
