@@ -5,7 +5,7 @@
 - [[Administration]]
    - [[Overview]]
    - [[Server configuration|Server-configuration-administration]]
-   - [[Templates Management]]
+   - [[Connection Templates Management]]
    - [[Access Management]]
      - [[Users]]
      - [[Teams]]
