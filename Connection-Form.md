@@ -1,40 +1,48 @@
-## Features
-* [Description](#description)
-* [Creation](#creation)
-* [Connection Form](#connection-form)
+## How to Create a New Connection
 
-## Overview
+Follow the steps below to establish a new connection from the public part of the app:
 
-### Description
-You can add, edit, or remove shared database connections or database connection templates on the `Connection Management` page in administration.
+1. **Initiate New Connection**:
+   - Click on the `+` button located in the top menu.
+   - Select `New Connection` from the dropdown options.
 
-![Connection Management](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/connection_management/connection-management.png)
+![Connection Management](https://github.com/dbeaver/cloudbeaver/wiki/images/connection_management/connection-create-new.png)
 
-### Creation
+2. **Choose a Driver**:
+   - From the available options, select the appropriate driver.
 
-![Custom](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/connection_management/new_custom.png)
+3. **Fill in Connection Details**:
+   - A connection form will be presented.
+   - Input all necessary details into the form fields.
 
-To establish a new connection, follow the steps below:
+![Connection Management](https://github.com/dbeaver/cloudbeaver/wiki/images/connection_management/connection-form.png)
 
-1. Click the `Add` button located on the top toolbar. This will open the connection creation form.
-2. Fill out the fields in the form with the appropriate information.
-3. Once all fields are completed, click `Create`.
+4. **Set Up Advanced Settings (Optional)**:
+   - Additional settings such as SSH, SSL, and others can be adjusted.
+   - Navigate to the relevant tabs located at the top of the connection form to access these settings.
 
-Your new connection should be successfully created and it will appear at the top of the connection table.
+5. **Test the Connection (Optional)**:
+   - Before finalizing the connection, you have the option to test it.
+   - Click the `Test` button to ensure the connection parameters are correct.
 
-### Connection Form
-Below are the detailed steps to set the connection parameters:
+6. **Finalize and Create the Connection**:
+   - Once all details are in place, click the `Create` button.
 
-1. Open the connection form. This can be done by clicking the `Add` button in the toolbar.
-2. Fill in the appropriate information in the base connection parameters, driver settings, SSH tunnel, and access fields.
-3. If you want to create a connection template, check the `Template` checkbox.
-4. To verify the database connection, click the `Test Connection` button. If SSH is configured, the test will use it to establish the connection.
-5. If the connection requires authentication, users will be prompted to enter their credentials. 
-6. As an administrator, you can set and save these authentication parameters by checking the `Save Credentials` checkbox in the `Authentication` section. Doing so will allow any user with access to the connection to connect without needing to enter their credentials.
+7. **Access and Modify Connection**:
+   - The newly created connection will be visible in the connection navigator menu.
+   - To edit the connection details:
+     - Click on the context button next to the connection name.
+     - Select `Edit Connection` from the dropdown menu.
 
-![Connection Form](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/connection_management/new_form.png)
+By following these steps, users can successfully create and modify connections in the app.
 
-You can manage access to the database at the `Access` tab. You can select users or roles to provide access to.
+## Creating a Template in the Administration Section
 
-![Connection Form](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/connection_management/new_form_access.png)
+Before proceeding with the creation of a template, ensure that you have the necessary administrative permissions.
 
+### Prerequisites:
+- You must have **admin permissions** to access this feature.
+
+### Steps to Create a Template:
+
+The steps are similar to connection creation; the only difference is that it must be done in the administration part, under the "Connection Templates" tab. You can learn more about creating connection templates [here](https://github.com/dbeaver/cloudbeaver/wiki/Templates-Management).
