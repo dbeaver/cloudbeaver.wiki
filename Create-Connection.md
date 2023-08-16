@@ -36,6 +36,10 @@ Follow the steps below to establish a new connection from the public part of the
 
 By following these steps, users can successfully create and modify connections in the app.
 
+## Connection Access Management
+If you have **admin permissions**, you'll have the capability to manage connection's permissions.
+When working with a shared connection, you will notice an `Access` tab. This is where you can manage who has access to the connection.
+
 ## Creating a Template in the Administration Section
 
 Before proceeding with the creation of a template, ensure that you have the necessary administrative permissions.
