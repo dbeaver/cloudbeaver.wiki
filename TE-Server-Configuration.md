@@ -8,7 +8,7 @@ Use the default credentials to login:
 ## License import
 
 You need a license in order to start working with CloudBeaver.  
-Use the same instruction as for other CloudBeaver products: [[Licnese Management|CloudBeaver-License-Management]]
+Use the same instruction as for other CloudBeaver products: [[License Management|CloudBeaver-License-Management]]
 
 ## Authentication configuration
 
