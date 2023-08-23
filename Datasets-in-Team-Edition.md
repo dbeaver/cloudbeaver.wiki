@@ -21,7 +21,7 @@ make their work convenient.
 
 There are several ways to create a new **Dataset** in **DBeaver Team Edition** web. 
 
-### Create throw the Data Editor
+### Create using the Data Editor
 
 You can unfold your database connection in the [**Database Navigator**](Database-Navigator.md), access the existing table, open it in the main
 view, and use the **Add Dataset** button ![](images/te/datasets/add-dataset.png) at the bottom.
@@ -30,7 +30,7 @@ view, and use the **Add Dataset** button ![](images/te/datasets/add-dataset.png)
 
 It will appear on the right panel after clicking the **Add Dataset** button and entering the new **Dataset** name.
 
-### Create throw the SQL Editor
+### Create using the SQL Editor
 
 Another way to create a **Dataset** is to run the query you need in the [**SQL Editor**](SQL-Editor.md) and use the 
 **Result tab** as a base. It will appear on the right after clicking the **Add Dataset** button and entering the new
@@ -38,7 +38,7 @@ Another way to create a **Dataset** is to run the query you need in the [**SQL E
 
 ![](images/te/datasets/add-dataset-from-sql-result-panel.png)
 
-### Create through the Grouping Panel
+### Create using the Grouping Panel
 
 You can also create a **Dataset** from the **Grouping panel**. Open the Grouping window by clicking the corresponding
 button ![](images/te/datasets/grouping-panel-button.png), move the column/s from the **Data Editor** (enter filters if
@@ -59,7 +59,7 @@ useful when you want to get the latest changes from your colleagues who work in 
 
 There are also several ways to create a **Dataset** in **DBeaver Team Edition** desktop. 
 
-### Create throw the Data Editor
+### Create using the Data Editor
 
 You can access your existing table in the **Database Navigator**, open it in the main view, right-click inside **Data Editor** window, 
 and choose the **Create Dataset** option in the context menu. 
@@ -69,14 +69,14 @@ in the **Database Navigator**.
 
 ![](images/te/datasets/add-dataset-from-data-editor-desktop.png)
 
-### Create throw the SQL Editor
+### Create using the SQL Editor
 
 You can also create a new **Dataset** from the **Result tab** of the **SQL Editor**. Run the query you need, right-click
 inside **Result tab** window, and choose the **Create Dataset** option.
 
 ![](images/te/datasets/add-dataset-from-sql-editor-result-panel-desktop.png)
 
-### Create through the Grouping Panel
+### Create using the Grouping Panel
 
 You can also create a **Dataset** from the **Grouping panel**. Open the Grouping window by clicking the corresponding
 button ![](images/te/datasets/grouping-panel-desktop-button.png), move the column from the **Data Editor** 
