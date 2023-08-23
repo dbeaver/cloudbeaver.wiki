@@ -7,19 +7,18 @@ A Dataset is a preconfigured table, or query result that analytical team members
 Datasets using existing tables for their non-technical colleagues so that they can conduct data analysis and create 
 reports without going deep into database mechanisms.
 
-**Note**: Dataset changes are immediately available to colleagues. If you delete or edit a **Dataset** in **DBeaver Team Edition** web, it will
-immediately disappear in **DBeaver Team Edition** desktop, and vice versa.
+**Note**: Dataset changes are immediately available to colleagues. If you delete or edit a **Dataset** in the web version of **Team Edition**, it will immediately disappear in the desktop version of **Team Edition**, and vice versa.
 
 Datasets are stored in the **Resource Manager server** -> **Team workspace** -> **Project** -> **Datasets** folder.
 
-## Datasets in DBeaver Team Edition web
+## Datasets in the web version
 
 By checking the **Show Datasets** button, Administrators, Developers, and Managers can open the **Datasets** folder to
 make their work convenient.
 
 ![](images/te/datasets/show-datasets.png)
 
-There are several ways to create a new **Dataset** in **DBeaver Team Edition** web. 
+There are several ways to create a new **Dataset** in the web version. 
 
 ### Create using the Data Editor
 
@@ -55,9 +54,9 @@ useful when you want to get the latest changes from your colleagues who work in 
 
 ![](images/te/datasets/edit-dataset.png)
 
-## Datasets in DBeaver Team Edition desktop
+## Datasets in the desktop edition
 
-There are also several ways to create a **Dataset** in **DBeaver Team Edition** desktop. 
+There are also several ways to create a **Dataset** in the desktop version. 
 
 ### Create using the Data Editor
 
