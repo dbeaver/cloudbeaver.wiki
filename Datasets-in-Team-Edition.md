@@ -1,6 +1,6 @@
 **Note**: This feature is available in <a href="https://dbeaver.com/dbeaver-team-edition">Team</a> edition only.
 
-A Dataset is a preconfigured table, or query result that analytical team members can effectively and safely use with
+A Dataset is a query result set presented in the form of a data grid that analytical team members can effectively and safely use with
 [Editor or Viewer roles](https://dbeaver.com/2023/03/24/roles-in-team-edition-manager-editor-viewer/) in Team Edition.
 
 [Administrators, Developers, and Managers](https://dbeaver.com/2023/03/03/roles-in-team-edition-administrator-developer/) create
