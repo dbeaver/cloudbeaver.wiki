@@ -54,7 +54,7 @@ useful when you want to get the latest changes from your colleagues who work in 
 
 ![](images/te/datasets/edit-dataset.png)
 
-## Datasets in the desktop edition
+## Datasets in the desktop version
 
 There are also several ways to create a **Dataset** in the desktop version. 
 
