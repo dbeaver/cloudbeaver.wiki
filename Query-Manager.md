@@ -4,9 +4,9 @@ CloudBeaver EE persists all executed queries in the internal database. Administr
 
 Queries are displayed in the table which contains execution statistics (execution time, duration, number of updated rows, errors, etc). The number of displayed queries cannot exceed 2000 rows. The newest queries are displayed at the top of the list by default.
 
-To open **the Query Manager** go to the Administration and select the Query Manager tab. 
+To open the **Query Manager** go to the Administration and select the Query Manager tab. 
 
-![Query Manager view](https://github.com/dbeaver/cloudbeaver/wiki/images/query_manager/query_manager_view.png)
+![query_manager_23_1_5](https://user-images.githubusercontent.com/79170253/262605036-9f7a164b-9f45-4d3d-a286-c03382e8684d.png)
 
 If you want to find a query by text, use the Search field above the table. 
 
