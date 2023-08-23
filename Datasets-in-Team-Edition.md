@@ -56,7 +56,7 @@ useful when you want to get the latest changes from your colleagues who work in 
 
 ## Datasets in the desktop version
 
-There are also several ways to create a **Dataset** in the desktop version. 
+There are also several ways to create a **Dataset** in the desktop version of Team Edition. 
 
 ### Create using the Data Editor
 
