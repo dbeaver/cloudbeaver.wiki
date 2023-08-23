@@ -27,8 +27,8 @@ Enterprise product features:
 
 # Product versions
 
-- Community edition - free and open-source version
-- Enterprise Edition - commercial product (see enterprise features above)
+- Community Edition - free and open-source version
+- [Enterprise Edition](https://dbeaver.com/cloudbeaver-enterprise/) - commercial product (see enterprise features above)
 - AWS version - commercial product with advanced integration with AWS cloud
 
 # Contacts
