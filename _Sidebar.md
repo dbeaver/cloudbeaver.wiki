@@ -85,7 +85,7 @@ CloudBeaver Enterprise Edition
 Team Edition
 
 - [[Team Edition Overview|DBeaver-TE-Overview]]
-- [[Getting started with DBeaver Team Edition|Getting-started-with-DBeaver-Team-Edition]]
+- [[Getting started with Team Edition|Getting-started-with-Team-Edition]]
 - [[Team Edition Installation|DBeaver-TE-Install]]
 - [[Team Edition Server Configuration|TE-Server-Configuration]]
 - [[Datasets in Team Edition]]
