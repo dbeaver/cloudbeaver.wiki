@@ -1,3 +1,5 @@
+**Note:** This feature is available in [Enterprise](https://dbeaver.com/cloudbeaver-enterprise) and [Team Edition](https://dbeaver.com/dbeaver-team-edition/) editions only.
+
 # Driver Management
 
 This wiki guide provides a step-by-step instruction for managing drivers using the product interface, including creating a new custom driver and editing an existing one.
