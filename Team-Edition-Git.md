@@ -1,0 +1,1 @@
+Git support in DBeaver Team Edition
