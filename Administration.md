@@ -1,7 +1,7 @@
 ## Features
 * [Initial server configuration](#initial-server-configuration)
 * [Connection Templates](#entering-administration-page)
-* [User management](#user-management)
+* [Access Management](#user-management)
 * [Server configuration](#server-configuration)
 
 ## Overview
@@ -29,7 +29,7 @@ After successful authentication with the administrator account, you can enter *A
 ### Connection Templates
 On the administration page, select the *Connection Templates* tab. On the *Connection Templates* tab you can create or delete templates. You can read more about it [here](https://github.com/dbeaver/cloudbeaver/wiki/Connection-Templates-Management).
 
-### User management
+### Access Management
 On the administration page, select the *Access Management* tab. On the *Users* tab you can create, delete and edit users. You can read more about it [here](https://github.com/dbeaver/cloudbeaver/wiki/Users).
 
 ### Server configuration
