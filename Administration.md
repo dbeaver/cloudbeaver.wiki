@@ -26,8 +26,8 @@ After successful authentication with the administrator account, you can enter *A
 * via settings *Settings (top right corner, the cog icon) > Administration*
 * Directly go to `/#/admin` page
 
-### Connection management
-On the administration page, select the *Connection Management* tab. On the *Connection Management* tab you can create or delete connections, and configure connections (connection settings, users access). You can read more about it [here](https://github.com/dbeaver/cloudbeaver/wiki/Connection-Management).
+### Connection Templates
+On the administration page, select the *Connection Templates* tab. On the *Connection Templates* tab you can create or delete templates. You can read more about it [here](https://github.com/dbeaver/cloudbeaver/wiki/Connection-Management).
 
 ### User management
 On the administration page, select the *Access Management* tab. On the *Users* tab you can create, delete and edit users. You can read more about it [here](https://github.com/dbeaver/cloudbeaver/wiki/Users).
