@@ -88,6 +88,7 @@ Team Edition
 - [[Getting started with Team Edition|Getting-started-with-Team-Edition]]
 - [[Team Edition Installation|DBeaver-TE-Install]]
 - [[Team Edition Server Configuration|TE-Server-Configuration]]
+- [[Git integration in Team Edition|Team-Edition-Git]]
 - [[Datasets in Team Edition]]
 
 
