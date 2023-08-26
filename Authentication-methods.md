@@ -2,7 +2,7 @@ CloudBeaver offers several authentication methods. The administrator can set the
 
 ## CloudBeaver CE
 
-![server_config_ce](https://user-images.githubusercontent.com/51405061/140599758-3e2371df-70c4-4f95-83d8-9b2bc2b91e88.png)
+<img width="1467" alt="Screenshot 2023-08-26 at 5 34 30 PM" src="https://github.com/dbeaver/cloudbeaver/assets/79170253/edeb0016-6036-4aea-b27b-bc532b550eed">
 
 ### Anonymous access
 Users can work with CloudBeaver without authorization. Connections become available for anonymous access when the administrator:
