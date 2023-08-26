@@ -49,4 +49,4 @@ Before proceeding with the creation of a template, ensure that you have the nece
 
 ### Steps to Create a Template:
 
-The steps are similar to connection creation; the only difference is that it must be done in the administration part, under the "Connection Templates" tab. You can learn more about creating connection templates [here](https://github.com/dbeaver/cloudbeaver/wiki/Templates-Management).
+The steps are similar to connection creation; the only difference is that it must be done in the administration part, under the "Connection Templates" tab. You can learn more about creating connection templates [here](https://github.com/dbeaver/cloudbeaver/wiki/Connection-Templates-Management).
