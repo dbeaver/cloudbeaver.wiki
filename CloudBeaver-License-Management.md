@@ -7,7 +7,7 @@ Following products need a license:
 
 ## License installation
   
-You need to get a license from your profile on https://dbeaver.com web site.  
+You need to get a license from your profile on https://dbeaver.com/cloudbeaver-enterprise/ web site.  
 You can use a commercial or trial license. All licenses work the same way.  
 
 You add your license when you first start CloudBeaver during [Server configuration](https://github.com/dbeaver/cloudbeaver/wiki/Server-configuration-administration). Also, it's possible to return to the [Administration panel](https://github.com/dbeaver/cloudbeaver/wiki/Administration) anytime and import the license. This can be done in two ways: by adding the license text or by uploading the license file. In the first case, please note that you need to copy-paste the full license text (not just the license ID). The license text starts with '–' and ends with '==' characters.
