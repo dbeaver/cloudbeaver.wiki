@@ -1,4 +1,4 @@
-**Note**: This feature is available in [Team Edition](https://dbeaver.com/dbeaver-team-edition/)edition only.
+**Note**: This feature is available in [Team Edition](https://dbeaver.com/dbeaver-team-edition/) edition only.
 
 A Dataset is a query result set presented in the form of a data grid that analytical team members can effectively and safely use with
 [Editor or Viewer roles](https://dbeaver.com/2023/03/24/roles-in-team-edition-manager-editor-viewer/) in Team Edition.
