@@ -25,10 +25,17 @@ CloudBeaver Enterprise Edition also supports AWS IAM and SAML authentication met
 ### AWS IAM access 
 Amazon Web Services authentication allows users to authorize to CloudBeaver EE with IAM credentials. Once an IAM user is authorized to CloudBeaver instance, the appropriate user is created in the application with the User role by default (you can find more information about AWS IAM authentication at [AWS IAM](https://github.com/dbeaver/cloudbeaver/wiki/AWS-IAM) article).
 
-_Note: Local and AWS accounts, used during the first configuration of CloudBeaver EE instance, become associated with the administrator who configured it. It means that the administrator can login to the application with the local and the IAM credentials and a new user will not be created after using these IAM credentials._
+_Note: Local and AWS accounts, used during the first configuration of CloudBeaver EE instance, become associated with the administrator who configured it. It means that the administrator can login to the application with the local and the IAM credentials and a new user will not be created after using these IAM credentials.
 
 ### SAML access
 SSO (Single Sign-On) authentication can be used for access to CloudBeaver EE. Once an SSO user is authorized to CloudBeaver instance, the appropriate user is created in the application with the User role by default (you can find more information about SSO authentication at [Single Sign On](https://github.com/dbeaver/cloudbeaver/wiki/Single-Sign-On) article).
+
+### AWS OpenId
+### Azure AD
+### Google
+### NTLM
+### Okta OpenId
+### OpenID
 
 ## CloudBeaver AWS
 CloudBeaver Enterprise Edition for AWS supports AWS IAM and SAML authentication methods, but local and anonymous authentication are not available in it.
