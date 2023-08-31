@@ -12,7 +12,7 @@ CloudBeaver supports authorization through Azure AD.
 To do this, you must have:
 
 * An active Azure account.
-* A Cocnfigured application in Azure AD.  
+* A configured application in Azure AD.  
   You will need the following settings for your application from CloudBeaver:
 
   Name|Description
