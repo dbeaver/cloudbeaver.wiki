@@ -9,6 +9,7 @@
    - [[Access Management]]
      - [[Users]]
      - [[Teams]]
+     - [[Importing Users|Administration:-Importing-Users]]
    - [[Authentication methods]]
    - [[User credentials storage]]
    - [[Query Manager]]![PRO feature](images/commercial.png)
