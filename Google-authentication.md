@@ -3,7 +3,7 @@
 2. [Configuring identity provider](#configuring-identity-provider)
 3. [Configuring Google OAuth 2.0 application](#configuring-google-oauth-20-application)
 4. [Testing](#testing-google-authentication)
-5. [GCP Configuration] (#gcp-configuration)
+5. [GCP Configuration](#gcp-configuration)
 
 # Google configuration
 
