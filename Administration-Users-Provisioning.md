@@ -1,11 +1,11 @@
 Users can be provisioned from the third-party system. This is useful when you want to pre-configure access for users.
 
-Supported providers:
+**Supported providers:**
 1. Microsoft Azure
 2. Okta OpenID
 
 ### Provisioning
-You can find the `+ Import` button on the Users management page in administration. (only in Enterprise products)
+You can find the `+ Import` button on the Users management page in administration. (**only in Enterprise products**)
 
 ![Users](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/access_management/users.png)
 
@@ -18,6 +18,6 @@ To import users, you need to select users provisioning provider and click `Get U
 You will be asked to log in with the selected provider (in case you haven't logged in before) to load users.
 
 After loading users, You can select users to import and verify them in the table on the right side.
-In the Team Edition, you must also select the role assigned to users.
+In the **Team Edition**, you must also select the role assigned to users.
 
 To confirm importing, click on the `Import` button. Users will appear in the table.
