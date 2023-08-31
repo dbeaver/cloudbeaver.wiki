@@ -1,4 +1,7 @@
 # Google configuration
+
+### Enabling Google authentication
+
 Go to the Administration menu and enable **Google** in the Server configuration tab.
 <img width="1440" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/94b7844a-9e6c-4104-9a72-8bb09b5e6ca2">
 
@@ -14,7 +17,7 @@ Client Secret - Client Secret from your Google OAuth 2.0 application
 ### Configuring Google OAuth 2.0 application
 Open identity provider in CloudBeaver, copy `Redirect url`, and [set up redirect in Google application](https://developers.google.com/identity/openid-connect/openid-connect?hl=ru#setredirecturi)
 
-###Testing OpenID authentication
+### Testing OpenID authentication
 
 The new Federated tab becomes available after creating the configuration in the CloudBeaver authentication dialog. The user can select the configuration and thereafter login into the application using Google SSO.
 
