@@ -17,8 +17,10 @@ Client Secret - Client Secret from your Google OAuth 2.0 application
 ### Configuring Google OAuth 2.0 application
 Open identity provider in CloudBeaver, copy `Redirect url`, and [set up redirect in Google application](https://developers.google.com/identity/openid-connect/openid-connect?hl=ru#setredirecturi)
 
-### Testing OpenID authentication
+### Testing Google authentication
 
 The new Federated tab becomes available after creating the configuration in the CloudBeaver authentication dialog. The user can select the configuration and thereafter login into the application using Google SSO.
 
 <img width="722" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/a037215d-5d58-4f4a-bc5a-575f02157834">
+
+# GCP configuration
