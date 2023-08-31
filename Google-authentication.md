@@ -30,3 +30,27 @@ The new Federated tab becomes available after creating the configuration in the 
 <img width="722" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/a037215d-5d58-4f4a-bc5a-575f02157834">
 
 # GCP configuration
+In the CloudBeaver, it's possible to view and work with databases hosted in GCP, without the need to manually configure each connection to the database. To do this, you need to configure the integration of Google Identity provider with GCP.
+
+### Enable GCP Services
+Go to the Administration menu and enable **GCP** services in the Server configuration tab.
+<img width="1439" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/b9906936-d9dd-413d-9c20-a1db63d3eb7e">
+
+### Add custom scopes to the Google Identity Provider
+* Go to the Identity Providers tab and open your existing Google provider.
+* Enable `Add custom scopes` checkbox - this will allow you to specify additional scopes for your identity provider, and expand its capabilities
+*Specify the following scopes:
+
+```
+https://www.googleapis.com/auth/spanner.admin;https://www.googleapis.com/auth/bigquery;https://www.googleapis.com/auth/cloud-platform;https://www.googleapis.com/auth/devstorage.full_control
+```
+
+| Scope | Description |
+|-------------------------|------------------------------|
+| https://www.googleapis.com/auth/spanner.admin | Allow to administrate Spanner databases                    |
+| https://www.googleapis.com/auth/bigquery      | Allow to view and manage your data in Google BigQuery                |
+| https://www.googleapis.com/auth/cloud-platform|         |
+| https://www.googleapis.com/auth/devstorage.full_control  |  |
+
+
+<img width="1439" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/8f56204b-64fa-4b45-90b6-43bb53453e46">
