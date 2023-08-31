@@ -1,3 +1,10 @@
+# Table of contents: 
+1. [Enabling Google authentication provider](#enabling-google-authentication)
+2. [Configuring identity provider](#configuring-identity-provider)
+3. [Configuring Google OAuth 2.0 application](#configuring-google-oauth-20-application)
+4. [Testing](#testing-google-authentication)
+5. [GCP Configuration] (#gcp-configuration)
+
 # Google configuration
 
 ### Enabling Google authentication
@@ -12,7 +19,6 @@ Go to the Administration menu and enable **Google** in the Server configuration 
 Client ID - Client ID from your Google OAuth 2.0 application
 
 Client Secret - Client Secret from your Google OAuth 2.0 application
-
 
 ### Configuring Google OAuth 2.0 application
 Open identity provider in CloudBeaver, copy `Redirect url`, and [set up redirect in Google application](https://developers.google.com/identity/openid-connect/openid-connect?hl=ru#setredirecturi)
