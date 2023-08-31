@@ -52,8 +52,8 @@ https://www.googleapis.com/auth/spanner.admin;https://www.googleapis.com/auth/bi
 | https://www.googleapis.com/auth/cloud-platform| Gives access to the GCP and is needed to read a list of databases |
 | https://www.googleapis.com/auth/devstorage.full_control  | Allow to manage BigQuery data |
 
-
 <img width="1439" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/8f56204b-64fa-4b45-90b6-43bb53453e46">
+
 ### Testing
 After setting up the provider, you need to re-login. Now you can open `Cloud connections` in the connection creation menu, if everything is configured correctly - you will see your project and databases in it
 <img width="719" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/74403afe-ba12-4316-be9c-7d9cd63e1f61">
