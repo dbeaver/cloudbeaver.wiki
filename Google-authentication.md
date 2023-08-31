@@ -21,7 +21,7 @@ Client ID - Client ID from your Google OAuth 2.0 application
 Client Secret - Client Secret from your Google OAuth 2.0 application
 
 ### Configuring Google OAuth 2.0 application
-Open identity provider in CloudBeaver, copy `Redirect url`, and [set up redirect in Google application](https://developers.google.com/identity/openid-connect/openid-connect?hl=ru#setredirecturi)
+Open identity provider in CloudBeaver, copy `Redirect url`, and [set up redirect in Google application](https://developers.google.com/identity/openid-connect/openid-connect?hl=en#setredirecturi)
 
 ### Testing Google authentication
 
@@ -47,10 +47,10 @@ https://www.googleapis.com/auth/spanner.admin;https://www.googleapis.com/auth/bi
 
 | Scope | Description |
 |-------------------------|------------------------------|
-| https://www.googleapis.com/auth/spanner.admin | Allow to administrate Spanner databases                    |
-| https://www.googleapis.com/auth/bigquery      | Allow to view and manage your data in Google BigQuery                |
-| https://www.googleapis.com/auth/cloud-platform|         |
-| https://www.googleapis.com/auth/devstorage.full_control  |  |
+| https://www.googleapis.com/auth/spanner.admin | Allow to administrate Spanner databases |
+| https://www.googleapis.com/auth/bigquery      | Allow to view and manage your data in Google BigQuery |
+| https://www.googleapis.com/auth/cloud-platform| Gives access to the GCP and is needed to read a list of databases |
+| https://www.googleapis.com/auth/devstorage.full_control  | Allow to manage BigQuery data |
 
 
 <img width="1439" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/8f56204b-64fa-4b45-90b6-43bb53453e46">
