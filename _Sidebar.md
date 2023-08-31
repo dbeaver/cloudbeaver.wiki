@@ -81,6 +81,7 @@ CloudBeaver Enterprise Edition
 - [[SAML authentication|SAML]]
 - [[OpenID authentication|OpenID]]
 - [[Azure AD authentication|Azure-AD-authentication]]
+- [[Google authentication|Google-authentication]]
 
 Team Edition
 
