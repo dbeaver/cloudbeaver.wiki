@@ -1,6 +1,8 @@
+Note: This feature is available in [Enterprise](https://dbeaver.com/cloudbeaver-enterprise) and [Team Edition](https://dbeaver.com/dbeaver-team-edition/) editions only.
+
 # Query Manager
 
-CloudBeaver EE persists all executed queries in the internal database. Administrators can use the Query Manager to see all users' queries. 
+CloudBeaver persists all executed queries in the internal database. Administrators can use the Query Manager to see all users' queries. 
 
 Queries are displayed in the table which contains execution statistics (execution time, duration, number of updated rows, errors, etc). The number of displayed queries cannot exceed 2000 rows. The newest queries are displayed at the top of the list by default.
 
