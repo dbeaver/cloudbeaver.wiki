@@ -1,4 +1,4 @@
-### [[CloudBeaver 23.2.. - 2023-09-04|CloudBeaver-23.2.0--2023-09-04]]
+### [[CloudBeaver 23.2.. - 2023-09-04|CloudBeaver-23.3.0--2023-09-04]]
 
 ### [[CloudBeaver 23.2 - 2023-09-04|CloudBeaver-23.2.0--2023-09-04]]
 
