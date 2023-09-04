@@ -26,8 +26,8 @@ These credentials will be used to access your repositories.
 <img width="1440" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/5663d696-1488-44c5-bf68-b9ceff7e9edc">
 
 ### Project Git settings
-Each project has its own git settings and is configured separately.
-To configure project:
+Each project has its own git settings and is configured separately. Git can be enabled for existing projects, as well as for new ones
+To configure the project:
 * go to the `Projects` tab
 * select an existing project or create a new one
 * open `Git` tab in the project settings
@@ -48,4 +48,8 @@ When setting up the project for the first time, the project and repository files
 **!!!WARNING!!!** When synchronizing, the files in the project are considered to be of higher priority than the files in the repository, so in case of a conflict, the files of the repository will be overwritten. In other cases, the repository will store both files from the project and files that were previously in the repository
 
 <img width="1440" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/6cd0a4d6-b51f-42a8-828b-4bec8a195e5f">
+
+After that, any changes to the project resources will be automatically synchronized with the git.
+The commit message will indicate the changed resource, author of the commit will be the user who made the changes
+<img width="1261" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/68d78afb-a2f8-4d33-998c-8bb00400a405">
 
