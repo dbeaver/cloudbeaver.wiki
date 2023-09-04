@@ -1,0 +1,1 @@
+CloudBeaver 23.2.1
