@@ -12,7 +12,7 @@ For this:
 * go to the Administration menu
 * enable `Git` services in the `Server configuration` tab.
 * save server configuration
-<img width="1439" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/dc5bb3fb-d6e1-4d3d-986f-3720df8d15cd">
+<img width="1440" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/85a6a34b-4c54-48f3-b3f0-0877c5a6a50b">
 
 ### General Git settings
 Now, you need to set the global git settings and set up the credentials of the technical user of your git service.
@@ -23,6 +23,7 @@ These credentials will be used to access your repositories.
 * enter the technical user's password
 * enter the technical user's email
 * save configuration
+<img width="1440" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/5663d696-1488-44c5-bf68-b9ceff7e9edc">
 
 ### Project Git settings
 Each project has its own git settings and is configured separately.
@@ -32,6 +33,7 @@ To configure project:
 * open `Git` tab in the project settings
 * set up git parameters:
 
+
 | Parameter | Description |
 |-------------------------|------------------------------|
 | Enabled| Enable/disable git integration for the project |
@@ -40,5 +42,5 @@ To configure project:
 | Data to sync with git | Select the data you want to store in your repository, non-selected types will be ignored and only stored inside the resource manager file system |
 
 
-<img width="1438" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/a5607c95-6446-4b82-9bcb-bf58bb9bb1fe">
+<img width="1440" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/10e081ad-9b0f-4e5f-a202-e3d8cba8ec5a">
 
