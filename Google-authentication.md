@@ -39,7 +39,7 @@ Go to the Administration menu and enable **GCP** services in the Server configur
 ### Add custom scopes to the Google Identity Provider
 * Go to the Identity Providers tab and open your existing Google provider.
 * Enable `Add custom scopes` checkbox - this will allow you to specify additional scopes for your identity provider, and expand its capabilities
-*Specify the following scopes:
+* Specify the following scopes:
 
 ```
 https://www.googleapis.com/auth/spanner.admin;https://www.googleapis.com/auth/bigquery;https://www.googleapis.com/auth/cloud-platform;https://www.googleapis.com/auth/devstorage.full_control
