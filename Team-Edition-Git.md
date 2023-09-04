@@ -44,3 +44,6 @@ To configure project:
 
 <img width="1440" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/10e081ad-9b0f-4e5f-a202-e3d8cba8ec5a">
 
+
+<img width="1440" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/6cd0a4d6-b51f-42a8-828b-4bec8a195e5f">
+
