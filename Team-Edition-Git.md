@@ -38,12 +38,14 @@ To configure project:
 |-------------------------|------------------------------|
 | Enabled| Enable/disable git integration for the project |
 | Repository URL | Link to your remote repository |
-| Branch name (optional)| The name of the branch that will be used to save all changes in the project. If no branch is specified, the default branch specified for the repository will be used. !!!WARNING!!! application does not automatically create branches, if you want to use a branch other than the default, you must create it by yourself in the remote repository, and only then specify it in the project configuration|
+| Branch name (optional)| The name of the branch that will be used to save all changes in the project. If no branch is specified, the default branch specified for the repository will be used. **!!!WARNING!!!** application does not automatically create branches, so if you want to use a branch other than the default, you must create it by yourself in the remote repository, and only then specify it in the project configuration|
 | Data to sync with git | Select the data you want to store in your repository, non-selected types will be ignored and only stored inside the resource manager file system |
 
 
 <img width="1440" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/10e081ad-9b0f-4e5f-a202-e3d8cba8ec5a">
 
+When setting up the project for the first time, the project and repository files will be synchronized. 
+**!!!WARNING!!!** When synchronizing, the files in the project are considered to be of higher priority than the files in the repository, so in case of a conflict, the files of the repository will be overwritten. In other cases, the repository will store both files from the project and files that were previously in the repository
 
 <img width="1440" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/6cd0a4d6-b51f-42a8-828b-4bec8a195e5f">
 
