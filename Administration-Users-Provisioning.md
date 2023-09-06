@@ -1,7 +1,9 @@
+Note: This feature is available in [Enterprise](https://dbeaver.com/cloudbeaver-enterprise) and [Team Edition](https://dbeaver.com/dbeaver-team-edition/) editions only.
+
 Users can be provisioned from the third-party system. This is useful when you want to pre-configure access for users.
 
 **Supported providers:**
-1. Microsoft Azure
+1. Microsoft AzureAD
 2. Okta OpenID
 
 ### Provisioning
