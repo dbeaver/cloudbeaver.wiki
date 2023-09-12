@@ -1,3 +1,5 @@
+#### CloudBeaver Documentation
+
 #### User Guide  
 
 - [[Application overview|CloudBeaver-overview]]
