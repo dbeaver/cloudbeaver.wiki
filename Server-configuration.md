@@ -241,7 +241,7 @@ Name|Description|Example
 ---|---|---
 CB_SERVER_NAME | Server name | `Test Server`
 CB_SERVER_URL | Server base URL | `https://cloudbeaver.domain.com:10000/`
-CB_ADMIN_NAME | Administrator user name | `admin`
+CB_ADMIN_NAME | Administrator user name | `administrator`
 CB_ADMIN_PASSWORD | Administrator user password | `S0mePazzworD`
 
 These parameters can be specified in:
