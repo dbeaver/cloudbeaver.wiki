@@ -105,7 +105,7 @@ You need to configure the driver in CloudBeaver separately. Because it does not 
 
 ### Adding Maven artifact(s)
 
-You must include a driver in the server build. All 3rd party jars must be available for the server during the startup. By default, the CB buidl script downloads 3rd party jars from Maven Central but you can add a custom logic there.
+You must include a driver in the server build. All 3rd party jars must be available for the server during the startup. By default, the CB build script downloads 3rd party jars from Maven Central but you can add a custom logic there.
 
 - Explore directory [[server/drivers|https://github.com/dbeaver/cloudbeaver/tree/devel/server/drivers]].  
 - Create a new sub-folder `new-driver-id`. You can copy-paste some existing driver directory for simplification.
@@ -126,7 +126,7 @@ You must include a driver in the server build. All 3rd party jars must be availa
     </properties>
     <dependencies>
         <dependency>
-            <groupId>new.driver.vendor/groupId>
+            <groupId>new.driver.vendor</groupId>
             <artifactId>new-driver-artifact.id</artifactId>
             <version>new-driver-artifact-version</version>
         </dependency>
