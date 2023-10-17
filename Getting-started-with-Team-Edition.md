@@ -1,10 +1,10 @@
 **Team Edition** is the most comprehensive DBeaver product for effective team collaboration which consists of three parts:
 
-1. A **server** that handles authentication, provisions projects and enables collaboration features
+1. **DBeaver Team Edition server** that handles authentication, provisions projects and enables collaboration features
 
-2. Web-based client **CloudBeaver Team Edition**
+2. **DBeaver Team Edition web** client which is based on CloudBeaver Enterprise
 
-3. Desktop client **DBeaver Team Edition**.
+3. **DBeaver Team Edition desktop** client which is based on DBeaver Ultimate.
 
 To start working with Team Edition, go through the following steps:
 
@@ -18,4 +18,18 @@ please don't hesitate to contact our [technical support](https://dbeaver.com/sup
 
 ### Step 2. [Initial server setup](TE-Server-Configuration)
 
-### Step 3. [Download and use the desktop client (optional)](DBeaver-TE-Install.md)
+### Step 3. Download and use the desktop client (optional)
+
+You can download DBeaver Team client from https://dbeaver.com/download/team-edition/.
+
+After installation, you need to configure desktop client to connect to your previously deployed server.
+
+By default, the client will try to detect server automatically by getting value from:
+- Environment variable `DBEAVER_DOMAIN_CONTROLLER`
+- Init parameter `DBEAVER_DOMAIN_CONTROLLER` (it can be set in dbeaver.ini file by adding line `-DDBEAVER_DOMAIN_CONTROLLER=URL` at the end
+- Windows registry key `HKEY_CURRENT_USER\Software\DBeaverTeam\DomainControllerURL`
+- Windows registry key `HKEY_LOCAL_MACHINE\Software\DBeaverTeam\DomainControllerURL`
+
+If none of these methods succeed (default behavior) then it will ask for DC URL in popup dialog.
+After that passed URL will be saved in file `%APPDATA%\DBeaverData\team-workspace\.metadata\domain-controller.properties`. 
+You can change saved value in this file manually later.
