@@ -145,3 +145,42 @@ docker rm cloudbeaver-ee
 docker run -d --restart unless-stopped -p 8978:8978 -v /var/cloudbeaver-ee/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:<TAG>
 ```
 Note: some of docker args may differ from your environment.
+
+
+### How to change the base docker image
+
+Create a new Dockerfile with the following content:
+
+```Dockerfile
+FROM alpine:latest
+
+RUN apk update && apk add bash
+
+ENV JAVA_HOME=/opt/java/openjdk
+COPY --from=eclipse-temurin:17-alpine $JAVA_HOME $JAVA_HOME
+ENV PATH="${JAVA_HOME}/bin:${PATH}"
+
+ENV CLOUDBEAVER_HOME="/opt/cloudbeaver"
+COPY --from=dbeaver/cloudbeaver:latest $CLOUDBEAVER_HOME $CLOUDBEAVER_HOME
+
+WORKDIR "/opt/cloudbeaver"
+
+RUN chmod +x run-server.sh
+
+ENTRYPOINT ["./run-server.sh"]
+```
+
+The dockerfile above creates an image of the latest CloudBeaver CE based on Alpine. 
+
+* To change the OS:
+  * Replace the base image on the first line.
+  * Adapt the `RUN apk update && apk add bash` line to work with the package manager of your OS.
+  * If you're changing the base OS from `musl`-based (like Alpine) to `glibc`-based (like Debian or Fedora), change the tag for `eclipse-temurin` from `17-alpine` to `17`.
+* To change CloudBeaver edition or version, change the `dbeaver/cloudbeaver:latest` value to a more appropriate one.
+
+Build a new image with:
+```sh
+docker build -t cloudbeaver-<edition>:<your_tag> .
+```
+
+Now, you can push the new image to your registry or run the CloudBeaver server. 
