@@ -124,6 +124,7 @@ keytool -importkeystore -deststorepass {your password} -destkeypass {your passwo
 
 4) Run the application, command to start in docker:
 {} indicates what you need to specify on your own
+
  docker run --name={name of container}-p 8978:8978  -ti -v {full path to workspace}:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:{name docker}
 
 4.1) If you run applications through source code, you need to start ./run-server
