@@ -36,7 +36,7 @@ keytool -importkeystore -deststorepass {your password} -destkeypass {your passwo
 ```XML
 <!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "http://www.eclipse.org/jetty/configure_10_0.dtd">
 <Configure id="Server" class="io.cloudbeaver.server.jetty.CBJettyServer$JettyServer">
-<New id="httpConfig" class="org.eclipse.jetty.server.HttpConfiguration">
+    <New id="httpConfig" class="org.eclipse.jetty.server.HttpConfiguration">
         <Set name="sendServerVersion">false</Set>
         <Set name="sendDateHeader">false</Set>
     </New>
