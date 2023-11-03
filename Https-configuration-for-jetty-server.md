@@ -33,11 +33,10 @@ keytool -importkeystore -deststorepass {your password} -destkeypass {your passwo
 (!)Tips: you cannot change port
 {} indicates what you need to specify on your own:
 
-`<!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "http://www.eclipse.org/jetty/configure_10_0.dtd">`
-
-`<Configure id="Server" class="io.cloudbeaver.server.jetty.CBJettyServer$JettyServer">`
-
-    <New id="httpConfig" class="org.eclipse.jetty.server.HttpConfiguration">
+```XML
+<!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "http://www.eclipse.org/jetty/configure_10_0.dtd">
+<Configure id="Server" class="io.cloudbeaver.server.jetty.CBJettyServer$JettyServer">
+<New id="httpConfig" class="org.eclipse.jetty.server.HttpConfiguration">
         <Set name="sendServerVersion">false</Set>
         <Set name="sendDateHeader">false</Set>
     </New>
@@ -117,8 +116,8 @@ keytool -importkeystore -deststorepass {your password} -destkeypass {your passwo
             </New>
         </Arg>
     </Call>
-
-`</Configure>`
+</Configure>
+```
 
 3) You need save that xml with name ssl-config.xml in workspace/.data/
 
