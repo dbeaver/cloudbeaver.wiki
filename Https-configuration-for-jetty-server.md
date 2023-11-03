@@ -120,7 +120,7 @@ keytool -importkeystore -deststorepass {your password} -destkeypass {your passwo
 
 `</Configure>`
 
-3) You need save that xml with name ssl-https.xml in workspace/.data/
+3) You need save that xml with name ssl-config.xml in workspace/.data/
 
 4) Run the application, command to start in docker:
 {} indicates what you need to specify on your own
