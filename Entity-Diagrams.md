@@ -1,12 +1,3 @@
-## Features
-* Display entities with attributes
-* Display relations
-* Navigation to entity/attribute metadata editor
-* Highlighting
-* Auto layout
-* Entity drag & drop
-* Zoom
-* Export to png/svg
 
 ## Overview
 

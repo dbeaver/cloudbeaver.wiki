@@ -1,7 +1,3 @@
-## Features
-* [Description](#description)
-* [Shortcuts](#shortcuts)
-* [Structure](#structure)
 
 ## Overview
 

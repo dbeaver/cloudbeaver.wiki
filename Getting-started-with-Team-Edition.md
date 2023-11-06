@@ -16,7 +16,9 @@ You can find these instructions [in our public git repository](https://github.co
 If these instructions don't suit your environment or if you need any other help,
 please don't hesitate to contact our [technical support](https://dbeaver.com/support/).
 
-### Step 2. [Initial server setup](TE-Server-Configuration)
+### Step 2. Initial server setup
+
+[Initial server setup](TE-Server-Configuration)
 
 ### Step 3. Download and use the desktop client (optional)
 

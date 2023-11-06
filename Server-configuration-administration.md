@@ -12,7 +12,7 @@ Whether users can create connections by themselves or it can be done only from t
 Defines how the [[Database navigator|https://github.com/dbeaver/cloudbeaver/wiki/Database-navigator]] structure will look like.<br/>
 You can read more about Simple and Advanced mode [[here|https://github.com/dbeaver/cloudbeaver/wiki/Simple-and-Advanced-View]].
 
-## Services <img src="https://github.com/dbeaver/cloudbeaver/wiki/images/commercial_big.png" align="top" vspace="4" height="16"/>
+## Services
 #### AWS
 Enables AWS Services.
 

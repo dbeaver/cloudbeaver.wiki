@@ -1,7 +1,3 @@
-## Features
-* [Description](#description)
-* [Creation](#creation)
-* [Connection Form](#connection-form)
 
 ## Overview
 

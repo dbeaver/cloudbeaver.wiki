@@ -1,9 +1,3 @@
-# Table of contents: 
-1. [Enabling Google authentication provider](#enabling-google-authentication)
-2. [Configuring identity provider](#configuring-identity-provider)
-3. [Configuring Google OAuth 2.0 application](#configuring-google-oauth-20-application)
-4. [Testing](#testing-google-authentication)
-5. [GCP Configuration](#gcp-configuration)
 
 # Google configuration
 

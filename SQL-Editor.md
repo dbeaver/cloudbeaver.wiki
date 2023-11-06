@@ -1,9 +1,3 @@
-## Features
-* [Description](#description)
-* [Shortcuts](#shortcuts)
-* [Statement Execution](#statement-execution)
-* [Script execution](#script-execution)
-* [[Query Execution Plan]]
 
 ## Overview
 

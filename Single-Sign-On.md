@@ -12,7 +12,7 @@ SSO in Cloudbeaver allows to:
 
 Cloudbeaver supports SAML and OpenID  authentication methods for SSO.
 
-## SSO for AWS 
+## SSO for AWS
 
 You can configure SSO access for AWS. In order to provide users permission to your AWS cloud resources (RDS, DynamoDB, etc.) you need to configure AWS federated access proxy user. You can find more information here: [configuring SAML assertions for the authentication response](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_create_saml_assertions.html):
 
@@ -49,7 +49,7 @@ sts:GetServiceBearerToken |
 More info at [GetFederationToken policy](https://docs.aws.amazon.com/STS/latest/APIReference/API_GetFederationToken.html)
 
 
-### Notes: 
+### Notes:
 
 CloudBeaver does not keep your authentication information on the server-side and in configuration files.
 

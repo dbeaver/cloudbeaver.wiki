@@ -1,7 +1,3 @@
-## Features
-* [Description](#description)
-* [Document selection](#document-selection)
-* [Editing](#editing)
 
 ## Overview
 

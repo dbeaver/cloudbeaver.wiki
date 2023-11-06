@@ -1,9 +1,3 @@
-# Table of contents: 
-1. [Overview](#overview)
-2. [Enable Git services](##enable-git-services)
-3. [General Git settings](#general-git-settings)
-4. [Project Git settings](#project-git-settings)
-5. [Testing](#testing)
 
 # Overview
 Team Edition has integration with the Git version control system. You can keep your project scripts, diagrams, datasets, connection configurations, bookmarks, and other data in a Git repository.

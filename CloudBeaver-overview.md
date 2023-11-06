@@ -1,10 +1,3 @@
-## Features
-* [Open connection to remote database](#open-connection-to-remote-database)
-* Support for preconfigured connections described in deploy config file
-* [Navigate and observe database structure: schemas, tables, views indexes, etc](#navigate-database-structure)
-* [View properties of database objects](#view-properties-of-database-object)
-* [View and edit table data](#view-and-edit-table-data)
-* [Execute SQL queries](#execute-sql-query)
 
 ## Overview
 

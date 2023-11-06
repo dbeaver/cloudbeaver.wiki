@@ -1,8 +1,3 @@
-## Features
-* [Initial server configuration](#initial-server-configuration)
-* [Connection Templates](#connection-templates)
-* [Access Management](#user-management)
-* [Server configuration](#server-configuration)
 
 ## Overview
 

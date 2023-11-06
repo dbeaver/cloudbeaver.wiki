@@ -1,10 +1,3 @@
-## Features
-* [Shortcuts](#shortcuts)
-* [[Data Filters]]
-* [[Data Ordering]]
-* [[Value Panel]]
-* [[JSON and Document View]]
-* [[Working with spatial/GIS data]]
 
 ### Shortcuts
 | Shortcut                         | Description                       |
