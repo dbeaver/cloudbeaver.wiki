@@ -132,3 +132,4 @@ Deployment <!--CMD:SKIP-->
 - [DBeaver Team Edition](https://github.com/dbeaver/team-edition-deploy) <!--CMD:SKIP-->
 - Additional options <!--CMD:SKIP-->
   - [[SSL certificate configuration|CloudBeaver-SSL-certificate-configuration]] <!--CMD:SKIP-->
+  - [[How to connect CloudBeaver to a database on a separate machine in Azure|How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure]] <!--CMD:SKIP-->
