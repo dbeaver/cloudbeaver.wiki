@@ -1,8 +1,3 @@
-- [Deployment](#deployment)
-- [Setup and control options](#setup-and-control-options)
-  - [CloudBeaver server manager](#cloudbeaver-server-manager)
-  - [Version update procedure](version-update-procedure)
-
 ## Deployment
 
 1. Log in to [Microsoft Azure Portal](https://portal.azure.com/) and navigate to **Azure -> Community images**.

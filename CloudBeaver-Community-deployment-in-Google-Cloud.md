@@ -1,21 +1,9 @@
-
-- [Permissions](#permissions)
-- [Deployment](#deployment)
-  - [Deploy in Google Cloud Interface](#deployment-in-google-cloud-interface)
-      - [Step 1. Import an image to your account](#step-1-import-cloudbeaver-community-edition-custom-image-on-your-gcp-account)
-      - [Step 2. Create a new instance from imported image](#step-2-create-a-new-gcp-compute-engine-instance-from-the-imported-image)
-  - [Deploy with Google Cloud CLI](#deployment-with-google-cloud-cli)
-- [Setup and control options](#setup-and-control-options)
-  - [CloudBeaver server manager](#cloudbeaver-community-edition-server-manager)
-  - [Version update procedure](#version-update-procedure)
-
-
 ## Permissions 
 
 You need to have a list of permissions like this in your project:
 
 ```
-compute.images.create 
+compute.images.create
 compute.images.list
 
 compute.disks.create
