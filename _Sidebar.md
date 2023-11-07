@@ -96,6 +96,25 @@ Team Edition
 - [[Git integration in Team Edition|Team-Edition-Git]]
 - [[Datasets in Team Edition]]
 
+Deployment 
+
+- CloudBeaver Community
+  - [[Docker image|CloudBeaver-Community-deployment-from-docker-image]] 
+  - [[AWS Marketplace|CloudBeaver-AWS-deployment-on-the-AWS-Marketplace]] 
+  - [[Google Cloud|CloudBeaver-Community-deployment-in-Google-Cloud]] 
+  - [[Microsoft Azure|CloudBeaver-Community-deployment-in-Microsoft-Azure]] 
+- CloudBeaver AWS 
+  - [[AWS Marketplace|CloudBeaver-AWS-deployment-on-the-AWS-Marketplace]] 
+  - [[Docker image|CloudBeaver-AWS-deployment-from-docker-image]] 
+- CloudBeaver Enterprise 
+  - [[Docker image|CloudBeaver-Enterprise-deployment-from-docker-image]] 
+  - [[Google Cloud|CloudBeaver-Enterprise-deployment-in-Google-Cloud]] 
+  - [[Microsoft Azure|CloudBeaver-Enterprise-deployment-in-Microsoft-Azure]] 
+- [DBeaver Team Edition](https://github.com/dbeaver/team-edition-deploy) 
+- Additional options 
+  - [[SSL certificate configuration|CloudBeaver-SSL-certificate-configuration]] 
+  - [[How to connect CloudBeaver to a database on a separate machine in Azure|How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure]]
+
 Development <!--CMD:SKIP-->
 
 - [[Build and deploy from sources|build-and-deploy]] <!--CMD:SKIP-->
@@ -114,22 +133,3 @@ Development <!--CMD:SKIP-->
 - [[Code of Conduct]] <!--CMD:SKIP-->
 - [[Develop in Eclipse]] <!--CMD:SKIP-->
 - [[Develop in VS Code]] <!--CMD:SKIP-->
-
-Deployment <!--CMD:SKIP-->
-
-- CloudBeaver Community
-  - [[Docker image|CloudBeaver-Community-deployment-from-docker-image]] <!--CMD:SKIP-->
-  - [[AWS Marketplace|CloudBeaver-AWS-deployment-on-the-AWS-Marketplace]] <!--CMD:SKIP-->
-  - [[Google Cloud|CloudBeaver-Community-deployment-in-Google-Cloud]] <!--CMD:SKIP-->
-  - [[Microsoft Azure|CloudBeaver-Community-deployment-in-Microsoft-Azure]] <!--CMD:SKIP-->
-- CloudBeaver AWS <!--CMD:SKIP-->
-  - [[AWS Marketplace|CloudBeaver-AWS-deployment-on-the-AWS-Marketplace]] <!--CMD:SKIP-->
-  - [[Docker image|CloudBeaver-AWS-deployment-from-docker-image]] <!--CMD:SKIP-->
-- CloudBeaver Enterprise <!--CMD:SKIP-->
-  - [[Docker image|CloudBeaver-Enterprise-deployment-from-docker-image]] <!--CMD:SKIP-->
-  - [[Google Cloud|CloudBeaver-Enterprise-deployment-in-Google-Cloud]] <!--CMD:SKIP-->
-  - [[Microsoft Azure|CloudBeaver-Enterprise-deployment-in-Microsoft-Azure]] <!--CMD:SKIP-->
-- [DBeaver Team Edition](https://github.com/dbeaver/team-edition-deploy) <!--CMD:SKIP-->
-- Additional options <!--CMD:SKIP-->
-  - [[SSL certificate configuration|CloudBeaver-SSL-certificate-configuration]] <!--CMD:SKIP-->
-  - [[How to connect CloudBeaver to a database on a separate machine in Azure|How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure]] <!--CMD:SKIP-->
