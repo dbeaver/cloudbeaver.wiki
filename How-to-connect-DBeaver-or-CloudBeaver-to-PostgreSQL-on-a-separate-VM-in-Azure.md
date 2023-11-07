@@ -1,12 +1,3 @@
-- [Connect your VM with CloudBeaver to PostgreSQL](#connect-your-vm-with-cloudbeaver-to-postgresql)
-	- [Configure a peering for your networks](#configure-a-peering-for-your-networks)
-	- [Run CloudBeaver on the Linux VM and connect it to PostgreSQL](#run-cloudbeaver-on-the-linux-vm-and-connect-it-to-postgresql)
-		- [Step 1. Running CloudBeaver](#step-1-running-cloudbeaver)
-		- [Step 2. Configure your network to access CloudBeaver](#step-2-configure-your-network-to-access-cloudbeaver)
-		- [Step 3. Connect to PostgreSQL from CloudBeaver](#step-3-configure-cloudbeaver-and-connect-to-postgresql)
-- [Connect DBeaver from Win VM to PostgreSQL](#connect-dbeaver-from-win-vm-to-postgresql)
-
-
 ## Connect your VM with CloudBeaver to PostgreSQL
 
 ### Configure a peering for your networks
@@ -23,7 +14,7 @@
 
 ![Alt text](images/cloud_deployment/connect_vm_to_db_in_azure/image-2.png)
 
-4. The `Add peering` window will be opened. 
+4. The `Add peering` window will be opened.
 
 - In the `Peering link name` field add the name for the new peering.
 
