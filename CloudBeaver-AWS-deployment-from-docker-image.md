@@ -1,0 +1,25 @@
+CloudBeaver AWS is a web application, that requires server deployment.
+
+### Installation 
+
+To install the latest version of CloudBeaver AWS use the following script:
+
+```sh
+docker pull dbeaver/cloudbeaver-aws:latest
+```
+
+### Running 
+
+To run CloudBeaveer AWS in the terminal:
+```
+docker run --name cloudbeaver-aws --rm -ti -p 8080:8978 -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-aws:latest
+```
+
+Then switch to the browser and open http://localhost:8080/
+
+### Daemon mode
+
+Add the following parameters:
+```
+-d --restart unless-stopped 
+```
