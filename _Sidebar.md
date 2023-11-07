@@ -100,7 +100,7 @@ Deployment
 
 - CloudBeaver Community
   - [[Docker image|CloudBeaver-Community-deployment-from-docker-image]] 
-  - [[AWS Marketplace|CloudBeaver-AWS-deployment-on-the-AWS-Marketplace]] 
+  - [[AWS Marketplace|CloudBeaver-Community-deployment-on-the-AWS-Marketplace]] 
   - [[Google Cloud|CloudBeaver-Community-deployment-in-Google-Cloud]] 
   - [[Microsoft Azure|CloudBeaver-Community-deployment-in-Microsoft-Azure]] 
 - CloudBeaver AWS 
