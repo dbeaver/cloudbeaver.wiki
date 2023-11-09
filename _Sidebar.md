@@ -58,6 +58,7 @@ Configuration
 - [[Configuring server datasources]]
    - [[Connection configuration]] 
 - [[CloudBeaver and Nginx]]
+- [[Configuring HTTPS for Jetty server]]
 - [[Product configuration parameters]]
    - [[Administration|Product-settings-administration]]
    - [[Authentication|Product-settings-authentication]]
