@@ -1,5 +1,9 @@
 CloudBeaver is a web application, that requires server deployment.
 
+### Requirements
+* [Install Docker](https://docs.docker.com/engine/install/) 20.10 or higher
+* amd64 or arm64 system.
+
 ### Installation 
 
 To install the latest version of CloudBeaver use the following script:
