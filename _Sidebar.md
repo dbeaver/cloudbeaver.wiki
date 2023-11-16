@@ -11,9 +11,9 @@
    - [[Server configuration|Server-configuration-administration]]
    - [[Connection Templates Management]]
    - [[Access Management]]
-     - [[Users]]
-     - [[Teams]]
-     - [[Users Provisioning|Administration-Users-Provisioning]]![PRO feature](images/commercial.png)
+      - [[Users]]
+      - [[Teams]]
+      - [[Users Provisioning|Administration-Users-Provisioning]]![PRO feature](images/commercial.png)
    - [[Authentication methods]]
    - [[User credentials storage]]
    - [[Query Manager]]![PRO feature](images/commercial.png)
