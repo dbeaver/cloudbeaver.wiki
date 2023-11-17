@@ -55,6 +55,7 @@ Installation
 Configuration   
 
 - [[Server configuration]]
+   - [[Query manager database configuration]]![PRO feature](images/commercial.png)
 - [[Configuring server datasources]]
    - [[Connection configuration]] 
 - [[CloudBeaver and Nginx]]
