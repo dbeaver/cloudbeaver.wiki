@@ -1,3 +1,8 @@
+CloudBeaver 23.2.5 - 2023-11-20
+- Added the ability to count the total number of entries in the table;
+- Administrators have gained the ability to permanently delete users and their data;
+- Different bug fixes and enhancements have been made.
+
 CloudBeaver 23.2.4 - 2023-11-06
 - Unauthorized access vulnerability was fixed;
 - Updated the version of the Clickhouse driver to 0.4.6;
