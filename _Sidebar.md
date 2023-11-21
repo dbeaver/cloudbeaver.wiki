@@ -95,6 +95,7 @@ Team Edition
 - [[Team Edition Overview|DBeaver-TE-Overview]]
 - [[Getting started with Team Edition|Getting-started-with-Team-Edition]]
 - [[Team Edition Server Configuration|TE-Server-Configuration]]
+- [Team Edition Deployment](https://github.com/dbeaver/team-edition-deploy) 
 - [[Git integration in Team Edition|Team-Edition-Git]]
 - [[Datasets in Team Edition]]
 
@@ -112,8 +113,7 @@ Deployment
   - [[Docker image|CloudBeaver-Enterprise-deployment-from-docker-image]] 
   - [[Google Cloud|CloudBeaver-Enterprise-deployment-in-Google-Cloud]] 
   - [[Microsoft Azure|CloudBeaver-Enterprise-deployment-in-Microsoft-Azure]] 
-- [DBeaver Team Edition](https://github.com/dbeaver/team-edition-deploy) 
-- Additional options 
+- Deployment options 
   - [[SSL certificate configuration|CloudBeaver-SSL-certificate-configuration]] 
   - [[How to connect CloudBeaver to a database on a separate machine in Azure|How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure]]
 
