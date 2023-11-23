@@ -20,7 +20,7 @@ cd packages/product-default
 yarn run dev -- --env server=http://localhost:8978
 ```
 
-3. Open `localhost:3100` in web browser
+3. Open `localhost:8080` in web browser
 
 ## [[Frontend development guidelines]]
 
