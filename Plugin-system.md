@@ -27,7 +27,7 @@ Product folder structure can be found on [[Frontend development guidelines]]<br/
 The only difference in the build command is:<br>
 `"build": "core-cli-build --mode=production --config ../core-cli/configs/webpack.product.config.js",`<br>
 it uses product config, also contains `dev` command for starting development local build <br>
-`"dev": "core-cli-build serve --mode=development --progress --config=../core-cli/configs/webpack.product.dev.config.js --port=3100",`
+`"dev": "core-cli-build serve --mode=development --progress --config=../core-cli/configs/webpack.product.dev.config.js",`
 
 The application package simple defines the list of plugins that should be included in the build
 ### Commands
@@ -39,7 +39,7 @@ Execute the command to build only the application without rebuilding the plugins
 `yarn lerna run dev --stream --scope=@cloudbeaver/product-default -- -- --env server=http://backend.server:8095`<br>
 It starts the dev server for `product-default`. It also proxies backend requests to `http://backend.server:8095`
 
-2. Navigate `localhost:3100` to open the application
+2. Navigate `localhost:8080` to open the application
 
 ## Static assets
 You can keep static assets like images, favicon, etc in the `public` folder in the plugin packages or app package.
