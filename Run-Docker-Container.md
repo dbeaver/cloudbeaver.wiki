@@ -63,7 +63,7 @@ If this mode is not suitable for your network environment then you can run the c
 ```
 export CB_LOCAL_HOST_ADDR=$(ifconfig | grep -E "([0-9]{1,3}\.){3}[0-9]{1,3}" | grep -v 127.0.0.1 | awk '{ print $2 }' | cut -f2 -d: | head -n1)
 
-docker run --name cloudbeaver --rm -ti -p 8080:8978 --add-host=host.docker.internal:${CB_LOCAL_HOST_ADDR} -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:latest
+docker run --name cloudbeaver --rm -ti -p 8080:8978 --add-host=host.docker.internal:${CB_LOCAL_HOST_ADDR} -v /opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:latest
 ```
 or just run script `deploy/docker/run-docker-container.sh`.
 It passes the IP address of host machine to the container.
@@ -103,7 +103,7 @@ docker build -t my-cloudbeaver .
 
 To run CloudBeaver in the terminal:
 ```
-docker run --name cloudbeaver --rm -ti -p 8080:8978 -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace my-cloudbeaver
+docker run --name cloudbeaver --rm -ti -p 8080:8978 -v /opt/cloudbeaver/workspace my-cloudbeaver
 ```
 
 
@@ -142,7 +142,7 @@ Upgrade your cloudbeaver-ee server:
 ```
 docker stop cloudbeaver-ee
 docker rm cloudbeaver-ee
-docker run -d --restart unless-stopped -p 8978:8978 -v /var/cloudbeaver-ee/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:<TAG>
+docker run -d --restart unless-stopped -p 8978:8978 -v /opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:<TAG>
 ```
 Note: some of docker args may differ from your environment.
 
