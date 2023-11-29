@@ -13,7 +13,7 @@ You can work with the file browser as with a regular file system.
 - upload new files to the folder from your local storage;
 - download files to your local storage;
 - delete and rename files and folders;
-- Drag-and-drop files between folders and different file systems.
+- drag-and-drop files between folders and different file systems.
 
 ![image](https://github.com/dbeaver/cloudbeaver/assets/139753579/b50337c1-8a0e-4787-b317-f0cdae610b7d)
 
