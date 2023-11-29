@@ -18,7 +18,7 @@ You can work with the file browser as with a regular file system.
 ![image](https://github.com/dbeaver/cloudbeaver/assets/139753579/b50337c1-8a0e-4787-b317-f0cdae610b7d)
 
 
-The file type is recognized automatically. SQL scripts will be opened in SQL Editor.
+The file type is recognized automatically. SQL scripts will be opened in SQL Editor. You can make changes and save them directly to the cloud storage.
 
 ![image](https://github.com/dbeaver/cloudbeaver/assets/139753579/175664a3-1699-4f8d-aa0b-bb36eb5d1900)
 
