@@ -39,7 +39,7 @@ docker pull dbeaver/cloudbeaver-ee:latest
 
 To run cloudbaver in the terminal:
 ```
-docker run --name cloudbeaver-ee --rm -ti -p 8080:8978 -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:latest
+docker run --name cloudbeaver-ee --rm -ti -p 8080:8978 -v /opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:latest
 ```
 
 Then switch to the browser and open http://localhost:8080/
