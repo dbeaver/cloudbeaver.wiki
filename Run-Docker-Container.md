@@ -78,7 +78,7 @@ Parameter | Explanation
 --rm | Removes container on stop
 -ti | Enables terminal mode (allows to stop container with `CTRL+C`)
 -p 8080:8978 | Maps CloudBeaver public port (8978) to the host machine port (e.g. 8080)
--v local_path:/opt/cloudbeaver/workspace | Mounts local folder `/var/cloudbeaver/workspace' to the server workspace. Required to keep CloudBeaver data after container restart.
+-v /opt/cloudbeaver/workspace | Mounts local folder `/var/cloudbeaver/workspace` to the server workspace. Required to keep CloudBeaver data after container restart. For Example: <br/> `-v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace` <br/> `-v $HOME/cloudbeaver/workspace:/opt/cloudbeaver/workspace`
 --add-host=host.docker.internal:IP address | Adds host name in the container's /etc/hosts file. This may be needed to access the database server deployed on the host machine.
 dbeaver/cloudbeaver-ee:latest | Container ID
 
