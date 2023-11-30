@@ -40,12 +40,12 @@ on database administration and project development.
 
 > **Note**: Unlike Administrators, Developers do not manage the server, users, licenses, or track user activity.
 
-#### Manager
+### Manager
 
 The Manager role is ideal for specialists like data analysts, who are proficient in writing SQL queries but do not
 partake in software development or connection setup.
 
-##### Capabilities
+#### Capabilities
 
 - **SQL query execution**: Managers have access to connections in shared projects for database data retrieval.
 - **Application access**: Can use both web and desktop applications, viewing and creating scripts and datasets, with
@@ -53,13 +53,13 @@ partake in software development or connection setup.
 
 > **Tip**: For detailed information about datasets in DBeaver, please refer to the article [Datasets in Team Edition](Datasets-in-Team-Edition.md).
 
-#### Editor and Viewer
+### Editor and Viewer
 
 The Editor and Viewer roles in Team Edition are tailored for users who primarily interact with data through the web
 application. These roles are crucial for tasks like report generation, data processing, and analysis, leveraging
 datasets for various needs.
 
-##### Capabilities
+#### Capabilities
 
 - **Data interaction**: Both roles enable viewing, browsing, filtering, and exporting datasets.
 - **Data modification**: Editors have the additional ability to modify data, given the right permissions.
