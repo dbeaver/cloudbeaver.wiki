@@ -1,28 +1,31 @@
-Once you configure [AWS](https://github.com/dbeaver/cloudbeaver/wiki/AWS-Settings) or [GCP](https://github.com/dbeaver/cloudbeaver/wiki/Google-authentication), you can gain access to cloud storage services.
+### Overview
+CloudBeaver provides the ability to use your cloud storage services through a web interface. Currently, we support Amazon Simple Storage Service and Google Cloud Storage. 
 
-Enable 'File Systems' in the Server configuration. Ensure that the relevant service (AWS, GCP) is also enabled.
-
-![image](https://github.com/dbeaver/cloudbeaver/assets/139753579/c510ac9d-db41-48a4-8f53-4aaff445495a)
-
-Check the 'File systems' option in the Tools menu on the app's main page.
-
-![image](https://github.com/dbeaver/cloudbeaver/assets/139753579/aefc51f9-490c-4ec7-b7ef-ed53d3206196)
-
-
-You can work with the file browser as with a regular file system. 
-- upload new files to the folder from your local storage;
+Within the file browser, you can interact with it like a regular file system, allowing you to: 
+- upload new files to the bucket from your local storage;
 - download files to your local storage;
-- delete and rename files and folders;
-- drag-and-drop files between folders and different file systems.
+- delete and rename files;
+- drag-and-drop files between buckets and different file systems.
 
-![image](https://github.com/dbeaver/cloudbeaver/assets/139753579/b50337c1-8a0e-4787-b317-f0cdae610b7d)
+![File systems - operations](https://github.com/dbeaver/cloudbeaver/assets/139753579/515e424c-7c1b-4575-88cb-99546e4ae09d)
 
+### Configure the file system
+To gain access to your storage, you should create a cloud configuration - [AWS](https://github.com/dbeaver/cloudbeaver/wiki/AWS-Settings) or [GCP](https://github.com/dbeaver/cloudbeaver/wiki/Google-authentication). 
 
-The file type is recognized automatically. SQL scripts will be opened in SQL Editor. You can make changes and save them directly to the cloud storage.
+Then enable 'File Systems' in the Server configuration. Ensure that the relevant service (AWS, GCP) is also enabled.
 
-![image](https://github.com/dbeaver/cloudbeaver/assets/139753579/175664a3-1699-4f8d-aa0b-bb36eb5d1900)
+![File systems - server configuration](https://github.com/dbeaver/cloudbeaver/assets/139753579/c510ac9d-db41-48a4-8f53-4aaff445495a)
 
+Navigate to the Tools menu on the main page of the app. Check the 'File systems' option.
 
+![File systems - main page](https://github.com/dbeaver/cloudbeaver/assets/139753579/244bf74f-d31c-407a-b076-c6b92449b854)
 
+And finally, to view your buckets, expand the file system tree. If you are not logged in under the required provider, a login window will appear. Use the preconfigured authentication. 
 
+![File systems - authentication](https://github.com/dbeaver/cloudbeaver/assets/139753579/2bce6497-f5af-4256-8fa7-7b48f820dd63)
 
+### Work with SQL scripts
+
+The file type is recognized automatically. Only SQL scripts (.sql) could be opened in the app. Double-click on the file to open it in SQL editor. You can easily execute statements or make changes and save them directly to the cloud storage.
+
+![File systems - scripts](https://github.com/dbeaver/cloudbeaver/assets/139753579/175664a3-1699-4f8d-aa0b-bb36eb5d1900)
