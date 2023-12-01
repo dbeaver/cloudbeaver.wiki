@@ -40,6 +40,7 @@
    - [[SQL Editor]]
      - [[Query Execution Plan]]
      - [[Visual Query Builder]]![PRO feature](images/commercial.png)
+     - [[AI Smart Assistance]]![PRO feature](images/commercial.png)
    - [[Log Viewer]]
    - [[Cloud Explorer|AWS Cloud Explorer]]  <!--CMD:SKIP-->![PRO feature](images/commercial.png)
    - [[Query History]]![PRO feature](images/commercial.png)
