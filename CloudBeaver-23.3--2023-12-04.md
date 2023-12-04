@@ -1,3 +1,4 @@
+**Changes since 23.2.0:**
 
 - Security:
    - Unauthorized access vulnerability was fixed;
