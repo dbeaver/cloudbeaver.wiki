@@ -14,7 +14,7 @@ To set up a connection via HTTPS with domain:
 
 *Self-signed certificates are considered insecure for the Internet. Firefox will treat the site as having an invalid certificate, while Chrome will act as if the connection was plain HTTP*
 
-You cat create self-signed certificate for `<your-domain>` by running the following script in the terminal:
+You can create self-signed certificate for `<your-domain>` by running the following script in the terminal:
 
 ```
 SECRET_CERT_CSR="/C=US/ST=NY/L=NYC/O=CloudBeaver /OU=IT Department/CN=<your-domain>"
