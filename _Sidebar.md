@@ -114,6 +114,7 @@ Deployment
   - [[Docker image|CloudBeaver-AWS-deployment-from-docker-image]] 
 - CloudBeaver Enterprise 
   - [[Docker image|CloudBeaver-Enterprise-deployment-from-docker-image]] 
+  - [[AWS AMI|CloudBeaver-Enterprise-deployment-in-AWS]]
   - [[Google Cloud|CloudBeaver-Enterprise-deployment-in-Google-Cloud]] 
   - [[Microsoft Azure|CloudBeaver-Enterprise-deployment-in-Microsoft-Azure]] 
 - Deployment options 
