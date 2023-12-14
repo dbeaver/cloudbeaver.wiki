@@ -18,7 +18,7 @@ Then enable 'Cloud storage' in the Server configuration. Ensure that the relevan
 
 Navigate to the Tools menu on the main page of the app. Check the 'Cloud storage' option.
 
-![File systems - main page](https://github.com/dbeaver/cloudbeaver/assets/139753579/244bf74f-d31c-407a-b076-c6b92449b854)
+![File systems - main page](https://github.com/dbeaver/cloudbeaver/assets/139753579/b388a731-17a1-4b57-a38d-c2f040b615f7)
 
 And finally, to view your buckets, expand the file system tree. If you are not logged in under the required provider, a login window will appear. Use the preconfigured authentication. 
 
