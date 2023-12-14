@@ -12,7 +12,7 @@ The Administrator role in DBeaver Team Edition is central to configuring the ser
 is essential for ensuring that team members can efficiently access the necessary resources without compromising data
 security.
 
-> **Important**: At least one of the roles must be an Administrator. There is no limit on the number of Administrators.
+> **Important**: At least one of the roles must be an Administrator role. There is no limit on the amount number of Administrators that are allowed.
 
 #### Capabilities
 
@@ -35,8 +35,7 @@ on database administration and project development.
 
 - **Full feature access**: Complete access to all desktop and web version features of DBeaver Team Edition, including database
   administration.
-- **Connection and script management**: Ability to configure new, edit existing connections, and create SQL scripts and
-  resources.
+- **Connection and script management**: Ability to configure new and edit existing connections, as well as create SQL scripts and resources.
 
 > **Note**: Unlike Administrators, Developers do not manage the server, users, licenses, or track user activity.
 
@@ -62,7 +61,7 @@ datasets for various needs.
 #### Capabilities
 
 - **Data interaction**: Both roles enable viewing, browsing, filtering, and exporting datasets.
-- **Data modification**: Editors can modify data, given the correct permissions.
+- **Data modification**: Editors can modify data, and give the correct permissions.
 
 ### Summary
 
