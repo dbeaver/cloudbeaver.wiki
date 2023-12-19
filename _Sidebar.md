@@ -16,7 +16,7 @@
       - [[Users Provisioning|Administration-Users-Provisioning]]![PRO feature](images/commercial.png)
    - [[Authentication methods]]
    - [[User credentials storage]]
-   - [[Cloud storage (AWS S3, GCP)]]![PRO feature](images/commercial.png)
+   - [[Cloud storage]]![PRO feature](images/commercial.png)
    - [[Query Manager]]![PRO feature](images/commercial.png)
    - [[Drivers Management]]![PRO feature](images/commercial.png)
 - [[Supported databases]]
