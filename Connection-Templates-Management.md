@@ -2,7 +2,7 @@
 ## Overview
 
 ### The Purpose
-The templates enable administrators to define various connection parameters, subsequently allowing users to create multiple connections based on these templates. This process ensures consistency across the connections created from these templates, as they adhere to the defined parameters within the templates.
+The templates enable administrators to define various reusable connection parameters, subsequently allowing users to create multiple connections based on these templates. This process ensures consistency across the connections created from these templates, as they adhere to the defined parameters within the templates.
 
 ### Description
 You can add, edit, or remove database templates on the `Connection Templates` page in administration.
