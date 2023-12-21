@@ -1,6 +1,6 @@
 ### Overview
 
-Roles in DBeaver Team Edition are designed to effectively manage user access and enhance security. This feature allows
+Roles in DBeaver Team Edition are designed to manage user access effectively and enhance security. This feature allows
 administrators to assign specific functionalities and access levels to different users, ensuring each team member has
 the necessary tools while maintaining tight control over sensitive data. 
 
@@ -8,15 +8,15 @@ Roles are structured in a tiered manner, each encompassing the functionalities o
 
 ### Administrator
 
-The Administrator role in DBeaver Team Edition is central to configuring the server and managing pre-settings. This role
+The Administrator role in DBeaver Team Edition is central to configuring the server and managing settings. This role
 is essential for ensuring that team members can efficiently access the necessary resources without compromising data
 security.
 
-> **Important**: At least one of the roles must be an Administrator. There is no limit on the number of Administrators.
+> **Important**: At least one of the roles must be an Administrator role. There is no limit on the amount number of Administrators that are allowed.
 
 #### Capabilities
 
-- **Configuring server and pre-settings**: Responsible for setting up the server and managing pre-settings for other
+- **Configuring server and settings**: Responsible for setting up the server and managing settings for other
   users.
 - **Creating and managing shared projects**: Administrators can create shared projects containing necessary database
   connections for team collaboration.
@@ -35,8 +35,7 @@ on database administration and project development.
 
 - **Full feature access**: Complete access to all desktop and web version features of DBeaver Team Edition, including database
   administration.
-- **Connection and script management**: Ability to configure new, edit existing connections, and create SQL scripts and
-  resources.
+- **Connection and script management**: Ability to configure new and edit existing connections, as well as create SQL scripts and resources.
 
 > **Note**: Unlike Administrators, Developers do not manage the server, users, licenses, or track user activity.
 
@@ -47,11 +46,11 @@ partake in software development or connection setup.
 
 #### Capabilities
 
-- **SQL query execution**: Managers have access to connections in shared projects for database data retrieval.
-- **Application access**: Can use both web and desktop applications, viewing and creating scripts and datasets, with
+- **SQL query execution**: Managers can access connections in shared projects for database data retrieval.
+- **Application access**: Can use web and desktop applications to view and create scripts and datasets, with
   editing capabilities based on permissions.
 
-> **Tip**: For detailed information about datasets in DBeaver, please refer to the article [Datasets in Team Edition](Datasets-in-Team-Edition.md).
+** Tip**: For detailed information about datasets in DBeaver, please take a look at the article [Datasets in Team Edition](Datasets-in-Team-Edition.md).
 
 ### Editor and Viewer
 
@@ -62,7 +61,7 @@ datasets for various needs.
 #### Capabilities
 
 - **Data interaction**: Both roles enable viewing, browsing, filtering, and exporting datasets.
-- **Data modification**: Editors have the additional ability to modify data, given the right permissions.
+- **Data modification**: Editors can modify data, and give the correct permissions.
 
 ### Summary
 

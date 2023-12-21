@@ -24,8 +24,7 @@ Below are the detailed steps to set the template parameters:
 1. Open the template form. This can be done by clicking the `Add` button in the toolbar.
 2. Fill in the appropriate information in the base template parameters, driver settings, SSH tunnel, and access fields.
 3. To verify the template connection, click the `Test` button. If SSH is configured, the test will use it to establish the connection.
-4. If the template requires authentication, users will be prompted to enter their credentials. 
-5. As an administrator, you can set and save these authentication parameters by checking the `Save Credentials` checkbox in the `Authentication` section. Doing so will allow any user with access to the template to connect without needing to enter their credentials.
+4. When users attempt to establish a connection using the template, they will be prompted to enter credentials.
 
 ![Connection Form](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/templates_management/new_form.png)
 

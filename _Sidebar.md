@@ -16,6 +16,7 @@
       - [[Users Provisioning|Administration-Users-Provisioning]]![PRO feature](images/commercial.png)
    - [[Authentication methods]]
    - [[User credentials storage]]
+   - [[Cloud storage]]![PRO feature](images/commercial.png)
    - [[Query Manager]]![PRO feature](images/commercial.png)
    - [[Drivers Management]]![PRO feature](images/commercial.png)
 - [[Supported databases]]
@@ -113,6 +114,7 @@ Deployment
   - [[Docker image|CloudBeaver-AWS-deployment-from-docker-image]] 
 - CloudBeaver Enterprise 
   - [[Docker image|CloudBeaver-Enterprise-deployment-from-docker-image]] 
+  - [[AWS AMI|CloudBeaver-Enterprise-deployment-in-AWS]]
   - [[Google Cloud|CloudBeaver-Enterprise-deployment-in-Google-Cloud]] 
   - [[Microsoft Azure|CloudBeaver-Enterprise-deployment-in-Microsoft-Azure]] 
 - Deployment options 
