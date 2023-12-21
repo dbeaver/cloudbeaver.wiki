@@ -1,6 +1,9 @@
 
 ## Overview
 
+### The Purpose
+The predefined templates enable administrators to define various connection parameters, subsequently allowing users to create multiple connections based on these templates. This process ensures consistency across the connections created from these templates, as they adhere to the defined parameters within the templates.
+
 ### Description
 You can add, edit, or remove database templates on the `Connection Templates` page in administration.
 
@@ -31,4 +34,9 @@ Below are the detailed steps to set the template parameters:
 You can manage access to the database at the `Access` tab. You can select users or roles to provide access to.
 
 ![Connection Form](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/templates_management/new_form_access.png)
+
+### Usage
+Once a template is prepared, connections can be created using the template from the public section of the CloudBeaver.
+
+![Create from template button](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/templates_management/create-from-template-trigger-public.png)
 
