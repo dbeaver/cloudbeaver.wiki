@@ -1,6 +1,7 @@
 <!-- DOCTOC SKIP -->
 
 #### CloudBeaver Documentation
+![PRO feature](images/commercial.png) - PRO feature
 
 #### User Guide  
 
