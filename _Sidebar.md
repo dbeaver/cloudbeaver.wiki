@@ -1,7 +1,7 @@
 <!-- DOCTOC SKIP -->
 
 #### CloudBeaver Documentation
-![PRO feature](images/commercial.png) - PRO feature
+![PRO feature](images/commercial.png) - PRO feature  <!--CMD:SKIP-->
 
 #### User Guide  
 
@@ -11,7 +11,7 @@
    - [[Overview]]
    - [[Server configuration|Server-configuration-administration]]
    - [[Connection Templates Management]]
-   - [[Access Management]]
+   - Access Management
       - [[Users]]
       - [[Teams]]
       - [[Users Provisioning|Administration-Users-Provisioning]]![PRO feature](images/commercial.png)
