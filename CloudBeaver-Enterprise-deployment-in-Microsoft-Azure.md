@@ -1,3 +1,8 @@
+## Minimum requirements:
+* 2 CPUs
+* 4GB RAM
+* 100GB Storage (SSD recommended)
+
 ## Deployment
 
 1. Log in to [Microsoft Azure Portal](https://portal.azure.com/) and navigate to **Azure -> Community images**.
@@ -11,6 +16,8 @@
 3. Fill in the required fields:
 
 ![Alt text](images/cloud_deployment/Azure-ee-configure-inctance.png)
+
+- For field **Size** use recommended  [Minimum requirements](#minimum-requirements) resources for the best experience with this product.
 
 - In the field **Inbound port rules** select 22, 80, and 443 ports.
 
