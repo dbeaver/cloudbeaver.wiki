@@ -92,6 +92,7 @@ CloudBeaver Enterprise Edition
 - [[OpenID authentication|OpenID]]
 - [[Azure AD authentication|Azure-AD-authentication]]
 - [[Google authentication|Google-authentication]]
+- [[JWT authentication|JWT authentication]]
 
 Team Edition
 
@@ -117,7 +118,7 @@ Deployment
   - [[Docker image|CloudBeaver-Enterprise-deployment-from-docker-image]] 
   - [[AWS AMI|CloudBeaver-Enterprise-deployment-in-AWS]]
   - [[Google Cloud|CloudBeaver-Enterprise-deployment-in-Google-Cloud]] 
-  - [[Microsoft Azure|CloudBeaver-Enterprise-deployment-in-Microsoft-Azure]] 
+  - [[Microsoft Azure|CloudBeaver-Enterprise-deployment-in-Microsoft-Azure]]
 - Deployment options 
   - [[SSL certificate configuration|CloudBeaver-SSL-certificate-configuration]] 
   - [[How to connect CloudBeaver to a database on a separate machine in Azure|How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure]]
