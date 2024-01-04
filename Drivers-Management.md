@@ -1,10 +1,10 @@
 Note: This feature is available in [Enterprise](https://dbeaver.com/cloudbeaver-enterprise) and [Team Edition](https://dbeaver.com/dbeaver-team-edition/) editions only.
 
-# Driver Management
+# Driver Managementа
 
 This wiki guide provides a step-by-step instruction for managing drivers using the product interface, including creating a new custom driver and editing an existing one.
 
-Before you start managing drivers, it is important to note that administrative privileges are required. Only users with administrator rights can perform actions such as creating, editing, or deleting drivers.
+Before you start managing your drivers, it is important to note that administrative privileges are required. Only users with administrator rights can perform actions such as creating, editing, or deleting drivers.
 
 ## Creating a Custom Driver
 
@@ -15,7 +15,7 @@ Follow the steps below to create a new custom driver:
 1. Navigate to the `Administration` page of the interface.
 2. Select the `Driver Management` tab.
 3. Click on the `Add` button.
-4. A form will appear. Fill in the necessary fields with the appropriate information.
+4. A form will appear in which you will have to fill in the necessary fields with the appropriate information.
 5. Once completed, click `Create`.
 
 Your new custom driver should now be successfully created.
@@ -24,7 +24,7 @@ Your new custom driver should now be successfully created.
 
 ![Binary Files](https://github.com/dbeaver/cloudbeaver/wiki/images/drivers_management/driver-libraries.png)
 
-In order to make your new driver functional, you will need to upload `.jar` binary files. Here's how:
+In order to make your new driver functional, you will need to upload the `.jar` binary files. This is how you can do it:
 
 1. Locate your newly created driver on the `Driver Management` table. 
 2. You can filter for your custom drivers by checking the relevant checkbox in the table filters.
@@ -34,13 +34,13 @@ In order to make your new driver functional, you will need to upload `.jar` bina
 6. Confirm that your files have appeared in the table.
 7. Click `Save`.
 
-Once the binary files are uploaded, your custom driver is ready to use. It can be selected from the driver list when required.
+Once the binary files have been uploaded, your custom driver will be ready to use. Whenever you need to access it, it can be selected from the driver list.
 
 ## Editing an Existing Driver
 
 ![Editing Driver](https://github.com/dbeaver/cloudbeaver/wiki/images/drivers_management/driver-editing.png)
 
-You can also edit any existing driver. Here are the steps:
+You can also edit any existing driver. By following these the steps:
 
 1. Open the desired driver from the `Driver Management` table.
 2. Modify the fields as required.
@@ -57,8 +57,8 @@ Drivers have 3 available filters:
 * Custom/default driver
 * Driver state (enabled/disabled/all)
 
-In order to see all filters, a filter button supposed to be pressed:
+In order to see all filters, you must click a filter button:
 
 ![Driver Filters](https://github.com/dbeaver/cloudbeaver/assets/26230285/2e309ef4-a64b-4df5-827d-e1ef6a86c827)
 
-Drivers can be disabled in `Server configuration` tab
+Drivers can be disabled in the `Server configuration` tab
