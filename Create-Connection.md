@@ -50,3 +50,14 @@ Before proceeding with the creation of a template, ensure that you have the nece
 ### Steps to Create a Template:
 
 The steps are similar to connection creation; the only difference is that it must be done in the administration part, under the "Connection Templates" tab. You can learn more about creating connection templates [here](https://github.com/dbeaver/cloudbeaver/wiki/Connection-Templates-Management).
+
+***
+### Shared vs Private Projects: Differences
+
+In our product you can create Private and Shared project(Team edition)
+
+Private projects are exclusive spaces owned by an individual user. They operate as personal projects, safeguarding sensitive information and allowing for undisturbed individual work.
+
+Shared projects are collaborative hubs where multiple users have access to contribute and edit content. These projects foster teamwork.
+
+The choice between shared and private projects hinges on the project's nature and objectives. Whether opting for the autonomy of a private project or embracing the teamwork in a shared project, understanding these differences empowers individuals and teams to align their project management strategies with their specific needs.
