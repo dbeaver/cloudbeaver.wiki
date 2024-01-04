@@ -11,3 +11,12 @@ The **Value** viewer panel displays just one value that is currently selected or
 At the top of the **Value** panel, you can find several tabs. The tabs depend on the current value type. For example, if your current value is a string, you will find 4 tabs (Plain text, HTML, XML, JSON), each representing a format the string can be shown in.
 
 ![Value Panel Open](https://github.com/dbeaver/cloudbeaver/wiki/images/Value-panel-open.png)
+
+There are 3 available tabs for BLOB type of data:
+* Text
+* HEX
+* Base64
+
+![Value Panel Open With BLOB Value](https://github.com/dbeaver/cloudbeaver/assets/26230285/51f470c4-e073-4cd1-9f6c-d50fd5579221)
+
+
