@@ -56,8 +56,8 @@ The steps are similar to connection creation; the only difference is that it mus
 
 In our product you can create Private and Shared project(Team edition)
 
-Private projects are exclusive spaces owned by an individual user. They operate as personal projects, safeguarding sensitive information and allowing for undisturbed individual work.
+* Private projects are exclusive spaces owned by an individual user. They operate as personal projects, safeguarding sensitive information and allowing for undisturbed individual work.
 
-Shared projects are collaborative hubs where multiple users have access to contribute and edit content. These projects foster teamwork.
+* Shared projects are collaborative hubs where multiple users have access to contribute and edit content. These projects foster teamwork.
 
 The choice between shared and private projects hinges on the project's nature and objectives. Whether opting for the autonomy of a private project or embracing the teamwork in a shared project, understanding these differences empowers individuals and teams to align their project management strategies with their specific needs.
