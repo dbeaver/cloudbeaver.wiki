@@ -54,7 +54,7 @@ The steps are similar to connection creation; the only difference is that it mus
 ***
 ### Shared vs Private Projects: Differences
 
-In our product you can create Private and Shared project(Team edition)
+In our product you can create Private and Shared project
 
 * Private projects are exclusive spaces owned by an individual user. They operate as personal projects, safeguarding sensitive information and allowing for undisturbed individual work.
 
