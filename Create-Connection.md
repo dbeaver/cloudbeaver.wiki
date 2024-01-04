@@ -61,3 +61,14 @@ In our product you can create Private and Shared project
 * Shared projects are collaborative hubs where multiple users have access to contribute and edit content. These projects foster teamwork.
 
 The choice between shared and private projects hinges on the project's nature and objectives. Whether opting for the autonomy of a private project or embracing the teamwork in a shared project, understanding these differences empowers individuals and teams to align their project management strategies with their specific needs.
+
+### Create shared/private project
+If you want to be able to create private projects, your administrator must enable this feature in the **server configuration** panel:
+
+![image](https://github.com/dbeaver/cloudbeaver/assets/142215442/7c5ad2c0-a7fc-4746-973e-df0870edbdd5)
+
+When you create new connection, you can choose **Private** or **Shared** project, depending on the purpose for which you need to create:
+
+![image](https://github.com/dbeaver/cloudbeaver/assets/142215442/788b3e47-3c73-4be9-bac5-aab287680ba9)
+
+
