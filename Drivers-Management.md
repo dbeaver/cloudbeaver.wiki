@@ -49,3 +49,16 @@ You can also edit any existing driver. Here are the steps:
 Your driver is now updated and can be continued to be used with the modified settings.
 
 Please note: Ensure you have the appropriate permissions and are aware of the potential impact before proceeding with these modifications.
+
+## Filtering Drivers
+
+Drivers have 3 available filters:
+* Search
+* Custom/default driver
+* Driver state (enabled/disabled/all)
+
+In order to see all filters, a filter button supposed to be pressed:
+
+![Driver Filters](https://github.com/dbeaver/cloudbeaver/assets/26230285/2e309ef4-a64b-4df5-827d-e1ef6a86c827)
+
+Drivers can be disabled in `Server configuration` tab
