@@ -73,11 +73,11 @@ The following table summarizes the capabilities associated with each role in DBe
 | Manage users and licenses                |       +       |     -     |    -    |   -    |   -    |
 | Create/delete projects                   |       +       |     -     |    -    |   -    |   -    |
 | Edit connections                         |       +       |     +     |    -    |   -    |   -    |
+| Private project                          |       +       |     +     |    -    |   -    |   -    |
 | View connections                         |       +       |     +     |    +    |   -    |   -    |
 | Create/edit/delete resources and scripts |       +       |     +     |    +    |   -    |   -    | 
 | Create/edit datasets                     |       +       |     +     |    +    |   -    |   -    |
 | Create/edit folders                      |       +       |     +     |    +    |   -    |   -    |
-| Save datasets to private project         |       +       |     +     |    +    |   -    |   -    |
 | Use DBeaver desktop                      |       +       |     +     |    +    |   -    |   -    |
 | In-line data editing                     |       +       |     +     |    +    |   +    |   -    |
 | View, browse, filter, export datasets    |       +       |     +     |    +    |   +    |   +    |
