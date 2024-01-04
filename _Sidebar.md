@@ -34,6 +34,7 @@
      - [[Data Filters]]
      - [[Data Ordering]]
      - [[Value Panel]]
+     - [[Managing Charts]]![PRO feature](images/commercial.png)
      - [[JSON and Document View]] 
      - [[Working with spatial/GIS data]] <!--CMD:SKIP-->
    - [[Data export]]
