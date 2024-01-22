@@ -97,5 +97,14 @@ the configuration steps.
 
     ![](images/authentication/aws_okta/federated-authentication-aws-plus-okta.png)
 
-10. Once logged in, you will be able to access the databases listed in **Cloud Explorer** that are integrated with your
-   AWS account.
+
+10. **Verify the Integration of AWS OpenID and Okta**
+    1. Once logged in, click on your username in CloudBeaver and navigate to the **User Info** tab.
+    2. Here, you should see two tokens. Their presence indicates that the integration of AWS OpenID and Okta has been
+       successfully completed and CloudBeaver has access to the necessary credentials.
+
+    ![](images/authentication/aws_okta/verify-Integration-aws-openid-okta.png)
+
+11. Following successful login, you can access the databases listed in **Cloud Explorer** that are integrated with your
+    AWS account.
+
