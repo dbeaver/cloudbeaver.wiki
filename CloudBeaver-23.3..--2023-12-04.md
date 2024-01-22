@@ -1,3 +1,10 @@
+### 23.3.2. 2024-01-22
+- Added password policy for the local authorization. Password parameters can be set in the configuration file;
+- The 'Keep alive' option has been added to the connection settings to keep the connection active even in case of inactivity;
+- Added ability to display full text for a string data type in value panel;
+- The DuckDB driver has been added;
+- Different bug fixes and enhancements have been made.
+
 ### 23.3.2. 2024-01-08
 - Added the ability to view decoded binary-type data in the Value panel;
 - Enhanced security for unauthorized access;
