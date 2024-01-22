@@ -32,7 +32,7 @@ the configuration steps.
   >- **Audience**: Enter Okta's client ID, which can be copied from the application created in Okta.
 
 3. **Configure a Role for Web Identity in AWS**:
-  - The next step is to configure a role in AWS for web identity. This role will be used to grant permissions based on
+  - The next step is configuring a AWS role for web identity. This role will be used to grant permissions based on
       the authenticated identity from Okta. For a detailed walkthrough, visit
       the official [AWS documentation on creating roles for identity providers](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-idp_oidc.html).
 
@@ -69,12 +69,12 @@ the configuration steps.
      | **Role ARN**               | Enter the ARN for the WebIdentity role from AWS.                             |
 
    > **Important**: The **Role ARN** added during this step acts as the default role. It's not advisable to use an
-   > administrator role at this step. During provider setup, it is recommended to use a role with the minimum privileges.
+   > administrator role at this step. It is recommended to use a role with minimum privileges during provider setup.
    > </br></br> After the provider is configured, you will see an **AWS Role ARN** field for each user, where
    > you can specify a role with higher privileges, if necessary.
 
 
-   - After filling in the fields, click on the **Save** button to complete the configuration of the identity provider.
+   - After filling in the fields, click on the **Create** button to complete the identity provider configuration.
 
 
 7. **Copy Redirect and Sign out Links**:
