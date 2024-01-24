@@ -61,7 +61,7 @@ datasets for various needs.
 #### Capabilities
 
 - **Data interaction**: Both roles enable viewing, browsing, filtering, and exporting datasets.
-- **Data modification**: Editors can modify data, and give the correct permissions.
+- **Data modification**: Editors can modify data if they are given the correct permissions.
 
 ### Summary
 
