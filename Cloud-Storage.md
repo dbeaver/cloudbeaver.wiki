@@ -1,3 +1,5 @@
+Note: This feature is available in [Enterprise](https://dbeaver.com/cloudbeaver-enterprise) and [Team Edition](https://dbeaver.com/dbeaver-team-edition/) editions only.
+
 ### Overview
 CloudBeaver provides the ability to use your cloud storage services through a web interface. Currently, we support Amazon Simple Storage Service and Google Cloud Storage. 
 
