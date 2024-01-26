@@ -244,6 +244,10 @@ Simple view mode properties example:
     }
 ```
 
+#### Password Policy
+
+You can find information about password policy settings on [this](https://github.com/dbeaver/cloudbeaver/wiki/Password-policy) page.
+
 # Automatic server configuration
 
 When you start the CloudBeaver server for the first time you will see the administrator interface for
