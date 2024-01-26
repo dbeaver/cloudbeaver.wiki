@@ -15,6 +15,7 @@
       - [[Users]]
       - [[Teams]]
       - [[Users Provisioning|Administration-Users-Provisioning]]![PRO feature](images/commercial.png)
+      - [[Password policy]]
    - [[Authentication methods]]
    - [[User credentials storage]]
    - [[Cloud storage]]![PRO feature](images/commercial.png)
