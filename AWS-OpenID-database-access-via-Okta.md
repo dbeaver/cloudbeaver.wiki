@@ -32,7 +32,7 @@ the configuration steps.
   >- **Audience**: Enter Okta's client ID, which can be copied from the application created in Okta.
 
 3. **Configure a Role for Web Identity in AWS**:
-  - The next step is configuring a AWS role for web identity. This role will be used to grant permissions based on
+  - The next step is configuring an AWS role for web identity. This role will be used to grant permissions based on
       the authenticated identity from Okta. For a detailed walkthrough, visit
       the official [AWS documentation on creating roles for identity providers](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-idp_oidc.html).
 
@@ -101,7 +101,7 @@ the configuration steps.
 10. **Verify the Integration of AWS OpenID and Okta**
     1. Once logged in, click on your username in CloudBeaver and navigate to the **User Info** tab.
     2. Here, you should see two tokens. Their presence indicates that the integration of AWS OpenID and Okta has been
-       successfully completed and CloudBeaver has access to the necessary credentials.
+       successfully completed, and CloudBeaver has access to the necessary credentials.
 
     ![](images/authentication/aws_okta/verify-Integration-aws-openid-okta.png)
 
