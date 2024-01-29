@@ -13,7 +13,7 @@ The Administrator can create users for local name/password based authentication 
 
 
 
-![Create User Dialog](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/access_management/create_user_dialog.png)
+![Create User Dialog](images/authentication/local_access/create-user-dialog.png)
 The newly created user can now be authenticated to CloudBeaver using local authentication. The user's permissions are defined according to their assigned profile.
 
 ## CloudBeaver EE

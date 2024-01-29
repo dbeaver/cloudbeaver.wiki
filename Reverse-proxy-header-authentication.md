@@ -1,23 +1,40 @@
-Cloudbeaver supports authorization and authentication with reverse proxy headers.
-This option authenticates the user in Cloudbeaver via a HTTP header field.
+### Overview
 
-To enable this feature, you need to 
-1. enable the Reverse proxy header based authentication method in [Authentication settings](https://github.com/dbeaver/cloudbeaver/wiki/Authentication-methods/_edit) of the Administration menu
-2. Set up your NGINX configuration to send special header fields to your Cloudbeaver app.
+CloudBeaver offers a feature for authorization and authentication using reverse proxy headers. This method allows to
+authenticate users via specific HTTP header fields.
 
-The default values for the HTTP header fields are:
-1. Header User Name: `X-User`;
-2. Header Team Name: `X-Role`.
-3. Header User Firsts Name: `X-First-name`
-4. Header User Last Name: `X-Last-name`
-	
-The default teams for users in Cloudbeaver are "user" and "admin".
-The delimeter for teams is "|".
+### Configuration Steps
 
-For example, if you are a user with the username "newuser", and your teams are "user" and "admin", and you want to open an app with enabled reverse proxy header auth, 
-you need to set these HTTP headers when you send a request to your CB app:
+#### Step 1: Enabling Reverse proxy authentication
 
-	X-User: newuser
-	X-Role: user|admin
-	X-First-name: First_name
-	X-Last-name: Last_name
+1. As an administrator, navigate to the **Settings -> Server configuration**.
+
+2. Locate the **Reverse proxy** option and activate this setting to allow reverse proxy authentication.
+
+    ![](images/authentication/reverse_proxy/reverse-proxy-authentication-overview.png)
+
+3. Save changes.
+
+#### Step 2: Configuring default HTTP header fields
+
+Configure the standard HTTP header fields as follows:
+
+1. **Header User Name**: Set as `X-User`.
+2. **Header Team Name**: Use `X-Role`.
+3. **Header User First Name**: Designate as `X-First-name`.
+4. **Header User Last Name**: Set as `X-Last-name`.
+
+#### Header example
+
+Consider a user named `newuser`, belonging to both `user` and `admin` teams. To access an application with reverse proxy
+header authentication enabled, the following HTTP headers should be set in the request to the CloudBeaver application:
+
+```
+X-User: newuser
+X-Role: user|admin
+X-First-name: [Your First Name]
+X-Last-name: [Your Last Name]
+```
+
+> **Tip**: CloudBeaver categorizes users into two default teams: `user` and `admin`. The delimiter used to separate
+> teams in the header is `|`.

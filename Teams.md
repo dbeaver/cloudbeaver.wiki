@@ -11,6 +11,6 @@ The Admin and User teams are available by default.
 ---
 The Administrator can create **custom teams** on the Teams tab of the Administration menu.
 
-![role_creation_dialog](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/access_management/role_creation_dialog.png)
+![](images/team_creation/team-creation-overview.png)
 
 Also, connection access can be configured in the Connection and User dialogs.
