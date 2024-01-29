@@ -3,7 +3,7 @@
 CloudBeaver provides various authentication methods, configurable by administrators. These settings can be accessed and
 modified via **Settings -> Administration -> Server Configuration**, either during initial setup or at any later time.
 
-### CloudBeaver Community Edition types of authentication
+### CloudBeaver Community Edition authentication types
 
 The Community Edition (CE) of CloudBeaver supports various types of authentication. Detailed information about each type
 is available in the sections below.
@@ -25,7 +25,7 @@ assign roles to define user permissions. For more detailed information, see the 
 This authentication method is based on `HTTP` request headers. For more detailed information, see
 the [Reverse Proxy Header Authentication](Reverse-proxy-header-authentication) article.
 
-### CloudBeaver Enterprise Edition types of authentication
+### CloudBeaver Enterprise Edition authentication types
 
 In addition to the authentication methods supported by the Community Edition (CE), CloudBeaver Enterprise Edition (EE)
 offers a broader range of authentication options. For more detailed information on each method, please refer to the
