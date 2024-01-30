@@ -17,6 +17,16 @@
       - [[Users Provisioning|Administration-Users-Provisioning]]![PRO feature](images/commercial.png)
       - [[Password policy]]
    - [[Authentication methods]]
+     - [[Local Access Authentication]]
+     - [[Anonymous Access Configuration]]
+     - [[Reverse proxy header authentication]]
+     - [[Single Sign On]]![PRO feature](images/commercial.png)
+     - [[SAML]]![PRO feature](images/commercial.png)
+     - [[OpenID]]![PRO feature](images/commercial.png)
+     - [[AWS OpenId Okta|AWS-OpenID-database-access-via-Okta]]![PRO feature](images/commercial.png)
+     - [[JWT authentication]]![PRO feature](images/commercial.png)
+     - [[Azure AD authentication]]![PRO feature](images/commercial.png)
+     - [[Google authentication]]![PRO feature](images/commercial.png)
    - [[User credentials storage]]
    - [[Cloud storage]]![PRO feature](images/commercial.png)
    - [[Query Manager]]![PRO feature](images/commercial.png)
