@@ -23,6 +23,7 @@
      - [[Single Sign On]]![PRO feature](images/commercial.png)
      - [[SAML]]![PRO feature](images/commercial.png)
      - [[OpenID]]![PRO feature](images/commercial.png)
+     - [[AWS IAM Authentication|AWS-IAM]]![PRO feature](images/commercial.png)
      - [[AWS OpenId Okta|AWS-OpenID-database-access-via-Okta]]![PRO feature](images/commercial.png)
      - [[JWT authentication]]![PRO feature](images/commercial.png)
      - [[Azure AD authentication]]![PRO feature](images/commercial.png)

@@ -36,7 +36,7 @@ subsequent sections.
 #### AWS IAM access 
 
 AWS IAM authentication allows logging in with IAM credentials, automatically assigning a 'User' role in CloudBeaver. For
-more details, see the [AWS IAM Authentication](AWS-IAM) article.
+more details, see the [AWS IAM](AWS-IAM) article.
 
 #### SAML access
 SSO (Single Sign-On) authentication can be used for access to CloudBeaver EE. Once an SSO user is authorized to CloudBeaver instance, the appropriate user is created in the application with the User role by default (you can find more information about SSO authentication at [Single Sign On](https://github.com/dbeaver/cloudbeaver/wiki/Single-Sign-On) article).
