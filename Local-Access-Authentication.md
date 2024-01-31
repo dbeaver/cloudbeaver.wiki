@@ -33,6 +33,8 @@ in with their credentials after logging out. In such a situation, you need to:
 
 3. Add `"local"` to the list.
 
-```json
-"enabledAuthProviders": ["local"],
-```
+   ```json
+   "enabledAuthProviders": ["local"],
+   ```
+
+4. Restart the server to apply the changes.
