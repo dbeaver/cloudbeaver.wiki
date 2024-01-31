@@ -21,3 +21,18 @@ account with a unique username and a secure password in the Administration secti
 user accounts, refer to the [Users](Users) article.
 
 ![](images/authentication/local_access/create-user-dialog.png)
+
+### Recovering from disabled authentication methods
+
+If an administrator disables all types of authentication, including **Local**, the administrator cannot log
+in with their credentials after logging out. In such a situation, you need to:
+
+1. Open the file `{cb_workspace}/.data/.cloudbeaver.runtime.conf`.
+
+2. Find `enabledAuthProviders`.
+
+3. Add `"local"` to the list.
+
+```json
+"enabledAuthProviders": ["local"],
+```
