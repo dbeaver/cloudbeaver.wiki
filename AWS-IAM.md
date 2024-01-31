@@ -1,34 +1,104 @@
-### AWS Authentication
+### Overview
 
-CloudBeaver Enterprise for AWS requires AWS IAM authentication to work with databases.
-You must enter a valid Access Key and Secret Key in order to login.
+CloudBeaver supports AWS IAM authentication to enhance security for database operations within AWS environments. Both
+the CloudBeaver Enterprise Edition (EE) and the CloudBeaver AWS Edition offer a variety of authentication methods,
+including AWS IAM. The key distinction lies in the AWS version's requirement for IAM credentials during the initial
+launch of CloudBeaver.
 
-CloudBeaver Enterprise for AWS does not keep your access/secret keys on the server-side. They are not saved in a database or in configuration files.
-Once your session expires, you will need to authenticate again. Authentication is always performed through remote AWS services.
+This guide details the configuration process for AWS IAM authentication, applicable to both CloudBeaver versions, with
+an emphasis on the initial setup required for the AWS version.
 
-### Server configuration
+For comprehensive setup information of AWS IAM itself, refer to
+the [official AWS IAM documentation](https://docs.aws.amazon.com/iam/).
 
-When you open CloudBeaver EE in AWS for the first time you must enter your access/secret keys.
-The AWS user who configures CloudBeaver will become an administrator in this CloudBeaver EE instance (this user will have administrator permissions).
+### Configuration steps
 
-After the server configuration finishes the current AWS account (the account to which administrator belongs), it will be associated with this CloudBeaver EE instance. Only AWS users from this account can authenticate in this CloudBeaver EE instance.
+#### For CloudBeaver Enterprise Edition
 
-You cannot create new users in CloudBeaver EE for AWS as it only works with real AWS users.
-The Administrator may grant different roles (including Administrator role) to the other AWS users in this account after they authenticate in this CloudBeaver instance.
+##### Step 1: Enabling AWS Authentication
 
-### IAM permissions
+1. As an administrator, go to **Settings -> Server Configuration**.
 
-CloudBeaver EE uses the following AWS services in order to operate with databases (most of them are optional):
+2. Find the **AWS** option (in the Configuration section) and **AWS IAM** (in the Authentication Settings section).
+   Activate this setting to enable AWS authentication.
 
-- STS (required): used for user authentication
-- RDS: list RDS/Aurora instances for cloud databases explorer (describeDBInstances)
-- Redshift: list Redshift clusters for cloud databases explorer (describeClusters)
-- DynamoDB: all DynamoDB services for DynamoDB operating. Can be read-only for read-only DynamoDB access.
-- DocumentDB: list DocumentDB clusters for cloud databases explorer (describeDBClusters)
-- IAM (optional): additional user/organization information read (like account organization name)
+    ![](images/authentication/aws_iam/enabling-aws-authentication.png)
 
-CloudBeaver EE uses native database clients to connect and operate with most databases. It uses AWS services only to find database instances and configure database connection.
-The only exception is the DynamoDB service which is a database driver by itself. You can limit DynamoDB access directly in the AWS console.
+3. Save the changes.
+
+##### Step 2: Adding an Identity Provider
+
+1. As an administrator, navigate to **Settings -> Identity Providers**.
+
+2. Click on the **+ Add** button.
+
+3. Fill in the following fields:
+
+    ![](images/authentication/aws_iam/aws-iam-identity-provider-setup.png)
+
+   | Field                    | Description                                                                             |
+   |--------------------------|-----------------------------------------------------------------------------------------|
+   | **Provider**             | Select `AWS IAM` from the dropdown menu.                                                |
+   | **ID**                   | Enter a unique identifier for the configuration.                                        |
+   | **Configuration name**   | Enter a descriptive name for this configuration.                                        |
+   | **Description**          | Provide a brief description of this identity provider configuration.                    |
+   | **Icon URL**             | Enter the URL of an icon to represent this provider.                                    |
+   | **Disabled**             | Leave unchecked to enable this identity provider.                                       |
+   | **Account IDs**          | Enter AWS Account IDs, separated by commas. Only users from these accounts are allowed. |
+   | **AWS session lifetime** | Specify the duration for the AWS session in seconds.                                    |
+
+4. Click on the **Create** button.
+
+##### Step 3: Logging in
+
+1. With the AWS configuration now established, proceed to the login screen.
+
+2. You will be presented with two options for key types:
+   - For permanent credentials, select `Static access keys`.
+   - If using credentials that change regularly, select `Temporary access keys`.
+
+3. Input your `Access Key` and `Secret Key` in the respective fields.
+   1. If you selected `Temporary access keys`, enter your `Session Token` in the additional field that appears.
+   
+4. Confirm your details and click the `LOGIN` button to authenticate.
+
+   ![](images/authentication/aws_iam/aws-iam-authentication.png)
+
+> **Note**: To make databases available for users who log in via AWS IAM, the administrator must first add the desired
+> databases. This is done by navigating to **Connections -> Cloud Connections** and including them in the Database
+> Navigator.
+
+#### For CloudBeaver AWS Edition
+
+When configuring the CloudBeaver AWS Edition for the first time, AWS IAM credentials are mandatory. This version is
+optimized for the AWS Marketplace and specifically requires IAM authentication to integrate with AWS services.
+
+During the initial launch, you are required to input your IAM user's Access Key ID and Secret
+Access Key to establish the necessary AWS integrations.
+
+![](images/authentication/aws_iam/cloudbeaver-aws-initial-launch.png)
+
+### Special characteristics
+
+* **No Server-Side Key Storage**: CloudBeaver Enterprise is designed not to store AWS access and secret keys on the
+  server, ensuring they are not held in databases or configuration files. This approach is crucial for maintaining the
+  security of your data.
+
+* **Automatic administrator role assignment**: The AWS user responsible for configuring CloudBeaver EE automatically
+  receives administrator privileges in the CloudBeaver EE instance. This user will have comprehensive control over the
+  instance's settings and configurations.
+
+* **AWS account association**: Upon completing the server configuration, the AWS account of the administrator is
+  associated with the CloudBeaver EE instance. This means that only AWS users belonging to this specific account can
+  authenticate and access this instance of CloudBeaver EE.
+
+* **User management within AWS scope**: CloudBeaver EE for AWS does not support the creation of new users within its
+  platform. It solely operates with existing AWS user accounts. Consequently, every user who needs access must
+  authenticate through their AWS account.
+
+* **Database Authentication Requirements**: AWS databases typically have their own authorization mechanisms, requiring
+  additional authentication parameters such as a username and password. For RDS/Aurora databases using IAM
+  authentication, you may only need to provide the database username, leaving the password field empty.
 
 ### IAM permissions
 
