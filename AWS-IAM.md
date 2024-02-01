@@ -1,11 +1,10 @@
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+
 ### Overview
 
-CloudBeaver supports AWS IAM authentication to enhance security for database operations within AWS environments. Both
-the CloudBeaver Enterprise Edition (EE) and the CloudBeaver AWS Edition offer a variety of authentication methods,
-including AWS IAM. The key distinction lies in the AWS version's requirement for IAM credentials during the initial
-launch of CloudBeaver.
+CloudBeaver supports AWS IAM authentication to enhance security for database operations within AWS environments.
 
-This guide details the configuration process for AWS IAM authentication, applicable to both CloudBeaver versions, with
+This guide details the configuration process for AWS IAM authentication, applicable to all CloudBeaver versions, with
 an emphasis on the initial setup required for the AWS version.
 
 For comprehensive setup information of AWS IAM itself, refer to
@@ -13,7 +12,7 @@ the [official AWS IAM documentation](https://docs.aws.amazon.com/iam/).
 
 ### Configuration steps
 
-#### For CloudBeaver Enterprise Edition
+#### For CloudBeaver Enterprise and Team editions
 
 ##### Step 1: Enabling AWS Authentication
 
@@ -84,15 +83,15 @@ Access Key to establish the necessary AWS integrations.
   server, ensuring they are not held in databases or configuration files. This approach is crucial for maintaining the
   security of your data.
 
-* **Automatic administrator role assignment**: The AWS user responsible for configuring CloudBeaver EE automatically
-  receives administrator privileges in the CloudBeaver EE instance. This user will have comprehensive control over the
+* **Automatic administrator role assignment**: The AWS user responsible for configuring CloudBeaver Enterprise automatically
+  receives administrator privileges in the CloudBeaver Enterprise instance. This user will have comprehensive control over the
   instance's settings and configurations.
 
 * **AWS account association**: Upon completing the server configuration, the AWS account of the administrator is
-  associated with the CloudBeaver EE instance. This means that only AWS users belonging to this specific account can
-  authenticate and access this instance of CloudBeaver EE.
+  associated with the CloudBeaver Enterprise instance. This means that only AWS users belonging to this specific account can
+  authenticate and access this instance of CloudBeaver Enterprise.
 
-* **User management within AWS scope**: CloudBeaver EE for AWS does not support the creation of new users within its
+* **User management within AWS scope**: CloudBeaver Enterprise for AWS does not support the creation of new users within its
   platform. It solely operates with existing AWS user accounts. Consequently, every user who needs access must
   authenticate through their AWS account.
 
@@ -102,7 +101,7 @@ Access Key to establish the necessary AWS integrations.
 
 ### IAM permissions
 
-CloudBeaver EE uses the following AWS services in order to operate with databases (most of them are optional):
+CloudBeaver Enterprise uses the following AWS services in order to operate with databases (most of them are optional):
 
 - STS (required): used for user authentication
 - RDS: list RDS/Aurora instances for cloud databases explorer (describeDBInstances)
@@ -111,5 +110,5 @@ CloudBeaver EE uses the following AWS services in order to operate with database
 - DocumentDB: list DocumentDB clusters for cloud databases explorer (describeDBClusters)
 - IAM (optional): additional user/organization information read (like account organization name)
 
-CloudBeaver EE uses native database clients to connect and operate with most databases. It uses AWS services only to find  database instances and configure database connection.  
+CloudBeaver Enterprise uses native database clients to connect and operate with most databases. It uses AWS services only to find  database instances and configure database connection.  
 The only exception is the DynamoDB service which is a database driver by itself. You can limit DynamoDB access directly in the AWS console.

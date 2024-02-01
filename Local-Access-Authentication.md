@@ -1,3 +1,5 @@
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+
 ### Overview
 
 Local access authentication is a method for validating users based on usernames and passwords managed within the system.

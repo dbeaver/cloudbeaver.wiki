@@ -1,0 +1,62 @@
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+
+### Overview
+
+AWS-OpenID Authentication uses AWS credentials to authenticate users in applications, leveraging OpenID Connect with AWS
+IAM. It enables secure, efficient user access control, minimizing separate account management. For comprehensive setup
+information of AWS OpenID itself, refer to
+the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_create_oidc.html).
+
+### Configuration steps
+
+#### Step 1: Enabling AWS OpenID Authentication
+
+1. As an administrator, go to **Settings -> Server Configuration**.
+
+2. Find the **AWS** option (in the Configuration section) and **AWS IAM** (in the Authentication Settings section).
+   Activate this setting to enable AWS authentication.
+
+    ![](images/authentication/aws_openid/aws-openid-enable.png)
+
+    > **Note**: In CloudBeaver AWS Edition, the **AWS** option is enabled by default.
+
+3. Save the changes.
+
+#### Step 2: Adding an Identity Provider
+
+1. As an administrator, navigate to **Settings -> Identity Providers**.
+
+2. Click on the **+ Add** button.
+
+3. Fill in the following fields:
+
+    ![](images/authentication/aws_openid/aws-openid-identity-provider.png)
+
+   | Field                      | Description                                                          |
+   |----------------------------|----------------------------------------------------------------------|
+   | **Provider**               | Select `AWS IAM` from the dropdown menu.                             |
+   | **ID**                     | Enter a unique identifier for the configuration.                     |
+   | **Configuration name**     | Enter a descriptive name for this configuration.                     |
+   | **Description**            | Provide a brief description of this identity provider configuration. |
+   | **Icon URL**               | Enter the URL of an icon to represent this provider.                 |
+   | **Disabled**               | Leave unchecked to enable this identity provider.                    |
+   | **Client ID**              | The client identifier provided by the OpenID Connect provider.       |
+   | **Client Secret**          | A secret key associated with the client ID for authentication.       |
+   | **IDP auth endpoint URL**  | The endpoint for initiating the authentication process.              |
+   | **IDP token endpoint URL** | The endpoint for obtaining access and refresh tokens.                |
+   | **Role ARN**               | ARN of the role that will be used by the users during authorization. |
+
+
+4. Click on the **Create** button.
+
+#### Step 3: Logging in
+
+1. With the AWS OpenID configuration now established, proceed to the login screen.
+
+2. Select the Federated authentication method, labeled with the **Configuration name** you specified.
+
+   ![](images/authentication/aws_openid/aws-openid-federated-method-authentication.png)
+
+3. Clicking on this authentication method will redirect you to the **Sign in with Google** page.
+
+4. After selecting the necessary account, you will be automatically redirected and logged into the CloudBeaver.

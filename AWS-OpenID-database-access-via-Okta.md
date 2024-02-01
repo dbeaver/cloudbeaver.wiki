@@ -1,3 +1,5 @@
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+
 ### Overview
 
 CloudBeaver allows for database connections through AWS OpenID with Okta authentication. This guide details the process

@@ -1,3 +1,5 @@
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+
 ### Overview
 
 Anonymous Access Configuration in CloudBeaver enables users to interact with databases without needing authentication.

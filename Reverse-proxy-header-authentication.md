@@ -1,3 +1,5 @@
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+
 ### Overview
 
 CloudBeaver offers a feature for authorization and authentication using reverse proxy headers. This method allows to
