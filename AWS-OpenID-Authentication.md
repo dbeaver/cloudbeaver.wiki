@@ -46,6 +46,10 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
    | **IDP token endpoint URL** | The endpoint for obtaining access and refresh tokens.                |
    | **Role ARN**               | ARN of the role that will be used by the users during authorization. |
 
+   > **Important**: The **Role ARN** added during this step acts as the default role. It's not advisable to use an
+   > administrator role at this step. It is recommended to use a role with minimum privileges during provider setup.
+   > </br></br> After the provider is configured, you will see an **AWS Role ARN** field for each user, where
+   > you can specify a role with higher privileges, if necessary.
 
 4. Click on the **Create** button.
 
