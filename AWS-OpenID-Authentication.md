@@ -53,6 +53,12 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
 
 4. Click on the **Create** button.
 
+5. **Copy Redirect and Sign out Links**:
+   1. Enter the newly created identity provider.
+   2. Copy the **Redirect** link and the **Sign out** link.
+
+6. **Update Redirect URIs in AWS service**.
+
 #### Step 3: Logging in
 
 1. With the AWS OpenID configuration now established, proceed to the login screen.

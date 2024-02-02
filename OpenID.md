@@ -50,6 +50,12 @@ the [official site](https://openid.net/developers/how-connect-works/).
 
 4. Click on the **Create** button.
 
+5. **Copy Redirect and Sign out Links**:
+   1. Enter the newly created identity provider.
+   2. Copy the **Redirect** link and the **Sign out** link.
+
+6. **Update Redirect URIs in your service**.
+
 #### Step 3: Logging in
 
 1. With the OpenID configuration now established, proceed to the login screen.
