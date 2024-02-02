@@ -57,10 +57,16 @@ using an OpenID Connect identity provider. This approach allows for the secure d
 resources based on the identity established by the provider. For more information, please refer to
 the [AWS OpenID authentication](AWS-OpenID-Authentication.md) article.
 
+#### Okta OpenId
+
+Okta OpenID Connect (OIDC) authentication allows applications to authenticate users via Okta's OIDC provider. This
+process enables secure and streamlined user access to applications and services without requiring them to manage
+multiple passwords. For more information, refer to the [Okta OpenID Authentication](Okta-OpenID-Authentication.md) article.
+
 #### Azure AD
 #### Google
 #### NTLM
-#### Okta OpenId
+
 
 ### CloudBeaver AWS
 CloudBeaver Enterprise Edition for AWS supports AWS IAM and SAML authentication methods, but local and anonymous authentication are not available in it.
