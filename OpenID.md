@@ -2,9 +2,13 @@
 
 ### Overview
 
-OpenID is an authentication protocol that allows to authenticate users by leveraging their existing
-identities from an OpenID provider without delving into other authentication types. For more detailed information about
-this authentication method, you can refer to the [official site](https://openid.net/developers/how-connect-works/).
+OpenID is an authentication protocol that allows users to authenticate by leveraging their existing
+identities from an OpenID provider. OpenID is designed for integration with third-party services, making all Identity
+Providers (IdPs) inherently built for integration with external services. While popular providers like Google can be
+utilized through OpenID, the protocol is particularly beneficial for custom, specific, or self-hosted identity providers.
+
+For more comprehensive details on this authentication method, you can refer to
+the [official site](https://openid.net/developers/how-connect-works/).
 
 ### Configuration steps
 
