@@ -27,6 +27,7 @@
      - [[AWS IAM]]![PRO feature](images/commercial.png)
      - [[AWS OpenId via Okta|AWS-OpenID-database-access-via-Okta]]![PRO feature](images/commercial.png)
      - [[Okta OpenId|Okta-OpenID-Authentication]]![PRO feature](images/commercial.png)
+     - [[Cognito OpenId|Cognito-OpenID-Authentication]]![PRO feature](images/commercial.png)
      - [[JWT authentication]]![PRO feature](images/commercial.png)
      - [[Azure AD authentication]]![PRO feature](images/commercial.png)
      - [[Google authentication]]![PRO feature](images/commercial.png)

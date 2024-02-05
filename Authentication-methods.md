@@ -50,27 +50,58 @@ OpenID Connect (OIDC) authentication enables users to log in using credentials f
 simplifying the login process across different services. For further details, please consult
 the [OpenID authentication](OpenID) article.
 
-#### AWS OpenId
+#### AWS OpenID
 
 AWS OpenID Connect (OIDC) authentication integrates with AWS Identity and Access Management (IAM) to enable signing in
 using an OpenID Connect identity provider. This approach allows for the secure delegation of permissions to AWS
 resources based on the identity established by the provider. For more information, please refer to
-the [AWS OpenID authentication](AWS-OpenID-Authentication.md) article.
+the [AWS OpenID authentication](AWS-OpenID-Authentication) article.
 
-#### Okta OpenId
+#### Okta OpenID
 
 Okta OpenID Connect (OIDC) authentication allows applications to authenticate users via Okta's OIDC provider. This
 process enables secure and streamlined user access to applications and services without requiring them to manage
-multiple passwords. For more information, refer to the [Okta OpenID Authentication](Okta-OpenID-Authentication.md) article.
+multiple passwords. For more information, refer to the [Okta OpenID Authentication](Okta-OpenID-Authentication) article.
 
-#### Azure AD
+#### Cognito OpenID
+
+Cognito OpenID is a feature of Amazon Cognito that allows you to use Cognito as an OpenID Connect (OIDC) identity
+provider. By configuring Cognito as an OIDC provider, users can sign in to CloudBeaver using their existing accounts with OIDC
+identity providers. For more information, refer to the [Cognito OpenID Authentication](Cognito-OpenID-Authentication) article.
+
+#### Microsoft Entra ID
+
+Microsoft Entra ID, previously known as Azure AD, is a service that allows you to use Microsoft's cloud-based identity
+and access management service as an identity provider. By integrating Microsoft Entra ID with CloudBeaver, users can
+sign in using their Microsoft accounts, leveraging Azure Active Directory (Azure AD) for authentication. For more details, please consult the
+[Azure AD Authentication](Azure-AD-authentication) article.
+
 #### Google
-#### NTLM
 
+Google Authentication is a method that allows users to sign in to CloudBeaver using their Google accounts. This
+integration leverages Google as an OpenID Connect (OIDC) identity provider, enabling users to authenticate with their
+existing Google credentials. For more information, refer to the [Google Authentication](Google-authentication) article.
 
-### CloudBeaver AWS
-CloudBeaver Enterprise Edition for AWS supports AWS IAM and SAML authentication methods, but local and anonymous authentication are not available in it.
+#### JWT
 
-![2](https://user-images.githubusercontent.com/51405061/141135465-810ee95a-441a-431c-836e-f46f27dc8eb7.png)
+JWT (JSON Web Tokens) Authentication is a secure method to transmit information between parties as a JSON object. In the
+context of CloudBeaver, JWT authentication can be configured to verify the identity of users. For more information, refer to
+the [JWT Authentication](JWT-authentication) article.
 
+### CloudBeaver Enterprise Edition for AWS
 
+CloudBeaver Enterprise Edition for AWS offers compatibility with a range of authentication methods that facilitate
+integration with AWS services and other identity solutions. Below is the list of the supported authentication methods:
+
+* ADFS OpenID
+* AWS SAML
+* [AWS IAM](AWS-IAM.md)
+* [AWS OpenID](AWS-OpenID-Authentication.md)
+* [Cognito OpenID](Cognito-OpenID-Authentication.md)
+* [Microsoft Entra ID](Azure-AD-authentication.md)
+* [Google](Google-authentication.md)
+* [JWT](JWT-authentication.md)
+* NTLM
+* [Okta OpenID](Okta-OpenID-Authentication.md)
+* [OpenID](OpenID.md)
+* [SAML](SAML.md)
