@@ -152,15 +152,15 @@ Name|Description
 ---|---
 adminName | Username for administrator
 adminPassword  | Password for administrator
-teams  | List of initial roles
+teams  | List of initial teams
 
-Roles schema
+Teams schema
 
 Name|Description
 ---|---
 subjectId | Id for the team
 teamName | Name for the team
-description | Role description
+description | Team description
 permissions | Set of available permissions for the team
 
 Configuration example:
