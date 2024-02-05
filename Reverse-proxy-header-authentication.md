@@ -1,5 +1,3 @@
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
-
 ### Overview
 
 CloudBeaver offers a feature for authorization and authentication using reverse proxy headers. This method allows to
@@ -17,7 +15,48 @@ authenticate users via specific HTTP header fields.
 
 3. Save changes.
 
-#### Step 2: Configuring default HTTP header fields
+#### Step 2.1: Reverse proxy identity provider configuration in Community Edition
+Add `app.authConfigurations` to `.cloudbeaver.runtime.conf` (in Community edition). 
+
+Obligatory fields: id, provider, displayName. Please, do not change provider name, it must be specified as reverseProxy.
+
+You can configure HTTP headers in parameters.
+
+```
+  "app": {
+    ...
+    "authConfigurations": [
+      {
+        "id": "your_proxy_id",
+        "provider": "reverseProxy",
+        "displayName": "your_proxy_username",
+        "disabled": true,
+        "iconURL": "",
+        "description": "",
+        "parameters": {
+          "logout-url": "https://link_if_needed",
+          "user-header": "",
+          "team-header": "",
+          "first-name-header": "",
+          "last-name-header": ""
+        }
+      }
+    ]
+  }
+```
+#### Step 2.2: Reverse proxy identity provider configuration in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition)
+In PRO versions reverse proxy could be configured via GUI.
+
+1. As an administrator, navigate to the **Settings -> Server configuration**.
+2. Press **Add**.
+3. Select Reverse Proxy in the **Provider** dropdown.
+4. Fill in the fields ID and Configuration name.
+5. Press **Save**.
+
+![reverse proxy provider creation](https://github.com/dbeaver/cloudbeaver/assets/139753579/044d05fe-00ba-4ccc-8102-f41a51c07729)
+
+
+#### Step 3: Configuring default HTTP header fields
 
 Configure the standard HTTP header fields as follows:
 
