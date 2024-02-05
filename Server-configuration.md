@@ -58,7 +58,7 @@ Typical configuration:
     },
     app: {
         anonymousAccessAllowed: true,
-        anonymousUserRole: "user",
+        anonymousUserTeam: "user",
         supportsCustomConnections: false,
         publicCredentialsSaveEnabled: true,
         adminCredentialsSaveEnabled: true,
@@ -169,7 +169,7 @@ Configuration example:
 {
     adminName: "cbadmin",
     adminPassword: "cbadmin20",
-    roles: [
+    teams: [
         {
             subjectId: "admin",
             teamName: "Admin",
@@ -192,8 +192,8 @@ In the section `app`:
 
 Name|Description
 ---|---
-anonymousAccessEnabled | Allows anonymous access. Anonymous users have a role `anonymousUserRole`.
-anonymousUserRole  | A role that will be assigned to the anonymous user, `user` by default.
+anonymousAccessEnabled | Allows anonymous access. Anonymous users have a team `anonymousUserTeam`.
+anonymousUserTeam  | A team that will be assigned to the anonymous user, `user` by default.
 authenticationEnabled | Enables users' authentication. If disabled, then only anonymous access is allowed.
 supportsCustomConnections | Allows users to create custom connections to any databases. Otherwise only the CB administrator can create/edit connections.
 publicCredentialsSaveEnabled | Allows you to save user database credentials in a local cache.
