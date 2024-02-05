@@ -145,23 +145,23 @@ maxConnections | Maximum number of idle and active connections that should be ke
 
 #### Database Initial Data
 
-Configures initial data containing administrator credentials and a list of roles and their permission.  
+Configures initial data containing administrator credentials and a list of teams and their permission.  
 Stored in a separate file. The path to which is specified in the `server.database.initialDataConfiguration` section.
 
 Name|Description
 ---|---
 adminName | Username for administrator
 adminPassword  | Password for administrator
-roles  | List of initial roles
+teams  | List of initial roles
 
 Roles schema
 
 Name|Description
 ---|---
-roleId | Id for the role
-name | Name for the role
+subjectId | Id for the team
+teamName | Name for the team
 description | Role description
-permissions | Set of available permissions for the role
+permissions | Set of available permissions for the team
 
 Configuration example:
 
@@ -171,14 +171,14 @@ Configuration example:
     adminPassword: "cbadmin20",
     roles: [
         {
-            roleId: "admin",
-            name: "Admin",
+            subjectId: "admin",
+            teamName: "Admin",
             description: "Administrative access. Has total and full authority.",
             permission: ["public", "admin"]
         },
         {
-            roleId: "user",
-            name: "User",
+            subjectId: "user",
+            teamName: "User",
             description: "Standard user",
             permission: ["public"]
         }
