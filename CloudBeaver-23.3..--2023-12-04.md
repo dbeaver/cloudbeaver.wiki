@@ -19,7 +19,7 @@
 - Enhanced security for unauthorized access;
 - Different bug fixes and enhancements have been made.
 
-### 23.3.1. 2024-01-08
+### 23.3.1. 2023-12-25
 - Upgraded to Jetty 11, delivering improved performance, enhanced features, and better alignment with the latest Java specifications;
 - Read-only scripts now have a padlock icon;
 - Added validation for mandatory fields in all forms for creating and editing entities.
