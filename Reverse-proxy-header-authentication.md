@@ -1,3 +1,5 @@
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+
 ### Overview
 
 CloudBeaver offers a feature for authorization and authentication using reverse proxy headers. This method allows to
@@ -16,11 +18,12 @@ authenticate users via specific HTTP header fields.
 3. Save changes.
 
 #### Step 2.1: Reverse proxy identity provider configuration in Community Edition
-Add `app.authConfigurations` to `.cloudbeaver.runtime.conf` (in Community edition). 
 
-Obligatory fields: id, provider, displayName. Please, do not change provider name, it must be specified as reverseProxy.
+To configure reverse proxy authentication, follow these steps:
 
-You can configure HTTP headers in parameters.
+1) Open your `.cloudbeaver.runtime.conf` configuration file.
+2) Locate the `app` section within the file.
+3) Add a new entry to the `authConfigurations` array with the following structure:
 
 ```
   "app": {
@@ -44,16 +47,20 @@ You can configure HTTP headers in parameters.
     ]
   }
 ```
-#### Step 2.2: Reverse proxy identity provider configuration in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition)
-In PRO versions reverse proxy could be configured via GUI.
+> **Important**: Ensure you include the mandatory fields **id**, **provider**, and **displayName**. The `provider` name
+> must be set to `reverseProxy`.
 
-1. As an administrator, navigate to the **Settings -> Server configuration**.
-2. Press **Add**.
-3. Select Reverse Proxy in the **Provider** dropdown.
-4. Fill in the fields ID and Configuration name.
-5. Press **Save**.
+#### Step 2.2: Reverse proxy identity provider configuration in Enterprise and Team Editions
+To configure reverse proxy authentication in the Enterprise and Team Editions of CloudBeaver using the graphical user interface (GUI), follow these steps:
 
-![reverse proxy provider creation](https://github.com/dbeaver/cloudbeaver/assets/139753579/044d05fe-00ba-4ccc-8102-f41a51c07729)
+1) Log in as an administrator.
+2) Navigate to **Settings -> Server configuration** in the CloudBeaver interface.
+3) Click on the **+ Add** button to create a new authentication provider.
+4) In the Provider dropdown menu, select **Reverse Proxy**.
+5) Enter a unique identifier in the ID field and a name for the configuration in the **Configuration name** field.
+6) Click on **Save** to apply the changes.
+
+![reverse proxy provider creation](images/authentication/reverse_proxy/reverse-proxy-identity-provider-creation.png)
 
 
 #### Step 3: Configuring default HTTP header fields
