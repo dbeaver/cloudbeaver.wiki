@@ -13,7 +13,7 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
 
 1. As an administrator, go to **Settings -> Server Configuration**.
 
-2. Find the **AWS** option (in the Configuration section) and **AWS IAM** (in the Authentication Settings section).
+2. Find the **AWS** option (in the Configuration section) and **AWS OpenID** (in the Authentication Settings section).
    Activate this setting to enable AWS authentication.
 
     ![](images/authentication/aws_openid/aws-openid-enable.png)
