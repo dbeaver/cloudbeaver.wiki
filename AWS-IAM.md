@@ -46,6 +46,8 @@ the [official AWS IAM documentation](https://docs.aws.amazon.com/iam/).
    | **Account IDs**          | Enter AWS Account IDs, separated by commas. Only users from these accounts are allowed. |
    | **AWS session lifetime** | Specify the duration for the AWS session in seconds.                                    |
 
+> **Tip for Account IDs:** You can create entries for different Identity Providers for a more flexible configuration.
+
 4. Click on the **Create** button.
 
 ##### Step 3: Logging in
