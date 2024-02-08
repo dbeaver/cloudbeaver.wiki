@@ -73,3 +73,8 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
 3. Clicking on this authentication method will redirect you to the **Sign in with Google** page.
 
 4. After selecting the necessary account, you will be automatically redirected and logged into the CloudBeaver.
+
+5. **Verify the Integration of AWS and OpenID**
+    1. Once logged in, click on your username in CloudBeaver and navigate to the **User Info** tab.
+    2. Here, you should see two tokens. Their presence indicates that the integration of AWS and OpenID has been
+       successfully completed, and CloudBeaver has access to the necessary credentials.
