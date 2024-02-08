@@ -34,7 +34,7 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
 
    | Field                      | Description                                                          |
    |----------------------------|----------------------------------------------------------------------|
-   | **Provider**               | Select `AWS IAM` from the dropdown menu.                             |
+   | **Provider**               | Select `AWS OpenID` from the dropdown menu.                             |
    | **ID**                     | Enter a unique identifier for the configuration.                     |
    | **Configuration name**     | Enter a descriptive name for this configuration.                     |
    | **Description**            | Provide a brief description of this identity provider configuration. |
@@ -51,13 +51,16 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
    > </br></br> After the provider is configured, you will see an **AWS Role ARN** field for each user, where
    > you can specify a role with higher privileges, if necessary.
 
+   > **Note**: The values for the **Client ID**, **Client Secret**, **IDP auth endpoint URL**, and **IDP token endpoint URL**
+   > depend on the specific OpenID Connect provider being used.
+
 4. Click on the **Create** button.
 
 5. **Copy Redirect and Sign out Links**:
    1. Enter the newly created identity provider.
    2. Copy the **Redirect** link and the **Sign out** link.
 
-6. **Update Redirect URIs in AWS service**.
+6. **Update Redirect URIs in the authorization service**.
 
 #### Step 3: Logging in
 
