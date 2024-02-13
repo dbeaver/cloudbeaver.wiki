@@ -97,18 +97,10 @@ CloudBeaver EE for AWS
 - [[Overview|AWS-Overview]]
 - [[AWS Settings|AWS-Settings]]
 - [[Cloud Explorer|AWS-Cloud-explorer]]
-- [[Authentication / IAM|AWS-IAM]]
-- [[Authentication / AWS SSO|Single Sign-On]]
 
 CloudBeaver Enterprise Edition
 - [[Overview|CloudBeaver-EE-Overview]]
 - [[License Management|CloudBeaver-License-Management]]
-- [[SSO|Single Sign-On]]
-- [[SAML authentication|SAML]]
-- [[OpenID authentication|OpenID]]
-- [[Azure AD authentication|Azure-AD-authentication]]
-- [[Google authentication|Google-authentication]]
-- [[JWT authentication|JWT authentication]]
 
 Team Edition
 
