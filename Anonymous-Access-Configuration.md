@@ -34,7 +34,7 @@ administrator-defined and user-customized connections.
 #### Administrator defined anonymous access
 
 1. Start the process of creating a connection as an administrator. For detailed instructions, refer to
-   the [Create Connection](../Create-Connection) article.
+   the [Create Connection](Create-Connection) article.
 
 2. Navigate to the **Access** tab within the connection settings and click on the **Edit** button to modify access
    settings.
