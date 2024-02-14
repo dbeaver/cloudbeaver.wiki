@@ -248,24 +248,6 @@ Simple view mode properties example:
 
 You can find information about password policy settings on [this](https://github.com/dbeaver/cloudbeaver/wiki/Password-policy) page.
 
-# Automatic server configuration
-
-When you start the CloudBeaver server for the first time you will see the administrator interface for
-server configuration.  
-In some cases the server must be configured automatically (e.g. when it is run in the Kubernetes environment).  
-The following parameters must be specified in the configuration:
-
-Name|Description|Example
----|---|---
-CB_SERVER_NAME | Server name | `Test Server`
-CB_SERVER_URL | Server base URL | `https://cloudbeaver.domain.com:10000/`
-CB_ADMIN_NAME | Administrator user name | `administrator`
-CB_ADMIN_PASSWORD | Administrator user password | `S0mePazzworD`
-
-These parameters can be specified in:
-- OS environment variables 
-- configuration file `.cloudbeaver.auto.conf` which must be placed in the same location as the `cloudbeaver.conf` file.  
-
 ## Datasources configuration 
 
 You can find a detailed description at [[here|Configuring-server-datasources]]
@@ -288,3 +270,20 @@ For example:
     }
 }
 ```
+## Automatic server configuration
+
+When you start the CloudBeaver server for the first time you will see the administrator interface for
+server configuration.  
+In some cases the server must be configured automatically (e.g. when it is run in the Kubernetes environment).  
+The following parameters must be specified in the configuration:
+
+Name|Description|Example
+---|---|---
+CB_SERVER_NAME | Server name | `Test Server`
+CB_SERVER_URL | Server base URL | `https://cloudbeaver.domain.com:10000/`
+CB_ADMIN_NAME | Administrator user name | `administrator`
+CB_ADMIN_PASSWORD | Administrator user password | `S0mePazzworD`
+
+These parameters can be specified in:
+- OS environment variables 
+- configuration file `.cloudbeaver.auto.conf` which must be placed in the same location as the `cloudbeaver.conf` file.
