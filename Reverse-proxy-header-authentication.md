@@ -79,9 +79,9 @@ header authentication enabled, the following HTTP headers should be set in the r
 ```
 X-User: newuser
 X-Role: user|admin
-X-First-name: [Your First Name]
-X-Last-name: [Your Last Name]
+X-First-name: John
+X-Last-name: Smith
 ```
 
 > **Tip**: CloudBeaver categorizes users into two default teams: `user` and `admin`. Default delimiter used to separate
-> teams in the header is `|`.
+> teams in the header is `|` (could be changed in `team-delimiter` parameter).
