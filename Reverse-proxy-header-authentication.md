@@ -38,6 +38,7 @@ To configure reverse proxy authentication, follow these steps:
           "logout-url": "https://link_if_needed",
           "user-header": "",
           "team-header": "",
+          "team-delimiter": "",
           "first-name-header": "",
           "last-name-header": ""
         }
@@ -82,5 +83,5 @@ X-First-name: [Your First Name]
 X-Last-name: [Your Last Name]
 ```
 
-> **Tip**: CloudBeaver categorizes users into two default teams: `user` and `admin`. The delimiter used to separate
+> **Tip**: CloudBeaver categorizes users into two default teams: `user` and `admin`. Default delimiter used to separate
 > teams in the header is `|`.
