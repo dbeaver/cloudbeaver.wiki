@@ -84,4 +84,4 @@ X-Last-name: Smith
 ```
 
 > **Tip**: CloudBeaver categorizes users into two default teams: `user` and `admin`. Default delimiter used to separate
-> teams in the header is `|` (could be changed in `team-delimiter` parameter).
+> teams in the header is `|` (could be customized in `team-delimiter` parameter, all characters are allowed).
