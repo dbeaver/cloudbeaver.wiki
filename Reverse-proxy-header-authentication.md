@@ -78,7 +78,7 @@ header authentication enabled, the following HTTP headers should be set in the r
 
 ```
 X-User: newuser
-X-Role: user|admin
+X-Team: user|admin
 X-First-name: John
 X-Last-name: Smith
 ```
