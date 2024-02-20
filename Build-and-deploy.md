@@ -10,14 +10,14 @@ This build process is relatively complicated (and also consists of two parts).
 ### Prerequisites
 
 - [Java 17](https://adoptium.net/)
-- [Apache Maven (3.8.6+)](https://maven.apache.org/download.cgi)
-- [Node.js (18.x)](https://nodejs.org/en/)
+- [Apache Maven (3.9.0+)](https://maven.apache.org/download.cgi)
+- [Node.js (20.x)](https://nodejs.org/en/)
 - [Yarn](https://classic.yarnpkg.com/en/docs/install#windows-stable) (1.22.x)
 - [NPM](https://www.npmjs.com/get-npm) + [Lerna](https://www.npmjs.com/package/lerna)
 
 #### Install prerequisites on Ubuntu:
 
-Add Node.js (version 18.x) and Yarn 1.22.x version repo:
+Add Node.js (version 20.x) and Yarn 1.22.x version repo:
 ```bash
   curl -sL https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
   echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
