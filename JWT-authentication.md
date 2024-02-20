@@ -16,7 +16,7 @@ In this template you can change/add the attributes as you want, but you will nee
 
 2. Go to the Identity Providers tab and create a new configuration using the JWT Token details.
 
-![image](https://github.com/dbeaver/cloudbeaver/assets/142215442/4acab910-b781-445c-8e6a-08dae893be46)
+<img width="981" alt="Screenshot 2024-02-20 at 12 53 10 PM" src="https://github.com/dbeaver/cloudbeaver/assets/142215442/f3f88de5-4ac1-40e7-8b83-ffc85e8bfc63">
 
 * **Cookie name** - is the name of the cookie that you will pass to your browser
 * **Email attribute** - is the name of the email attribute in your jwtToken, 'email' by default
