@@ -81,5 +81,3 @@ The following table summarizes the capabilities associated with each role in DBe
 | Use DBeaver desktop                      |       +       |     +     |    +    |   -    |   -    |
 | In-line data editing                     |       +       |     +     |    +    |   +    |   -    |
 | View, browse, filter, export datasets    |       +       |     +     |    +    |   +    |   +    |
-
-> "+" indicates the role has this capability, "-" indicates the role does not.
