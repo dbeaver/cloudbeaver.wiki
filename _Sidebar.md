@@ -8,7 +8,6 @@
 - [[Application overview|CloudBeaver-overview]]
 - [[Demo Server]]
 - [[Administration]]
-   - [[Overview]]
    - [[Server configuration|Server-configuration-administration]]
    - [[Connection Templates Management]]
    - Access Management
@@ -63,7 +62,6 @@
    - [[Cloud Explorer|AWS Cloud Explorer]]  <!--CMD:SKIP-->![PRO feature](images/commercial.png)
    - [[Query History]]![PRO feature](images/commercial.png)
    - [[Resource Manager]]
-- [[Releases]] <!-- CMD:SKIP -->
 
 Installation  
 
