@@ -2,10 +2,10 @@
 
 * [Shortcuts](#shortcuts)
 * [Data Filters](Data-Filters)
-* [Data Ordering](Data-Ordering.md)
-* [Value Panel](Value-Panel.md)
-* [JSON and Document View](JSON-and-Document-View.md)
-* [Working with spatial/GIS data](Working-with-spatial-GIS-data.md)
+* [Data Ordering](Data-Ordering)
+* [Value Panel](Value-Panel)
+* [JSON and Document View](JSON-and-Document-View)
+* [Working with spatial/GIS data](Working-with-spatial-GIS-data)
 
 ### Shortcuts
 | Shortcut                         | Description                       |
