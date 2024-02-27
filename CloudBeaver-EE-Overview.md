@@ -1,4 +1,4 @@
-CloudBeaver EE is an advanced version of the CloudBeaver product.  
+CloudBeaver EE is an advanced version of the [CloudBeaver](CloudBeaver-EE-Overview) product.  
 It contains all features of the CloudBeaver Community plus:
 - Enterprise database drivers
 - [[Cloud Authentication support|AWS-IAM]]
