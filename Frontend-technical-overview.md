@@ -7,6 +7,19 @@ The application uses [Reshadow](https://reshadow.dev) library and CSS modules fo
 
 We use [react-data-grid](https://github.com/adazzle/react-data-grid) to display big and functionally rich tables and [CodeMirror](https://codemirror.net/) to edit SQL queries.
 
+### Supported browsers
+
+CloudBeaver officially supports the current and previous major releases of the following browsers, provided they are not
+older than one year:
+
+- **Google Chrome**
+- **Mozilla Firefox**
+- **Apple Safari**
+- **Microsoft Edge**
+
+For the best performance, use the latest version of these browsers. Browsers older than one year may not provide the optimal
+experience.
+
 ### Development
 1. Run the local server as described in the [Build and deploy](https://github.com/dbeaver/cloudbeaver/wiki/Build-and-deploy) section
 2. Execute
@@ -61,16 +74,3 @@ The application consists of several plugins and submodules which are located in 
 * **plugin-sql-editor** - Provides SQL-editor
 * **plugin-sql-editor-navigation-tab** - Provides SQL-editor tab
 * **product-default** - Configure and build all plugins to the final application
-
-### Supported browsers
-
-CloudBeaver officially supports the current and previous major releases of the following browsers, provided they are not
-older than one year:
-
-- **Google Chrome**
-- **Mozilla Firefox**
-- **Apple Safari**
-- **Microsoft Edge**
-
-For the best performance, use the latest version of these browsers. Browsers older than one year may not provide the optimal
-experience.
