@@ -24,9 +24,6 @@ example of packages:<br/>
 {
     // Global properties
     core: {
-        administration: {
-            baseFeatures: []
-        },
         authentication: {
             baseAuthProvider: 'local',
             primaryAuthProvider: 'local'
