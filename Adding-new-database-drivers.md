@@ -140,7 +140,7 @@ You must include a driver in the server build. All 3rd party jars must be availa
 - Open file [[server/bundles/io.cloudbeaver.resources.drivers.base/plugin.xml|https://github.com/dbeaver/cloudbeaver/blob/devel/server/bundles/io.cloudbeaver.resources.drivers.base/plugin.xml]]
 - Add line `<resource name="drivers/new-driver-id"/>` in the end of other resource references. It will tell CloudBeaver where to find your new driver's jars.
 - Add line `<bundle id="drivers.new-driver-id" label="New driver files"/>` in the end of bundle list. See <a href="#Drivers-and-bundles">bundle configuration description</a> for explanation.
-- Add line `<driver id="full-driver-id"/>` in the end of the enabled drivers list. Usually, your full driver ID will be something like `generic.new-driver-id`, and the new-driver-id must match the ID in DBeaver's plugin.xml file.
+- Add line `<driver id="full-driver-id"/>` in the end of the enabled drivers list. Usually, your full driver ID will be something like `generic.new-driver-id`, and the new-driver-id **must match** the ID in DBeaver's plugin.xml file.
 
 That's it.
 
