@@ -95,13 +95,13 @@ integration with AWS services and other identity solutions. Below is the list of
 
 * ADFS OpenID
 * AWS SAML
-* [AWS IAM](AWS-IAM.md)
-* [AWS OpenID](AWS-OpenID-Authentication.md)
-* [Cognito OpenID](Cognito-OpenID-Authentication.md)
-* [Microsoft Entra ID](Azure-AD-authentication.md)
-* [Google](Google-authentication.md)
-* [JWT](JWT-authentication.md)
+* [AWS IAM](AWS-IAM)
+* [AWS OpenID](AWS-OpenID-Authentication)
+* [Cognito OpenID](Cognito-OpenID-Authentication)
+* [Microsoft Entra ID](Azure-AD-authentication)
+* [Google](Google-authentication)
+* [JWT](JWT-authentication)
 * NTLM
-* [Okta OpenID](Okta-OpenID-Authentication.md)
-* [OpenID](OpenID.md)
-* [SAML](SAML.md)
+* [Okta OpenID](Okta-OpenID-Authentication)
+* [OpenID](OpenID)
+* [SAML](SAML)
