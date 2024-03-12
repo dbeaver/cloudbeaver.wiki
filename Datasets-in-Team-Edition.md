@@ -22,7 +22,7 @@ There are several ways to create a new **Dataset** in the web version.
 
 ### Create using the Data Editor
 
-You can unfold your database connection in the [**Database Navigator**](Database-Navigator.md), access the existing table, open it in the main
+You can unfold your database connection in the [**Database Navigator**](Database-Navigator), access the existing table, open it in the main
 view, and use the **Add Dataset** button ![](images/te/datasets/add-dataset.png) at the bottom.
 
 ![](images/te/datasets/dataset-succesfully-added.png)
@@ -31,7 +31,7 @@ It will appear on the right panel after clicking the **Add Dataset** button and 
 
 ### Create using the SQL Editor
 
-Another way to create a **Dataset** is to run the query you need in the [**SQL Editor**](SQL-Editor.md) and use the 
+Another way to create a **Dataset** is to run the query you need in the [**SQL Editor**](SQL-Editor) and use the 
 **Result tab** as a base. It will appear on the right after clicking the **Add Dataset** button and entering the new
 **Dataset** name.
 

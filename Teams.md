@@ -52,7 +52,7 @@ roles and groups defined by your identity provider to manage Team memberships au
 |------------------------|-------------------------------|-----------------------------------------------------------------------------------------------------|
 | **AWS**                | `AWS Role ARN`                | [AWS OpenID](AWS-OpenID-Authentication), [AWS OpenID via Okta](AWS-OpenID-database-access-via-Okta) |
 | **SAML**               | `SAML Group ID`               | [SAML configuration](SAML)                                                                          |
-| **Microsoft Entra ID** | `Microsoft Entra ID Group ID` | [Microsoft Entra ID](Azure-AD-authentication.md)                                                    |
+| **Microsoft Entra ID** | `Microsoft Entra ID Group ID` | [Microsoft Entra ID](Azure-AD-authentication)                                                    |
 | **Okta OpenID**        | `OKTA Group ID`               | [Okta OpenID](Okta-OpenID-Authentication)                                                           |
 
 ##### Automatic membership management
@@ -91,5 +91,5 @@ In the Connections tab, you can manage which connections are available to the Te
 
 ![](images/team_creation/add-connections-to-the-team.png)
 
-> **Note**: In [Team Edition](Roles-in-Team-Edition.md), teams are granted access to projects, not directly to connections.
+> **Note**: In [Team Edition](Roles-in-Team-Edition), teams are granted access to projects, not directly to connections.
 
