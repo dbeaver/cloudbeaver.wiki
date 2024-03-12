@@ -91,6 +91,5 @@ In the Connections tab, you can manage which connections are available to the Te
 
 ![](images/team_creation/add-connections-to-the-team.png)
 
-> **Note**: In the [Team Edition](Roles-in-Team-Edition.md), this approach allows for a more structured organization and
-> management of database access through project-based permissions.
+> **Note**: In [Team Edition](Roles-in-Team-Edition.md), teams are granted access to projects, not directly to connections.
 
