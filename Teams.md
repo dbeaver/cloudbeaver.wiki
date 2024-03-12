@@ -33,10 +33,10 @@ To create a new team, follow these steps:
 
 CloudBeaver includes two predefined Team types:
 
-| Types   | Description                                                                         | 
-|---------|-------------------------------------------------------------------------------------|
-| `admin` | Members of this Team have full administrative privileges within CloudBeaver.        |
-| `user`  | This Team is for regular users and their permissions are set by the administrators. |
+| Types   | Description                                                                                                                        | 
+|---------|------------------------------------------------------------------------------------------------------------------------------------|
+| `admin` | Members of this Team have full administrative privileges within CloudBeaver.                                                       |
+| `user`  | This Team is for regular users. Administrators assign access to databases (in **Team Edition**, access to projects) to this team.  |
 
 #### Integration with Identity Providers
 
@@ -90,3 +90,7 @@ In the Connections tab, you can manage which connections are available to the Te
 - To remove connections from the Team, select the connection and click **Delete**.
 
 ![](images/team_creation/add-connections-to-the-team.png)
+
+> **Note**: In the [Team Edition](Roles-in-Team-Edition.md), this approach allows for a more structured organization and
+> management of database access through project-based permissions.
+
