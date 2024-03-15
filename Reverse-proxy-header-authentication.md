@@ -66,10 +66,11 @@ To configure reverse proxy authentication in the Enterprise and Team Editions of
 
 Configure the standard HTTP header fields as follows:
 
-1. **Header User Name**: Set as `X-User`.
-2. **Header Team Name**: Use `X-Role`.
+1. **Header User Name**: Set as `X-User` (user login).
+2. **Header Team Name**: Use `X-Team`.
 3. **Header User First Name**: Designate as `X-First-name`.
 4. **Header User Last Name**: Set as `X-Last-name`.
+5. **Header Role Name**: Use `X-Role` (only for [DBeaver Team edition](https://github.com/dbeaver/team-edition-deploy)).
 
 #### Header example
 
