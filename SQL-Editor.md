@@ -1,31 +1,57 @@
+### Overview
 
-## Overview
-
-### Description
 SQL Editor supports autocomplete, syntax highlight, statement execution, script execution, and execution plan for some databases.
 
-![SQL Editor](https://github.com/dbeaver/cloudbeaver/wiki/images/sql_editor/sql-editor.png)
+![](images/sql_editor/sql-editor.png)
 
 ### Shortcuts
-| Shortcut                                       | Description                             |
-|------------------------------------------------|-----------------------------------------|
-| Ctrl+Enter                                     | Execute SQL statement                   |
-| Ctrl+\ or Ctrl+Shift+Enter                     | Execute SQL statement in new tab        |
-| Alt+X                                          | Execute script                          |
-| Shift+Ctrl+E                                   | Show execution plan                     |
-| Alt+T                                          | Open SQL Editor in separate browser tab |
-| Shift+Ctrl+F                                   | Format script                           |
-| Ctrl+Z or CMD+Z                                | Undo                                    |
-| Ctrl+Y or Ctrl+Shift+Z or Shift+CMD+Z or CMD+Y | Redo                                    |
+| Shortcut                                                                                   | Description                             |
+|--------------------------------------------------------------------------------------------|-----------------------------------------|
+| <kbd>Ctrl+Enter</kbd>                                                                      | Execute SQL statement                   |
+| <kbd>Ctrl+\</kbd> or <kbd>Ctrl+Shift+Enter</kbd>                                           | Execute SQL statement in new tab        |
+| <kbd>Alt+X</kbd>                                                                           | Execute script                          |
+| <kbd>Shift+Ctrl+E</kbd>                                                                    | Show execution plan                     |
+| <kbd>Alt+T</kbd>                                                                           | Open SQL Editor in separate browser tab |
+| <kbd>Shift+Ctrl+F</kbd>                                                                    | Format script                           |
+| <kbd>Ctrl+Z</kbd> or <kbd>CMD+Z</kbd>                                                      | Undo                                    |
+| <kbd>Ctrl+Y</kbd> or <kbd>Ctrl+Shift+Z</kbd> or <kbd>Shift+CMD+Z</kbd> or <kbd>CMD+Y</kbd> | Redo                                    |
 
 
 ### Statement Execution
-Place the cursor on the line with the statement or select part of the script to execute the statement. Click on the `Run` icon in the left toolbar or use the `Ctrl+Enter` shortcut. The result of the statement execution will be shown under the script editor area. Results will be grouped (`Result - 1 <1>`, `Result - 1 <2>`) if statement execution is finished with more than one result.
+Place the cursor on the line with the statement or select part of the script to execute the statement. Click on the **Run** icon in the left toolbar or use the <kbd>Ctrl+Enter</kbd> shortcut. The result of the statement execution will be shown under the script editor area. Results will be grouped (`Result - 1 <1>`, `Result - 1 <2>`) if statement execution is finished with more than one result.
 
-![Statement Execution](https://github.com/dbeaver/cloudbeaver/wiki/images/sql_editor/sql-editor-results.png)
+![](images/sql_editor/sql-editor-script-results.png)
 
 ### Script Execution
-Click on the `Script` icon in the left toolbar or use the `Alt+X` shortcut to execute the script. The summary result will be shown in the `Statistics` tab, and results will be shown in separate `Result` tabs.
+Click on the **Script** icon in the left toolbar or use the <kbd>Alt+X</kbd> shortcut to execute the script. The summary result will be shown in the **Statistics** tab, and results will be shown in separate **Result** tabs.
 
-![Script Execution](https://github.com/dbeaver/cloudbeaver/wiki/images/sql_editor/sql-editor-script-executing.png)
+![](images/sql_editor/sql-editor-script-executing.png)
 
+### Auto and Manual commit
+
+By default, all database connections in the SQL Editor operate in **Auto-commit** mode, meaning that changes are
+automatically committed after each SQL statement is executed. To gain precise control over your transactions, you may
+switch to **Manual commit** mode.
+
+#### Switching to Manual commit
+
+In **Manual commit** mode, you manually determine when to commit or rollback transactions. This mode is essential when
+batch operations need to be treated as a single unit or when you need to inspect changes before making them permanent.
+
+Here is a table outlining the actions and their corresponding icons in **Manual commit** mode:
+
+| Action                      | Icon                                                      | Description                                                                                                          |
+|-----------------------------|-----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| **Switch to manual commit** | ![](images/sql_editor/switch-to-manual-commit-button.png) | Click to open a menu for manual transaction control. You will need to **Commit** or **Rollback** changes explicitly. |
+| **Commit**                  | ![](images/sql_editor/commit-button.png)                  | Click after executing SQL statements to save the changes to the database.                                            |
+| **Rollback**                | ![](images/sql_editor/rollback-button.png)                | Click to revert changes made by your SQL statements, undoing current transaction changes.                            |
+| **Switch to auto-commit**   | ![](images/sql_editor/switch-to-auto-commit-button.png)   | Click to return to **Auto-commit** mode, where changes are automatically committed.                                  |
+
+#### Limitations of Rollback capabilities
+
+Not all commands in databases support rollback operations. Certain commands, once executed, cannot be reverted even in
+manual commit mode. It is important to be aware of these limitations when managing transactions.
+
+> **Note**: Some database operations, such as DDL commands like `CREATE`, `DROP`, or `ALTER`, may be non-transactional
+> and will take effect immediately. These operations cannot be rolled back once executed. Always check the transaction
+> support for the specific database you are working with to avoid irreversible operations.
