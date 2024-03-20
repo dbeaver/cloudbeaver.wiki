@@ -29,9 +29,9 @@ the configuration steps.
 
     ![](images/authentication/aws_okta/aws-identity-providers-creation.png)
 
-  > **Hints for AWS IAM Identity Provider configuration**:
-  >- **Provider URL**: Use your Okta domain, for example, `dev-3789759834.okta.com/`.
-  >- **Audience**: Enter Okta's client ID, which can be copied from the application created in Okta.
+> **Hints for AWS IAM Identity Provider configuration**:
+>- **Provider URL**: Use your Okta domain, for example, `your-domain.okta.com/`. 
+>- **Audience**: Enter Okta's client ID, which can be copied from the application created in Okta.
 
 3. **Configure a Role for Web Identity in AWS**:
   - The next step is configuring an AWS role for web identity. This role will be used to grant permissions based on
