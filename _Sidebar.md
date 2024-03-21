@@ -146,4 +146,5 @@ Development <!--CMD:SKIP-->
 - [[Adding new database drivers]] <!--CMD:SKIP-->
 - [[Code of Conduct]] <!--CMD:SKIP-->
 - [[Develop in Eclipse]] <!--CMD:SKIP-->
+- [[Develop in IDEA]] <!--CMD:SKIP-->
 - [[Develop in VS Code]] <!--CMD:SKIP-->
