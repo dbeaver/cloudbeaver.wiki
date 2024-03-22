@@ -23,4 +23,4 @@ Now you can debug code in IDEA, modify Java classes on fly, etc.
 
 ## Notes
 
-- https://github.com/dbeaver/idea-rcp-launch-config-generator - RCP generator source code
+- [RCP generator source code](https://github.com/dbeaver/idea-rcp-launch-config-generator)
