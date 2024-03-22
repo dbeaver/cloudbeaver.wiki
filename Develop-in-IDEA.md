@@ -2,12 +2,25 @@
 
 ## Instructions
 - Clone repositories
-  - https://github.com/dbeaver/dbeaver-common 
-  - https://github.com/dbeaver/dbeaver
-  - https://github.com/dbeaver/cloudbeaver
-  - https://github.com/dbeaver/idea-workspace-dbeaver
-  - https://github.com/dbeaver/idea-workspace-cloudbeaver
-  - https://github.com/dbeaver/idea-rcp-launch-config-generator
+```sh
+git clone https://github.com/dbeaver/dbeaver-common 
+git clone https://github.com/dbeaver/dbeaver
+git clone https://github.com/dbeaver/cloudbeaver
+git clone https://github.com/dbeaver/idea-workspace-dbeaver
+git clone https://github.com/dbeaver/idea-workspace-cloudbeaver
+git clone https://github.com/dbeaver/idea-rcp-launch-config-generator
+```
+- Create working directory 
+```sh
+mkdir work
+mkdir work/cloudbeaver
+```
+- Build product with maven (it is needed to generate sources and assemble TypeScript frontend).  
+See prerequisites in [[Build-and-deploy]]
+```sh
+cd cloudbeaver/deploy
+./build.sh
+```
 - Download and unpack Eclipse IDE from https://www.eclipse.org/downloads/packages/ 
   (we recommend to use `Eclipse for RCP and RAP developers` package)
 - Launch Eclipse IDE and install all dependencies (use Help->Install new software):
