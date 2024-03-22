@@ -24,7 +24,7 @@ cd cloudbeaver/deploy
 - In IntelliJ IDEA set variable `ECLIPSE_PATH` to the location where Eclipse IDE is installed (Settings->Appearance and Behavior->Path variables).
 - Delete legacy jsch plugin from Eclipse installation (to avoid compilation problems in IDEA)
 ```sh
-rm ${ECLIPSE_PATH}/plugins/com.jcraft.jsch_0.1.*.jar 
+rm <ECLIPSE_PATH>/plugins/com.jcraft.jsch_0.1.*.jar 
 ```
 - Open IDEA project (e.g. `idea-workspace-cloudbeaver`)
 - Build project (CTRL+F9)
