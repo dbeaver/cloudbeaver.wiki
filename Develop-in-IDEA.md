@@ -10,11 +10,6 @@ git clone https://github.com/dbeaver/idea-workspace-dbeaver
 git clone https://github.com/dbeaver/idea-workspace-cloudbeaver
 git clone https://github.com/dbeaver/idea-rcp-launch-config-generator
 ```
-- Create working directory 
-```sh
-mkdir "work"
-mkdir "work/cloudbeaver"
-```
 - Build product with maven (it is needed to generate sources and assemble TypeScript frontend).  
 See prerequisites in [[Build-and-deploy]]
 ```sh
