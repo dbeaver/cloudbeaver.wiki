@@ -27,6 +27,10 @@ cd cloudbeaver/deploy
   - https://p2.dev.dbeaver.com/eclipse-repo (DBeaver and CloudBeaver 3rd party deps)
 - Launch IDEA
 - Set variable `ECLIPSE_PATH` to the location where Eclipse IDE is installed (Settings->Appearance and Behavior->Path variables).
+- Delete legacy jsch plugin from Eclipse installation (to avoid compilation problems in IDEA)
+```sh
+rm ${ECLIPSE_PATH}/plugins/com.jcraft.jsch_0.1.*.jar 
+```
 - Open IDEA project (e.g. `idea-workspace-cloudbeaver`)
 - Build project (CTRL+F9)
 - Execute run configuration `Generate CB CE dev props` (it will generate RCP config files)
