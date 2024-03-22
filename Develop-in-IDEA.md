@@ -25,8 +25,8 @@ cd cloudbeaver/deploy
   (we recommend to use `Eclipse for RCP and RAP developers` package)
 - Launch Eclipse IDE and install all dependencies (use Help->Install new software):
   - https://p2.dev.dbeaver.com/eclipse-repo (DBeaver and CloudBeaver 3rd party deps)
-- Launch IDEA
-- Set variable `ECLIPSE_PATH` to the location where Eclipse IDE is installed (Settings->Appearance and Behavior->Path variables).
+- Launch IntelliJ IDEA
+- In IntelliJ IDEA set variable `ECLIPSE_PATH` to the location where Eclipse IDE is installed (Settings->Appearance and Behavior->Path variables).
 - Delete legacy jsch plugin from Eclipse installation (to avoid compilation problems in IDEA)
 ```sh
 rm ${ECLIPSE_PATH}/plugins/com.jcraft.jsch_0.1.*.jar 
