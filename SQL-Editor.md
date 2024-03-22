@@ -50,10 +50,8 @@ Here is a table outlining the actions and their corresponding icons in **Manual 
 #### Limitations of Rollback capabilities
 
 In database management, not all commands support rollback operations. It is crucial to understand that Data Definition
-Language (DDL) commands—such as `CREATE`, `DROP`, or `ALTER` cannot be reversed with transactions. This means that once
-these commands are executed, they cannot be reversed even in manual commit mode. DDL operations apply changes to the
-database structure immediately and irreversibly.
+Language (DDL) commands—such as `CREATE`, `DROP`, or `ALTER` cannot be reversed with transactions for some databases.
+This means that once these commands are executed, they cannot be reversed even in manual commit mode.
 
-> **Important**: While Data Manipulation Language (DML) operations like `INSERT`, `UPDATE`, or `DELETE` may support
-> transactional rollback, structural changes made through DDL commands are not reversible. Always check the transaction
-> support for the specific database you are working with to avoid irreversible operations.
+> **Important**: Always check the transaction support for the specific database you are working with to avoid
+> irreversible operations.
