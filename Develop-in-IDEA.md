@@ -2,7 +2,7 @@
 
 ## Instructions
 - Clone repositories
-  - https://github.com/dbeaver/dbeaver-common
+  - https://github.com/dbeaver/dbeaver-common 
   - https://github.com/dbeaver/dbeaver
   - https://github.com/dbeaver/cloudbeaver
   - https://github.com/dbeaver/idea-workspace-dbeaver
