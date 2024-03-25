@@ -7,3 +7,5 @@ Users can also change the view of any connection in the connection context menu 
 ![navigator_simple_advanced_view](https://github.com/dbeaver/cloudbeaver/wiki/images/navigator_simple_advanced_view.png)
 
 * **Show system objects** mode makes system schemas and tables available in the Database navigator and the Metadata Editor. It can be enabled in the connection context menu in the Database Navigator. 
+
+> **Tip**: Default view could be set by the admin in the Server configuration. This will only affect newly created connections. 
