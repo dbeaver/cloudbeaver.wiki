@@ -47,6 +47,8 @@ Here is a table outlining the actions and their corresponding icons in **Manual 
 | **Rollback**                | ![](images/sql_editor/rollback-button.png)                | Click to revert changes made by your SQL statements, undoing current transaction changes.                            |
 | **Switch to auto-commit**   | ![](images/sql_editor/switch-to-auto-commit-button.png)   | Click to return to **Auto-commit** mode, where changes are automatically committed.                                  |
 
+> **Tip**: After committing in **Manual commit** mode, performing a **Refresh** is necessary to see the newly added data in the Result tab.
+
 #### Limitations of Rollback capabilities
 
 In database management, not all commands support rollback operations. It is crucial to understand that Data Definition
