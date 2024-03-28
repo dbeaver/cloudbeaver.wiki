@@ -36,7 +36,7 @@
    - [[Drivers Management]]![PRO feature](images/commercial.png)
 - [[Supported databases]]
 - [[Theming]]
-- [[Localization]]
+- [[Localization|CloudBeaver localization]]
 - Features
    - [[Create Connection]]
    - [[Database navigator]]
