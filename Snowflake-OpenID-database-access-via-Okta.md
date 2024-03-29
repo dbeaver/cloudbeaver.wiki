@@ -164,7 +164,7 @@ Authorization Servers -> Settings -> Metadata URI**.
     3. In the same section, locate **Sign-out redirect URIs** and paste the **Sign out** link there.
     4. Click **Save** in Okta to finalize these configurations.
 
-   ![](images/authentication/aws_okta/okta-links-page.png)
+    ![](images/authentication/aws_okta/okta-links-page.png)
 
 11. Now you can log in through the newly created Federated authentication method in CloudBeaver, using the
    **Configuration name** you assigned during the setup.
