@@ -46,15 +46,15 @@ create security integration external_oauth_okta_2
     external_oauth_jws_keys_url = '<JWS_KEYS_URL_FROM_OKTA>'
     external_oauth_audience_list = ('<AUDIENCE_ARRAY_FROM_OKTA>');
     external_oauth_token_user_mapping_claim = 'sub'
-    external_oauth_snowflake_user_mapping_attribute = '<EMAIL_ADDRESS>' or '<LOGIN_NAME>'
+    external_oauth_snowflake_user_mapping_attribute = 'EMAIL_ADDRESS' or 'LOGIN_NAME'
 ```
 
-| SQL Parameter                      | Description                                                         | Source location                                                                           |
-|------------------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| `<EXTERNAL_OAUTH_ISSUER>`          | The unique identifier for the authorization server in Okta.         | Okta: **Security -> API -> Authorization Servers -> Settings** (Issuer)                   |
-| `<AUDIENCE_ARRAY_FROM_OKTA>`       | Specifies the audience for which the token is intended to be used.  | Okta: **Security -> API -> Authorization Servers -> Settings** (Audience)                 |
-| `<JWS_KEYS_URL_FROM_OKTA>`         | JSON Web Key Set (JWKS) for token validation.                       | Okta: **Security -> API -> Authorization Servers -> Settings -> Metadata URI** (jwks_uri) |
-| `<EMAIL_ADDRESS` or `<LOGIN_NAME>` | Attribute used for mapping the user in Snowflake to the Okta token. | Snowflake: **Account -> Users -> Select User -> Edit** (`User Name` or `Email`)           |
+| SQL Parameter                   | Description                                                         | Source location                                                                           |
+|---------------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| `<EXTERNAL_OAUTH_ISSUER>`       | The unique identifier for the authorization server in Okta.         | Okta: **Security -> API -> Authorization Servers -> Settings** (Issuer)                   |
+| `<AUDIENCE_ARRAY_FROM_OKTA>`    | Specifies the audience for which the token is intended to be used.  | Okta: **Security -> API -> Authorization Servers -> Settings** (Audience)                 |
+| `<JWS_KEYS_URL_FROM_OKTA>`      | JSON Web Key Set (JWKS) for token validation.                       | Okta: **Security -> API -> Authorization Servers -> Settings -> Metadata URI** (jwks_uri) |
+| `EMAIL_ADDRESS` or `LOGIN_NAME` | Attribute used for mapping the user in Snowflake to the Okta token. | Snowflake: **Account -> Users -> Select User -> Edit** (`User Name` or `Email`)           |
 
 > For more in-depth information on creating a security integration within Snowflake, consult
 > the [Snowflake documentation](https://docs.snowflake.com/en/user-guide/oauth-okta#create-a-security-integration-for-okta).
@@ -166,7 +166,18 @@ Authorization Servers -> Settings -> Metadata URI**.
 
     ![](images/authentication/aws_okta/okta-links-page.png)
 
-11. Now you can log in through the newly created Federated authentication method in CloudBeaver, using the
+11. **Set SSO Authentication for a New Connection**
+
+    To integrate Single Sign-On (SSO) authentication for database connections after configuring the identity provider:
+
+    - Create a new connection by following the guidelines provided in the [Create Connection](Create-Connection) article.
+    - Ensure that you select the **SSO** option in the **Authentication** tab.
+    - For **Identity Provider ID**, use the **ID** defined during the identity provider setup.
+    - If you leave the **Role** field empty, the system will default to the Role specified in the **Custom scopes** of
+      the Identity provider setup. If **Custom scopes** was not specified, you can manually input different roles here
+      to fine-tune user permissions.
+
+12. Now you can log in through the newly created Federated authentication method in CloudBeaver, using the
    **Configuration name** you assigned during the setup.
 
     ![](images/authentication/snowflake-okta/newly-created-federated-authentication-method.png)
