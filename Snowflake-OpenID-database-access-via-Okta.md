@@ -7,6 +7,9 @@ CloudBeaver allows for Snowflake connections through OpenID with Okta authentica
 for establishing such connections. Please ensure you meet all the prerequisites outlined below before proceeding with
 the configuration steps.
 
+> **Note**: While this article provides an example specifically for Okta, you may use any Snowflake-compatible identity provider.
+
+
 ### Prerequisites
 
 - **Snowflake Configuration**: You must have a configured Snowflake account. This account should include the necessary
