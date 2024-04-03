@@ -2,7 +2,7 @@
 * ClickHouse
 * DB2 iSeries/AS 400
 * DB2 LUW
-* Derby Server
+* DuckDB
 * Firebird
 * H2 Embedded
 * MariaDB
