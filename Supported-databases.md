@@ -12,18 +12,18 @@
 * SQL Server
 * SQLite
 * Trino
-
+--------------------------------------------------
 * Altibase ![PRO feature](images/commercial.png)
 * Apache Arrow ![PRO feature](images/commercial.png)
 * Apache Calcite Avatica ![PRO feature](images/commercial.png)
-* Apache Drill <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* Apache Hive <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* Apache Ignite <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* Athena <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* Azure Databricks <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* Azure SQL Server <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* MongoDB <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* Redshift <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-* Snowflake <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+* Apache Drill ![PRO feature](images/commercial.png)
+* Apache Hive ![PRO feature](images/commercial.png)
+* Apache Ignite ![PRO feature](images/commercial.png)
+* Athena ![PRO feature](images/commercial.png)
+* Azure Databricks ![PRO feature](images/commercial.png)
+* Azure SQL Server ![PRO feature](images/commercial.png)
+* MongoDB ![PRO feature](images/commercial.png)
+* Redshift ![PRO feature](images/commercial.png)
+* Snowflake ![PRO feature](images/commercial.png)
 
 **Note**: you can add other drivers manually using [the instruction](https://github.com/dbeaver/cloudbeaver/wiki/Adding-new-database-drivers).
