@@ -139,18 +139,18 @@ To determine the appropriate roles, navigate to **Admin -> Users and Roles** in 
 
    Below is the table with fields to be completed for configuring the identity provider:
 
-     | Field                      | Description                                                                                        |
-     |----------------------------|----------------------------------------------------------------------------------------------------|
-     | **Provider**               | Select **OpenID** from the dropdown menu.                                                          |
-     | **ID**                     | Enter a custom name for the identity provider.                                                     |
-     | **Configuration name**     | Specify the configuration name.                                                                    |
-     | **Description** (optional) | Provide a brief description of the identity provider.                                              |
-     | **Icon URL** (optional)    | Enter the URL of an icon to represent this identity provider in CloudBeaver.                       |
-     | **Client ID**              | Use the Client ID from the Okta application.                                                       |
-     | **Client Secret**          | Use the Client Secret from the Okta application.                                                   |
-     | **IDP auth endpoint URL**  | The URL for authorization from Okta, labeled as `authorization_endpoint` in the Okta Metadata URI. |
-     | **IDP token endpoint URL** | The URL for token exchange from Okta, labeled as `token_endpoint` in the Okta Metadata URI.        |
-     | **Custom scopes**          | The scopes you set up in Okta to control access, formatted like `session:role:PUBLIC`.             |
+| Field                      | Description                                                                                        |
+|----------------------------|----------------------------------------------------------------------------------------------------|
+| **Provider**               | Select **OpenID** from the dropdown menu.                                                          |
+| **ID**                     | Enter a custom name for the identity provider.                                                     |
+| **Configuration name**     | Specify the configuration name.                                                                    |
+| **Description** (optional) | Provide a brief description of the identity provider.                                              |
+| **Icon URL** (optional)    | Enter the URL of an icon to represent this identity provider in CloudBeaver.                       |
+| **Client ID**              | Use the Client ID from the Okta application.                                                       |
+| **Client Secret**          | Use the Client Secret from the Okta application.                                                   |
+| **IDP auth endpoint URL**  | The URL for authorization from Okta, labeled as `authorization_endpoint` in the Okta Metadata URI. |
+| **IDP token endpoint URL** | The URL for token exchange from Okta, labeled as `token_endpoint` in the Okta Metadata URI.        |
+| **Custom scopes**          | The scopes you set up in Okta to control access, formatted like `session:role:PUBLIC`.             |
 
 > **Tip**: The Metadata URI is found in the Okta web interface. You can locate it by navigating to **Security -> API ->
 Authorization Servers -> Settings -> Metadata URI**.
