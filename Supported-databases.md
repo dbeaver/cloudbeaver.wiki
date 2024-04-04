@@ -13,9 +13,9 @@
 * SQLite
 * Trino
 
-* Altibase [PRO feature](images/commercial.png)
-* Apache Arrow [PRO feature](images/commercial.png)
-* Apache Calcite Avatica [PRO feature](images/commercial.png)
+* Altibase ![PRO feature](images/commercial.png)
+* Apache Arrow ![PRO feature](images/commercial.png)
+* Apache Calcite Avatica ![PRO feature](images/commercial.png)
 * Apache Drill <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 * Apache Hive <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 * Apache Ignite <img src="dbeaver/images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
