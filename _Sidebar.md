@@ -53,6 +53,7 @@
      - [[JSON and Document View]] 
      - [[Working with spatial/GIS data]] <!--CMD:SKIP-->
    - [[Data export]]
+   - [[Data import]]
    - [[Entity Diagrams]]![PRO feature](images/commercial.png) 
    - [[Document viewer]]
    - [[SQL Editor]]
