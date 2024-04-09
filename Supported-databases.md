@@ -16,6 +16,8 @@
 --------------------------------------------------
 **CloudBeaver PRO products**
 
+Includes all databases from the list above and  the following databases:
+
 * Altibase ![PRO feature](images/commercial.png)
 * Apache Arrow ![PRO feature](images/commercial.png)
 * Apache Calcite Avatica ![PRO feature](images/commercial.png)
