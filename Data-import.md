@@ -1,6 +1,6 @@
 ### Overview
 
-In CloudBeaver, data import is accessible through the [Data Editor](Data-Import) when a table is open.
+In CloudBeaver, data import is accessible through the [Data Editor](Data-editor) when a table is open.
 
 ### Import process steps
 
