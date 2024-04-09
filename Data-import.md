@@ -1,10 +1,8 @@
-### Overview
-
 In CloudBeaver, data import is accessible through the [Data Editor](Data-editor) when a table is open.
 
 ### Import process steps
 
-1. Click on the **Import** button to open a pop-up window for the import process.
+1. Click the **Import** button to open a pop-up window for the import process.
 
    ![](images/import/data-import-button.png)
 
@@ -24,7 +22,7 @@ In CloudBeaver, data import is accessible through the [Data Editor](Data-editor)
 
 The import process in CloudBeaver includes several key features and limitations:
 
-- The Community Edition (CE) allows for `CSV` files only. Pro versions include `CSV`, `XLSX`, and `XML` files.
+- The Community Edition (CE) only allows for `CSV` files. Pro versions include `CSV`, `XLSX`, and `XML` files.
 
 - In CloudBeaver Team Edition, data import is available to users with the roles of Editor, Manager, Developer,
   and Administrator.
