@@ -14,6 +14,8 @@
 * SQLite
 * Trino
 --------------------------------------------------
+**CloudBeaver PRO products**
+
 * Altibase ![PRO feature](images/commercial.png)
 * Apache Arrow ![PRO feature](images/commercial.png)
 * Apache Calcite Avatica ![PRO feature](images/commercial.png)
@@ -57,9 +59,42 @@
 * InfluxDB ![PRO feature](images/commercial.png)
 * InfluxDB 2 ![PRO feature](images/commercial.png)
 * InfluxDB 3 ![PRO feature](images/commercial.png)
-
+* Informix ![PRO feature](images/commercial.png)
+* Ingres ![PRO feature](images/commercial.png)
+* InterSystems IRIS ![PRO feature](images/commercial.png)
+* Kafka (ksqlDB) ![PRO feature](images/commercial.png)
+* Keyspaces ![PRO feature](images/commercial.png)
+* Materialize ![PRO feature](images/commercial.png)
+* MaxDB ![PRO feature](images/commercial.png)
 * MongoDB ![PRO feature](images/commercial.png)
+* NDB Cluster ![PRO feature](images/commercial.png)
+* Neo4j ![PRO feature](images/commercial.png)
+* Neptune ![PRO feature](images/commercial.png)
+* Netezza ![PRO feature](images/commercial.png)
+* NetSuite ![PRO feature](images/commercial.png)
+* OceanBase ![PRO feature](images/commercial.png)
+* OpenSearch ![PRO feature](images/commercial.png)
+* Raima ![PRO feature](images/commercial.png)
+* Redis ![PRO feature](images/commercial.png)
 * Redshift ![PRO feature](images/commercial.png)
+* RisingWave ![PRO feature](images/commercial.png)
+* Salesforce ![PRO feature](images/commercial.png)
+* Salesforce CDP ![PRO feature](images/commercial.png)
+* SAP ASE jConnect ![PRO feature](images/commercial.png)
+* ScyllaDB ![PRO feature](images/commercial.png)
+* SingleStore ![PRO feature](images/commercial.png)
 * Snowflake ![PRO feature](images/commercial.png)
+* StarRocks ![PRO feature](images/commercial.png)
+* Sybase ![PRO feature](images/commercial.png)
+* TDengine ![PRO feature](images/commercial.png)
+* TDengine Cloud ![PRO feature](images/commercial.png)
+* Teradata ![PRO feature](images/commercial.png)
+* TiDB ![PRO feature](images/commercial.png)
+* TimescaleDB ![PRO feature](images/commercial.png)
+* Timestream ![PRO feature](images/commercial.png)
+* Vertica ![PRO feature](images/commercial.png)
+* Yellowbrick ![PRO feature](images/commercial.png)
+* Yugabyte CQL ![PRO feature](images/commercial.png)
+* YugabyteDB ![PRO feature](images/commercial.png)
 
 **Note**: you can add other drivers manually using [the instruction](https://github.com/dbeaver/cloudbeaver/wiki/Adding-new-database-drivers).
