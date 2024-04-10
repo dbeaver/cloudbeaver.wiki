@@ -50,7 +50,7 @@ partake in software development or connection setup.
 - **Application access**: Can use web and desktop applications to view and create scripts and datasets, with
   editing capabilities based on permissions.
 
-** Tip**: For detailed information about datasets in DBeaver, please take a look at the article [Datasets in Team Edition](Datasets-in-Team-Edition).
+> **Tip**: For detailed information about datasets in DBeaver, please take a look at the article [Datasets in Team Edition](Datasets-in-Team-Edition).
 
 ### Editor and Viewer
 
