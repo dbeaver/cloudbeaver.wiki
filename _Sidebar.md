@@ -36,7 +36,7 @@
    - [[Query Manager]]![PRO feature](images/commercial.png)
    - [[Drivers Management]]![PRO feature](images/commercial.png)
 - [[Supported databases]]
-- [[Theming]]
+- [[Theming|Product-settings-theming]]
 - [[Localization|CloudBeaver localization]]
 - Features
    - [[Create Connection]]
