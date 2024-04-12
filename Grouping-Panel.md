@@ -94,6 +94,9 @@ results and display only those rows where the `COUNT` is greater than `1`.
 
 ### Charts
 
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview)
+and [Team](Getting-started-with-Team-Edition) editions only.
+
 You can create and manage various charts directly within the **Grouping Panel**. For more information, refer to
 the [Managing Charts](Managing-Charts.md#creating-charts-in-grouping-panel) article.
 
