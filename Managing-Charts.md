@@ -30,12 +30,11 @@ in the left vertical toolbar. A chart based on your structured data will be crea
 
 ## Creating Charts In Grouping Panel
 
-The **Charts** feature also works with analytical tools like the **Grouping Panel**. When building a chart for a table that
+The **Charts** feature also works with analytical tools like the [Grouping Panel](Grouping-Panel). When building a chart for a table that
 contains grouping results for one or more columns, you can easily switch the source data for the X and Y axes by
 changing the columns in the Charts Editor.
 
-To create a chart in the **Grouping Panel**, simply press the **Charts** button on
-the left vertical toolbar
+To create a chart in the **Grouping Panel**, press the **Charts** button on the left vertical toolbar.
 
 ## Editing Chart Settings
 
