@@ -45,6 +45,6 @@ As CloudBEaver runs in a docker container it has different IP address and can't 
 
 ## Cloud explorer
 
-You can use an embedded [[Cloud explorer|AWS-Cloud-explorer]] in order to find and add existing AWS databases:
+You can use an embedded [Cloud Explorer](Cloud-Explorer) in order to find and add existing AWS databases:
 
-![](images/aws-explorer.png)
+![](images/cloud-explorer/Cloud-Explorer.png)

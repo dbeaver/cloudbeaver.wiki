@@ -32,6 +32,7 @@
      - [[Azure AD authentication]]![PRO feature](images/commercial.png)
      - [[Google authentication]]![PRO feature](images/commercial.png)
    - [[User credentials storage]]
+   - [[Cloud Explorer]]![PRO feature](images/commercial.png)
    - [[Cloud storage]]![PRO feature](images/commercial.png)
    - [[Query Manager]]![PRO feature](images/commercial.png)
    - [[Drivers Management]]![PRO feature](images/commercial.png)
@@ -61,7 +62,6 @@
      - [[Visual Query Builder]]![PRO feature](images/commercial.png)
      - [[AI Smart Assistance]]![PRO feature](images/commercial.png)
    - [[Log Viewer]]
-   - [[Cloud Explorer|AWS Cloud Explorer]]  <!--CMD:SKIP-->![PRO feature](images/commercial.png)
    - [[Query History]]![PRO feature](images/commercial.png)
    - [[Resource Manager]]
 

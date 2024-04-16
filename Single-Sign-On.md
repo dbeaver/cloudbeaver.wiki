@@ -22,7 +22,7 @@ You can configure SSO access for AWS. In order to provide users permission to yo
 
 2.  Add the Proxy User on the same page. You can set the current user or add a new one.
 
-3.  Create SAML configuration. You can find more information here: [[SAML Authentication|SAML]]
+3.  Create SAML configuration. You can find more information here: ![](SAML)
 
 When an AWS user is logged into CloudBeaver using SSO, it has [the Proxy User and the IAM user's identity-based permissions](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp_control-access_getfederationtoken.html).
 

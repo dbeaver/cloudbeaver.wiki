@@ -107,6 +107,6 @@ the configuration steps.
 
     ![](images/authentication/aws_okta/verify-Integration-aws-openid-okta.png)
 
-11. Following successful login, you can access the databases listed in **Cloud Explorer** that are integrated with your
+11. Following successful login, you can access the databases listed in [Cloud Explorer](Cloud-Explorer) that are integrated with your
     AWS account.
 
