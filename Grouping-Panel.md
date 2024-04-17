@@ -99,7 +99,7 @@ results and display only those rows where the `COUNT` is greater than `1`.
 and [Team](Getting-started-with-Team-Edition) editions only.
 
 You can create and manage various charts directly within the **Grouping Panel**. For more information, refer to
-the [Managing Charts](Managing-Charts.md#creating-charts-in-grouping-panel) article.
+the [Managing Charts](Managing-Charts#creating-charts-in-grouping-panel) article.
 
 ### Export grouped data
 
