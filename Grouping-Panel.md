@@ -7,11 +7,11 @@ analytics functions, displaying the results in dedicated columns.
 ### Grouping panel
 
 To obtain the grouping results for one or more columns of a data table, open the **Grouping Panel**. Then, in the result
-table, place the cursor on the data type icon in the table header and drag-and-drop the column into the panel:
+table, place the cursor on the table header and drag-and-drop the column into the panel:
 
 ![](images/panels/grouping_panel/Grouping-drag-n-drop.png)
 
-If you add several columns to the panel, DBeaver groups the data in the order the columns are added and calculates
+If you add several columns to the panel, CloudBeaver groups the data in the order the columns are added and calculates
 statistics based on the grouping.
 
 ![](images/panels/grouping_panel/Grouping-Panel.png)
