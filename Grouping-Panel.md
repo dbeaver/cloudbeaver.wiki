@@ -68,6 +68,7 @@ To add a column:
 
 - Alternatively, you can remove a column by clicking the column name and then clicking the **Remove**
   button ![](images/panels/grouping_panel/Delete_button.png) in the Grouping panel's toolbar.
+- You can also remove a column by dragging and dropping it outside the Grouping panel.
 
 To clear all results from the **Grouping Panel**, click the **Clear**
 button ![](images/panels/grouping_panel/Clear-columns-button.png).
