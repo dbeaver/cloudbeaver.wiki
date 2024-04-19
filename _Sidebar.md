@@ -92,6 +92,7 @@ Configuration
    - [[ERD|Product-settings-erd]]
    - [[Connections|Product-settings-connections]]
 - [[Command line parameters]]
+- [[Local Preferences]]
 
 CloudBeaver EE for AWS
 - [[Overview|AWS-Overview]]
