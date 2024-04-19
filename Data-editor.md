@@ -4,6 +4,7 @@
 * [Data Filters](Data-Filters)
 * [Data Ordering](Data-Ordering)
 * [Value Panel](Value-Panel)
+* [Grouping panel](Grouping-Panel)
 * [JSON and Document View](JSON-and-Document-View)
 * [Working with spatial/GIS data](Working-with-spatial-GIS-data)
 
