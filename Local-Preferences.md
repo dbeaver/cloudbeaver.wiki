@@ -14,25 +14,26 @@ Upon accessing the preference page, you will encounter the following settings fo
 
 #### Interface
 
-| Setting      | Description                                             | Admin only |
-|--------------|---------------------------------------------------------|------------|
-| **Language** | Language for the application. <br/>Available languages: | No         |
-|              | - **Simplified Chinese**                                |            |
-|              | - **Traditional Chinese**                               |            |
-|              | - **Spanish**                                           |            |
-|              | - **Ukrainian**                                         |            |
-|              | - **English**                                           |            |
-|              | - **French**                                            |            |
-|              | - **German**                                            |            |
-|              | - **Italian**                                           |            |
-|              | - **Japanese**                                          |            |
-|              | - **Korean**                                            |            |
-|              | - **Brazilian Portuguese**                              |            |
-|              | - **Romanian**                                          |            |
-|              | - **Russian**                                           |            |
-| **Theme**    | Application color theme. <br/>Available themes:         | No         |
-|              | -**Light**                                              |            |
-|              | -**Dark**                                               |            |
+| Setting      | Description                                     | Admin only |
+|--------------|-------------------------------------------------|------------|
+| **Language** | Sets the application's language.                | No         |
+|              | Available languages:                            |            |
+|              | - **English**                                   |            |
+|              | - **French**                                    |            |
+|              | - **German**                                    |            |
+|              | - **Italian**                                   |            |
+|              | - **Japanese**                                  |            |
+|              | - **Korean**                                    |            |
+|              | - **Brazilian Portuguese**                      |            |
+|              | - **Romanian**                                  |            |
+|              | - **Russian**                                   |            |
+|              | - **Simplified Chinese**                        |            |
+|              | - **Spanish**                                   |            |
+|              | - **Traditional Chinese**                       |            |
+|              | - **Ukrainian**                                 |            |
+| **Theme**    | Application color theme. <br/>Available themes: | No         |
+|              | -**Light**                                      |            |
+|              | -**Dark**                                       |            |
 
 #### Data viewer
 
