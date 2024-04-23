@@ -1,61 +1,81 @@
+ ### Overview
 
-## Overview
+The CloudBeaver window contains a **Toolbar** and a workspace with one or more **Views** and **Editors**:
 
-### Open connection to remote database
-1. Select *Connection > Manual > Custom* in a main menu
-2. Select database
-3. Set connection options and driver properties and press **Connect** button
+![](images/cloudbeaver-window-overview.png)
 
-![Screenshot 2021-08-12 at 14 02 11](https://user-images.githubusercontent.com/51405061/129186197-b7dd3e15-83d7-4e2c-84a3-241874c7dda5.png)
+#### Toolbar
 
-![Screenshot 2021-08-12 at 14 00 38](https://user-images.githubusercontent.com/51405061/129186034-96040db1-0755-4805-89dd-2db9e42d4ac2.png)
+The **Toolbar** may contain the following menus and buttons:
 
-### Navigate database structure
-After the connection has been established, the left application panel contains a navigation tree with a database structure
-1. Click element in the the tree to open/close nested elements
-2. Double-click to open object details on the right application panel
-3. Hover element and click on the burger icon to open a context menu of the element
-  * the context menu of a connection allows you to close the connection (**Disconnect**) or open the SQL editor (**SQL**)
+- The **Project Selector** menu contains a list of user's projects.
+- The **Connection** menu contains buttons for [creating new connections](Create-Connection), finding local databases,
+  and opening [Cloud Explorer](Cloud-Explorer).
+- The **SQL Editor** button is for opening the [SQL Editor](SQL-Editor).
+- The **Tools** menu provides options to open the Cloud Storage view, Scripts viewer, Query history,
+  and Log viewer and Datasets viewer.
+- The menu for switching between [**Auto and Manual commit mode**](SQL-Editor#auto-and-manual-commit).
+- The **Database** menu allows for the management of database drivers and connections.
+- The **Profile** menu contains user info, [preferences](Local-Preferences), and capability for password management.
+- The **Shortcuts** button contains shortcuts for CloudBeaver usage.
+- The **Settings** menu provides options to open an [Administration menu](Administration), view Product information,
+  open [Local preferences](Local-Preferences), and Logout.
 
-![Navigation tree](https://github.com/dbeaver/cloudbeaver/wiki/images/navigation-tree.png)
+> **Note**: The availability of these buttons depends on the version of CloudBeaver you are using.
 
-### View properties of database object
-1. Open a new connection
-2. Select a desired object in the navigation tree, then double-click on it
-3. Object property viewer is opened on the right panel
+As an administrator, you can customize the menu bar. To do this, navigate to **Settings -> Administration ->
+Server Configuration** tab.
 
-![Property view](https://github.com/dbeaver/cloudbeaver/wiki/images/property-view.png)
+#### Views
 
-### View and edit table data
-1. Open a new connection
-2. Select a table element in the navigation tree, then double-click on it
-3. Table viewer is opened in the right panel
+The **Views** in the workspace are designed to display data and provide navigation.
 
-![Table view](https://github.com/dbeaver/cloudbeaver/wiki/images/table-view.png)
+- **[Database Navigator](Database-Navigator)**: Provides a tree structure view of all the databases you have access to,
+  allowing you to navigate through schemas, tables, and other database objects.
+- **[Query History](Query-History)**: Records the queries you have executed and allows you to revisit and analyze them.
+- **Scripts viewer**: Manages and organizes your SQL scripts.
+- **[Cloud Storage](Cloud-Storage)**: Enables you to interact with files stored in cloud services.
+- **Log viewer**: Displays the CloudBeaver logs. 
+- **[Datasets viewer](Datasets-in-Team-Edition)**: Presents the list of saved Datasets.
 
-**Edit cell**
+Except for the Database Navigator, to access these views, click on the **Tools** button and choose the necessary **View**
+from the list.
 
-Double-click cell to edit it. You can submit changes or cancel editing.
+#### Editors
 
-**Note** Submitted changes will be immediately applied to the database
+The **Editors** within the workspace are interactive windows that allow you to directly work with data and SQL queries.
 
-![Screenshot 2021-08-12 at 14 05 37](https://user-images.githubusercontent.com/51405061/129186636-508691e7-e7dc-4e63-b35d-67644f36d540.png)
+- **[Data Editor](Data-editor)**: An interface for modifying and browsing table data.
+- **[SQL Editor](SQL-Editor)**: An interface for writing, editing, and running SQL queries.
 
-**Copy cells**
-* Use drag-n-drop to select a range of cells
-* Press Ctrl to add a new selection to the existing one
-* Click the index cell to select a row
-* Click the column cell to select a column
+To open these **Editors**, navigate through the Database Navigator to the desired database object or use **SQL Editor** 
+button in the **Toolbar**.
 
-**Note** If the  data table is big and only part of it is downloaded, only the loaded cells will be selected
-* Press **Ctrl-C** to copy the selected cells to the clipboard in CSV format
+##### Managing Views and Editors
 
-### Execute SQL query
-1. Open a new connection
-2. Click **SQL** in the main menu
-3. SQL editor with results panel is opened
-4. Write SQL query and press **Ctrl-Enter** or click the **Execute** icon
-5. Query results will be shown in a tab on the SQL results panel
+All **Editors** have the following menu buttons. To access them, click on the three dots under the 
+corresponding tab.
 
-![SQL Editor](https://github.com/dbeaver/cloudbeaver/wiki/images/sql-editor.png)
+![](images/managing-editors.png)
 
+| Button                     | Description                                                       |
+|----------------------------|-------------------------------------------------------------------|
+| **Rename**                 | Rename the SQL Editor's tab.                                      |
+| **Open in Tab**            | Opens the current editor in a separate tab.                       |
+| **Close**                  | Close the current editor window or tab.                           |
+| **Close all**              | Close all open editor windows or tabs.                            |
+| **Close others**           | Close all editor windows or tabs except the currently active one. |
+| **Close all to the Left**  | Close all editor windows or tabs to the left of the current tab.  |
+| **Close all to the Right** | Close all editor windows or tabs to the right of the current tab. |
+
+For the **Views**, you have the ability to adjust their size or change how they are displayed. 
+
+![](images/managing-viewers.png)
+
+To do this:
+
+- **Resize**: Click and drag the borderline separating the **View** from the **Editor**. This allows you to customize
+  the size of the **View** pane to your preference.
+- **Maximize/Restore**: Use the maximize and restore buttons to toggle the View pane between the full workspace and its
+  original size.
+- **Minimize**: Click the minimize button to collapse the **View** pane, providing more space for the **Editor** area.
