@@ -8,7 +8,7 @@ The CloudBeaver window contains a **Toolbar** and a workspace with one or more *
 
 The **Toolbar** may contain the following menus and buttons:
 
-- The **Project Selector** ![PRO feature](images/commercial.png). Contains a list of user's projects. 
+- The **Project Selector** contains a list of user's projects. 
 - The **Connection** menu contains buttons for [creating new connections](Create-Connection), finding local databases,
   and opening [Cloud Explorer](Cloud-Explorer).
 - The **SQL Editor** button is for opening the [SQL Editor](SQL-Editor).
