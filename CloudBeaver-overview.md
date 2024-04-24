@@ -8,7 +8,7 @@ The CloudBeaver window contains a **Toolbar** and a workspace with one or more *
 
 The **Toolbar** may contain the following menus and buttons:
 
-- The **Project Selector** menu contains a list of user's projects.
+- The **Project Selector** ![PRO feature](images/commercial.png). Contains a list of user's projects. 
 - The **Connection** menu contains buttons for [creating new connections](Create-Connection), finding local databases,
   and opening [Cloud Explorer](Cloud-Explorer).
 - The **SQL Editor** button is for opening the [SQL Editor](SQL-Editor).
@@ -28,7 +28,8 @@ Server Configuration** tab.
 
 #### Views
 
-The **Views** in the workspace are designed to display data and provide navigation.
+The **Views** in the workspace are designed to display data and provide navigation and may contain the following
+buttons:
 
 - **[Database Navigator](Database-Navigator)**: Provides a tree structure view of all the databases you have access to,
   allowing you to navigate through schemas, tables, and other database objects.
@@ -40,6 +41,8 @@ The **Views** in the workspace are designed to display data and provide navigati
 
 Except for the Database Navigator, to access these views, click on the **Tools** button and choose the necessary **View**
 from the list.
+
+> **Note**: The availability of these buttons depends on the version of CloudBeaver you are using.
 
 #### Editors
 
