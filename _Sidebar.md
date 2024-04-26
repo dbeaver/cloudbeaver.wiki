@@ -9,7 +9,7 @@
 - [[Demo Server|Demo-Server]]
 - [[Administration]]
    - [[Server configuration|Server-configuration-administration]]
-   - [[Connection Templates Management|Connection Templates Management]]
+   - [[Connection Templates Management|Connection-Templates-Management]]
    - Access Management
       - [[Users]]
       - [[Teams]]
