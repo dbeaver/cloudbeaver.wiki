@@ -56,7 +56,6 @@
    - [[Data export|Data-export]]
    - [[Data import|Data-import]]
    - [[Entity Diagrams|Entity-Diagrams]]![PRO feature](images/commercial.png)
-   - [[Document viewer|Document-viewer]]
    - [[SQL Editor|SQL-Editor]]
      - [[Query Execution Plan|Query-Execution-Plan]]
      - [[Visual Query Builder|Visual-Query-Builder]]![PRO feature](images/commercial.png)
@@ -81,7 +80,6 @@ Configuration
 - [[CloudBeaver and Nginx|CloudBeaver-and-Nginx]]
 - [[Configuring HTTPS for Jetty server|Configuring-HTTPS-for-Jetty-server]]
 - [[Product configuration parameters|Product-configuration-parameters]]
-   - [[Administration|Product-settings-administration]]
    - [[Authentication|Product-settings-authentication]]
    - [[Theming|Product-settings-theming]]
    - [[Localization|Product-settings-localization]]
@@ -141,7 +139,6 @@ Development <!--CMD:SKIP-->
   - [[Frontend development guidelines|Frontend-development-guidelines]] <!--CMD:SKIP-->
   - [[Styling components|CloudBeaver-Styling-components]] <!--CMD:SKIP-->
   - [[Plugin system|Plugin-system]] <!--CMD:SKIP-->
-    - [[Plugin structure|Plugin-structure]] <!--CMD:SKIP-->
   - [[Package localization|Package-localization]] <!--CMD:SKIP-->
   - API <!--CMD:SKIP-->
     - [[Resource Loading|Resource-Loading]] <!--CMD:SKIP-->
