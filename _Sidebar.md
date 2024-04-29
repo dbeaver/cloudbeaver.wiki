@@ -29,6 +29,7 @@
      - [[Okta OpenId|Okta-OpenID-Authentication]]![PRO feature](images/commercial.png)
      - [[Cognito OpenId|Cognito-OpenID-Authentication]]![PRO feature](images/commercial.png)
      - [[JWT authentication|JWT-authentication]]![PRO feature](images/commercial.png)
+     - [[NTLM|NTLM-User-Authentication]]![PRO feature](images/commercial.png)
      - [[Azure AD authentication|Azure-AD-authentication]]![PRO feature](images/commercial.png)
      - [[Google authentication|Google-authentication]]![PRO feature](images/commercial.png)
    - [[User credentials storage|User-credentials-storage]]
