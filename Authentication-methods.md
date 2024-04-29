@@ -88,6 +88,13 @@ JWT (JSON Web Tokens) Authentication is a secure method to transmit information 
 context of CloudBeaver, JWT authentication can be configured to verify the identity of users. For more information, refer to
 the [JWT Authentication](JWT-authentication) article.
 
+#### NTLM
+
+NTLM (New Technology LAN Manager), is a suite of Microsoft security protocols used for user authentication and data
+protection in Windows networks. It operates on a challenge-response mechanism to verify user identity without
+transmitting passwords directly. For more information on configuration, refer to 
+the [NTLM Authentication](NTLM-User-Authentication.md) article.
+
 ### CloudBeaver Enterprise Edition for AWS
 
 CloudBeaver Enterprise Edition for AWS offers compatibility with a range of authentication methods that facilitate
@@ -101,7 +108,7 @@ integration with AWS services and other identity solutions. Below is the list of
 * [Microsoft Entra ID](Azure-AD-authentication)
 * [Google](Google-authentication)
 * [JWT](JWT-authentication)
-* NTLM
+* [NTLM](NTLM-User-Authentication)
 * [Okta OpenID](Okta-OpenID-Authentication)
 * [OpenID](OpenID)
 * [SAML](SAML)
