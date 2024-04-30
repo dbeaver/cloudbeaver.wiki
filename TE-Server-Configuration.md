@@ -49,8 +49,8 @@ AD Group: Administrators | AD group identitiers (coma separated). Users from the
 AD Group: Developers | AD group identitiers (coma separated). Users from these groups will be granted with Developer role
 AD Group: Managers | AD group identitiers (coma separated). Users from these groups will be granted with Manager role
 
-Note: users will be created in CloudBeaver automatically on first login.
-User ID will the same as user email in Azure AD.
+> **Note**: Users will be created automatically in Team Edition on their first login.
+> The User ID will be the same as the user's email in Azure AD.
 
 #### Google GSuite
 
@@ -65,8 +65,8 @@ Client Secret | Client secret from GSuite OpenID credentials
 IDP auth endpoint | `https://accounts.google.com/o/oauth2/auth`
 IDP token endpoint | `https://oauth2.googleapis.com/token`
 
-Note: users will be created in CloudBeaver automatically on first login.
-User ID will the same as user email in GSuite.
+> **Note**: Users will be created automatically in Team Edition on their first login.
+> The User ID will be the same as the user's email in GSuite.
 
 <!--
 #### AWS SSO
