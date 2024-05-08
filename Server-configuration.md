@@ -209,7 +209,7 @@ enabledAuthProviders | List of allowed authorization providers. If the property 
 defaultNavigatorSettings | Default database navigator settings.
 showReadOnlyConnectionInfo | Enables showing the information about connection if the user has read-only permission for it.
 grantConnectionsAccessToAnonymousTeam | Provides access to the predefined shared connections for the "User" team.
-systemVariablesResolvingEnabled | Enables the ability touse environment variables in the connection configuration.
+systemVariablesResolvingEnabled | Enables the ability to use environment variables in the connection configuration.
 #### Resource quotas
 
 You can configure the following resource quotes in the section `app.resourceQuotas`:
