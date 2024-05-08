@@ -15,6 +15,7 @@ SQL Editor supports autocomplete, syntax highlight, statement execution, script 
 | <kbd>Shift+Ctrl+F</kbd>                                                                    | Format script                           |
 | <kbd>Ctrl+Z</kbd> or <kbd>CMD+Z</kbd>                                                      | Undo                                    |
 | <kbd>Ctrl+Y</kbd> or <kbd>Ctrl+Shift+Z</kbd> or <kbd>Shift+CMD+Z</kbd> or <kbd>CMD+Y</kbd> | Redo                                    |
+| <kbd>Esc+Tab</kbd>                                                                         | Remove focus from the SQL Editor        |
 
 
 ### Statement Execution
