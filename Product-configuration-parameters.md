@@ -1,7 +1,15 @@
+### Overview
+
+This guide describes how to set up default CloudBeaver preferences through the configuration files.
+
 ### Product config structure
-example of packages:<br/>
-`core-ui` (package name) -> `ui` (name in config)<br/>
-`plugin-notifications` (package name) -> `notifications` (name in config)
+
+Packages are mapped as follows in the configuration file:
+- `core-ui` (package name) -> `ui` (name in config)
+- `plugin-notifications` (package name) -> `notifications` (name in config)
+
+Here is a structural example:
+
 ```
 {
   core: {
@@ -19,7 +27,10 @@ example of packages:<br/>
 }
 ```
 
-### Product config example
+#### Configuration example
+
+The following JSON provides an example of how global properties and plugin-specific settings are defined:
+
 ```javascript
 {
     // Global properties
@@ -74,6 +85,7 @@ example of packages:<br/>
 ```
 
 ### Shortcuts
+
 Config below is equivalent to example config for plugins: 'log-viewer', 'data-export', 'erd-viewer'
 ```javascript
 {
@@ -87,25 +99,31 @@ Config below is equivalent to example config for plugins: 'log-viewer', 'data-ex
 }
 ```
 
-
 ### Configuration file locations
-`webapp/packages/product-default/src/config.json5` (webapp)<br/>
-`conf/product.conf` (server)<br/>
-`workspace/.data/.product.runtime.conf` (runtime, highest priority)<br/>
-listed in priority order<br/>
+
+The configuration files for the application are located in different directories based on their scope and usage. Below
+are the paths where these files can be found, listed in the order of their priority:
+
+1. `workspace/.data/.cloudbeaver.runtime.conf` - Runtime configuration, highest priority. 
+2. `conf/product.conf` - Server configuration. 
+3. `webapp/packages/product-default/src/config.json5` - Web application configuration.
 
 ### Table of settings
 
-| Variable                                | ~~Deprecated~~                 | Value | Description                                      |
-|-----------------------------------------|--------------------------------|-------|--------------------------------------------------|
-| plugin.notifications.notificationsPool  | core_events.notificationsPool  | 5     | Maximum notifications                            |
-| plugin.notifications.maxPersistentAllow | core_events.maxPersistentAllow | 5     | Maximum presistent notifications                 |
-| core.browser.cookies.disabled           | core.cookies.disabled          | false | Whether an app can use cookies or not            |
+| Variable                                  | ~~Deprecated~~                    | Default value | Description                           |
+|-------------------------------------------|-----------------------------------|---------------|---------------------------------------|
+| `plugin.notifications.notificationsPool`  | `core_events.notificationsPool`   | `5`           | Maximum notifications                 |
+| `plugin.notifications.maxPersistentAllow` | `core_events.maxPersistentAllow`  | `5`           | Maximum presistent notifications      |
+| `core.browser.cookies.disabled`           | `core.cookies.disabled`           | `false`       | Whether an app can use cookies or not |
 
 ### Explanation
-For example, if you want to disable the data export functionality and increase refresh timeout for the [[Log Viewer|Log-viewer]], you can do it this way.
-1. Open or create `.product.runtime.conf`
-2. Paste the following code
+
+If you want to disable the data export functionality and increase the refresh timeout for the [Log Viewer](Log-Viewer)
+you can modify the settings in the `.cloudbeaver.runtime.conf` file. Follow these steps:
+
+1. Open the `.cloudbeaver.runtime.conf` file
+2. Paste the following code:
+
 ```javascript
 {
   plugin: {
