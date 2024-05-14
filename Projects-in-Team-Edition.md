@@ -1,7 +1,7 @@
 ## Overview
 
 In DBeaver Team Edition, projects serve as organizational units that administrators use to manage and share database
-resources. These resources include database connections, SQL scripts, ER diagrams, datasets and bookmarks.
+resources. These resources include database connections, tasks, SQL scripts, ER diagrams, datasets and bookmarks.
 
 Administrators maintain full visibility over all projects, except for those marked as private. They can view all
 connections, datasets, and scripts. Administrators are the only role controlling access to each project, allowing
@@ -102,7 +102,8 @@ it active in the **Database Navigator**, right-click on the desired project and 
 
     ![](images/projects/Set-active-project.png)
 
-> **Note**: Depending on the selected project, a different set of connections, scripts, and datasets will be displayed.
+> **Note**: Depending on the selected project, a different set of database connections, tasks, SQL scripts, ER diagrams,
+> datasets and bookmarks will be displayed.
 
 ### Multiple Projects
 
@@ -123,9 +124,9 @@ To enable this feature:
 
 ### Private Project
 
-You have a default project named `Private` where you can create connections, scripts, and datasets that are not visible
-to the Administrator. This project operates as a personal space, safeguarding sensitive information and providing a
-workspace free from disturbances.
+You have a default project named `Private` where you can create connections, scripts, tasks, diagrams, bookmarks and
+datasets that are not visible to the Administrator. This project operates as a personal space, safeguarding sensitive
+information and providing a workspace free from disturbances.
 
 To enable or disable the creation of private projects, an administrator needs to go to **Settings -> Administration ->
 Server Configuration** and toggle **Enable private connections**.
