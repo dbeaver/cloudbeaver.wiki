@@ -1,14 +1,14 @@
 ## Overview
 
 In DBeaver Team Edition, projects serve as organizational units that administrators use to manage and share database
-resources. These resources include database connections, SQL scripts, and datasets.
+resources. These resources include database connections, SQL scripts, ER diagrams, datasets and bookmarks.
 
 Administrators maintain full visibility over all projects, except for those marked as private. They can view all
 connections, datasets, and scripts. Administrators are the only role controlling access to each project, allowing
 specific users and roles to interact with the resources. 
 
 The visibility, editing permissions, and other interactions with the project's resources can vary depending on the
-user's permissions.
+user's permissions. 
 
 ### Projects management
 
@@ -101,6 +101,8 @@ To delete a project:
 it active in the **Database Navigator**, right-click on the desired project and select **Set project as active**.
 
     ![](images/projects/Set-active-project.png)
+
+> **Note**: Depending on the selected project, a different set of connections, scripts, and datasets will be displayed.
 
 ### Multiple Projects
 
