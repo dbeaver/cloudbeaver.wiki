@@ -19,7 +19,7 @@ security.
 - **Configuring server and settings**: Responsible for setting up the server and managing settings for other
   users.
 - **Creating and managing shared projects**: Administrators can create shared projects containing necessary database
-  connections for team collaboration.
+  connections for team collaboration. [Learn more](Projects-in-Team-Edition).
 - **Monitoring user activity**: Using the Query manager in the admin panel, Administrators can view, filter, and analyze
   users' activities.
 - **Full application access**: Post configuration, Administrators have access to all the functionalities of the desktop
