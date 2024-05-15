@@ -2,7 +2,7 @@
 
 You can subscribe to CloudBeaver EE in the AWS Marketplace here: https://aws.amazon.com/marketplace/pp/B08QTY2JTF.  
 
-There is a one month trial period.  
+There is a one-month trial period.  
 
 ## IAM/EC2 installation
 
@@ -13,35 +13,35 @@ You can connect to your EC2 instance using SSH. You need to specify the SSH keyp
 
 ## Docker image
 
-Besides AWS marketplace you can run CloudBeaver AWS from docker image.  
-In this case you will need specify a license during product configuration. A license can be purchased on https://cloudbeaver.io website.  
+Besides the AWS marketplace, you can run CloudBeaver AWS from the docker image.  
+In this case, you will need to specify a license during product configuration. A license can be purchased at https://cloudbeaver.io website.  
 
 Docker images:
 - dbeaver/cloudbeaver-aws:latest - latest release build.
 - dbeaver/cloudbeaver-aws:dev - latest developer build.
 - dbeaver/cloudbeaver-aws:[version] - image of exact version of CloudBeaver AWS.  
 
-To install just run command:
+To install just run the command:
 ```sh
 sudo docker pull dbeaver/cloudbeaver-aws:latest
 ```
 
-To run cloudbaver in the terminal:
+To run CloudBeaver in the terminal:
 ```
 sudo docker run --name cloudbeaver --rm -ti -p 8080:8978 -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-aws:latest
 ```
 
 ## License
 
-If you install CloudBeaver AWS from AWS Marketplace then you don't need a license as it is a part of Marketpace agreement.  
-If you install it from docker image then you need to purchase a license.  
+If you install CloudBeaver AWS from AWS Marketplace, you don't need a license, as it is part of the Marketplace agreement.  
+If you install it from the docker image, then you need to purchase a license.  
 
 ### Troubleshooting
 
-If you installed CloudBeaver AWS from Marketplace but it still asks for a license then it may be a result of problems with EC2 metadata service availability. This may happen if your AWS policy requires use of IMDSV2 and restricts use of IMDSV1.  
-As CloudBEaver runs in a docker container it has different IP address and can't connect to EC2 metadata service IMDSV2. Thus it can't determine that it was run from MArketplace installation.  
+If you installed CloudBeaver AWS from Marketplace but it still asks for a license, then it may be a result of problems with EC2 metadata service availability. This may happen if your AWS policy requires the use of IMDSV2 and restricts the use of IMDSV1.  
+As CloudBeaver runs in a Docker container, it has a different IP address and can't connect to the EC2 metadata service IMDSV2. Thus, it can't be determined that it was run from the Marketplace installation.  
 
-**Solution**: run docker container with parameter `--network host`. Thus CloudBeaver will have the same IP address and can access EC2 metadata.  
+**Solution**: run docker container with parameter `--network host`. Thus, CloudBeaver will have the same IP address and can access EC2 metadata.  
 
 ## Cloud explorer
 
