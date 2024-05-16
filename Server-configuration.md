@@ -3,9 +3,9 @@ There are several configuration files in CloudBeaver.
 ## Main server configuration 
 
 The primary configuration file is `cloudbeaver.conf`. By default, it is placed in the `/etc/cloudbeaver/` folder.  
-But in most cases it is redefined for each server by the command line parameter, `-web-config <config-file-path>`.  
-The server configuration is in the JSONC format (JSON with comments and without redundant quotes). It can be parsed by most of the JSON parsers in lenient mode.  
-Additionally, configuration parameters can be specified in the file `workspace/.data/.cloudbeaver.runtime.conf`. It is convenient because the workspace can be deployed as a shared docker volume. `.cloudbeaver.runtime.conf` has the same structure as `cloudbeaver.conf`. However it has a higher priority than `cloudbeaver.conf`.   
+But in most cases, it is redefined for each server by the command line parameter, `-web-config <config-file-path>`.  
+The server configuration is in the JSONC format (JSON with comments and without redundant quotes). Most of the JSON parsers can parse it in lenient mode.  
+Additionally, configuration parameters can be specified in the file `workspace/.data/.cloudbeaver.runtime.conf`. It is convenient because the workspace can be deployed as a shared docker volume. `.cloudbeaver.runtime.conf` has the same structure as `cloudbeaver.conf`. However, it has a higher priority than `cloudbeaver.conf`.   
 
 
 Typical configuration:
@@ -207,7 +207,7 @@ disabledDrivers  | List of drivers that are prohibited for use. If the list is e
 defaultAuthProvider | The provider that will be used for authorization by default.
 enabledAuthProviders | List of allowed authorization providers. If the property is absent, all providers are allowed.
 defaultNavigatorSettings | Default database navigator settings.
-showReadOnlyConnectionInfo | Enables showing the information about connection if the user has read-only permission for it.
+showReadOnlyConnectionInfo | Enables showing the information about a connection if the user has read-only permission for it.
 grantConnectionsAccessToAnonymousTeam | Provides access to the predefined shared connections for the "User" team.
 systemVariablesResolvingEnabled | Enables the ability to use environment variables in the connection configuration.
 #### Resource quotas
@@ -246,7 +246,7 @@ Simple view mode properties example:
     }
 ```
 
-#### Password Policy
+### Password Policy
 
 You can find information about password policy settings on [this](https://github.com/dbeaver/cloudbeaver/wiki/Password-policy) page.
 
@@ -254,7 +254,12 @@ You can find information about password policy settings on [this](https://github
 
 You can find a detailed description at [[here|Configuring-server-datasources]]
 
+## Query manager database configuration
+
+You can find a detailed description at [[here|Query-manager-database-configuration]]
+
 ## Using environment variables
+
 You can use references on environment variables in most server configuration properties.
 For example:
 
@@ -274,9 +279,9 @@ For example:
 ```
 ## Automatic server configuration
 
-When you start the CloudBeaver server for the first time you will see the administrator interface for
+When you start the CloudBeaver server for the first time, you will see the administrator interface for
 server configuration.  
-In some cases the server must be configured automatically (e.g. when it is run in the Kubernetes environment).  
+Sometimes, the server must be configured automatically (e.g., when it is run in the Kubernetes environment).  
 The following parameters must be specified in the configuration:
 
 Name|Description|Example
@@ -288,4 +293,4 @@ CB_ADMIN_PASSWORD | Administrator user password | `S0mePazzworD`
 
 These parameters can be specified in:
 - OS environment variables 
-- configuration file `.cloudbeaver.auto.conf` which must be placed in the same location as the `cloudbeaver.conf` file.
+- The configuration file `.cloudbeaver.auto.conf` must be placed in the exact location as the `cloudbeaver.conf` file.
