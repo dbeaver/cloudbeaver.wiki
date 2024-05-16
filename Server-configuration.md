@@ -246,7 +246,7 @@ Simple view mode properties example:
     }
 ```
 
-### Password Policy
+## Password Policy
 
 You can find information about password policy settings on [this](https://github.com/dbeaver/cloudbeaver/wiki/Password-policy) page.
 
