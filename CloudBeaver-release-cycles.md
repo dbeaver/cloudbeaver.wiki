@@ -45,14 +45,3 @@ can view your license type in on the website: [https://dbeaver.com/profile/](htt
 > **Note**: The primary distinctions between perpetual and annual subscriptions are tied to the **Duration of access**.
 > While Perpetual license holders can use CloudBeaver indefinitely with the last update received, Annual subscribers need to
 > renew their subscription to access CloudBeaver.
-
-### Technical support information
-
-CloudBeaver ensures all users receive technical support for the duration of their license. Users can submit tickets for
-technical support on the website: [https://dbeaver.com/tickets](https://dbeaver.com/tickets).
-
-#### Technical support end for perpetual licenses
-
-If you hold a Perpetual license for CloudBeaver, please be aware that technical support ends alongside the expiration of the
-license's period. This occurs even though CloudBeaver remains usable beyond this period without additional
-support.
