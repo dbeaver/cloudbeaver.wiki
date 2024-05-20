@@ -109,6 +109,7 @@ Team Edition
 - [[Getting started with Team Edition|Getting-started-with-Team-Edition]]
 - [[Team Edition Server Configuration|TE-Server-Configuration]]
 - [[Projects|Projects-in-Team-Edition]]
+- [[Teams|Teams-in-Team-Edition]]
 - [Team Edition Deployment](https://github.com/dbeaver/team-edition-deploy)
 - [[Roles in Team Edition|Roles-in-Team-Edition]]
 - [[Git integration in Team Edition|Team-Edition-Git]]
