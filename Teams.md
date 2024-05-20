@@ -38,12 +38,12 @@ CloudBeaver includes two predefined Team types:
 | `admin` | Members of this Team have full administrative privileges within CloudBeaver.                                                       |
 | `user`  | This Team is for regular users. Administrators assign access to databases (in **Team Edition**, access to projects) to this team.  |
 
-#### Integration with Identity Providers
+### Integration with Identity Providers
 
 You have the ability to integrate Teams with various identity providers. This integration allows for the utilization of
 roles and groups defined by your identity provider to manage Team memberships automatically.
 
-##### Configuration steps
+#### Configuration steps
 
 1. When creating or editing a Team, navigate to the **Parameters** section.
 2. Here, depending on your identity provider, you can associate the Team with a specific identity attribute:
@@ -52,16 +52,16 @@ roles and groups defined by your identity provider to manage Team memberships au
 |------------------------|-------------------------------|-----------------------------------------------------------------------------------------------------|
 | **AWS**                | `AWS Role ARN`                | [AWS OpenID](AWS-OpenID-Authentication), [AWS OpenID via Okta](AWS-OpenID-database-access-via-Okta) |
 | **SAML**               | `SAML Group ID`               | [SAML configuration](SAML)                                                                          |
-| **Microsoft Entra ID** | `Microsoft Entra ID Group ID` | [Microsoft Entra ID](Azure-AD-authentication)                                                    |
+| **Microsoft Entra ID** | `Microsoft Entra ID Group ID` | [Microsoft Entra ID](Azure-AD-authentication)                                                       |
 | **Okta OpenID**        | `OKTA Group ID`               | [Okta OpenID](Okta-OpenID-Authentication)                                                           |
 
-##### Automatic membership management
+#### Automatic membership management
 
 Once the integration is set up, whenever a user authenticated by the configured identity provider logs into CloudBeaver,
 the application will check for matching identity attributes. If there is a match with any of the defined parameters
 within CloudBeaver's Teams, the user will be automatically assigned to the appropriate Team.
 
-##### Updating Team memberships
+#### Updating Team memberships
 
 For the changes to take effect, especially in cases where group memberships are updated:
 
@@ -91,5 +91,4 @@ In the Connections tab, you can manage which connections are available to the Te
 
 ![](images/team_creation/add-connections-to-the-team.png)
 
-> **Note**: In [Team Edition](Roles-in-Team-Edition), teams are granted access to projects, not directly to connections.
-
+> **Note**: In [Team Edition](Teams-in-Team-Edition), teams are granted access to projects, not directly to connections.

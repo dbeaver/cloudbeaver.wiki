@@ -1,0 +1,119 @@
+### Overview
+
+The Team Edition provides a comprehensive team management feature tailored for both web and desktop environments. This
+feature allows administrators to create and manage Teams effectively, grouping users together to facilitate
+project-based permissions and credential sharing.
+
+In the Team Edition, the process of managing team memberships differs slightly between the web and desktop
+versions, primarily in the user interface layout.
+
+### Team creation
+
+To create a new Team, follow these steps:
+
+**Web version:**
+
+![](images/team_creation/te-team-creation.png)
+
+1. As administrator, go to the **Settings -> Administration -> Access Management -> Teams**.
+2. Click on the **+ Add** button.
+3. Fill in the necessary details in the provided fields.
+
+**Desktop version:**
+
+![](images/team_creation/te-desktop-team-creation.png)
+
+1. As administrator, navigate to **Window -> Show View -> Administration**.
+2. Select the **Teams** tab.
+3. Click on the **+ Create** button.
+4. Specify the name of the Team in the window that appears.
+5. After creating the Team, select it from the list.
+6. Fill in the necessary details for the selected Team.
+
+| Field Name                                | Description                                                 | Additional Info                                                                              |
+|-------------------------------------------|-------------------------------------------------------------|----------------------------------------------------------------------------------------------|
+| **Team ID** (only in the web version)     | A unique identifier for the Team.                           |                                                                                              |
+| **Team Name**                             | The name of the Team.                                       |                                                                                              |
+| **Description** (only in the web version) | A brief description of the Team and its purpose.            |                                                                                              |
+| **Parameters**                            | Additional parameters based on the authentication provider. | Read more about [Integration with Identity Providers](#integration-with-identity-providers). |
+
+### Predefined Team types
+
+Team Edition includes `all-users` predefined Team type. This Team includes all users by default.
+
+### Integration with Identity Providers
+
+You have the ability to integrate Teams with various identity providers. This integration allows for the utilization of
+roles and groups defined by your identity provider to manage Team memberships automatically.
+
+#### Configuration steps
+
+1. When creating or editing a Team, navigate to the **Parameters** section.
+2. Here, depending on your identity provider, you can associate the Team with a specific identity attribute:
+
+| Provider               | Attribute                     | Related articles                                                                                    |
+|------------------------|-------------------------------|-----------------------------------------------------------------------------------------------------|
+| **AWS**                | `AWS Role ARN`                | [AWS OpenID](AWS-OpenID-Authentication), [AWS OpenID via Okta](AWS-OpenID-database-access-via-Okta) |
+| **SAML**               | `SAML Group ID`               | [SAML configuration](SAML)                                                                          |
+| **Microsoft Entra ID** | `Microsoft Entra ID Group ID` | [Microsoft Entra ID](Azure-AD-authentication)                                                       |
+| **Okta OpenID**        | `OKTA Group ID`               | [Okta OpenID](Okta-OpenID-Authentication)                                                           |
+
+#### Automatic membership management
+
+Once the integration is set up, whenever a user authenticated by the configured identity provider logs into Team Edition,
+the application will check for matching identity attributes. If there is a match with any of the defined parameters
+within CloudBeaver's Teams, the user will be automatically assigned to the appropriate Team.
+
+#### Updating Team memberships
+
+For the changes to take effect, especially in cases where group memberships are updated:
+
+- Users may need to log off and log back in through the Single Sign-On (SSO).
+- Alternatively, users can wait for the session to timeout.
+
+These actions ensure that the updated claims from the identity provider are received by Team Edition, thereby
+refreshing the Team memberships.
+
+### User Management
+
+**Web version:**
+
+In the **Users** tab, administrators can manage Team memberships:
+
+- To add a user to the Team, click **Edit**, select the desired users, and then click **Add**.
+- To remove a user from the Team, select the user and click **Delete**.
+
+![](images/team_creation/te-add-users-to-the-team.png)
+
+**Desktop version:**
+
+In the **Administration** window, administrators can manage Team memberships:
+
+- To add a user to the Team, click **+ Add**, select the desired users, and then click **Ok**.
+- To remove a user from the Team, select the user and click **Delete**.
+
+![](images/team_creation/te-desktop-add-users-to-the-team.png)
+
+> **Tip**: One user can be a member of multiple teams.
+
+### Project Management
+
+**Web version:**
+
+In the **Projects** tab, administrators can manage which projects are available to the Team:
+
+- To add a project to the Team, click **Edit**, choose the desired project, and then click **Add**.
+- To remove projects from the Team, select the project and click **Delete**.
+
+![](images/team_creation/te-add-projects-to-the-team.png)
+
+**Desktop version:**
+
+In the **Projects** tab, administrators can manage which projects are available to the Team:
+
+- To add a project to the Team, click **Edit**, choose the desired project, and then click **Add**.
+- To remove projects from the Team, select the project and click **Delete**.
+
+![](images/team_creation/te-desktop-add-project-to-the-team.png)
+
+> **Tip**: One project can be a part of multiple teams.
