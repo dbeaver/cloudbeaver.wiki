@@ -60,16 +60,16 @@ roles and groups defined by your identity provider to manage Team memberships au
 
 #### Automatic membership management
 
-Once the integration is set up, whenever a user authenticated by the configured identity provider logs into Team Edition,
-the application will check for matching identity attributes. If there is a match with any of the defined parameters
-within CloudBeaver's Teams, the user will be automatically assigned to the appropriate Team.
+Once the integration is set up, whenever a user authenticated by the configured identity provider logs into Team
+Edition, the application will check for matching identity attributes. If there is a match with any of the defined
+parameters within Teams, the user will be automatically assigned to the appropriate Team.
 
 #### Updating Team memberships
 
 For the changes to take effect, especially in cases where group memberships are updated:
 
 - Users may need to log off and log back in through the Single Sign-On (SSO).
-- Alternatively, users can wait for the session to timeout.
+- Alternatively, changes will take effect after the session timeout.
 
 These actions ensure that the updated claims from the identity provider are received by Team Edition, thereby
 refreshing the Team memberships.
