@@ -1,6 +1,6 @@
 # Query History
 
-CloudBeaver EE persists all executed queries in the internal database. A logged user can see all his own queries in the Query History. 
+CloudBeaver EE persists all executed queries in the internal database. A user can see all his own queries in the Query History. 
 
 To open the Query History select it in the Tools menu on the main page.
 
