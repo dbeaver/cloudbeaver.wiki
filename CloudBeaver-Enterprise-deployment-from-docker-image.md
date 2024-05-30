@@ -38,6 +38,8 @@ Add the following parameters:
 
 ## Deploy with docker-compose
 
+https://github.com/dbeaver/cloudbeaver-deploy
+
 You can use Docker compose for additional product features such as:
 
 - Load balancing
