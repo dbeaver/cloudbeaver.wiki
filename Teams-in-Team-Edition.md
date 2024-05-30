@@ -96,6 +96,14 @@ In the **Administration** window, administrators can manage Team memberships:
 
 > **Tip**: One user can be a member of multiple teams.
 
+#### Supervisor
+
+In the **Users** tab, you can use the **Supervisor** checkbox to mark certain users as supervisors. Supervisors can view
+their team's queries in the [Query Manager](Query-Manager).
+
+> **Note**: The checkbox for assigning supervisor roles is exclusive to the web interface, but the capabilities granted
+> by this permission are accessible in both the web and desktop versions.
+
 ### Project Management
 
 **Web version:**
