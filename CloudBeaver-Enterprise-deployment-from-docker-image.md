@@ -2,9 +2,9 @@ CloudBeaver Enterprise is a web application that requires server deployment.
 
 You only need a Linux, macOS, or Windows machine with Docker.
 
-[Deploy with single docker container](https://github.com/dbeaver/cloudbeaver/wiki/CloudBeaver-Enterprise-deployment-from-docker-image#deploy-with-single-docker-container)
+[Deploy with single docker container](#deploy-with-single-docker-container)
 
-[Deploy with docker-compose](https://github.com/dbeaver/cloudbeaver/wiki/CloudBeaver-Enterprise-deployment-from-docker-image#deploy-with-single-docker-container)
+[Deploy with docker-compose](#deploy-with-single-docker-container)
 
 ## Deploy with a single docker container
 
