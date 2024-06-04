@@ -12,47 +12,47 @@ via a browser.
 
 #### Multiple Database Support and Drivers Management
 
-Databases Support: Interact with different databases through a unified
+_Databases Support_: Interact with different databases through a unified
   interface. [Learn more](https://dbeaver.com/docs/cloudbeaver/Supported-databases/) <br>
-Drivers Management: Create custom drivers and edit existing ones. [Learn more](Drivers-Management)
+_Drivers Management_: Create custom drivers and edit existing ones. [Learn more](Drivers-Management)
 
 #### Secure Connectivity and Authentication
 
-Centralized Access: Facilitate a centralized access management
+_Centralized Access_: Facilitate a centralized access management
   system. [Learn more](Administration-Users-Provisioning)<br>
-Connection Access Management: Harness administrator privileges to manage user access for shared
+_Connection Access Management_: Harness administrator privileges to manage user access for shared
   connections. [Learn more](Create-Connection#connection-access-management)<br>
 
 #### Data and SQL Management
 
-Data Management: Use flexible data filters and switch between views for interactive data
+_Data Management_: Use flexible data filters and switch between views for interactive data
   handling. [Learn more](Data-editor)<br>
-SQL Development Tools: Enhance your SQL development with autocomplete and syntax
+_SQL Development Tools_: Enhance your SQL development with autocomplete and syntax
   highlighting. [Learn more](SQL-Editor)<br>
-Script Execution: Execute and manage scripts efficiently. [Learn more](SQL-Editor#script-execution)<br>
-Data Export: Easily export your data to various formats. [Learn more](Data-export)<br>
-Data Import: Import files into your database with ease. [Learn more](Data-import)<br>
-Data Types: Manage and display diverse data types.
+_Script Execution_: Execute and manage scripts efficiently. [Learn more](SQL-Editor#script-execution)<br>
+_Data Export_: Easily export your data to various formats. [Learn more](Data-export)<br>
+_Data Import_: Import files into your database with ease. [Learn more](Data-import)<br>
+_Data Types_: Manage and display diverse data types.
 
 #### Entity Relationship Diagrams and Visual Query Builder
 
-ER Diagrams: Visualize database schemas and relationships. [Learn more](Entity-Diagrams)<br>
-Visual Query Builder: Construct complex SQL queries effortlessly. [Learn more](Visual-Query-Builder)
+_ER Diagrams_: Visualize database schemas and relationships. [Learn more](Entity-Diagrams)<br>
+_Visual Query Builder_: Construct complex SQL queries effortlessly. [Learn more](Visual-Query-Builder)
 
 #### Artificial Intelligence Support
 
-AI Smart Assistance: Enhance your SQL development with AI-powered smart
+_AI Smart Assistance_: Enhance your SQL development with AI-powered smart
   completion. [Learn more](AI-Smart-Assistance)
 
 #### Integrated Cloud Tools
 
-Cloud Explorer: Access and manage resources from major cloud providers. [Learn more](AWS-Cloud-explorer)<br>
-Cloud File Explorer: Integrate smoothly with cloud-based file systems. [Learn more](Cloud-Storage)
+_Cloud Explorer_: Access and manage resources from major cloud providers. [Learn more](AWS-Cloud-explorer)<br>
+_Cloud File Explorer_: Integrate smoothly with cloud-based file systems. [Learn more](Cloud-Storage)
 
 #### User Interface Configuration
 
-Server Configuration: Modify CloudBeaver's server settings. [Learn more](Server-configuration-administration)<br>
-Product Configuration: Customize various aspects of CloudBeaver. [Learn more](Product-configuration-parameters)
+_Server Configuration_: Modify CloudBeaver's server settings. [Learn more](Server-configuration-administration)<br>
+_Product Configuration_: Customize various aspects of CloudBeaver. [Learn more](Product-configuration-parameters)
 
 ### Table of contents
 
