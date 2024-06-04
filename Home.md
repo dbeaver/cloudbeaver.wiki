@@ -47,9 +47,9 @@ via a browser.
   - _Server Configuration_: Modify CloudBeaver's server settings.
   - _Product Configuration_: Customize various aspects of CloudBeaver.
 
-### Table of contents
+# Table of contents
 
-#### User Guide
+## User Guide
 - [Application overview](CloudBeaver-overview)
 - [Demo Server](Demo-Server)
 - Administration
@@ -109,12 +109,12 @@ via a browser.
    - [Query History](Query-History) ![PRO feature](images/commercial.png)
    - [Resource Manager](Resource-Manager)
 
-#### Installation
+## Installation
 - [Installation](run-docker-container)
 - [Version upgrade](CloudBeaver-EE-Upgrade)
 - [Workspace backup](CloudBeaver-Workspace-Backup)
 
-#### Configuration
+## Configuration
 - [Server configuration](Server-configuration)
    - [Query manager database configuration](Query-manager-database-configuration) ![PRO feature](images/commercial.png)
 - [Configuring server datasources](Configuring-server-datasources)
@@ -135,16 +135,16 @@ via a browser.
 - [Command line parameters](Command-line-parameters)
 - [Local Preferences](Local-Preferences)
 
-#### CloudBeaver EE for AWS
+## CloudBeaver EE for AWS
 - [Overview](AWS-Overview)
 - [AWS Settings](AWS-Settings)
 - [Cloud Explorer](AWS-Cloud-explorer)
 
-#### CloudBeaver Enterprise Edition
+## CloudBeaver Enterprise Edition
 - [Overview](CloudBeaver-EE-Overview)
 - [License Management](CloudBeaver-License-Management)
 
-#### Team Edition
+## Team Edition
 - [Team Edition Overview](DBeaver-TE-Overview)
 - [Getting started with Team Edition](Getting-started-with-Team-Edition)
 - [Team Edition Server Configuration](TE-Server-Configuration)
@@ -155,7 +155,7 @@ via a browser.
 - [Git integration in Team Edition](Team-Edition-Git)
 - [Datasets in Team Edition](Datasets-in-Team-Edition)
 
-#### Deployment
+## Deployment
 - CloudBeaver Community
   - [Docker image](CloudBeaver-Community-deployment-from-docker-image) 
   - [AWS Marketplace](CloudBeaver-Community-deployment-on-the-AWS-Marketplace) 
