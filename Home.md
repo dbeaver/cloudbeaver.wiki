@@ -57,7 +57,6 @@ via a browser.
 
 # Table of contents
 
-## User Guide
 - [Application overview](CloudBeaver-overview)
 - [Demo Server](Demo-Server)
 - Administration
