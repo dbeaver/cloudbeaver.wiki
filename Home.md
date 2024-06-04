@@ -1,6 +1,6 @@
 <!-- DOCTOC SKIP -->
 
-### About CloudBeaver
+# About CloudBeaver
 
 CloudBeaver is a lightweight web application designed for comprehensive data management. It allows you to work with
 various data sources, including SQL, NoSQL, and cloud databases, all through a single secure cloud solution accessible
@@ -10,49 +10,42 @@ via a browser.
   <img src="https://dbeaver.com/wp-content/uploads/2022/12/f76a5d1e-33fa-4663-84cd-100d8da1a119-1-300x300-1.png">
 </p>
 
-#### Multiple Database Support and Drivers Management
+- Multiple Database Support and Drivers Management
+  - _Databases Support_: Interact with different databases through a unified
+    interface.
+  - _Drivers Management_: Create custom drivers and edit existing ones.
 
-_Databases Support_: Interact with different databases through a unified
-  interface. [Learn more](https://dbeaver.com/docs/cloudbeaver/Supported-databases/) <br>
-_Drivers Management_: Create custom drivers and edit existing ones. [Learn more](Drivers-Management)
+- Secure Connectivity and Authentication
+  - _Centralized Access_: Facilitate a centralized access management
+    system.
+  - _Connection Access Management_: Harness administrator privileges to manage user access for shared
+    connections.
 
-#### Secure Connectivity and Authentication
+- Data and SQL Management
+  - _Data Management_: Use flexible data filters and switch between views for interactive data
+    handling.
+  - _SQL Development Tools_: Enhance your SQL development with autocomplete and syntax
+    highlighting.
+  - _Script Execution_: Execute and manage scripts efficiently.
+  - _Data Export_: Easily export your data to various formats.
+  - _Data Import_: Import files into your database with ease.
+  - _Data Types_: Manage and display diverse data types.
 
-_Centralized Access_: Facilitate a centralized access management
-  system. [Learn more](Administration-Users-Provisioning)<br>
-_Connection Access Management_: Harness administrator privileges to manage user access for shared
-  connections. [Learn more](Create-Connection#connection-access-management)<br>
+- Entity Relationship Diagrams and Visual Query Builder
+  - _ER Diagrams_: Visualize database schemas and relationships.
+  - _Visual Query Builder_: Construct complex SQL queries effortlessly.
 
-#### Data and SQL Management
+- Artificial Intelligence Support
+  - _AI Smart Assistance_: Enhance your SQL development with AI-powered smart
+    completion.
 
-_Data Management_: Use flexible data filters and switch between views for interactive data
-  handling. [Learn more](Data-editor)<br>
-_SQL Development Tools_: Enhance your SQL development with autocomplete and syntax
-  highlighting. [Learn more](SQL-Editor)<br>
-_Script Execution_: Execute and manage scripts efficiently. [Learn more](SQL-Editor#script-execution)<br>
-_Data Export_: Easily export your data to various formats. [Learn more](Data-export)<br>
-_Data Import_: Import files into your database with ease. [Learn more](Data-import)<br>
-_Data Types_: Manage and display diverse data types.
+- Integrated Cloud Tools
+  - _Cloud Explorer_: Access and manage resources from major cloud providers.
+  - _Cloud File Explorer_: Integrate smoothly with cloud-based file systems.
 
-#### Entity Relationship Diagrams and Visual Query Builder
-
-_ER Diagrams_: Visualize database schemas and relationships. [Learn more](Entity-Diagrams)<br>
-_Visual Query Builder_: Construct complex SQL queries effortlessly. [Learn more](Visual-Query-Builder)
-
-#### Artificial Intelligence Support
-
-_AI Smart Assistance_: Enhance your SQL development with AI-powered smart
-  completion. [Learn more](AI-Smart-Assistance)
-
-#### Integrated Cloud Tools
-
-_Cloud Explorer_: Access and manage resources from major cloud providers. [Learn more](AWS-Cloud-explorer)<br>
-_Cloud File Explorer_: Integrate smoothly with cloud-based file systems. [Learn more](Cloud-Storage)
-
-#### User Interface Configuration
-
-_Server Configuration_: Modify CloudBeaver's server settings. [Learn more](Server-configuration-administration)<br>
-_Product Configuration_: Customize various aspects of CloudBeaver. [Learn more](Product-configuration-parameters)
+- User Interface Configuration
+  - _Server Configuration_: Modify CloudBeaver's server settings.
+  - _Product Configuration_: Customize various aspects of CloudBeaver.
 
 ### Table of contents
 
