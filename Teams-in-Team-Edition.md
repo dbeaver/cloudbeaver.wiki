@@ -98,11 +98,18 @@ In the **Administration** window, administrators can manage Team memberships:
 
 #### Supervisor
 
-In the **Users** tab, you can use the **Supervisor** checkbox to mark certain users as supervisors. Supervisors can view
-their team's queries in the [Query Manager](Query-Manager).
+Navigate to the **Teams -> Users** tab, here you can use the **Supervisor** checkbox to mark certain users as
+supervisors. Supervisors can view their team's queries in the [Query Manager](Query-Manager).
 
 > **Note**: The checkbox for assigning supervisor roles is exclusive to the web interface, but the capabilities granted
 > by this permission are accessible in both the web and desktop versions.
+
+After you have been assigned as a supervisor, you can view your team's queries by following these steps:
+
+1) Open the application and click on **Tools** in the [toolbar](CloudBeaver-overview#toolbar).
+2) Select **Query History** from the dropdown menu.
+3) In the **Query History** window, you can toggle the Supervisor view on or off by using the **Turn on/off supervisor
+   view** button ![](images/team_creation/supervisor-button.png).
 
 ### Project Management
 
