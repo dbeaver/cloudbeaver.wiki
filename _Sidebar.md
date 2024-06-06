@@ -79,7 +79,7 @@ Configuration
 - [[Configuring server datasources|Configuring-server-datasources]]
    - [[Connection configuration|Connection-configuration]] 
 - [[CloudBeaver and Nginx|CloudBeaver-and-Nginx]]
-- [[Domain Manager|Domain-Manager.md]]
+- [[Domain Manager|Domain-Manager]]
 - [[Configuring HTTPS for Jetty server|Configuring-HTTPS-for-Jetty-server]]
 - [[Product configuration parameters|Product-configuration-parameters]]
    - [[Authentication|Product-settings-authentication]]
