@@ -71,6 +71,7 @@ via a browser.
      - [Local Access Authentication](Local-Access-Authentication)
      - [Anonymous Access Configuration](Anonymous-Access-Configuration)
      - [Reverse proxy header authentication](Reverse-proxy-header-authentication)
+     - [LDAP](LDAP-Authentication)
      - [Single Sign On](Single-Sign-On) ![PRO feature](images/commercial.png)
      - [SAML](SAML) ![PRO feature](images/commercial.png)
      - [OpenID](OpenID) ![PRO feature](images/commercial.png)
