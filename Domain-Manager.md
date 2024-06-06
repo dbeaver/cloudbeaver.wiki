@@ -53,12 +53,12 @@ To configure a custom subdomain during the initial setup, follow these steps:
 
 ##### Configuration fields
 
-| Field/Button                        | Description                                                                                              |
-|-------------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Organization Subdomain**          | Specify the Organizational subdomain. Automatically assigned during initial setup based on your licence. |
-| **Deployment Subdomain** (Optional) | Specify the Deployment Subdomain, for example `development` or `test`.                                   |
-| **Server Address**                  | Provide the IP address where your CloudBeaver server is hosted.                                          | 
-| **Delete**                          | Delete the Organizational subdomain.                                                                     |
+| Field/Button                        | Description                                                                                            |
+|-------------------------------------|--------------------------------------------------------------------------------------------------------|
+| **Organization Subdomain**          | Specify the Organization subdomain. Automatically assigned during initial setup based on your licence. |
+| **Deployment Subdomain** (Optional) | Specify the Deployment Subdomain, for example `development` or `test`.                                 |
+| **Server Address**                  | Provide the IP address where your CloudBeaver server is hosted.                                        | 
+| **Delete**                          | Delete the Organization subdomain.                                                                     |
 
 #### Modifying domain settings
 
