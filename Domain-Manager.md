@@ -16,9 +16,11 @@ clicks, without manually handling certificates.
   or [CloudBeaver Enterprise](https://github.com/dbeaver/cloudbeaver-deploy) deployment repositories, everything works
   seamlessly out of the box.
 
-- **Domain Creation on a bare server**: Setting up a domain on a server without any existing domains can be complicated,
+- **Domain creation on a bare server**: Setting up a domain on a server without any existing domains can be complicated,
   often requiring changes to DNS settings and other technical configurations. The Domain Manager simplifies this
   process, making it easy to set up a domain and improve accessibility and management without complex manual setup.
+  CloudBeaver provides the domain `.databases.team`, which you can customize by choosing your own subdomain names. The
+  full domain name will follow the format `<deployment_subdomain>.<organization_subdomain>.databases.team`.
 
 - **SSL certificate and HTTPS implementation**: The Domain Manager automates SSL certificate generation
   through [Let’s Encrypt](https://letsencrypt.org/), securing server connections and enabling HTTPS on all custom
@@ -45,7 +47,7 @@ To configure a custom subdomain during the initial setup, follow these steps:
 3) Submit your settings and wait for the domain registration to complete. There may be a waiting period for domain
    registration.
 4) Once the domain is active, you will be redirected to your server at the newly constructed domain,
-   e.g., `development.example-corp`.
+   e.g., `development.example-corp.databases.team`.
 
 ![](images/domain_manager/domain-manager-initial-configuration.png)
 
@@ -69,7 +71,7 @@ To modify your domain settings, follow these steps:
 3) Fill in the necessary [fields](#configuration-fields).
 4) Submit your settings and wait for the domain registration to complete. There may be a waiting period.
 5) Once the domain is active, you will be redirected to your server at the newly constructed domain, e.g.,
-   `development.example-corp`.
+   `development.example-corp.databases.team`.
 
 ![](images/domain_manager/domain-manager-setup.png)
 
