@@ -25,6 +25,8 @@ The following table describes each field in the Query Manager:
 | **Result**     | Describes the outcome of the query, such as "Success" or any errors that occurred.                |
 | **Connection** | Specifies which database connection was used to execute the query.                                |
 | **Context**    | Provides additional information about the environment or session in which the query was executed. |
+| **Schema**     | Indicates the database schema used for the query.                                                 |
+| **Catalog**    | Represents the database catalog being accessed during the query.                                  |
 
 > **Tip**: In the Team Edition, supervisors also have the ability to use the Query Manager to monitor their team’s
 > queries. For more detailed information on the supervisory functions within the Query Manager, refer to the article
