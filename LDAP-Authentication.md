@@ -7,7 +7,7 @@ directory management and authentication processes, allowing for a centralized ap
 and policy settings. For comprehensive guidance on configuring and managing LDAP, refer to
 the [official LDAP documentation](https://ldap.com/).
 
-### Configuration steps
+### Configuration steps for Enterprise, AWS and Team Editions
 
 #### Step 1: Enabling LDAP Authentication
 
@@ -67,7 +67,7 @@ the [official LDAP documentation](https://ldap.com/).
 
 4. Fill in your **User name** and **User password** to log in.
 
-### Configuration for CloudBeaver Community Edition
+### Configuration steps for CloudBeaver Community Edition
 
 In CloudBeaver Community Edition, configuration settings are not accessible through the user interface (UI).
 Instead, settings must be configured directly within the workspace configuration file.
