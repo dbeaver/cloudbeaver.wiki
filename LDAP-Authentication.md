@@ -76,10 +76,11 @@ Instead, settings must be configured directly within the workspace configuration
 
 1. As an administrator, go to **Settings -> Server Configuration** and activate the **LDAP** option in the Configuration
    section.
-2. Find the `.cloudbeaver.runtime.conf` file in your local installation directory. This file contains the runtime
-   configuration for CloudBeaver.
+2. Locate either the `.cloudbeaver.runtime.conf` file to configure LDAP for the current workspace or
+   the `.cloudbeaver.conf` file to set the LDAP provider for all newly created workspaces. More details can be found in
+   the [server configuration guide](Server-configuration).
 3. Open the file with a text editor to modify or add LDAP configurations.
-4. Insert the following configuration snippet into your configuration file under the `authConfigurations` section.
+4. Insert the following configuration snippet into your configuration file under the `app.authConfigurations` section.
    Adjust the parameters according to your LDAP server details.
 
 ```json
@@ -99,6 +100,8 @@ Instead, settings must be configured directly within the workspace configuration
   }
 ]
 ```
+
+> **Important**: Ensure that the `provider` is set to `ldap`.
 
 5. After editing the configuration file, restart CloudBeaver for the changes to take effect.
 
