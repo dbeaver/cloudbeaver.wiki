@@ -8,13 +8,13 @@ If your Identity Provider uses SAML (Security Assertion Markup Language), follow
 
 Go to the Administration menu and enable **SAML** in the Server configuration tab.
 
-![server_configuration_saml_switcher](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/server_configuration/server_configuration_saml_switcher.png)
+![server_configuration_saml_switcher](images/authentication/saml/server_configuration_saml_switcher.png)
 
 #### Configuring an external identity provider
 
 1.  Go to the Identity Providers tab and create a new configuration using the SAML IdP details.
 
-![identify_providers_saml_configuration_creation](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/identify_providers/identify_providers_saml_configuration_creation.png)
+![identify_providers_saml_configuration_creation](images/authentication/saml/identify_providers_saml_configuration_creation.png)
 
 2.  Add details from your SAML IdP into the new configuration in CloudBeaver.
 
@@ -22,7 +22,7 @@ Go to the Administration menu and enable **SAML** in the Server configuration ta
 
 1.  Open the created configuration in CloudBeaver and download the metadata file.
 
-![identify_providers_saml_configuration_metadata_file](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/identify_providers/identify_providers_saml_configuration_metadata_file.png)
+![identify_providers_saml_configuration_metadata_file](images/authentication/saml/identify_providers_saml_configuration_metadata_file.png)
 
 2.  Go to the SAML IdP website and add the metadata parameters from the file (entityID and Location) to the SSO access settings, assign users and add the attribute mappings according to the SAML IdP requirements.
 
