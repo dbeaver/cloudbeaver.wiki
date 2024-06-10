@@ -1,6 +1,7 @@
-CloudBeaver offers the ability to construct SQL queries using natural language through **AI smart completion** feature. This capability is achieved through integrations with both
-OpenAI's [GPT-3 language model](https://platform.openai.com/docs/models/gpt-3)
-and [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service).
+CloudBeaver offers the ability to construct SQL queries using natural language through **AI smart completion** feature.
+This capability is achieved through integrations with
+OpenAI's [GPT language model](https://platform.openai.com/docs/models/), [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service), [Google Gemini](https://gemini.google.com/)
+and [Ollama](https://ollama.com/).
 
 > **Note**: CloudBeaver is not affiliated with OpenAI. Integration is achieved through the public API.
 > - To utilize this feature, register with OpenAI and obtain a secret key.
@@ -15,17 +16,17 @@ correct SQL code.
 
 To activate the AI features in CloudBeaver, configure the API token:
 
-1. Navigate to **Administration page** -> **Server Configuration tab**
+1. Navigate to **Settings -> Administration -> Server Configuration**
 
-2. Ensure the **AI Service** option is activated.
+2. Ensure the **AI** option is activated.
 
 3. Navigate to **AI Settings tab** -> **Choose an engine**
 
-4. In the **API token** field, input your AI secret key.
+4. Insert [credentials](#ai-settings-and-customization).
 
 5. Save the changes.
 
-For instructions on utilizing the AI features, visit the [AI Smart completion usage](#ai-smart-completion-usage).
+For instructions on utilizing the AI features, visit the [AI Smart completion usage](#ai-smart-completion-usage) section.
 
 ![AI Settings](https://github.com/dbeaver/cloudbeaver/wiki/images/ai/ai-settings-administration.png)
 
@@ -34,15 +35,18 @@ For instructions on utilizing the AI features, visit the [AI Smart completion us
 We prioritize data safety and user privacy. In this section, we outline how data is managed and the measures taken to
 protect user privacy when using the AI features.
 
-To enable the AI features capabilities, table and column names from the current database schema are transmitted
-to OpenAI. This step is crucial for accurately translating user requests into SQL queries. Key considerations regarding
-data privacy are as follows:
+To enable AI features capabilities, metadata such as table and column names from the current database schema are
+transmitted to third-party AI services. This step is crucial for accurately translating user requests into SQL queries.
 
-- **No Table Data**: Only metadata like table and column names are shared with OpenAI. Actual table data is not
+- **No table data**: Only metadata like table and column names are shared with OpenAI. Actual table data is not
   transmitted.
-- **Log Transparency**: The entire request can be logged for your review. To enable this, navigate to **AI Settings tab**
+- **Log transparency**: The entire request can be logged for your review. To enable this, navigate to **AI Settings tab**
   and check the **Write GPT queries to debug log** option.
-- **Azure OpenAI privacy**: If you use Azure OpenAI, be aware that it operates under its own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended to review their terms before using.
+- **Azure OpenAI privacy**: If you use Azure OpenAI, be aware that it operates under its
+  own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended
+  to review their terms before using.
+- **Google Gemini privacy**: When utilizing Google Gemini, it is important to understand the specific
+  data [privacy measures](https://www.gemini.com/legal/privacy-policy).
 
 ### AI settings and customization
 
@@ -69,11 +73,33 @@ to tailor the AI integration according to specific preferences.
 
 4. Insert these credentials into ClouBeaver's **Engine Settings**.
 
+##### Credentials for Google Gemini
+
+1. Sign up on the [Google Cloud Platform](https://cloud.google.com/).
+
+2. Navigate to the [Google Cloud Console](https://console.cloud.google.com/) and create a new project.
+
+3. Enable the Gemini API for your project by searching for the Gemini API in the marketplace and clicking **Enable**.
+
+4. Create credentials for your project by navigating to the **Credentials** page under **APIs & Services**. Choose 
+   **Create credentials** and select the appropriate type for your Gemini integration.
+
+5. Insert these credentials into ClouBeaver's **Engine Settings**.
+
+##### Credentials for Ollama
+
+Ensure that Ollama is already installed and running on a server. You will need the host address where Ollama is
+installed to proceed.
+
+1. Specify the host address of your Ollama server in the **Hostname** field, ensuring it follows the
+   format `http://host:port`.
+2. Insert the **Model**, **Context Size**, and **Temperature** you need for your integration.
+
 #### Preferences
 
 For specific requirements or troubleshooting, you might want to adjust some of the following settings:
 
-- Navigate to **Administration page** -> **AI Settings** -> **Engine settings** to access these settings.
+- Navigate to **Settings -> Administration -> AI Settings -> Engine settings** to access these settings.
 
 | Setting                             | Description                                                                                                                                        |
 |-------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|                                                                                                                                                                                                                                                          
@@ -82,7 +108,7 @@ For specific requirements or troubleshooting, you might want to adjust some of t
 | **Temperature**                     | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results. |
 | **Write GPT queries to debug log**  | Logs your AI requests.                                                                                                                             |
 
-There is also an option to switch the **Engine** from OpenAI to Azure OpenAI. Azure provides a set of distinct
+There is also an option to switch the **Engine** from OpenAI to Azure OpenAI, Gemini and Ollama. These services provide a set of distinct
 settings:
 
 | Setting          | Description                                                                                                                                                                                                |
