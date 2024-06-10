@@ -86,7 +86,7 @@ To modify your domain settings, follow these steps:
 - After removing or modifying the subdomain, cloud-based Single Sign-On (SSO) might stop working. Make sure
   that the [local access](Local-Access-Authentication.md) is set up.
 
-### SSL certification
+### SSL certificate configuration
 
 CloudBeaver uses an automated system to secure your server connections with SSL certificates from Let's Encrypt,
 ensuring that your custom domain is also served over HTTPS. This setup is available during
