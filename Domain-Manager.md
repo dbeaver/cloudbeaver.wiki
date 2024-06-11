@@ -11,11 +11,12 @@ the [administration interface](#adjusting-domain-settings-in-admin-panel).
 
 The domain you create will have the format `<deployment_subdomain>.<organization_subdomain>.databases.team`.
 The `<organization_subdomain>` is initially generated from your company's name as specified in the license, but it can
-be customized if needed. You can choose any name for
-the `<deployment_subdomain>`. [Learn more about domain configuration fields](#configuration-fields).
+be customized if needed. Also, you can choose any name for the `<deployment_subdomain>`.
 
-In addition to the domain, you receive an SSL certificate from [Let’s Encrypt](https://letsencrypt.org/), automatically
-renewed every three months.
+For example, if your organization name is `example-corp` and you choose `production` as your deployment subdomain, your
+domain would be `production.example-corp.databases.team`.[Learn more about domain configuration fields](#configuration-fields).
+
+In addition to the domain, you receive an SSL certificate, automatically renewed every three months.
 
 > **Note**: If you wish to use your own SSL certificate, you can find instructions on how to integrate it with our
 > products here:
@@ -37,12 +38,12 @@ To configure a custom subdomain during the initial setup, follow these steps:
 
 #### Configuration fields
 
-| Field/Button                        | Description                                                                                            |
-|-------------------------------------|--------------------------------------------------------------------------------------------------------|
-| **Organization Subdomain**          | Specify the Organization subdomain. Automatically assigned during initial setup based on your licence. |
-| **Deployment Subdomain** (Optional) | Specify the Deployment Subdomain, for example `development` or `test`.                                 |
-| **Server Address**                  | Provide the IP address where your server is hosted.                                                    | 
-| **Delete**                          | Delete the Organization subdomain.                                                                     |
+| Field/Button                        | Description                                                                                                                                     |
+|-------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Organization Subdomain**          | Specify the Organization subdomain. Automatically assigned during initial setup based on your licence.                                          |
+| **Deployment Subdomain** (Optional) | This represents your specific CloudBeaver or Team Edition server instance. Instances can be named uniquely, for example `production` or `test`. |
+| **Server Address**                  | Provide the IP address where your server is hosted.                                                                                             | 
+| **Delete**                          | Delete the Organization subdomain.                                                                                                              |
 
 ### Adjusting Domain settings in admin panel
 
