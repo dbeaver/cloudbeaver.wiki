@@ -38,12 +38,12 @@ To configure a custom subdomain during the initial setup, follow these steps:
 
 #### Configuration fields
 
-| Field/Button                        | Description                                                                                                                                     |
-|-------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Organization Subdomain**          | Specify the Organization subdomain. Automatically assigned during initial setup based on your licence.                                          |
-| **Deployment Subdomain** (Optional) | This represents your specific CloudBeaver or Team Edition server instance. Instances can be named uniquely, for example `production` or `test`. |
-| **Server Address**                  | Provide the IP address where your server is hosted.                                                                                             | 
-| **Delete**                          | Delete the Organization subdomain.                                                                                                              |
+| Field/Button                        | Description                                                                                                                                                |
+|-------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Organization Subdomain**          | Specify the Organization subdomain. Automatically assigned during initial setup based on your licence.                                                     |
+| **Deployment Subdomain** (Optional) | Specify the subdomain for your specific CloudBeaver or Team Edition server instance. Instances can be named uniquely, for example `production` or `test`.  |
+| **Server Address**                  | Provide the IP address where your server is hosted.                                                                                                        | 
+| **Delete**                          | Delete the Organization subdomain.                                                                                                                         |
 
 ### Adjusting Domain settings in admin panel
 
