@@ -1,4 +1,4 @@
-Spatial data is a geometry or geography value that can be represented on a map or a graph. A geometry object consists of a series of points. [Please find more details here](https://en.wikipedia.org/wiki/Spatial_database).
+Spatial data, often represented as either geometric or geographical values, can be visualized on a map or graph. A geometric object is typically composed of a sequence of points that define its shape. For a more comprehensive understanding of spatial data, you can refer to this [detailed explanation](https://en.wikipedia.org/wiki/Spatial_database).
 
 CloudBeaver's support of spatial data covers the following databases:
 - PostgreSQL (PostGIS)
