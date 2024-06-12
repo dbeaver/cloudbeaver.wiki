@@ -6,6 +6,7 @@ CloudBeaver's support of spatial data covers the following databases:
 - SQLite (GeoPackage)
 - H2GIS
 - SAP HANA
+- DuckDB
 - Oracle <img src="https://github.com/dbeaver/cloudbeaver/wiki/images/commercial_big.png" align="top" vspace="4" height="16"/>
 - SQL Server <img src="https://github.com/dbeaver/cloudbeaver/wiki/images/commercial_big.png" align="top" vspace="4" height="16"/>
 
