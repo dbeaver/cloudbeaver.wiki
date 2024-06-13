@@ -3,6 +3,7 @@ Spatial data, often represented as either geometric or geographical values, can 
 CloudBeaver's support of spatial data covers the following databases:
 - PostgreSQL (PostGIS)
 - Greenplum
+- CockroachDB
 - MySQL
 - MariaDB
 - SQLite (GeoPackage)
@@ -16,6 +17,7 @@ CloudBeaver's support of spatial data covers the following databases:
 - Oracle <img src="https://github.com/dbeaver/cloudbeaver/wiki/images/commercial_big.png" align="top" vspace="4" height="16"/>
 - SQL Server <img src="https://github.com/dbeaver/cloudbeaver/wiki/images/commercial_big.png" align="top" vspace="4" height="16"/>
 - Snowflake <img src="https://github.com/dbeaver/cloudbeaver/wiki/images/commercial_big.png" align="top" vspace="4" height="16"/>
+- AlloyDB <img src="https://github.com/dbeaver/cloudbeaver/wiki/images/commercial_big.png" align="top" vspace="4" height="16"/>
 
 ## Spatial data viewer
 
