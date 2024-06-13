@@ -76,6 +76,7 @@ via a browser.
      - [SAML](SAML) ![PRO feature](images/commercial.png)
      - [OpenID](OpenID) ![PRO feature](images/commercial.png)
      - [AWS OpenID](AWS-OpenID-Authentication) ![PRO feature](images/commercial.png)
+     - [AWS SAML](AWS-SAML-database-access-via-Okta) ![PRO feature](images/commercial.png)
      - [AWS IAM](AWS-IAM) ![PRO feature](images/commercial.png)
      - [AWS OpenId via Okta](AWS-OpenID-database-access-via-Okta) ![PRO feature](images/commercial.png)
      - [Snowflake SSO](Snowflake-OpenID-database-access-via-Okta) ![PRO feature](images/commercial.png)
