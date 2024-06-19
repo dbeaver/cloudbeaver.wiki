@@ -1,3 +1,26 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [CloudBeaver Community Edition authentication types](#cloudbeaver-community-edition-authentication-types)
+  - [Anonymous access](#anonymous-access)
+  - [Local access](#local-access)
+  - [Reverse proxy access](#reverse-proxy-access)
+- [CloudBeaver Enterprise Edition authentication types](#cloudbeaver-enterprise-edition-authentication-types)
+  - [AWS IAM access](#aws-iam-access)
+  - [SSO access](#sso-access)
+  - [OpenID](#openid)
+  - [AWS OpenID](#aws-openid)
+  - [Okta OpenID](#okta-openid)
+  - [Cognito OpenID](#cognito-openid)
+  - [Microsoft Entra ID](#microsoft-entra-id)
+  - [Google](#google)
+  - [JWT](#jwt)
+  - [NTLM](#ntlm)
+- [CloudBeaver Enterprise Edition for AWS](#cloudbeaver-enterprise-edition-for-aws)
+<!-- END doctoc -->
+
+
 ### Overview
 
 CloudBeaver provides various authentication methods, configurable by administrators. These settings can be accessed and
@@ -8,7 +31,7 @@ modified via **Settings -> Administration -> Server Configuration**, either duri
 The Community Edition (CE) of CloudBeaver supports various types of authentication. Detailed information about each type
 is available in the sections below.
 
-![](images/authentication/comunity-edition-authentication-methods.png)
+![](images/authentication/community-edition-authentication-methods.png)
 
 #### Anonymous access
 
@@ -20,7 +43,7 @@ the [Anonymous access configuration](Anonymous-Access-Configuration) article.
 Local access requires users to authenticate using a username and password. Administrators create user accounts and
 assign roles to define user permissions. For more detailed information, see the [Local access authentication](Local-Access-Authentication) article.
 
-#### Reverse poxy access
+#### Reverse proxy access
 
 This authentication method is based on `HTTP` request headers. For more detailed information, see
 the [Reverse Proxy Header Authentication](Reverse-proxy-header-authentication) article.
@@ -93,7 +116,7 @@ the [JWT Authentication](JWT-authentication) article.
 NTLM (New Technology LAN Manager), is a suite of Microsoft security protocols used for user authentication and data
 protection in Windows networks. It operates on a challenge-response mechanism to verify user identity without
 transmitting passwords directly. For more information on configuration, refer to 
-the [NTLM Authentication](NTLM-User-Authentication.md) article.
+the [NTLM Authentication](NTLM-User-Authentication) article.
 
 ### CloudBeaver Enterprise Edition for AWS
 

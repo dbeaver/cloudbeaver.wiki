@@ -1,3 +1,18 @@
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Team creation](#team-creation)
+  - [Predefined Team types](#predefined-team-types)
+- [Integration with Identity Providers](#integration-with-identity-providers)
+  - [Configuration steps](#configuration-steps)
+  - [Automatic membership management](#automatic-membership-management)
+  - [Updating Team memberships](#updating-team-memberships)
+- [User management](#user-management)
+- [Connection management](#connection-management)
+<!-- END doctoc -->
+
 ### Overview
 
 The CloudBeaver provides a team management feature, allowing administrators to create and manage teams. This feature is

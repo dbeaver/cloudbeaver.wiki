@@ -1,3 +1,14 @@
+<!-- META products: [EE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Migration process](#migration-process)
+  - [Step 1: Stop the CloudBeaver EE server](#step-1--stop-the-cloudbeaver-ee-server)
+  - [Step 2: Copy the workspace folder](#step-2--copy-the-workspace-folder)
+  - [Step 3: Start the CloudBeaver EE server](#step-3--start-the-cloudbeaver-ee-server)
+<!-- END doctoc -->
+
+
 ### Overview
 
 This article provides a guide on how to migrate the CloudBeaver Enterprise Edition (EE) workspace. The process

@@ -1,3 +1,22 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Grouping panel](#grouping-panel)
+- [Function management](#function-management)
+  - [Adding a function](#adding-a-function)
+  - [Removing a function](#removing-a-function)
+- [Column management](#column-management)
+  - [Adding a column](#adding-a-column)
+  - [Removing a column](#removing-a-column)
+- [Filtering](#filtering)
+- [Default sorting](#default-sorting)
+- [Show duplicates only](#show-duplicates-only)
+- [Charts](#charts)
+- [Export grouped data](#export-grouped-data)
+<!-- END doctoc -->
+
+
 ### Overview
 
 The **Grouping panel** provides tools to calculate statistics based on a table or a custom SQL query.

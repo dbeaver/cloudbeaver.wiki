@@ -1,5 +1,19 @@
-> **Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview.md)
-> and [Team Edition](Getting-started-with-Team-Edition.md) editions only.
+<!-- META products: [EE, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Query Manager Options](#query-manager-options)
+  - [Query types](#query-types)
+  - [Object types](#object-types)
+  - [Filter by date](#filter-by-date)
+  - [Filter by users](#filter-by-users)
+  - [Filter by drivers](#filter-by-drivers)
+  - [Filter by Projects](#filter-by-projects)
+  - [Sorting and Settings](#sorting-and-settings)
+  - [Auto Refresh](#auto-refresh)
+  - [Restore defaults](#restore-defaults)
+<!-- END doctoc -->
 
 ### Overview
 
@@ -99,7 +113,7 @@ interested in to narrow down the results of displayed queries.
 
 #### Filter by Projects
 
-> **Note**: This feature is available in the [Team Edition](Getting-started-with-Team-Edition.md) only.
+> **Note**: This feature is available in the [Team Edition](Getting-started-with-Team-Edition) only.
 
 You can filter the displayed queries by projects. This option allows you to search for and select the projects that are
 relevant to the queries you are interested in.
@@ -108,11 +122,11 @@ relevant to the queries you are interested in.
 
 Adjust how query results are sorted and displayed:
 
-| Option         | Description                                                                                                       |
-|----------------|-------------------------------------------------------------------------------------------------------------------|
-| **Sorting by** | Choose the attribute to sort the queries by (available options: **User**, **Date**, **Driver**, **Quuery text**). |
-| **Desc**       | Check this to sort in descending order.                                                                           |
-| **Row Count**  | Set the number of queries to display per page.                                                                    |
+| Option         | Description                                                                                                      |
+|----------------|------------------------------------------------------------------------------------------------------------------|
+| **Sorting by** | Choose the attribute to sort the queries by (available options: **User**, **Date**, **Driver**, **Query text**). |
+| **Desc**       | Check this to sort in descending order.                                                                          |
+| **Row Count**  | Set the number of queries to display per page.                                                                   |
 
 #### Auto Refresh
 

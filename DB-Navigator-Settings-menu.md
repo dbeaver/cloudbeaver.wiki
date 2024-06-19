@@ -1,3 +1,10 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [DB Navigator Settings menu](#db-navigator-settings-menu)
+<!-- END doctoc -->
+
+
 ## DB Navigator Settings menu
 
 The Settings menu gives access to additional tools of the Navigator tree. To open it, press the Settings button in the upper left corner of the DB Navigator.

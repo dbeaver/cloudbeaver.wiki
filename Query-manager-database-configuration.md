@@ -1,3 +1,5 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+
 It is possible to configure a database to store all information from the Query manager.
 
 The configuration for the Query Manager database is located in [the configuration file](https://github.com/dbeaver/cloudbeaver/wiki/Server-configuration#main-server-configuration) under the `qm` section. Additionally, you have the option to configure it using environment variables.

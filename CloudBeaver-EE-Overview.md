@@ -1,3 +1,10 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Enterprise database drivers:](#enterprise-database-drivers:)
+<!-- END doctoc -->
+
+
 CloudBeaver EE is an advanced version of the [CloudBeaver](CloudBeaver-EE-Overview) product.  
 It contains all features of the CloudBeaver Community plus:
 - Enterprise database drivers

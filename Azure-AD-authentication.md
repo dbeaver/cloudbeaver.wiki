@@ -1,3 +1,18 @@
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Enabling Azure AD authentication provider](#enabling-azure-ad-authentication-provider)
+- [Azure Active Directory Configuration](#azure-active-directory-configuration)
+    - [Optional configuration](#optional-configuration)
+- [Cloudbeaver Configuration](#cloudbeaver-configuration)
+  - [Create Identity Provider](#create-identity-provider)
+  - [Configure Identity Provider](#configure-identity-provider)
+  - [Configure the Redirect link](#configure-the-redirect-link)
+- [Testing the Azure AD authentication](#testing-the-azure-ad-authentication)
+- [Configure SQL Server databases access](#configure-sql-server-databases-access)
+<!-- END doctoc -->
 
 # Overview
 CloudBeaver supports authorization through Azure AD.  
@@ -36,7 +51,7 @@ so we need to create an application in the Azure AD, if it does not exist, and c
 
 1. Register a new Enterprise Application in Azure AD according to
    the [official Microsoft documentation](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app#register-an-application).
-2. Сloudbeaver uses the OpenId protocol for authorization in Azure Active Directory.  
+2. Cloudbeaver uses the OpenId protocol for authorization in Azure Active Directory.  
    For this it is necessary to configure the application secrets - more information on how to do this can be found at [official Microsoft documentation](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret).  
    Do not forget to record the value of the secret key because it can only be obtained once. If you do not do this you will have to repeat this step.
 
@@ -61,7 +76,7 @@ To allow users to choose Azure AD as an authorization method, a new identity pro
 ## Configure Identity Provider
 
 1. Set **Domain / Tenant ID**  
-   Open Azure Active Directory/Your Directory/Overiview page and copy the **Tenant ID** or **Primary domain** (these
+   Open Azure Active Directory/Your Directory/Overview page and copy the **Tenant ID** or **Primary domain** (these
    values are equivalent) value into the Cloudbeaver Azure AD provider **Tenant ID** field.
    How to get **Tenant ID** value in other ways you can
    read [here](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-how-to-find-tenant).

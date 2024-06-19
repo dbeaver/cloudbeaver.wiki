@@ -1,3 +1,20 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Introduction](#introduction)
+  - [What is special about CloudBeaver compared to DBeaver?](#what-is-special-about-cloudbeaver-compared-to-dbeaver?)
+- [Configuring drivers in DBeaver](#configuring-drivers-in-dbeaver)
+  - [Adding driver definition in UI (optional).](#adding-driver-definition-in-ui-(optional).)
+  - [Maven](#maven)
+  - [Drivers and bundles](#drivers-and-bundles)
+  - [Testing and contributing (optional)](#testing-and-contributing-(optional))
+- [Adding drivers in CloudBeaver](#adding-drivers-in-cloudbeaver)
+  - [Adding Maven artifact(s)](#adding-maven-artifact(s))
+  - [Include driver in server configuration](#include-driver-in-server-configuration)
+- [Deploy and test](#deploy-and-test)
+<!-- END doctoc -->
+
+
 CloudBeaver supports many popular out-of-the-box databases.  
 But sometimes you need to add a new driver - less popular than a custom driver developed by your company.  
 

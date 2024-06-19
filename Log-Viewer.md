@@ -1,3 +1,9 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Log Viewer](#log-viewer)
+<!-- END doctoc -->
+
 ## Log Viewer
 The Log Viewer shows user logs during a session. It can be opened via the Tools menu on the main page of the application.
 

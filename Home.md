@@ -1,3 +1,4 @@
+<!-- META products: [CE, EE, AWS, TE] -->
 <!-- DOCTOC SKIP -->
 
 # About CloudBeaver
@@ -6,54 +7,51 @@ CloudBeaver is a lightweight web application designed for comprehensive data man
 various data sources, including SQL, NoSQL, and cloud databases, all through a single secure cloud solution accessible
 via a browser.
 
-<p align="center">
-  <img src="https://dbeaver.com/wp-content/uploads/2022/12/f76a5d1e-33fa-4663-84cd-100d8da1a119-1-300x300-1.png">
-</p>
+<div align="center"><img src="images/cloudbeaver-head.png" width="300"/></div>
 
 ## Multiple Database Support and Drivers Management
 
 - _Databases Support_: Interact with different databases through a unified
-  interface. [Learn more](https://dbeaver.com/docs/cloudbeaver/Supported-databases/) <br>
-- _Drivers Management_: Create custom drivers and edit existing ones. [Learn more](Drivers-Management)
+  interface. [Learn more](https://dbeaver.com/docs/cloudbeaver/Supported-databases/)
+- _Drivers Management_: Create custom drivers and edit existing ones. [Learn more](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ## Secure Connectivity and Authentication
 
 - _Centralized Access_: Facilitate a centralized access management
-  system. [Learn more](Administration-Users-Provisioning)<br>
+  system. [Learn more](Administration-Users-Provisioning) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - _Connection Access Management_: Harness administrator privileges to manage user access for shared
-  connections. [Learn more](Create-Connection#connection-access-management)<br>
+  connections. [Learn more](Create-Connection#connection-access-management)
 
 ## Data and SQL Management
 
 - _Data Management_: Use flexible data filters and switch between views for interactive data
-  handling. [Learn more](Data-editor)<br>
+  handling. [Learn more](Data-editor)
 - _SQL Development Tools_: Enhance your SQL development with autocomplete and syntax
-  highlighting. [Learn more](SQL-Editor)<br>
-- _Script Execution_: Execute and manage scripts efficiently. [Learn more](SQL-Editor#script-execution)<br>
-- _Data Export_: Easily export your data to various formats. [Learn more](Data-export)<br>
-- _Data Import_: Import files into your database with ease. [Learn more](Data-import)<br>
+  highlighting. [Learn more](SQL-Editor)
+- _Script Execution_: Execute and manage scripts efficiently. [Learn more](SQL-Editor#script-execution)
+- _Data Export_: Easily export your data to various formats. [Learn more](Data-export)
+- _Data Import_: Import files into your database with ease. [Learn more](Data-import) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - _Data Types_: Manage and display diverse data types.
 
 ## Entity Relationship Diagrams and Visual Query Builder
 
-- _ER Diagrams_: Visualize database schemas and relationships. [Learn more](Entity-Diagrams)<br>
-- _Visual Query Builder_: Construct complex SQL queries effortlessly. [Learn more](Visual-Query-Builder)
+- _ER Diagrams_: Visualize database schemas and relationships. [Learn more](Entity-Diagrams)
+- _Visual Query Builder_: Construct complex SQL queries effortlessly. [Learn more](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ## Artificial Intelligence Support
 
 - _AI Smart Assistance_: Enhance your SQL development with AI-powered smart
-  completion. [Learn more](AI-Smart-Assistance)
+  completion. [Learn more](AI-Smart-Assistance) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ## Integrated Cloud Tools
 
-- _Cloud Explorer_: Access and manage resources from major cloud providers. [Learn more](AWS-Cloud-explorer)<br>
-- _Cloud File Explorer_: Integrate smoothly with cloud-based file systems. [Learn more](Cloud-Storage)
+- _Cloud Explorer_: Access and manage resources from major cloud providers. [Learn more](AWS-Cloud-explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- _Cloud File Explorer_: Integrate smoothly with cloud-based file systems. [Learn more](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ## User Interface Configuration
 
-- _Server Configuration_: Modify CloudBeaver's server settings. [Learn more](Server-configuration-administration)<br>
+- _Server Configuration_: Modify CloudBeaver's server settings. [Learn more](Server-configuration-administration)
 - _Product Configuration_: Customize various aspects of CloudBeaver. [Learn more](Product-configuration-parameters)
-
 
 # Table of contents
 
@@ -64,38 +62,38 @@ via a browser.
    - [Connection Templates Management](Connection-Templates-Management)
    - Access Management
       - [Users](Users)
-      - [Teams](Teams)
-      - [Users Provisioning](Administration-Users-Provisioning) ![PRO feature](images/commercial.png)
+      - [Teams](Teams) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      - [Users Provisioning](Administration-Users-Provisioning) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
       - [Password policy](Password-policy)
    - Authentication methods
-     - [Local Access Authentication](Local-Access-Authentication)
+     - [Local Access Authentication](Local-Access-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
      - [Anonymous Access Configuration](Anonymous-Access-Configuration)
      - [Reverse proxy header authentication](Reverse-proxy-header-authentication)
      - [LDAP](LDAP-Authentication)
-     - [Single Sign On](Single-Sign-On) ![PRO feature](images/commercial.png)
-     - [SAML](SAML) ![PRO feature](images/commercial.png)
-     - [OpenID](OpenID) ![PRO feature](images/commercial.png)
-     - [AWS OpenID](AWS-OpenID-Authentication) ![PRO feature](images/commercial.png)
-     - [AWS SAML](AWS-SAML-database-access-via-Okta) ![PRO feature](images/commercial.png)
-     - [AWS IAM](AWS-IAM) ![PRO feature](images/commercial.png)
-     - [AWS OpenId via Okta](AWS-OpenID-database-access-via-Okta) ![PRO feature](images/commercial.png)
-     - [Snowflake SSO](Snowflake-OpenID-database-access-via-Okta) ![PRO feature](images/commercial.png)
-     - [Okta OpenId](Okta-OpenID-Authentication) ![PRO feature](images/commercial.png)
-     - [Cognito OpenId](Cognito-OpenID-Authentication) ![PRO feature](images/commercial.png)
-     - [JWT authentication](JWT-authentication) ![PRO feature](images/commercial.png)
-     - [NTLM](NTLM-User-Authentication) ![PRO feature](images/commercial.png)
-     - [Azure AD authentication](Azure-AD-authentication) ![PRO feature](images/commercial.png)
-     - [Google authentication](Google-authentication) ![PRO feature](images/commercial.png)
+     - [Single Sign On](Single-Sign-On) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [SAML](SAML) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [OpenID](OpenID) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [AWS OpenID](AWS-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [AWS SAML](AWS-SAML-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [AWS IAM](AWS-IAM) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [AWS OpenId via Okta](AWS-OpenID-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [Snowflake SSO](Snowflake-OpenID-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [Okta OpenId](Okta-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [Cognito OpenId](Cognito-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [JWT authentication](JWT-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [NTLM](NTLM-User-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [Azure AD authentication](Azure-AD-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [Google authentication](Google-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
    - [User credentials storage](User-credentials-storage)
-   - [Cloud Explorer](Cloud-Explorer) ![PRO feature](images/commercial.png)
-   - [Cloud storage](Cloud-storage) ![PRO feature](images/commercial.png)
-   - [Query Manager](Query-Manager) ![PRO feature](images/commercial.png)
-   - [Drivers Management](Drivers-Management) ![PRO feature](images/commercial.png)
+   - [Cloud Explorer](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+   - [Cloud storage](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+   - [Query Manager](Query-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+   - [Drivers Management](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Supported databases](Supported-databases)
 - [Localization](CloudBeaver-localization)
 - Features
    - [Create Connection](Create-Connection)
-   - [Database navigator](Database-navigator)
+   - [Database navigator](Database-Navigator)
      - [DB Navigator toolbar](DB-Navigator-toolbar)
      - [DB Navigator Settings menu](DB-Navigator-Settings-menu)
      - [DB Navigator folders](DB-Navigator-folders)
@@ -105,31 +103,31 @@ via a browser.
      - [Data Ordering](Data-Ordering)
      - [Value Panel](Value-Panel)
      - [Grouping Panel](Grouping-Panel)
-     - [Managing Charts](Managing-Charts) ![PRO feature](images/commercial.png)
-     - [JSON and Document View](JSON-and-Document-View)
+     - [Managing Charts](Managing-Charts) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [JSON and Document View](JSON-and-Document-View) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
    - [Data export](Data-export)
-   - [Data import](Data-import)
-   - [Entity Diagrams](Entity-Diagrams) ![PRO feature](images/commercial.png)
+   - [Data import](Data-import) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+   - [Entity Diagrams](Entity-Diagrams)
    - [SQL Editor](SQL-Editor)
      - [Query Execution Plan](Query-Execution-Plan)
-     - [Visual Query Builder](Visual-Query-Builder) ![PRO feature](images/commercial.png)
-     - [AI Smart Assistance](AI-Smart-Assistance) ![PRO feature](images/commercial.png)
+     - [Visual Query Builder](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [AI Smart Assistance](AI-Smart-Assistance) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
    - [Log Viewer](Log-Viewer)
-   - [Query History](Query-History) ![PRO feature](images/commercial.png)
+   - [Query History](Query-History) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
    - [Resource Manager](Resource-Manager)
 
 ## Installation
-- [Installation](run-docker-container)
-- [Version upgrade](CloudBeaver-EE-Upgrade)
+- [Installation](Run-Docker-Container)
+- [Version upgrade](CloudBeaver-EE-Upgrade) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Workspace backup](CloudBeaver-Workspace-Backup)
 
 ## Configuration
 - [Server configuration](Server-configuration)
-   - [Query manager database configuration](Query-manager-database-configuration) ![PRO feature](images/commercial.png)
+   - [Query manager database configuration](Query-manager-database-configuration)
 - [Configuring server datasources](Configuring-server-datasources)
    - [Connection configuration](Connection-configuration) 
 - [CloudBeaver and Nginx](CloudBeaver-and-Nginx)
-- [Domain manager](Domain-Manager)
+- [Domain manager](Domain-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Configuring HTTPS for Jetty server](Configuring-HTTPS-for-Jetty-server)
 - [Product configuration parameters](Product-configuration-parameters)
    - [Authentication](Product-settings-authentication)
@@ -147,23 +145,23 @@ via a browser.
 
 ## CloudBeaver EE for AWS
 - [Overview](AWS-Overview)
-- [AWS Settings](AWS-Settings)
-- [Cloud Explorer](AWS-Cloud-explorer)
+- [AWS Settings](AWS-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Cloud Explorer](AWS-Cloud-explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ## CloudBeaver Enterprise Edition
 - [Overview](CloudBeaver-EE-Overview)
-- [License Management](CloudBeaver-License-Management)
+- [License Management](CloudBeaver-License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ## Team Edition
 - [Team Edition Overview](DBeaver-TE-Overview)
-- [Getting started with Team Edition](Getting-started-with-Team-Edition)
-- [Team Edition Server Configuration](TE-Server-Configuration)
-- [Projects in Team Edition](Projects-in-Team-Edition)
-- [Teams in Team Edition](Teams-in-Team-Edition)
+- [Getting started with Team Edition](Getting-started-with-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Team Edition Server Configuration](TE-Server-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Projects in Team Edition](Projects-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Teams in Team Edition](Teams-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - [Team Edition Deployment](https://github.com/dbeaver/team-edition-deploy)
-- [Roles in Team Edition](Roles-in-Team-Edition)
-- [Git integration in Team Edition](Team-Edition-Git)
-- [Datasets in Team Edition](Datasets-in-Team-Edition)
+- [Roles in Team Edition](Roles-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Git integration in Team Edition](Team-Edition-Git) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Datasets in Team Edition](Datasets-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 
 ## Deployment
 - CloudBeaver Community
@@ -172,13 +170,13 @@ via a browser.
   - [Google Cloud](CloudBeaver-Community-deployment-in-Google-Cloud) 
   - [Microsoft Azure](CloudBeaver-Community-deployment-in-Microsoft-Azure) 
 - CloudBeaver AWS 
-  - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) 
-  - [Docker image](CloudBeaver-AWS-deployment-from-docker-image) 
+  - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Docker image](CloudBeaver-AWS-deployment-from-docker-image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - CloudBeaver Enterprise 
-  - [Docker image](CloudBeaver-Enterprise-deployment-from-docker-image) 
-  - [AWS AMI](CloudBeaver-Enterprise-deployment-in-AWS)
-  - [Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud) 
-  - [Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure)
+  - [Docker image](CloudBeaver-Enterprise-deployment-from-docker-image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [AWS AMI](CloudBeaver-Enterprise-deployment-in-AWS) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
 - Deployment options 
   - [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration) 
   - [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)

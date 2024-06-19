@@ -1,3 +1,14 @@
+<!-- META products: [CE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Minimum requirements:](#minimum-requirements:)
+- [Deployment](#deployment)
+- [Setup and control options](#setup-and-control-options)
+  - [CloudBeaver server manager](#cloudbeaver-server-manager)
+  - [Version update procedure](#version-update-procedure)
+<!-- END doctoc -->
+
+
 ## Minimum requirements:
 * 2 CPUs
 * 4GB RAM
@@ -15,7 +26,7 @@
 
 3. Fill in the required fields:
 
-![Alt text](images/cloud_deployment/Azure-ce-configure-inctance.png)
+![Alt text](images/cloud_deployment/Azure-ce-configure-instance.png)
 
 - For field **Size** use recommended  [Minimum requirements](#minimum-requirements) resources for the best experience with this product.
 

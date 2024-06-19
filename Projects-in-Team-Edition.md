@@ -1,3 +1,16 @@
+<!-- META products: [TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+  - [Projects management](#projects-management)
+    - [Create new Project](#create-new-project)
+    - [Edit access](#edit-access)
+    - [Delete Project](#delete-project)
+  - [How to switch between Projects](#how-to-switch-between-projects)
+  - [Multiple Projects](#multiple-projects)
+  - [Private Project](#private-project)
+<!-- END doctoc -->
+
 ## Overview
 
 In DBeaver Team Edition, projects serve as organizational units that administrators use to manage and share database

@@ -1,3 +1,11 @@
+<!-- META products: [CE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Permissions](#permissions)
+- [Deployment](#deployment)
+<!-- END doctoc -->
+
+
 ## Permissions
 
 To use this method, you need an account on Amazon Marketplace with the following permissions: 
@@ -52,4 +60,3 @@ Then press **Launch**.
 7. The page in your default web browser will be opened. You need to agree to use the self-signed certificate and change it later. [How to change certificate](#CloudBeaver-SSL-certificate-configuration)
 
 That's all done! CloudBeaver Community instance is ready to use. On the first page, you will see the [server configuration wizard](https://github.com/dbeaver/cloudbeaver/wiki/Administration).
-

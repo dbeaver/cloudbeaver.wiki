@@ -1,3 +1,19 @@
+<!-- META products: [TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Team creation](#team-creation)
+- [Predefined Team types](#predefined-team-types)
+- [Integration with Identity Providers](#integration-with-identity-providers)
+  - [Configuration steps](#configuration-steps)
+  - [Automatic membership management](#automatic-membership-management)
+  - [Updating Team memberships](#updating-team-memberships)
+- [User Management](#user-management)
+  - [Supervisor](#supervisor)
+- [Project Management](#project-management)
+<!-- END doctoc -->
+
+
 ### Overview
 
 The Team Edition provides a comprehensive team management feature tailored for both web and desktop environments. This

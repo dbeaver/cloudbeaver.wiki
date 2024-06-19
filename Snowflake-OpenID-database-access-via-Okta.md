@@ -1,5 +1,11 @@
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview)
-and [Team](Getting-started-with-Team-Edition) editions only.
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Prerequisites](#prerequisites)
+- [Configuration steps](#configuration-steps)
+<!-- END doctoc -->
 
 ### Overview
 

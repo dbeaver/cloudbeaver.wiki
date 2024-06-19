@@ -1,3 +1,5 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+
 The Value Panel provides additional space in the **Data editor** in which you can manipulate data. The panel is handy if you work with complex types (structures, arrays), long text data or BLOBs.
 
 To open the panel, click the **Value** button on the right hand side of the **Data tab**. Alternatively, you can open the **Value** panel by clicking **Show the in value panel** in the cell context menu.
@@ -19,5 +21,4 @@ There are 3 available tabs for BLOB type of data:
 * Base64
 
 ![Value Panel Open With BLOB Value](https://github.com/dbeaver/cloudbeaver/assets/26230285/51f470c4-e073-4cd1-9f6c-d50fd5579221)
-
 

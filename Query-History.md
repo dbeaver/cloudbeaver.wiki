@@ -1,3 +1,11 @@
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Query History](#query-history)
+  - [Query History Options](#query-history-options)
+<!-- END doctoc -->
+
 # Query History
 
 CloudBeaver EE persists all executed queries in the internal database. A user can see all his own queries in the Query History. 

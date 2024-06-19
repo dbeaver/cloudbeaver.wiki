@@ -1,3 +1,4 @@
+<!-- META products: [CE, EE, AWS, TE] -->
 **You can perform data export for database tables:**
 
 1. Select a table you want to export in the Database Navigator or the Metadata Editor. In the context menu, choose **Export**.\

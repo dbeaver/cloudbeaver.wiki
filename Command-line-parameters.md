@@ -1,3 +1,13 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Modify run-server script](#modify-run-server-script)
+- [Pass parameters using the environment variable](#pass-parameters-using-the-environment-variable)
+  - [Manual](#manual)
+  - [Docker](#docker)
+<!-- END doctoc -->
+
+
 CloudBeaver support the same [[system parameters|https://github.com/dbeaver/dbeaver/wiki/Command-Line#system-parameters]] as DBeaver.
 
 There are two ways to pass command line parameters to CloudBeaver server

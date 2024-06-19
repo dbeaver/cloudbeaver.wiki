@@ -1,3 +1,4 @@
+<!-- META products: [CE, EE, AWS, TE] -->
 You can order data in columns in one of the following ways:
 1. Click the ordering icon ![Ordering Icon](https://github.com/dbeaver/cloudbeaver/wiki/images/Order-unknown.png) in the header of the column.
 

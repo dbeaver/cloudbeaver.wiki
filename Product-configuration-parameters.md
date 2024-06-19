@@ -1,3 +1,15 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Product config structure](#product-config-structure)
+  - [Configuration example](#configuration-example)
+- [Shortcuts](#shortcuts)
+- [Configuration file locations](#configuration-file-locations)
+- [Table of settings](#table-of-settings)
+- [Explanation](#explanation)
+<!-- END doctoc -->
+
 ### Overview
 
 This guide describes how to set up default CloudBeaver preferences through the configuration files.
@@ -113,7 +125,7 @@ are the paths where these files can be found, listed in the order of their prior
 | Variable                                  | ~~Deprecated~~                    | Default value | Description                           |
 |-------------------------------------------|-----------------------------------|---------------|---------------------------------------|
 | `plugin.notifications.notificationsPool`  | `core_events.notificationsPool`   | `5`           | Maximum notifications                 |
-| `plugin.notifications.maxPersistentAllow` | `core_events.maxPersistentAllow`  | `5`           | Maximum presistent notifications      |
+| `plugin.notifications.maxPersistentAllow` | `core_events.maxPersistentAllow`  | `5`           | Maximum persistent notifications      |
 | `core.browser.cookies.disabled`           | `core.cookies.disabled`           | `false`       | Whether an app can use cookies or not |
 
 ### Explanation
@@ -136,5 +148,4 @@ you can modify the settings in the `.cloudbeaver.runtime.conf` file. Follow thes
   }
 }
 ```
-
 

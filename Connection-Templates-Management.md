@@ -1,3 +1,14 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+  - [The Purpose](#the-purpose)
+  - [Description](#description)
+  - [Creation](#creation)
+  - [Template Form](#template-form)
+  - [Usage](#usage)
+<!-- END doctoc -->
+
 
 ## Overview
 
@@ -39,4 +50,3 @@ You can manage access to the database at the `Access` tab. You can select users 
 Once a template is prepared, connections can be created using the template from the public section of the CloudBeaver.
 
 ![Create from template button](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/templates_management/create-from-template-trigger-public.png)
-

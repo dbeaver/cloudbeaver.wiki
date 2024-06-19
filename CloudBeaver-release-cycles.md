@@ -1,3 +1,14 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [CloudBeaver release cycles](#cloudbeaver-release-cycles)
+  - [Release schedule](#release-schedule)
+    - [Docker tags](#docker-tags)
+  - [Subscription license updates comparison](#subscription-license-updates-comparison)
+<!-- END doctoc -->
+
+
 ### Overview
 
 This article explores the release cycles and support periods, detailing how we organize software updates and support.

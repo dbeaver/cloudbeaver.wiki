@@ -1,3 +1,19 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Server information](#server-information)
+- [Configuration](#configuration)
+    - [Custom connections](#custom-connections)
+    - [Navigator simple view](#navigator-simple-view)
+- [Services](#services)
+    - [AWS](#aws)
+- [Authentication settings](#authentication-settings)
+- [Security](#security)
+    - [Save credentials](#save-credentials)
+    - [Save users credentials](#save-users-credentials)
+<!-- END doctoc -->
+
+
 CloudBeaver offers different settings that allow configuring the server. The administrator can set the Server configuration settings when configuring the app for the first time, or it can be done later in the Administration Menu.
 
 ![Server Configuration](https://github.com/dbeaver/cloudbeaver/wiki/images/server-configuration.png)

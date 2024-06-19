@@ -1,3 +1,18 @@
+<!-- META products: [CE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Permissions](#permissions)
+- [Deployment](#deployment)
+  - [Deployment in Google Cloud interface](#deployment-in-google-cloud-interface)
+    - [Step 1. Import CloudBeaver Community Edition custom image on your GCP account](#step-1.-import-cloudbeaver-community-edition-custom-image-on-your-gcp-account)
+    - [Step 2. Create a new GCP Compute Engine instance from the imported image](#step-2.-create-a-new-gcp-compute-engine-instance-from-the-imported-image)
+  - [Deployment with Google Cloud CLI](#deployment-with-google-cloud-cli)
+- [Setup and control options](#setup-and-control-options)
+  - [CloudBeaver Community Edition server manager](#cloudbeaver-community-edition-server-manager)
+  - [Version update procedure](#version-update-procedure)
+<!-- END doctoc -->
+
+
 ## Permissions 
 
 You need to have a list of permissions like this in your project:
@@ -46,7 +61,7 @@ To deploy CloudBeaver Community Edition in Google Cloud Console interface, you n
 
 2. Fill in the **Create an image** form:
 
-- In the **Name** fild write the image name in the following format: `cloudbeaver-ce-server-ubuntu/rhel-%version%`
+- In the **Name** field write the image name in the following format: `cloudbeaver-ce-server-ubuntu/rhel-%version%`
 - In the **Source** field select **Virtual disk (VMDK, VHD)**.
 - If you are prompted to enable Cloud Build tools and grant permissions, do so.
 - Copy the following URI `cloudbeaver-ce-server/` in the **Virtual disk file** field, click **BROWSE**, and select the version you need.

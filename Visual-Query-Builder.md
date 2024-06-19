@@ -1,4 +1,19 @@
-Note: This feature is available in Enterprise and Enterprise for AWS editions only.
+<!-- META products: [EE, AWS] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [AWS](AWS-Overview) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+  - [Creating a Visual Query](#creating-a-visual-query)
+    - [Filtering](#filtering)
+    - [Sorting](#sorting)
+  - [Executing a Visual Query](#executing-a-visual-query)
+    - [Shortcuts](#shortcuts)
+  - [The Visual Query Builder symbols](#the-visual-query-builder-symbols)
+    - [Table symbols](#table-symbols)
+    - [Join symbols](#join-symbols)
+  - [Settings](#settings)
+  - [Visualization of an existing SQL query](#visualization-of-an-existing-sql-query)
+<!-- END doctoc -->
 
 # Overview
 

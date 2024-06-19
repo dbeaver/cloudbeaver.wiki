@@ -1,3 +1,13 @@
+<!-- META products: [AWS] -->
+<!-- START doctoc -->
+#### Table of contents
+    - [Minimum requirements:](#minimum-requirements:)
+  - [How to deploy AMI in AWS](#how-to-deploy-ami-in-aws)
+- [Setup and control options](#setup-and-control-options)
+  - [CloudBeaver server manager](#cloudbeaver-server-manager)
+  - [Version update procedure](#version-update-procedure)
+<!-- END doctoc -->
+
 #### Minimum requirements:
 
 * 2 CPUs

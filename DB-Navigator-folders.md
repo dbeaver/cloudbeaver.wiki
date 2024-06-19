@@ -1,3 +1,10 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Database Navigator folders](#database-navigator-folders)
+<!-- END doctoc -->
+
+
 ## Database Navigator folders
 
 Users can conveniently use folders to group and store connections in the Navigator tree.

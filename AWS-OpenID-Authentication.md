@@ -1,4 +1,13 @@
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Configuration steps](#configuration-steps)
+  - [Step 1: Enabling AWS OpenID Authentication](#step-1--enabling-aws-openid-authentication)
+  - [Step 2: Adding an Identity Provider](#step-2--adding-an-identity-provider)
+  - [Step 3: Logging in](#step-3--logging-in)
+<!-- END doctoc -->
 
 ### Overview
 

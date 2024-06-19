@@ -1,3 +1,11 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Features](#features)
+- [Shortcuts](#shortcuts)
+<!-- END doctoc -->
+
+
 ### Features
 
 * [Shortcuts](#shortcuts)

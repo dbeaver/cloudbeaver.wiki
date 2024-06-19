@@ -1,3 +1,12 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+  - [Description](#description)
+  - [Structure](#structure)
+  - [Shortcuts](#shortcuts)
+<!-- END doctoc -->
+
 
 ## Overview
 

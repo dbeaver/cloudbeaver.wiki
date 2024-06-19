@@ -1,3 +1,12 @@
+<!-- META products: [TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Step 1. Server deployment](#step-1.-server-deployment)
+- [Step 2. Initial server setup](#step-2.-initial-server-setup)
+- [Step 3. Download and use the desktop client (optional)](#step-3.-download-and-use-the-desktop-client-(optional))
+<!-- END doctoc -->
+
+
 **Team Edition** is the most comprehensive DBeaver product for effective team collaboration which consists of three parts:
 
 1. **DBeaver Team Edition server** that handles authentication, provisions projects and enables collaboration features

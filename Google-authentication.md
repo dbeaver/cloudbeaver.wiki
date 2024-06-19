@@ -1,3 +1,17 @@
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Google configuration](#google-configuration)
+    - [Enabling Google authentication](#enabling-google-authentication)
+    - [Configuring identity provider](#configuring-identity-provider)
+    - [Configuring Google OAuth 2.0 application](#configuring-google-oauth-2.0-application)
+    - [Testing Google authentication](#testing-google-authentication)
+- [GCP configuration](#gcp-configuration)
+    - [Enable GCP Services](#enable-gcp-services)
+    - [Add custom scopes to the Google Identity Provider](#add-custom-scopes-to-the-google-identity-provider)
+    - [Testing](#testing)
+<!-- END doctoc -->
 
 # Google configuration
 

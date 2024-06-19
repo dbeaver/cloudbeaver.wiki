@@ -1,3 +1,19 @@
+<!-- META products: [TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Administrator](#administrator)
+  - [Capabilities](#capabilities)
+- [Developer](#developer)
+  - [Capabilities](#capabilities)
+- [Manager](#manager)
+  - [Capabilities](#capabilities)
+- [Editor and Viewer](#editor-and-viewer)
+  - [Capabilities](#capabilities)
+- [Summary](#summary)
+<!-- END doctoc -->
+
+
 ### Overview
 
 Roles in DBeaver Team Edition are designed to manage user access effectively and enhance security. This feature allows

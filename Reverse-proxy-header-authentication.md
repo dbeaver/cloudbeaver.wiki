@@ -1,3 +1,16 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Configuration Steps](#configuration-steps)
+  - [Step 1: Enabling Reverse proxy authentication](#step-1--enabling-reverse-proxy-authentication)
+  - [Step 2.1: Reverse proxy identity provider configuration in Community Edition](#step-2.1--reverse-proxy-identity-provider-configuration-in-community-edition)
+  - [Step 2.2: Reverse proxy identity provider configuration in Enterprise and Team Editions](#step-2.2--reverse-proxy-identity-provider-configuration-in-enterprise-and-team-editions)
+  - [Step 3: Configuring default HTTP header fields](#step-3--configuring-default-http-header-fields)
+  - [Header example](#header-example)
+<!-- END doctoc -->
+
+
 ### Overview
 
 CloudBeaver offers a feature for authorization and authentication using reverse proxy headers. This method allows to

@@ -1,3 +1,15 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+  - [Initial Server Configuration](#initial-server-configuration)
+  - [Entering administration page](#entering-administration-page)
+  - [Connection Templates](#connection-templates)
+  - [Access Management](#access-management)
+  - [Server configuration](#server-configuration)
+  - [Local preferences](#local-preferences)
+<!-- END doctoc -->
+
 
 ## Overview
 

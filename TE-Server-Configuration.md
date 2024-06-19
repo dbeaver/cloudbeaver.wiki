@@ -1,3 +1,22 @@
+<!-- META products: [TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Initial login](#initial-login)
+- [License import](#license-import)
+- [Authentication configuration](#authentication-configuration)
+  - [Local users](#local-users)
+  - [Federated authentication](#federated-authentication)
+    - [Azure AD](#azure-ad)
+    - [Google GSuite](#google-gsuite)
+    - [AWS SSO](#aws-sso)
+    - [OpenId](#openid)
+    - [SAML](#saml)
+- [Creating users](#creating-users)
+- [Creating teams](#creating-teams)
+- [Managing projects](#managing-projects)
+<!-- END doctoc -->
+
+
 ## Initial login
 
 Use the default credentials to login:
@@ -23,7 +42,7 @@ See "<a href="#creating-users">creating users</a>" for more details.
 ### Federated authentication
 
 You can keep third party catalog service like Active Directory to keep your users and manager authentication. To use them in DBeaver/CloudBeaver your need to configure identity provider(s).  
-1. Go to administration panel, switch to tab "Server Configuration" and enable needed services and authenetication methods:
+1. Go to administration panel, switch to tab "Server Configuration" and enable needed services and authentication methods:
 ![](images/te/server-config.png)
 
 2. Got to "Identity providers" tab and configure federated authentication:
@@ -44,7 +63,7 @@ Domain / Tenant ID | Azure AD domain name or tenant ID
 Application ID | Azure AD enterprise application ID (the same as client ID in OpenID auth)
 Secret Key | Azure AD enterprise application client secret key
 Database authentication provider | If checked then access to SQL Server will be claimed along with user information. Open ID scope = `https://database.windows.net//.default`
-Read AD group information | If checked then user AD groups information will be claimed. It is needed to associate AD user with CludBeaver roles. Open ID scope = `groups`.
+Read AD group information | If checked then user AD groups information will be claimed. It is needed to associate AD user with CloudBeaver roles. Open ID scope = `groups`.
 AD Group: Administrators | AD group identitiers (coma separated). Users from these groups will be granted with Administrator role
 AD Group: Developers | AD group identitiers (coma separated). Users from these groups will be granted with Developer role
 AD Group: Managers | AD group identitiers (coma separated). Users from these groups will be granted with Manager role

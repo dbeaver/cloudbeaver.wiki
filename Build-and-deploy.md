@@ -1,3 +1,15 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Introduction](#introduction)
+  - [Prerequisites](#prerequisites)
+    - [Install prerequisites on Ubuntu:](#install-prerequisites-on-ubuntu:)
+    - [Install prerequisites on Windows:](#install-prerequisites-on-windows:)
+  - [Build and deploy](#build-and-deploy)
+  - [Running server](#running-server)
+<!-- END doctoc -->
+
+
 ## Introduction
 
 CloudBeaver is a web server which provides a rich web interface.  

@@ -1,9 +1,19 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Supported browsers](#supported-browsers)
+- [Development](#development)
+- [[[Frontend development guidelines]]](#[[frontend-development-guidelines]])
+- [Plugins](#plugins)
+<!-- END doctoc -->
+
+
 CloudBeaver frontend is a single page application written in [React](https://reactjs.org).
 We use [InversifyJS](https://github.com/inversify/InversifyJS) for dependency injection and [MobX](https://mobx.js.org) as a state management library. [GraphQL](https://graphql.org) is used to communicate with the server.
 
 The application is written as a set of plugins organized in [Lerna](https://github.com/lerna/lerna) monorepo. The plugins can be developed independently and added to the final build by mentioning it in the configuration file.
 
-The application uses [Reshadow](https://reshadow.dev) library and CSS modules for style incapsulation and supports light and dark themes.
+The application uses [Reshadow](https://reshadow.dev) library and CSS modules for style encapsulation and supports light and dark themes.
 
 We use [react-data-grid](https://github.com/adazzle/react-data-grid) to display big and functionally rich tables and [CodeMirror](https://codemirror.net/) to edit SQL queries.
 
@@ -47,7 +57,7 @@ The application consists of several plugins and submodules which are located in 
 * **core-cli** - Command line tools for building & dev
 * **core-connections** - Connections API
 * **core-di** - Dependency injection related classes
-* **core-dialogs** - Main and context menues, modal windows
+* **core-dialogs** - Main and context menus, modal windows
 * **core-events** - Logging
 * **core-executor** - Task scheduling API
 * **core-extensions** - Extensions API
@@ -60,7 +70,7 @@ The application consists of several plugins and submodules which are located in 
 * **core-sdk** - GraphQL related services
 * **core-settings** - Settings API
 * **core-theming** - Themisation related services and hooks
-* **core-utils** - Utilites
+* **core-utils** - Utilities
 * **core-view** - View API
 * **plugin-administration** - Application configuration wizard
 * **plugin-authentication** - Authentication and users administration

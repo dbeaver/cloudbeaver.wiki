@@ -1,3 +1,11 @@
+<!-- META products: [CE, EE, AWS, TE] --> 
+<!-- START doctoc -->
+#### Table of contents
+- [Proxy and SSL configuration](#proxy-and-ssl-configuration)
+  - [Create self-signed certificate](#create-self-signed-certificate)
+<!-- END doctoc -->
+
+
 ## Proxy and SSL configuration
 
 The instance contains an Nginx proxy server, the configuration of which is located at path `/etc/nginx/conf.d/cloudbeaver.conf`

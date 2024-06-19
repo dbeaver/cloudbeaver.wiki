@@ -1,3 +1,16 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Shortcuts](#shortcuts)
+- [Statement Execution](#statement-execution)
+- [Script Execution](#script-execution)
+- [Auto and Manual commit](#auto-and-manual-commit)
+  - [Switching to Manual commit](#switching-to-manual-commit)
+  - [Limitations of Rollback capabilities](#limitations-of-rollback-capabilities)
+<!-- END doctoc -->
+
+
 ### Overview
 
 SQL Editor supports autocomplete, syntax highlight, statement execution, script execution, and execution plan for some databases.

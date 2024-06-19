@@ -1,4 +1,17 @@
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Configuration steps](#configuration-steps)
+  - [For CloudBeaver Enterprise and Team editions](#for-cloudbeaver-enterprise-and-team-editions)
+    - [Step 1: Enabling AWS Authentication](#step-1--enabling-aws-authentication)
+    - [Step 2: Adding an Identity Provider](#step-2--adding-an-identity-provider)
+    - [Step 3: Logging in](#step-3--logging-in)
+  - [For CloudBeaver AWS Edition](#for-cloudbeaver-aws-edition)
+- [Special characteristics](#special-characteristics)
+- [IAM permissions](#iam-permissions)
+<!-- END doctoc -->
 
 ### Overview
 

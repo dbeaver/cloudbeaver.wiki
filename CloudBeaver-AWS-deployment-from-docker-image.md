@@ -1,3 +1,13 @@
+<!-- META products: [AWS] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Running](#running)
+- [Daemon mode](#daemon-mode)
+<!-- END doctoc -->
+
+
 CloudBeaver AWS is a web application, that requires server deployment.
 
 ### Requirements
@@ -14,7 +24,7 @@ docker pull dbeaver/cloudbeaver-aws:latest
 
 ### Running 
 
-To run CloudBeaveer AWS in the terminal:
+To run CloudBeaver AWS in the terminal:
 ```
 docker run --name cloudbeaver-aws --rm -ti -p 8080:8978 -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-aws:latest
 ```

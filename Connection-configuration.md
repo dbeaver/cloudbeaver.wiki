@@ -1,3 +1,15 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Connection types in CB](#connection-types-in-cb)
+  - [Pre-configured connections](#pre-configured-connections)
+  - [Template connections](#template-connections)
+  - [Custom connections](#custom-connections)
+  - [Cloud connections](#cloud-connections)
+  - [SSH key storage](#ssh-key-storage)
+<!-- END doctoc -->
+
+
 ## Connection types in CB
 
 ### Pre-configured connections

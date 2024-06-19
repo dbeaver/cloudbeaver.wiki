@@ -1,3 +1,11 @@
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Import process steps](#import-process-steps)
+- [Import configuration details](#import-configuration-details)
+<!-- END doctoc -->
+
 In CloudBeaver, data import is accessible through the [Data Editor](Data-editor) when a table is open.
 
 ### Import process steps

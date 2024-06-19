@@ -1,3 +1,15 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [AWS Marketplace](#aws-marketplace)
+- [IAM/EC2 installation](#iam/ec2-installation)
+- [Docker image](#docker-image)
+- [License](#license)
+  - [Troubleshooting](#troubleshooting)
+- [Cloud explorer](#cloud-explorer)
+<!-- END doctoc -->
+
+
 ## AWS Marketplace
 
 You can subscribe to CloudBeaver EE in the AWS Marketplace here: https://aws.amazon.com/marketplace/pp/B08QTY2JTF.  

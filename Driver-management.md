@@ -1,3 +1,11 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Adding new driver dependencies](#adding-new-driver-dependencies)
+- [Adding a new driver to the server](#adding-a-new-driver-to-the-server)
+<!-- END doctoc -->
+
+
 CloudBeaver supports almost any database which has a JDBC driver.  
 It generally supports all drivers supported by DBeaver.  
 
@@ -55,4 +63,3 @@ There are 3 configuration lines for each driver:
 1. `<resource name="drivers/driver-name"/>` - says that the file-system folder `drivers/driver-name` can be used to load driver jars.
 1. `<bundle id="drivers.driver-name"/>` - needed for driver configuration enable in the DBeaver platform
 1. `<driver id="generic:driver-name"/>` - enabled the DBeaver driver in CloudBeaver. The driver ID can be found in the DBeaver platform (in one of the database-specific `plugin.xml` files).
-

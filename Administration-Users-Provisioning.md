@@ -1,4 +1,9 @@
-Note: This feature is available in [Enterprise](https://dbeaver.com/cloudbeaver-enterprise) and [Team Edition](https://dbeaver.com/dbeaver-team-edition/) editions only.
+<!-- META products: [EE, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Provisioning](#provisioning)
+<!-- END doctoc -->
 
 Users can be provisioned from the third-party system. This is useful when you want to pre-configure access for users.
 

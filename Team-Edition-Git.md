@@ -1,3 +1,14 @@
+<!-- META products: [TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Git configuration](#git-configuration)
+    - [Enable Git services](#enable-git-services)
+    - [General Git settings](#general-git-settings)
+    - [Project Git settings](#project-git-settings)
+    - [Testing](#testing)
+<!-- END doctoc -->
+
 
 # Overview
 Team Edition has integration with the Git version control system. You can keep your project scripts, diagrams, datasets, connection configurations, bookmarks, and other data in a Git repository.
@@ -51,4 +62,3 @@ When setting up the project for the first time, the project and repository files
 After all settings, any changes to the project resources will be automatically synchronized with the git.
 The commit message will indicate the changed resource, author of the commit will be the user who made the changes.
 <img width="1261" alt="image" src="https://github.com/dbeaver/cloudbeaver/assets/23139328/68d78afb-a2f8-4d33-998c-8bb00400a405">
-

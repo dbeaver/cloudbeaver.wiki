@@ -1,3 +1,14 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Configuration steps for Enterprise, AWS and Team Editions](#configuration-steps-for-enterprise-aws-and-team-editions)
+  - [Step 1: Enabling LDAP Authentication](#step-1--enabling-ldap-authentication)
+  - [Step 2: Adding an Identity Provider](#step-2--adding-an-identity-provider)
+  - [Step 3: Logging in](#step-3--logging-in)
+- [Configuration steps for CloudBeaver Community Edition](#configuration-steps-for-cloudbeaver-community-edition)
+<!-- END doctoc -->
+
 ### Overview
 
 LDAP (Lightweight Directory Access Protocol) is a protocol designed to manage and access distributed directory

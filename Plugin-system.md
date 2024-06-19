@@ -1,3 +1,16 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Folder structure](#folder-structure)
+- [Commands](#commands)
+- [Build plugin](#build-plugin)
+- [Build product](#build-product)
+  - [Commands](#commands)
+- [Development](#development)
+- [Static assets](#static-assets)
+- [Localization](#localization)
+<!-- END doctoc -->
+
 ## Folder structure
 Plugin structure can be found on [[Frontend development guidelines]]
 

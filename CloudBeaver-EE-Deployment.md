@@ -1,3 +1,15 @@
+<!-- META products: [EE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Running from Docker](#running-from-docker)
+  - [Installation](#installation)
+  - [Running](#running)
+- [Accessing databases on the localhost](#accessing-databases-on-the-localhost)
+- [Docker parameters explanation](#docker-parameters-explanation)
+- [Offline upgrading method](#offline-upgrading-method)
+<!-- END doctoc -->
+
+
 ### Running from Docker
 
 See [[Running from Docker|Run-Docker-Container]]
@@ -65,7 +77,7 @@ dbeaver/cloudbeaver-ee:latest | Container ID
 
 ### Offline upgrading method
 
-On host with internet access you need to download and archve image:
+On host with internet access you need to download and archive image:
 
 Note: you can change `latest` tag to desired version
 ```
@@ -85,7 +97,7 @@ Output should looks like:
 
 Now copy file `cloudbeaver-ee.latest.tar.gz` to some external drive and put to server with running cloudbeaver server.
 
-Load image from archve:
+Load image from archive:
 ```
 docker load < cloudbeaver-ee.latest.tar.gz
 ```

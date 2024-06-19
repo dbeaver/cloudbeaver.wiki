@@ -1,3 +1,15 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+    - [Opening the Resource Manager](#opening-the-resource-manager)
+    - [Saving a script](#saving-a-script)
+    - [Opening a script](#opening-a-script)
+    - [Deleting a script](#deleting-a-script)
+    - [Script size limit](#script-size-limit)
+<!-- END doctoc -->
+
+
 # Overview
 
 The Resource Manager allows users to store and manage scripts in the CloudBeaver server file system. Scripts can be saved in both projects, the Private or the Shared, and available to every user who has access to this project. 

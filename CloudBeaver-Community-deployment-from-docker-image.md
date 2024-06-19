@@ -1,3 +1,13 @@
+<!-- META products: [CE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Running](#running)
+- [Daemon mode](#daemon-mode)
+<!-- END doctoc -->
+
+
 CloudBeaver is a web application, that requires server deployment.
 
 ### Requirements

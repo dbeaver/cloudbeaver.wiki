@@ -1,3 +1,5 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+
 You need to follow the next steps to setup the dev environment for developing in VS Code.
 
 1. [Setup Eclipse](https://github.com/dbeaver/dbeaver/wiki/Develop-in-Eclipse) - follow this guide to setup Eclipse in the same folder with `cloudbeaver`

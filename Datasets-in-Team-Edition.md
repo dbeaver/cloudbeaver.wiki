@@ -1,5 +1,20 @@
-**Note**: This feature is available in [Team Edition](https://dbeaver.com/dbeaver-team-edition/) edition only.
+<!-- META products: [TE] -->
+**Note**: This feature is available in [Team](Getting-started-with-Team-Edition) edition only.
+<!-- START doctoc -->
+#### Table of contents
+- [Datasets in the web version](#datasets-in-the-web-version)
+  - [Create using the Data Editor](#create-using-the-data-editor)
+  - [Create using the SQL Editor](#create-using-the-sql-editor)
+  - [Create using the Grouping Panel](#create-using-the-grouping-panel)
+  - [Editing Datasets](#editing-datasets)
+- [Datasets in the desktop version](#datasets-in-the-desktop-version)
+  - [Create using the Data Editor](#create-using-the-data-editor)
+  - [Create using the SQL Editor](#create-using-the-sql-editor)
+  - [Create using the Grouping Panel](#create-using-the-grouping-panel)
+  - [Editing Datasets](#editing-datasets)
+<!-- END doctoc -->
 
+note_pro_version_te
 A Dataset is a query result set presented in the form of a data grid that analytical team members can effectively and safely use with
 [Editor or Viewer roles](https://dbeaver.com/2023/03/24/roles-in-team-edition-manager-editor-viewer/) in Team Edition.
 
@@ -25,7 +40,7 @@ There are several ways to create a new **Dataset** in the web version.
 You can unfold your database connection in the [**Database Navigator**](Database-Navigator), access the existing table, open it in the main
 view, and use the **Add Dataset** button ![](images/te/datasets/add-dataset.png) at the bottom.
 
-![](images/te/datasets/dataset-succesfully-added.png)
+![](images/te/datasets/dataset-successfully-added.png)
 
 It will appear on the right panel after clicking the **Add Dataset** button and entering the new **Dataset** name.
 
@@ -89,5 +104,4 @@ button ![](images/te/datasets/grouping-panel-desktop-button.png), move the colum
 In the desktop edition, **Datasets** are stored in the **Datasets** folder in the **Database Navigator**. You can navigate to this
 folder, select the desired **Dataset**, and right-click to access the context menu with options to **Open Dataset**, **Delete**,
 **Rename**, and **Refresh**.
-
 

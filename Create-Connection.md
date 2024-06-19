@@ -1,3 +1,16 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [How to Create a New Connection](#how-to-create-a-new-connection)
+- [Connection Access Management](#connection-access-management)
+- [Creating a Template in the Administration Section](#creating-a-template-in-the-administration-section)
+  - [Prerequisites:](#prerequisites:)
+  - [Steps to Create a Template:](#steps-to-create-a-template:)
+  - [Shared vs Private Projects: Differences](#shared-vs-private-projects--differences)
+  - [Create shared/private project](#create-shared/private-project)
+<!-- END doctoc -->
+
+
 ## How to Create a New Connection
 
 Follow the steps below to establish a new connection from the public part of the app:
@@ -70,5 +83,4 @@ If you want to be able to create private projects, your administrator must enabl
 When you create new connection, you can choose **Private** or **Shared** project, depending on the purpose for which you need to create:
 
 ![image](https://github.com/dbeaver/cloudbeaver/assets/142215442/788b3e47-3c73-4be9-bac5-aab287680ba9)
-
 

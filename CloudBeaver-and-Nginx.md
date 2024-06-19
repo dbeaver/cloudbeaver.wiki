@@ -1,3 +1,12 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Configuring CloudBeaver with Nginx](#configuring-cloudbeaver-with-nginx)
+- [Installing Nginx](#installing-nginx)
+- [Add proxy config](#add-proxy-config)
+<!-- END doctoc -->
+
+
 ## Configuring CloudBeaver with Nginx
 
 By default CloudBeaver listens to plain http protocol, processes all static content via the Jetty server and is not load balanced.  

@@ -1,3 +1,9 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Pre-configured permissions for connections](#pre-configured-permissions-for-connections)
+<!-- END doctoc -->
+
 ## Pre-configured permissions for connections
 It is possible to grant connections for users and teams with permissions configuration file.
 

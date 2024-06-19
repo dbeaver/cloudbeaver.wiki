@@ -1,3 +1,13 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Password Policy Configuration](#password-policy-configuration)
+  - [Overview](#overview)
+    - [Configuration Properties](#configuration-properties)
+  - [Applying Password Policy](#applying-password-policy)
+  - [Example snippet:](#example-snippet:)
+<!-- END doctoc -->
+
 # Password Policy Configuration
 
 ## Overview

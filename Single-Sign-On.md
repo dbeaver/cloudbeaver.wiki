@@ -1,3 +1,13 @@
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Single Sign-On](#single-sign-on)
+  - [SSO for AWS](#sso-for-aws)
+    - [Proxy user permissions](#proxy-user-permissions)
+    - [Notes:](#notes:)
+<!-- END doctoc -->
+
 # Single Sign-On
 
 CloudBeaver Enterprise supports federated authentication for Single Sign-On (SSO) access into the application. 

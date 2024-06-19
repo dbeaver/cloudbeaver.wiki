@@ -1,3 +1,13 @@
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [CloudBeaver Licenses](#cloudbeaver-licenses)
+- [License installation](#license-installation)
+- [License upgrade](#license-upgrade)
+- [Team Edition license](#team-edition-license)
+<!-- END doctoc -->
+
 ## CloudBeaver Licenses
 
 Following products need a license:

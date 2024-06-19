@@ -1,3 +1,14 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Preferences](#preferences)
+  - [Interface](#interface)
+  - [Data viewer](#data-viewer)
+  - [SQL Editor](#sql-editor)
+  - [Tools](#tools)
+<!-- END doctoc -->
+
 ### Overview
 
 CloudBeaver provides extensive customization and management capabilities through its Preferences settings, allowing both

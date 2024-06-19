@@ -1,3 +1,10 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Prepare for changes](#prepare-for-changes)
+- [Make changes](#make-changes)
+<!-- END doctoc -->
+
 Not all localization comes from the Cloudbeaver source code, some of it comes from the backend side. So, if you want to, for example, change or create the localization for database objects, you need to do it in another repository, that is https://github.com/dbeaver/dbeaver. Here is a guide on how you can contribute to dbeaver localization https://github.com/dbeaver/dbeaver/wiki/Localization.
 
 To create or improve the localization for Cloudbeaver follow these steps:

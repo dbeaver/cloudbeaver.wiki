@@ -1,4 +1,13 @@
+<!-- META products: [EE, TE] -->
 **Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Configuration steps](#configuration-steps)
+  - [Step 1: Enabling local authentication](#step-1--enabling-local-authentication)
+  - [Step 2: Granting local access](#step-2--granting-local-access)
+- [Recovering from disabled authentication methods](#recovering-from-disabled-authentication-methods)
+<!-- END doctoc -->
 
 ### Overview
 

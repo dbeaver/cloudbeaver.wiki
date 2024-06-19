@@ -1,7 +1,19 @@
-Use CloudBeaver's Charts feature to transform your `SELECT`
-queries into colorised charts. You can visualize data in **Bar** and **Pie** formats.
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Creating Charts In SQL Editor](#creating-charts-in-sql-editor)
+- [Creating Charts In Data Editor](#creating-charts-in-data-editor)
+- [Creating Charts In Grouping Panel](#creating-charts-in-grouping-panel)
+- [Editing Chart Settings](#editing-chart-settings)
+  - [Setting Axis X](#setting-axis-x)
+  - [Setting Axis Y](#setting-axis-y)
+<!-- END doctoc -->
 
-Create a chart directly in the [SQL Editor](SQL-Editor), [Data Editor](Data-Editor) or Grouping Panel.
+Use CloudBeaver's Charts feature to transform your `SELECT`
+queries into colorized charts. You can visualize data in **Bar** and **Pie** formats.
+
+Create a chart directly in the [SQL Editor](SQL-Editor), [Data Editor](Data-editor) or Grouping Panel.
 It's a quick and simple way to bring your data to life.
 
 ## Creating Charts In SQL Editor

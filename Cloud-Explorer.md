@@ -1,5 +1,14 @@
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview)
-and [Team](Getting-started-with-Team-Edition) editions only.
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Supported databases](#supported-databases)
+- [Cloud configuration](#cloud-configuration)
+  - [Identity provider configuration](#identity-provider-configuration)
+- [Cloud Explorer](#cloud-explorer)
+  - [Database cloud information](#database-cloud-information)
+<!-- END doctoc -->
 
 ### Overview 
 
@@ -60,8 +69,8 @@ provider (**AWS**, **GCP**, **Microsoft Entra ID (Azure)**) that you wish to con
 Each cloud service provider requires specific settings for the identity provider. Below is a table outlining the basic 
 guides on configuring these settings.
 
-| Provider  | Additional article                                                             |
-|-----------|--------------------------------------------------------------------------------|
+| Provider  | Additional article                                                                |
+|-----------|-----------------------------------------------------------------------------------|
 | **AWS**   | You can authenticate in AWS using several methods. [Learn more](AWS-Settings). |
 | **GCP**   | [Google setup](Google-authentication#gcp-configuration)                        |
 | **Azure** | [Microsoft Entra ID (Azure) setup](Azure-AD-authentication)                    |

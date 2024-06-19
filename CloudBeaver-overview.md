@@ -1,4 +1,15 @@
- ### Overview
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+  - [Toolbar](#toolbar)
+  - [Views](#views)
+  - [Editors](#editors)
+    - [Managing Views and Editors](#managing-views-and-editors)
+<!-- END doctoc -->
+
+
+### Overview
 
 The CloudBeaver window contains a **Toolbar** and a workspace with one or more **Views** and **Editors**:
 

@@ -1,3 +1,18 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Docker repositories](#docker-repositories)
+  - [Installation](#installation)
+  - [Running](#running)
+  - [Daemon mode](#daemon-mode)
+- [Accessing databases on the localhost](#accessing-databases-on-the-localhost)
+- [Docker parameters explanation](#docker-parameters-explanation)
+- [Run Cloudbeaver server with non-root user](#run-cloudbeaver-server-with-non-root-user)
+- [Offline install](#offline-install)
+- [How to change the base docker image](#how-to-change-the-base-docker-image)
+<!-- END doctoc -->
+
+
 ### Docker repositories
 
 CloudBeaver container images are on DockerHub: 
@@ -14,7 +29,7 @@ Tag | Description
 ---|---
 latest | The latest stable product release
 22.1.2, 23.0.1, etc | Exact product version
-ea | Early Accesss version
+ea | Early Access version
 devel | Development version, unstable
 
 Examples:
@@ -37,7 +52,7 @@ docker pull dbeaver/cloudbeaver-ee:latest
 
 #### Running 
 
-To run cloudbaver in the terminal:
+To run Cloudbeaver in the terminal:
 ```
 docker run --name cloudbeaver-ee --rm -ti -p 8080:8978 -v /opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:latest
 ```
@@ -109,7 +124,7 @@ docker run --name cloudbeaver --rm -ti -p 8080:8978 -v /opt/cloudbeaver/workspac
 
 ### Offline install
 
-On a host with no internet access you need to download and archve image:
+On a host with no internet access you need to download and archive image:
 
 Note: `<TAG>` is a tag name for docker image (see above). `latest` is the default.  
 ```
@@ -129,7 +144,7 @@ Output should looks like:
 
 Now copy file `cloudbeaver-ee.latest.tar.gz` to some external drive and put to server with running cloudbeaver server.
 
-Load image from archve:
+Load image from archive:
 ```
 docker load < cloudbeaver-ee.latest.tar.gz
 ```

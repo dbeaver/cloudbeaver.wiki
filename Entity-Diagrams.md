@@ -1,3 +1,10 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+  - [Display entities with attributes](#display-entities-with-attributes)
+<!-- END doctoc -->
+
 
 ## Overview
 

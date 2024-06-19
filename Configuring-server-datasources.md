@@ -1,3 +1,12 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Configuring server "predefined" connections](#configuring-server-"predefined"-connections)
+  - [Overview](#overview)
+  - [Datasources configuration file](#datasources-configuration-file)
+<!-- END doctoc -->
+
+
 ## Configuring server "predefined" connections
 
 See [[Connection configuration|Connection-configuration]] for descriptions of the different connection types.

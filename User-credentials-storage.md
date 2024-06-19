@@ -1,3 +1,11 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Credentials storage](#credentials-storage)
+<!-- END doctoc -->
+
+
 ## Overview 
 
 It is possible to configure CloudBeaver to save database credentials (user names and passwords) in CloudBeaver storage.  

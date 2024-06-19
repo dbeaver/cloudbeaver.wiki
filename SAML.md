@@ -1,4 +1,14 @@
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [SAML configuration](#saml-configuration)
+  - [Enabling SAML authentication](#enabling-saml-authentication)
+  - [Configuring an external identity provider](#configuring-an-external-identity-provider)
+  - [Configuring CloudBeaver integration in an external identity provider](#configuring-cloudbeaver-integration-in-an-external-identity-provider)
+  - [AWS SSO configuration](#aws-sso-configuration)
+  - [Testing SAML authentication](#testing-saml-authentication)
+<!-- END doctoc -->
 
 ### SAML configuration
 
@@ -34,15 +44,15 @@ Go to the Administration menu and enable **SAML** in the Server configuration ta
 
 1.  Go to the Identity Providers tab and create a new configuration using the SAML IdP details as it is described above.
 
-2.  Add details from your SAML IdP into the new configuration in CloudBeaver. 
+2.  Add details from your SAML IdP into the new configuration in CloudBeaver.
 
 | Configuration in Amazon | Configuration in CloudBeaver |
 |-------------------------|------------------------------|
-| AWS SSO sign-in URL     | IDP signon URL               |
+| AWS SSO sign-in URL     | IDP sign on URL               |
 | AWS SSO sign-out URL    | IDP logout URL               |
 | AWS SSO issuer URL      | IDP Entity ID                |
 
-3.  You can upload the metadata file to fill parameters automatically. 
+3.  You can upload the metadata file to fill parameters automatically.
 
 4.  Or you can specify parameters manually:
 
@@ -70,5 +80,3 @@ You can get IDP ARN in AWS identity providers page <https://console.aws.amazon.c
 #### Testing SAML authentication
 
 The Federated tab becomes available in the CloudBeaver authentication dialog after creating the configuration. The user can select the configuration and thereafter login into the application using SSO.
-
-![authetication_dialog_federated_saml](https://github.com/dbeaver/cloudbeaver/wiki/images/authetication_dialog_federated_saml.png)

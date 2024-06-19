@@ -1,3 +1,14 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [CloudBeaver CE](#cloudbeaver-ce)
+- [Adding a New User in the Administration Menu](#adding-a-new-user-in-the-administration-menu)
+- [CloudBeaver EE](#cloudbeaver-ee)
+  - [AWS and Federated users](#aws-and-federated-users)
+- [CloudBeaver AWS](#cloudbeaver-aws)
+<!-- END doctoc -->
+
+
 The Administrator can create users for local name/password based authentication in the Administration Menu.
 
 ## CloudBeaver CE

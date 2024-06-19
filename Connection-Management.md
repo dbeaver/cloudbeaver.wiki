@@ -1,3 +1,12 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+  - [Description](#description)
+  - [Creation](#creation)
+  - [Connection Form](#connection-form)
+<!-- END doctoc -->
+
 
 ## Overview
 
@@ -33,4 +42,3 @@ Below are the detailed steps to set the connection parameters:
 You can manage access to the database at the `Access` tab. You can select users or roles to provide access to.
 
 ![Connection Form](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/connection_management/new_form_access.png)
-

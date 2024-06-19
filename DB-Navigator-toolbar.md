@@ -1,3 +1,5 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+
 The DB Navigator contains various tools on the top toolbar. 
 
 ![navigator_toolbar](https://github.com/dbeaver/cloudbeaver/wiki/images/navigator_toolbar/navigator_toolbar.png)

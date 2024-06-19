@@ -1,3 +1,5 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+
 **IMPORTANT**: You must replace `{...}` blocks with your own values.
 
 1. Open the terminal and navigate to the workspace directory

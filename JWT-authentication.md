@@ -1,3 +1,13 @@
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [JWT Token configuration](#jwt-token-configuration)
+    - [Enabling JWT Token authentication](#enabling-jwt-token-authentication)
+    - [Configuring identity provider](#configuring-identity-provider)
+    - [Testing JWTToken authentication](#testing-jwttoken-authentication)
+    - [instruction on what parameters to record in fields in case of encoded token](#instruction-on-what-parameters-to-record-in-fields-in-case-of-encoded-token)
+<!-- END doctoc -->
 
 # JWT Token configuration
 ### Enabling JWT Token authentication
@@ -45,7 +55,7 @@ In order to test your authentication, you'll need to:
 
 * 1.2. Public Key - in the case of coding, we write in the Public key
 
-  The publuc key must 
+  The public key must 
 
   begin with -----BEGIN PUBLIC KEY-----
 

@@ -1,3 +1,12 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Pre-configured databases access:](#pre-configured-databases-access:)
+- [Custom connections](#custom-connections)
+- [Security](#security)
+<!-- END doctoc -->
+
+
 We host a demo server where you can see what CloudBeaver looks in real life.
 
 It is a simple server with a few sample databases.

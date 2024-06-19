@@ -1,3 +1,22 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Main server configuration](#main-server-configuration)
+  - [Server parameters:](#server-parameters:)
+    - [Database configuration](#database-configuration)
+    - [Database connection pool configuration](#database-connection-pool-configuration)
+    - [Database Initial Data](#database-initial-data)
+  - [Application parameters:](#application-parameters:)
+    - [Resource quotas](#resource-quotas)
+    - [Navigator settings](#navigator-settings)
+- [Password Policy](#password-policy)
+- [Datasources configuration](#datasources-configuration)
+- [Query manager database configuration](#query-manager-database-configuration)
+- [Using environment variables](#using-environment-variables)
+- [Automatic server configuration](#automatic-server-configuration)
+<!-- END doctoc -->
+
+
 There are several configuration files in CloudBeaver.
 
 ## Main server configuration 

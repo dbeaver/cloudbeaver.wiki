@@ -1,3 +1,15 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Connect your VM with CloudBeaver to PostgreSQL](#connect-your-vm-with-cloudbeaver-to-postgresql)
+  - [Configure a peering for your networks](#configure-a-peering-for-your-networks)
+  - [Run CloudBeaver on the Linux VM and connect it to PostgreSQL](#run-cloudbeaver-on-the-linux-vm-and-connect-it-to-postgresql)
+    - [Step 1. Running CloudBeaver](#step-1.-running-cloudbeaver)
+    - [Step 2. Configure your network to access CloudBeaver](#step-2.-configure-your-network-to-access-cloudbeaver)
+    - [Step 3. Configure CloudBeaver and connect to PostgreSQL](#step-3.-configure-cloudbeaver-and-connect-to-postgresql)
+  - [Connect DBeaver from Win VM to PostgreSQL](#connect-dbeaver-from-win-vm-to-postgresql)
+<!-- END doctoc -->
+
 ## Connect your VM with CloudBeaver to PostgreSQL
 
 ### Configure a peering for your networks

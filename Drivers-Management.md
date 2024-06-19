@@ -1,4 +1,13 @@
-Note: This feature is available in [Enterprise](https://dbeaver.com/cloudbeaver-enterprise) and [Team Edition](https://dbeaver.com/dbeaver-team-edition/) only.
+<!-- META products: [EE, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only. For the Team Edition, all configurations can be performed through the Team Edition's web interface.
+<!-- START doctoc -->
+#### Table of contents
+- [Drivers Management](#drivers-management)
+  - [Creating a Custom Driver](#creating-a-custom-driver)
+  - [Uploading Binary Files](#uploading-binary-files)
+  - [Editing an Existing Driver](#editing-an-existing-driver)
+  - [Filtering Drivers](#filtering-drivers)
+<!-- END doctoc -->
 
 # Drivers Management
 

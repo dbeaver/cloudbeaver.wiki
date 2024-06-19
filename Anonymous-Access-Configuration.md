@@ -1,3 +1,13 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Configuration methods](#configuration-methods)
+  - [Enabling private connections for anonymous users](#enabling-private-connections-for-anonymous-users)
+  - [Administrator defined anonymous access](#administrator-defined-anonymous-access)
+<!-- END doctoc -->
+
+
 ### Overview
 
 Anonymous Access Configuration in CloudBeaver enables users to interact with databases without authentication.

@@ -1,6 +1,13 @@
-> **Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview)
-> and [Team](Getting-started-with-Team-Edition) editions only. For the Team Edition, all configurations can be
-> performed through the Team Edition's web interface.
+<!-- META products: [EE, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only. For the Team Edition, all configurations can be performed through the Team Edition's web interface.
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Domain configuration during initial setup](#domain-configuration-during-initial-setup)
+  - [Configuration fields](#configuration-fields)
+- [Adjusting Domain settings in admin panel](#adjusting-domain-settings-in-admin-panel)
+- [Deleting and modifying the Domain](#deleting-and-modifying-the-domain)
+<!-- END doctoc -->
 
 ### Overview
 
@@ -69,7 +76,7 @@ To make changes or delete your domain, follow these steps:
 
 > **Notes**:
 > - If the Organization subdomain set, you must delete it before assigning a new one.
-> - Ensure that [local access](Local-Access-Authentication.md) is configured, as changes might disrupt SSO
+> - Ensure that [local access](Local-Access-Authentication) is configured, as changes might disrupt SSO
     functionalities.
 
 4) To modify the domain, update the necessary fields under the Deployment or Organization subdomains, respecting the

@@ -1,3 +1,22 @@
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- START doctoc -->
+#### Table of contents
+- [Understanding the AI integration in CloudBeaver](#understanding-the-ai-integration-in-cloudbeaver)
+  - [Initial setup](#initial-setup)
+  - [Data privacy](#data-privacy)
+- [AI settings and customization](#ai-settings-and-customization)
+    - [Credentials for OpenAI](#credentials-for-openai)
+    - [Credentials for Azure AI](#credentials-for-azure-ai)
+    - [Credentials for Google Gemini](#credentials-for-google-gemini)
+    - [Credentials for Ollama](#credentials-for-ollama)
+  - [Preferences](#preferences)
+  - [AI smart completion usage](#ai-smart-completion-usage)
+    - [Accessing prompts history](#accessing-prompts-history)
+  - [Disabling AI features](#disabling-ai-features)
+- [Best practices for question formulation](#best-practices-for-question-formulation)
+<!-- END doctoc -->
+
 CloudBeaver offers the ability to construct SQL queries using natural language through **AI smart completion** feature.
 This capability is achieved through integrations with
 OpenAI's [GPT language model](https://platform.openai.com/docs/models/), [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service), [Google Gemini](https://gemini.google.com/)

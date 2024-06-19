@@ -1,3 +1,12 @@
+<!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Example](#example)
+  - [ExampleComponent.tsx](#examplecomponent.tsx)
+  - [ExampleComponent.m.css](#examplecomponent.m.css)
+<!-- END doctoc -->
+
+
 We use [CSS Modules](https://github.com/css-modules/css-modules) for styling components.
 
 ### Example
