@@ -136,6 +136,8 @@ attributes in Okta:
   - After entering the edit mode, proceed to the **Configure SAML** section.
   - Locate and fill in the **Attribute statements (Optional)** settings.
 
+  ![](images/authentication/aws_saml/Configure-SAML-attributes-in-Okta-for-AWS.png)
+
 | Attribute Name                                           | Name Format | Value Example                                                                          | Notes                                                   |
 |----------------------------------------------------------|-------------|----------------------------------------------------------------------------------------|---------------------------------------------------------|
 | `https://aws.amazon.com/SAML/Attributes/SessionDuration` | Basic       | `3600`                                                                                 | Set in seconds, range: 900 to 43200 seconds.            |
@@ -146,10 +148,14 @@ attributes in Okta:
 > The `roleArn` is the ARN for the role created for SAML integration, and `identityProviderArn` is the ARN for the
 > identity provider (Okta) configured in AWS IAM.
 
+> Set a default role and AWS session lifetime in the SAML configuration for consistent permissions, or customize via
+> attribute mapping for user-specific roles.
+> See [documentation](https://support.okta.com/help/s/article/How-to-define-and-configure-a-custom-SAML-attribute-statement?language=en_US)
+> for details.
+
 11. Now you can log in through the newly created Federated authentication method in CloudBeaver, using the
    **Configuration name** you assigned during the setup.
 
-    ![](images/authentication/aws_saml/Configure-SAML-attributes-in-Okta-for-AWS.png)
 
 12. **Verify the integration of AWS SAML and Okta**
     1. Once logged in, click on your username in CloudBeaver and navigate to the **User Info** tab.
