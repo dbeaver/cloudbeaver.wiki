@@ -18,9 +18,8 @@ It is a simple server with a few sample databases.
 Database | User | Password
 ---|---|---
 SQLite | n/a | n/a
-MySQL | n/a | n/a
-PostgreSQL | n/a | n/a
-MongoDB | n/a | n/a
+MySQL | demo | demo
+PostgreSQL | demo | demo
 
 #### Custom connections
 

@@ -1,86 +1,147 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [How to Create a New Connection](#how-to-create-a-new-connection)
-- [Connection Access Management](#connection-access-management)
-- [Creating a Template in the Administration Section](#creating-a-template-in-the-administration-section)
-  - [Prerequisites:](#prerequisites:)
-  - [Steps to Create a Template:](#steps-to-create-a-template:)
-  - [Shared vs Private Projects: Differences](#shared-vs-private-projects--differences)
-  - [Create shared/private project](#create-shared/private-project)
+- [Creating a new database connection](#creating-a-new-database-connection)
+  - [Use the new connection wizard](#use-the-new-connection-wizard)
+  - [Use the pre-configured connections](#use-the-pre-configured-connections)
+  - [Use the template connections](#use-the-template-connections)
+  - [Use the Cloud Explorer](#use-the-cloud-explorer)
+- [Configuring connection settings](#configuring-connection-settings)
+  - [Additional settings](#additional-settings)
+  - [Manage access permissions](#manage-access-permissions)
+  - [Share credentials in Team Edition](#share-credentials-in-team-edition)
 <!-- END doctoc -->
 
 
-## How to Create a New Connection
+### Creating a new database connection
 
-Follow the steps below to establish a new connection from the public part of the app:
+CloudBeaver provides multiple methods to set up a connection. To create a connection, do one of the following:
 
-1. **Initiate New Connection**:
-   - Click on the `+` button located in the top menu.
-   - Select `New Connection` from the dropdown options.
+#### Use the new connection wizard
 
-![Connection Management](https://github.com/dbeaver/cloudbeaver/wiki/images/connection_management/connection-create-new.png)
+To establish a new connection, follow these steps:
 
-2. **Choose a Driver**:
-   - From the available options, select the appropriate driver.
+1. Initiate new connection:
+    - Click the `+` button in the top menu.
+    - Select **New Connection** from the dropdown options.
 
-3. **Fill in Connection Details**:
-   - A connection form will be presented.
-   - Input all necessary details into the form fields.
+   ![](images/connection_management/initiate-new-connection.png)
 
-![Connection Management](https://github.com/dbeaver/cloudbeaver/wiki/images/connection_management/connection-form.png)
+2. Select the appropriate driver from the available options.
 
-4. **Set Up Advanced Settings (Optional)**:
-   - Additional settings such as SSH, SSL, and others can be adjusted.
-   - Navigate to the relevant tabs located at the top of the connection form to access these settings.
+   > **Tip**: If you cannot find a driver for your database, then probably there is no suitable driver, and you need to
+   create one. Please see the [Database Drivers](Drivers-Management) article.
 
-5. **Test the Connection (Optional)**:
-   - Before finalizing the connection, you have the option to test it.
-   - Click the `Test` button to ensure the connection parameters are correct.
+3. Enter all necessary details in the form fields provided. For detailed steps on filling out these fields, refer to
+   the [section below](#configuring-connection-settings).
 
-6. **Finalize and Create the Connection**:
-   - Once all details are in place, click the `Create` button.
+   ![](images/connection_management/enter-details.png)
 
-7. **Access and Modify Connection**:
-   - The newly created connection will be visible in the connection navigator menu.
-   - To edit the connection details:
-     - Click on the context button next to the connection name.
-     - Select `Edit Connection` from the dropdown menu.
+4. Test the connection (optional):
+    - Click the **Test** button to ensure the connection parameters are correct.
 
-By following these steps, users can successfully create and modify connections in the app.
+5. After confirming all details, click the **Create** button.
 
-## Connection Access Management
-If you have **admin permissions**, you'll have the capability to manage connection's permissions.
-When working with a shared connection, you will notice an `Access` tab. This is where you can manage who has access to the connection.
+6. Access and modify connection:
+    - The new connection will appear in the connection navigator menu.
+    - To edit the connection details, click the context button next to the connection name and choose
+     **Edit Connection**.
 
-## Creating a Template in the Administration Section
+   ![](images/connection_management/access-and-modify-connection.png)
 
-Before proceeding with the creation of a template, ensure that you have the necessary administrative permissions.
+#### Use the pre-configured connections
 
-### Prerequisites:
-- You must have **admin permissions** to access this feature.
+Access these connections through `${WORKSPACE}/GlobalConfiguration/.dbeaver/data-sources.json`. They are always visible
+in the [Database Navigator](Database-Navigator) and are not editable, as they are managed by administrators.
 
-### Steps to Create a Template:
+#### Use the template connections
 
-The steps are similar to connection creation; the only difference is that it must be done in the administration part, under the "Connection Templates" tab. You can learn more about creating connection templates [here](https://github.com/dbeaver/cloudbeaver/wiki/Connection-Templates-Management).
+To use and adjust template connections, refer to the guide available
+in [Connection templates management](Connection-Templates-Management) article.
 
-***
-### Shared vs Private Projects: Differences
+<!-- PRO versions: [EE, AWS, TE] start -->
 
-In our product you can create Private and Shared project
+#### Use the Cloud Explorer
 
-* Private projects are exclusive spaces owned by an individual user. They operate as personal projects, safeguarding sensitive information and allowing for undisturbed individual work.
+Cloud connections are set up through your cloud service provider and automatically populated in your navigator tree,
+based on configurations managed by the server administrator. For a comprehensive guide on configuring and managing cloud
+connections, please refer to the [Cloud Explorer](Cloud-Explorer) article.
 
-* Shared projects are collaborative hubs where multiple users have access to contribute and edit content. These projects foster teamwork.
+<!-- PRO versions: [EE, AWS, TE] end -->
 
-The choice between shared and private projects hinges on the project's nature and objectives. Whether opting for the autonomy of a private project or embracing the teamwork in a shared project, understanding these differences empowers individuals and teams to align their project management strategies with their specific needs.
+### Configuring connection settings
 
-### Create shared/private project
-If you want to be able to create private projects, your administrator must enable this feature in the **server configuration** panel:
+In the **New connection** wizard, on the Main tab, you need to set all primary connection settings.
 
-![image](https://github.com/dbeaver/cloudbeaver/assets/142215442/7c5ad2c0-a7fc-4746-973e-df0870edbdd5)
+![](images/connection_management/enter-details.png)
 
-When you create new connection, you can choose **Private** or **Shared** project, depending on the purpose for which you need to create:
+Here's what you typically need to configure:
 
-![image](https://github.com/dbeaver/cloudbeaver/assets/142215442/788b3e47-3c73-4be9-bac5-aab287680ba9)
+| Setting              | Description                                                                                                            |
+|----------------------|------------------------------------------------------------------------------------------------------------------------|
+| **Host**             | The address of your database server.                                                                                   |
+| **Port**             | The port number used to connect.                                                                                       |
+| **Database**         | The name of the database you want to connect to.                                                                       |
+| **Connection name**  | A name you choose for this connection. It shows up in the Database Navigator.                                          |
+| **Project**          | Links the connection to a specific project. You can label it as "Shared" or "Private".                                 |
+| **Description**      | A short description of the connection.                                                                                 |
+| **Authentication**   | Choose the type of authentication the database requires.                                                               |
+| **Save credentials** | An option to save your login details on your local machine for faster connections in the future.                       |
+| **Keep alive**       | The time in seconds between signals sent to keep the connection open. Set this to `0` to disable automatic keep-alive. |
 
+However, the number and type of connection properties are very dependent on the driver.
+
+#### Additional settings
+
+When setting up a new connection, you may need to configure additional options:
+
+| Additional tab        | Description                                                            |
+|-----------------------|------------------------------------------------------------------------|
+| **Driver Properties** | Each driver has its own set of additional properties.                  |
+| **SSH Tunnel**        | Configure an SSH tunnel if your database requires a secure connection. |
+| **SSL**               | Enable and configure SSL if your connection requires encryption.       |
+
+> **Tip**: For secure database connections, store your SSH credentials in `data-sources.json` as follows:
+> - **SSH Key**: Assign your SSH key to `connections.configuration.handlers.ssh_tunnel.properties.keyValue`.
+> - **SSH Username**: Store your SSH username under `connections.configuration.handlers.ssh_tunnel.user`.
+
+<!-- PRO versions: [CE, EE, AWS] start -->
+
+#### Manage access permissions
+
+In the Community, Enterprise and AWS Editions, you can manage access permissions for a database: 
+
+1. Initiate the creation of a new database connection as an administrator.
+2. Find the **Project** dropdown menu and select **Shared** project.
+3. Complete the necessary fields based on the selected type of credentials.
+4. Go to **Access** tab, click **Edit**, check the box next to their names and click the **Add** button.
+
+   ![](images/connection_management/manage-access.png)
+
+To manage access permissions for a database, ensure the **Enable private connections** setting is configured correctly
+in the **Server configuration** settings:
+
+- If **Enable private connections** is turned on, switch the project mode to **Shared** from the dropdown menu of the
+  Project settings to access the **Access** tab.
+- If **Enable private connections** is turned off, the **Access** tab is available by default.
+
+<!-- PRO versions: [CE, EE, AWS] end -->
+
+<!-- PRO versions: [TE] start -->
+
+#### Share credentials in Team Edition
+
+In the Team Edition, you can share credentials with teams.
+
+![](images/connection_management/shared-credentials.png)
+
+To create a shared connection, follow these steps:
+
+1. Start creating a new database connection.
+2. In the **Authentication** section, check the **Share credentials with teammates** checkbox.
+3. Select the required type of credentials.
+4. Navigate to the **Credentials** tab.
+5. In the **Credentials** tab, select the team with which you want to share the credentials.
+6. Fill in the necessary fields based on the selected type of credentials.
+
+<!-- PRO versions: [TE] end -->
