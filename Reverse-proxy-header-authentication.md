@@ -85,7 +85,7 @@ X-User|user login
 X-Team|user teams
 X-First-name|user profile firstname
 X-Last-name|user profile lastname
-X-Full-name progile fullname
+X-Full-name|user profile fullname
 X-Role|user roles, only for [DBeaver Team edition](https://github.com/dbeaver/team-edition-deploy)
 
 #### Header example
