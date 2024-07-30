@@ -1,41 +1,42 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Introduction](#introduction)
-  - [What is special about CloudBeaver compared to DBeaver?](#what-is-special-about-cloudbeaver-compared-to-dbeaver?)
+  - [What is special about CloudBeaver Community Edition compared to DBeaver?](#what-is-special-about-cloudbeaver-community-edition-compared-to-dbeaver?)
 - [Configuring drivers in DBeaver](#configuring-drivers-in-dbeaver)
   - [Adding driver definition in UI (optional).](#adding-driver-definition-in-ui-(optional).)
   - [Maven](#maven)
   - [Drivers and bundles](#drivers-and-bundles)
   - [Testing and contributing (optional)](#testing-and-contributing-(optional))
-- [Adding drivers in CloudBeaver](#adding-drivers-in-cloudbeaver)
-  - [Adding Maven artifact(s)](#adding-maven-artifact(s))
+- [Adding drivers in CloudBeaver Community Edition](#adding-drivers-in-cloudbeaver-community-edition)
+  - [Adding Maven artifact](#adding-maven-artifact)
   - [Include driver in server configuration](#include-driver-in-server-configuration)
 - [Deploy and test](#deploy-and-test)
 <!-- END doctoc -->
 
 
-CloudBeaver supports many popular out-of-the-box databases.  
-But sometimes you need to add a new driver - less popular than a custom driver developed by your company.  
+CloudBeaver Community Edition Edition supports many popular databases out of the box. However, there are instances where you
+need to add a new driver, especially if the database is less popular or if a custom driver has been developed by your
+company.
 
-This instruction describes how you can do it.
+This instruction describes how you can add a custom database driver to CloudBeaver Community Edition Edition.
 
 ## Introduction
 
-CB is based on the [[DBeaver |https://github.com/dbeaver/dbeaver]] platform. It reuses drivers provided by DBeaver plugins.  
+CloudBeaver Community Edition is based on the [[DBeaver |https://github.com/dbeaver/dbeaver]] platform. It reuses drivers provided by DBeaver plugins.  
 Thus, you cannot add a driver which is not configured in some DBeaver plugins.
 
-Out of the box, DBeaver supports more than 50 different database drivers. Some of them are pre-configured in CloudBeaver as well, and some are not.  
-Generally, adding a new driver in CB consists of two steps:
+Out of the box, DBeaver supports more than 50 different database drivers. Some of them are pre-configured in CloudBeaver Community Edition as well, and some are not.  
+Generally, adding a new driver in CloudBeaver Community Edition consists of two steps:
 1. Add driver in DBeaver
-2. Configure this driver in CloudBeaver
+2. Configure this driver in CloudBeaver Community Edition
 
 If a driver is already included in DBeaver, then you can skip the first step. 
 
-### What is special about CloudBeaver compared to DBeaver?
+### What is special about CloudBeaver Community Edition compared to DBeaver?
 
-DBeaver downloads database drivers (JDBC) on demand (after the first attempt to connect to the database). This approach does not work in CloudBeaver, mostly because the driver download may require some user interactions + access to external resources + some local file system permissions.  
-CloudBeaver must have all driver jars pre-downloaded in the folder set as `driversLocation` in the [[Server configuration]].  By default, it is a directory `drivers` in the root of CloudBeaver deployment.
+DBeaver downloads database drivers (JDBC) on demand (after the first attempt to connect to the database). This approach does not work in CloudBeaver Community Edition, mostly because the driver download may require some user interactions + access to external resources + some local file system permissions.  
+CloudBeaver Community Edition must have all driver jars pre-downloaded in the folder set as `driversLocation` in the [[Server configuration]].  By default, it is a directory `drivers` in the root of CloudBeaver Community Edition deployment.
 
 ## Configuring drivers in DBeaver
 
@@ -90,7 +91,7 @@ After that, you can find your driver definition in the `drivers.xml` (see [[Admi
 ### Maven
 
 All drivers need some 3rd party jar files (actual driver executable code).  
-For CloudBeaver, 3rd party jars must be in a public Maven repository (Maven Central is preferred). Line
+For CloudBeaver Community Edition, 3rd party jars must be in a public Maven repository (Maven Central is preferred). Line
 ```xml
 <file type="jar" path="maven:/org.postgresql:postgresql:RELEASE[42.2.25]">
 ```
@@ -104,7 +105,7 @@ In the driver definition example (see above), you can see two lines:
 <file type="jar" path="drivers/postgresql" bundle="drivers.postgresql"/>
 ```
 The first one refers to the actual Maven artifact. The Second one refers to some weird path `drivers/postgresql`. What does it mean?  
-The DBeaver Community does not contain any drivers' jars. It downloads them on demand. But DBeaver EE and CloudBeaver, and other products may contain drivers out of the box, so users will not need to download them.  
+The DBeaver Community does not contain any drivers' jars. It downloads them on demand. But DBeaver EE and CloudBeaver Community Edition, and other products may contain drivers out of the box, so users will not need to download them.  
 These two lines configure the driver for these two different situations. If you do not plan to include your driver configuration in DBeaver, then you may skip the first line.
 
 ### Testing and contributing (optional)
@@ -114,15 +115,17 @@ After you add your new driver in plugin.xml, you must be able to connect to your
 - Run the dbeaver executable in the product/standalone/target/products/.../dbeaver folder (path differs for different OSes).
 - Open the "New Connection" wizard. Configure your connection and click the "Test Connection" button.
 
-If everything is fine then you can create a Pull Request and contribute your changes in the main DBeaver repository. This part is optional, you can leave everything in your local version or your forked version of DBeaver. In this case, you will need to fix the CloudBeaver build script (the default build script uses the main dbeaver repository as a platform source code).
+If everything is fine then you can create a Pull Request and contribute your changes in the main DBeaver repository. This part is optional, you can leave everything in your local version or your forked version of DBeaver. In this case, you will need to fix the CloudBeaver Community Edition build script (the default build script uses the main dbeaver repository as a platform source code).
 
-## Adding drivers in CloudBeaver
+> **Tip:** For detailed guidelines, see [Contribution Guide](https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code).
 
-You need to configure the driver in CloudBeaver separately because it does not include all existing drivers from DBeaver.
+## Adding drivers in CloudBeaver Community Edition
 
-### Adding Maven artifact(s)
+You need to configure the driver in CloudBeaver Community Edition separately because it does not include all existing drivers from DBeaver.
 
-You must include a driver in the server build. All 3rd party jars must be available for the server during the startup. By default, the CB build script downloads 3rd party jars from Maven Central, but you can add a custom logic there.
+### Adding Maven artifact
+
+You must include a driver in the server build. All 3rd party jars must be available for the server during the startup. By default, the CloudBeaver Community Edition build script downloads 3rd party jars from Maven Central, but you can add a custom logic there.
 
 - Explore directory [[server/drivers|https://github.com/dbeaver/cloudbeaver/tree/devel/server/drivers]].  
 - Create a new sub-folder `new-driver-id`. You can copy-paste some existing driver directory for simplification.

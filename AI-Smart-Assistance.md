@@ -81,6 +81,15 @@ to tailor the AI integration according to specific preferences.
 
 3. Insert this key into CloudBeaver's **Engine Settings**.
 
+Here is a list of the currently supported models:
+
+- **gpt-3.5-turbo-16k**.
+- **gpt-3.5-turbo** (recommended for SQL).
+- **gpt-3.5-turbo-instruct**.
+- **gpt-4**.
+- **gpt-4-turbo**.
+- **gpt-4o**.
+
 ##### Credentials for Azure AI
 
 1. Sign up on the [Azure platform](https://azure.microsoft.com/en-us/free/).

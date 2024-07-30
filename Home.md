@@ -13,12 +13,12 @@ via a browser.
 
 - _Databases Support_: Interact with different databases through a unified
   interface. [Learn more](https://dbeaver.com/docs/cloudbeaver/Supported-databases/)
-- _Drivers Management_: Create custom drivers and edit existing ones. [Learn more](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- _Drivers Management_: Create custom drivers and edit existing ones. [Learn more](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## Secure Connectivity and Authentication
 
 - _Centralized Access_: Facilitate a centralized access management
-  system. [Learn more](Administration-Users-Provisioning) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  system. [Learn more](Administration-Users-Provisioning) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - _Connection Access Management_: Harness administrator privileges to manage user access for shared
   connections. [Learn more](Create-Connection#connection-access-management)
 
@@ -30,23 +30,23 @@ via a browser.
   highlighting. [Learn more](SQL-Editor)
 - _Script Execution_: Execute and manage scripts efficiently. [Learn more](SQL-Editor#script-execution)
 - _Data Export_: Easily export your data to various formats. [Learn more](Data-export)
-- _Data Import_: Import files into your database with ease. [Learn more](Data-import) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- _Data Import_: Import files into your database with ease. [Learn more](Data-import) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - _Data Types_: Manage and display diverse data types.
 
 ## Entity Relationship Diagrams and Visual Query Builder
 
 - _ER Diagrams_: Visualize database schemas and relationships. [Learn more](Entity-Diagrams)
-- _Visual Query Builder_: Construct complex SQL queries effortlessly. [Learn more](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- _Visual Query Builder_: Construct complex SQL queries effortlessly. [Learn more](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## Artificial Intelligence Support
 
 - _AI Smart Assistance_: Enhance your SQL development with AI-powered smart
-  completion. [Learn more](AI-Smart-Assistance) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  completion. [Learn more](AI-Smart-Assistance) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## Integrated Cloud Tools
 
-- _Cloud Explorer_: Access and manage resources from major cloud providers. [Learn more](AWS-Cloud-explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- _Cloud File Explorer_: Integrate smoothly with cloud-based file systems. [Learn more](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- _Cloud Explorer_: Access and manage resources from major cloud providers. [Learn more](AWS-Cloud-explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- _Cloud File Explorer_: Integrate smoothly with cloud-based file systems. [Learn more](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## User Interface Configuration
 
@@ -62,33 +62,33 @@ via a browser.
    - [Connection Templates Management](Connection-Templates-Management)
    - Access Management
       - [Users](Users)
-      - [Teams](Teams) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-      - [Users Provisioning](Administration-Users-Provisioning) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+      - [Teams](Teams) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Users Provisioning](Administration-Users-Provisioning) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       - [Password policy](Password-policy)
    - Authentication methods
-     - [Local Access Authentication](Local-Access-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [Local Access Authentication](Local-Access-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Anonymous Access Configuration](Anonymous-Access-Configuration)
      - [Reverse proxy header authentication](Reverse-proxy-header-authentication)
      - [LDAP](LDAP-Authentication)
-     - [Single Sign On](Single-Sign-On) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [SAML](SAML) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [OpenID](OpenID) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [AWS OpenID](AWS-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [AWS SAML](AWS-SAML-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [AWS IAM](AWS-IAM) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [AWS OpenId via Okta](AWS-OpenID-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [Snowflake SSO](Snowflake-OpenID-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [Okta OpenId](Okta-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [Cognito OpenId](Cognito-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [JWT authentication](JWT-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [NTLM](NTLM-User-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [Azure AD authentication](Azure-AD-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [Google authentication](Google-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [Single Sign On](Single-Sign-On) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [SAML](SAML) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [OpenID](OpenID) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [AWS OpenID](AWS-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [AWS SAML](AWS-SAML-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [AWS IAM](AWS-IAM) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [AWS OpenId via Okta](AWS-OpenID-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [Snowflake SSO](Snowflake-OpenID-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [Okta OpenId](Okta-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [Cognito OpenId](Cognito-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [JWT authentication](JWT-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [NTLM](NTLM-User-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [Azure AD authentication](Azure-AD-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [Google authentication](Google-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [User credentials storage](User-credentials-storage)
-   - [Cloud Explorer](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-   - [Cloud storage](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-   - [Query Manager](Query-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-   - [Drivers Management](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+   - [Cloud Explorer](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+   - [Cloud storage](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+   - [Query Manager](Query-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+   - [Drivers Management](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Supported databases](Supported-databases)
 - [Localization](CloudBeaver-localization)
 - Features
@@ -103,22 +103,22 @@ via a browser.
      - [Data Ordering](Data-Ordering)
      - [Value Panel](Value-Panel)
      - [Grouping Panel](Grouping-Panel)
-     - [Managing Charts](Managing-Charts) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [JSON and Document View](JSON-and-Document-View) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [Managing Charts](Managing-Charts) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [JSON and Document View](JSON-and-Document-View) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Data export](Data-export)
-   - [Data import](Data-import) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+   - [Data import](Data-import) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Entity Diagrams](Entity-Diagrams)
    - [SQL Editor](SQL-Editor)
      - [Query Execution Plan](Query-Execution-Plan)
-     - [Visual Query Builder](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-     - [AI Smart Assistance](AI-Smart-Assistance) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+     - [Visual Query Builder](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [AI Smart Assistance](AI-Smart-Assistance) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Log Viewer](Log-Viewer)
-   - [Query History](Query-History) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+   - [Query History](Query-History) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Resource Manager](Resource-Manager)
 
 ## Installation
 - [Installation](Run-Docker-Container)
-- [Version upgrade](CloudBeaver-EE-Upgrade) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Version upgrade](CloudBeaver-EE-Upgrade) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Workspace backup](CloudBeaver-Workspace-Backup)
 
 ## Configuration
@@ -127,7 +127,7 @@ via a browser.
 - [Configuring server datasources](Configuring-server-datasources)
    - [Connection configuration](Connection-configuration) 
 - [CloudBeaver and Nginx](CloudBeaver-and-Nginx)
-- [Domain manager](Domain-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Domain manager](Domain-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Configuring HTTPS for Jetty server](Configuring-HTTPS-for-Jetty-server)
 - [Product configuration parameters](Product-configuration-parameters)
    - [Authentication](Product-settings-authentication)
@@ -145,23 +145,23 @@ via a browser.
 
 ## CloudBeaver EE for AWS
 - [Overview](AWS-Overview)
-- [AWS Settings](AWS-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Cloud Explorer](AWS-Cloud-explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [AWS Settings](AWS-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [Cloud Explorer](AWS-Cloud-explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## CloudBeaver Enterprise Edition
 - [Overview](CloudBeaver-EE-Overview)
-- [License Management](CloudBeaver-License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [License Management](CloudBeaver-License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## Team Edition
 - [Team Edition Overview](DBeaver-TE-Overview)
-- [Getting started with Team Edition](Getting-started-with-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Team Edition Server Configuration](TE-Server-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Projects in Team Edition](Projects-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Teams in Team Edition](Teams-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Getting started with Team Edition](Getting-started-with-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [Team Edition Server Configuration](TE-Server-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [Projects in Team Edition](Projects-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [Teams in Team Edition](Teams-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Team Edition Deployment](https://github.com/dbeaver/team-edition-deploy)
-- [Roles in Team Edition](Roles-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Git integration in Team Edition](Team-Edition-Git) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-- [Datasets in Team Edition](Datasets-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+- [Roles in Team Edition](Roles-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [Git integration in Team Edition](Team-Edition-Git) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [Datasets in Team Edition](Datasets-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## Deployment
 - CloudBeaver Community
@@ -170,13 +170,13 @@ via a browser.
   - [Google Cloud](CloudBeaver-Community-deployment-in-Google-Cloud) 
   - [Microsoft Azure](CloudBeaver-Community-deployment-in-Microsoft-Azure) 
 - CloudBeaver AWS 
-  - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Docker image](CloudBeaver-AWS-deployment-from-docker-image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Docker image](CloudBeaver-AWS-deployment-from-docker-image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - CloudBeaver Enterprise 
-  - [Docker image](CloudBeaver-Enterprise-deployment-from-docker-image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [AWS AMI](CloudBeaver-Enterprise-deployment-in-AWS) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
-  - [Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;"/>
+  - [Docker image](CloudBeaver-Enterprise-deployment-from-docker-image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [AWS AMI](CloudBeaver-Enterprise-deployment-in-AWS) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - Deployment options 
   - [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration) 
   - [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)

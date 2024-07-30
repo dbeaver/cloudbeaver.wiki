@@ -2,7 +2,6 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
-- [Java](#java)
 - [Libraries](#libraries)
 - [Supported databases](#supported-databases)
 <!-- END doctoc -->
@@ -11,17 +10,16 @@
 ## Overview
 
 The CloudBeaver server is a Java application. It is based on the OSGI framework and utilizes several Eclipse bundles.
+
+> **Important:** CloudBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to
+purchase a separate Java license to use CloudBeaver.
+
 Back-end parts depend on [DBeaver](https://github.com/dbeaver/dbeaver). 
+
 DBeaver is a multiplatform desktop application. It is also based on OSGI/Eclipse.  
-Cloudbeaver uses a "headless" part of it - everything related to database connectivity and project management.
+CloudBeaver uses a "headless" part of it - everything related to database connectivity and project management.
 
-In order to build a CloudBeaver server you need to build DBeaver first. All DBeaver artefacts will be put in a local Maven repository so that CloudBeaver will see its dependencies. You can see `deploy/build.sh` script for details.
-
-## Java
-
-DBeaver relies on Java 11 language level and compile target.  
-However, the default Java version is [OpenJDK 11](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot).
-Maven 3.6+ is our default Java build system.  
+> **Tip:** For information on building and deploying, see [Build and Deploy](Build-and-deploy).
 
 ## Libraries
 
@@ -34,11 +32,5 @@ Maven 3.6+ is our default Java build system.
 
 ## Supported databases
 
-In the CloudBeaver Community we support only free and open-source databases. Such as:
-- PostgreSQL
-- MySQL
-- MariaDB
-- SQLite
-- Firebird
-
-We will add [more database drivers](https://github.com/dbeaver/cloudbeaver/wiki/Supported-databases)  support in future versions.
+In the CloudBeaver Community we support only free and open-source databases. For more information,
+see [Supported databases](Supported-databases#supported-databases)

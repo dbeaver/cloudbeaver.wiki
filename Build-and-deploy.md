@@ -27,6 +27,9 @@ This build process is relatively complicated (and also consists of two parts).
 - [Yarn](https://classic.yarnpkg.com/en/docs/install#windows-stable) (1.22.x)
 - [NPM](https://www.npmjs.com/get-npm) + [Lerna](https://www.npmjs.com/package/lerna)
 
+> **Important:** CloudBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to
+purchase a separate Java license to use CloudBeaver.
+
 #### Install prerequisites on Ubuntu:
 
 Add Node.js (version 20.x) and Yarn 1.22.x version repo:

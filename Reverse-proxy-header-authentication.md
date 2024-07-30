@@ -85,7 +85,6 @@ X-User|user login
 X-Team|user teams
 X-First-name|user profile firstname
 X-Last-name|user profile lastname
-X-Full-name|user profile fullname
 X-Role|user roles, only for [DBeaver Team edition](https://github.com/dbeaver/team-edition-deploy)
 
 #### Header example
@@ -95,7 +94,7 @@ header authentication enabled, the following HTTP headers should be set in the r
 
 ```
 X-User: newuser
-X-Team: user|admin
+X-Role: user|admin
 X-First-name: John
 X-Last-name: Smith
 ```
