@@ -59,12 +59,14 @@
    - [Data import](Data-import) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Entity Diagrams](Entity-Diagrams)  
    - [SQL Editor](SQL-Editor)
+     - [SQL Formatting](SQL-Formatting)
      - [Query Execution Plan](Query-Execution-Plan)
      - [Visual Query Builder](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [AI Smart Assistance](AI-Smart-Assistance) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Log Viewer](Log-Viewer)
    - [Query History](Query-History) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Resource Manager](Resource-Manager)
+   - [Session Manager](Session-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 #### Installation
 - [Installation](Run-Docker-Container)

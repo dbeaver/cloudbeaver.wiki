@@ -1,0 +1,48 @@
+<!-- META products: [EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Supported databases](#supported-databases)
+- [How to use](#how-to-use)
+<!-- END doctoc -->
+
+
+### Overview
+
+The **Session Manager** in CloudBeaver allows you to view and search for active database sessions.
+
+### Supported databases
+
+- **Altibase**
+- **Amazon Redshift**
+- **Db2 for LUW**
+- **Exasol**
+- **Greenplum**
+- **MariaDB**
+- **Microsoft SQL Server**
+- **MongoDB**
+- **MySQL**
+- **Oracle Database**
+- **PostgreSQL**
+
+### How to use
+
+To open the **Session Manager**:
+
+1) In the [**Database Navigator**](Database-Navigator), navigate to your desired database.
+
+2) Right-click and select **Session Manager**.
+
+![](images/session_manager/session-manager.png)
+
+Once you have opened the **Session Manager**, you will have an ability to view all active database sessions.
+
+For more detailed information, click the context menu button on a session and select **Show in value panel** from the
+context menu:
+
+Available tabs:
+
+- **Details**: Detailed information about the session. 
+- **Query**: A summary of the SQL query associated with the session.
+
+![](images/session_manager/session-manager-value-panel.png)

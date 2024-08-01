@@ -3,6 +3,7 @@
 #### Table of contents
 - [Overview](#overview)
     - [Opening the Resource Manager](#opening-the-resource-manager)
+      - [Resource manager settings menu](#resource-manager-settings-menu)
     - [Saving a script](#saving-a-script)
     - [Opening a script](#opening-a-script)
     - [Deleting a script](#deleting-a-script)
@@ -33,6 +34,21 @@ The Resource Manager panel will appear to the right of the SQL Editor.
 The panel contains the list of saved user’s scripts in ascending order. Every script has the context menu with tools.
 
 ![sql_scripts_manager](https://github.com/dbeaver/cloudbeaver/wiki/images/resource_manager/sql_scripts_manager.png)
+
+#### Resource manager settings menu 
+
+The Settings menu gives access to additional tools of the Resource Manager tree. To open it, press the Settings button
+in the upper left corner of the Resource Manager.
+
+The table below describes each tool within the Resource Manager:
+
+| Tool             | Description                                                                                                                                                                                                                     |
+|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Filter           | Allows for script search within the Resource Manager. Activate the Filter switch to access the filter field and enter the script name to display relevant scripts. The search is limited to scripts that are currently visible. |
+| Show collapsed   | An additional setting for the Filter. When enabled, the search will include scripts within collapsed directories that the user has previously expanded.                                                                         |
+| Save tree state  | Preserves the state of the Resource Manager tree view after refreshing the browser page. This setting is enabled by default.                                                                                                    |
+| Folders          | Displays only the top level of folders. The full path to a folder is shown as breadcrumbs. When a user double-clicks on a script, the path to it is displayed in the Resource Manager tree.                                     |
+| Group by Project | Omits project names from the Resource Manager tree view, simplifying the display of scripts and folders.                                                                                                                        |
 
 ### Saving a script
 To save an SQL script to the Resource Manager, press the Save button ![Resource Manager Save button](https://github.com/dbeaver/cloudbeaver/wiki/images/resource_manager/rm_save.png) on the left SQL Editor toolbar:

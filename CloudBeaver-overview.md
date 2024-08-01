@@ -45,7 +45,7 @@ buttons:
 - **[Database Navigator](Database-Navigator)**: Provides a tree structure view of all the databases you have access to,
   allowing you to navigate through schemas, tables, and other database objects.
 - **[Query History](Query-History)**: Records the queries you have executed and allows you to revisit and analyze them.
-- **Scripts viewer**: Manages and organizes your SQL scripts.
+- **[Scripts viewer](Resource-Manager)**: Manages and organizes your SQL scripts.
 - **[Cloud Storage](Cloud-Storage)**: Enables you to interact with files stored in cloud services.
 - **Log viewer**: Displays the CloudBeaver logs. 
 - **[Datasets viewer](Datasets-in-Team-Edition)**: Presents the list of saved Datasets.
