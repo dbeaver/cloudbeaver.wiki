@@ -7,6 +7,7 @@
   - [Use the template connections](#use-the-template-connections)
   - [Use the Cloud Explorer](#use-the-cloud-explorer)
 - [Configuring connection settings](#configuring-connection-settings)
+  - [Expert settings](#expert-settings)
   - [Additional settings](#additional-settings)
   - [Manage access permissions](#manage-access-permissions)
   - [Share credentials in Team Edition](#share-credentials-in-team-edition)
@@ -77,19 +78,26 @@ In the **New connection** wizard, on the Main tab, you need to set all primary c
 
 Here's what you typically need to configure:
 
-| Setting              | Description                                                                                                            |
-|----------------------|------------------------------------------------------------------------------------------------------------------------|
-| **Host**             | The address of your database server.                                                                                   |
-| **Port**             | The port number used to connect.                                                                                       |
-| **Database**         | The name of the database you want to connect to.                                                                       |
-| **Connection name**  | A name you choose for this connection. It shows up in the Database Navigator.                                          |
-| **Project**          | Links the connection to a specific project. You can label it as "Shared" or "Private".                                 |
-| **Description**      | A short description of the connection.                                                                                 |
-| **Authentication**   | Choose the type of authentication the database requires.                                                               |
-| **Save credentials** | An option to save your login details on your local machine for faster connections in the future.                       |
-| **Keep alive**       | The time in seconds between signals sent to keep the connection open. Set this to `0` to disable automatic keep-alive. |
+| Setting                                   | Description                                                                                                            |
+|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
+| **Host**                                  | The address of your database server.                                                                                   |
+| **Port**                                  | The port number used to connect.                                                                                       |
+| **Database**                              | The name of the database you want to connect to.                                                                       |
+| **Connection name**                       | A name you choose for this connection. It shows up in the Database Navigator.                                          |
+| **Project**                               | Links the connection to a specific project. You can label it as "Shared" or "Private".                                 |
+| **Description**                           | A short description of the connection.                                                                                 |
+| **Authentication**                        | Choose the type of authentication the database requires.                                                               |
+| **Save credentials for the current user** | An option to save your login details on your local machine for faster connections in the future.                       |
+| **Keep alive**                            | The time in seconds between signals sent to keep the connection open. Set this to `0` to disable automatic keep-alive. |
 
-However, the number and type of connection properties are very dependent on the driver.
+#### Expert settings
+
+| Setting                     | Description                                                                                                                                             |
+|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Keep alive (in seconds)** | Sets the interval in seconds for sending signals to keep the connection active. Set to `0` to disable.                                                  |
+| **Auto commit**             | Automatically commits changes during a transaction if enabled. For more information, see [Auto and Manual commit](SQL-Editor#auto-and-manual-commit) |
+
+> **Note:** The number and type of connection properties are very dependent on the driver.
 
 #### Additional settings
 
@@ -125,6 +133,10 @@ in the **Server configuration** settings:
   Project settings to access the **Access** tab.
 - If **Enable private connections** is turned off, the **Access** tab is available by default.
 
+> **Note:** For Private projects, credentials saved during connection creating or database login are stored permanently
+> for the current user. For Shared projects, credentials saved while creating a connection are available to all users
+> with access, but if saved during login, they are retained only for the current session.
+
 <!-- PRO versions: [CE, EE, AWS] end -->
 
 <!-- PRO versions: [TE] start -->
@@ -143,5 +155,9 @@ To create a shared connection, follow these steps:
 4. Navigate to the **Credentials** tab.
 5. In the **Credentials** tab, select the team with which you want to share the credentials.
 6. Fill in the necessary fields based on the selected type of credentials.
+
+> **Note:** For Private projects, credentials saved during connection editing or database login are permanently stored
+> for the current user. In Shared projects, credentials saved during connection editing are accessible to all users with
+> access.
 
 <!-- PRO versions: [TE] end -->

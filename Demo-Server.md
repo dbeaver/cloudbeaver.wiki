@@ -1,41 +1,35 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Pre-configured databases access:](#pre-configured-databases-access:)
+- [Overview](#overview)
+- [Demo server](#demo-server)
 - [Custom connections](#custom-connections)
 - [Security](#security)
 <!-- END doctoc -->
 
 
-We host a demo server where you can see what CloudBeaver looks in real life.
+### Overview
 
-It is a simple server with a few sample databases.
+CloudBeaver's demo server offers a comprehensive preview of the functionalities available in CloudBeaver Enterprise.
+This initial experience allows you to explore the software using pre-configured databases.
 
-[Demo Server](https://demo.cloudbeaver.io) - https://demo.cloudbeaver.io
+### Demo server
 
-#### Pre-configured databases access:
+Access the demo server at [https://demo.cloudbeaver.io](https://demo.cloudbeaver.io). The server comes pre-installed
+with the following databases:
 
-Database | User | Password
----|---|---
-SQLite | n/a | n/a
-MySQL | demo | demo
-PostgreSQL | demo | demo
+- MongoDB
+- MySQL
+- PostgreSQL
+- SQLite
 
-#### Custom connections
+### Custom connections
 
-CloudBeaver does not store/cache your credentials or any user data. 
-You could try to connect to some of your databases using the Custom connection wizard.  
+The demo server does not support the creation of custom connections. To utilize CloudBeaver with your own databases, you
+must install CloudBeaver within your infrastructure. For more information, see [Build and Deploy](Build-and-deploy).
 
-*Warning: it is not secure to open direct access to your database so do not use this on databases with sensitive data.  
-The Demo server is for testing only.*
+### Security
 
-If you want to use CloudBeaver with your real databases then [[deploy it in your infrastructure|Build-and-deploy]].
-
-#### Security
-
-We did not pay too much attention on the Demo server security.  
-It is a completely isolated server with no sensitive data.  
-But you could try to hack it - please do it gently and please let us know if you will find any security holes.  
-Thank you ;-)
-
-**Have fun!**
+The demo server is not focused on security measures and contains no sensitive data. It operates in a completely isolated
+environment. If you identify any security vulnerabilities, please report them through
+our [GitHub issues page](https://github.com/dbeaver/cloudbeaver/issues).

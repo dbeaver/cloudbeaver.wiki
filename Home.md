@@ -9,6 +9,9 @@ via a browser.
 
 <div align="center"><img src="images/cloudbeaver-head.png" width="300"/></div>
 
+> **Tip:** For a practical demonstration of CloudBeaver's capabilities, please refer to our demo server. For more
+> information, see [Demo Server](Demo-Server).
+
 ## Multiple Database Support and Drivers Management
 
 - _Database Support_: Interact with different databases through a unified

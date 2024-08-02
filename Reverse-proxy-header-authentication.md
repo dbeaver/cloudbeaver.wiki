@@ -3,10 +3,10 @@
 #### Table of contents
 - [Overview](#overview)
 - [Configuration Steps](#configuration-steps)
-  - [Step 1: Enabling Reverse proxy authentication](#step-1--enabling-reverse-proxy-authentication)
-  - [Step 2.1: Reverse proxy identity provider configuration in Community Edition](#step-2.1--reverse-proxy-identity-provider-configuration-in-community-edition)
-  - [Step 2.2: Reverse proxy identity provider configuration in Enterprise and Team Editions](#step-2.2--reverse-proxy-identity-provider-configuration-in-enterprise-and-team-editions)
-  - [Step 3: Configuring default HTTP header fields](#step-3--configuring-default-http-header-fields)
+  - [Enabling Reverse proxy authentication](#enabling-reverse-proxy-authentication)
+  - [Reverse proxy identity provider configuration in Community Edition](#reverse-proxy-identity-provider-configuration-in-community-edition)
+  - [Reverse proxy identity provider configuration in Enterprise and Team Editions](#reverse-proxy-identity-provider-configuration-in-enterprise-and-team-editions)
+  - [Configuring default HTTP header fields](#configuring-default-http-header-fields)
   - [Header example](#header-example)
 <!-- END doctoc -->
 
@@ -18,7 +18,7 @@ authenticate users via specific HTTP header fields.
 
 ### Configuration Steps
 
-#### Step 1: Enabling Reverse proxy authentication
+#### Enabling Reverse proxy authentication
 
 1. As an administrator, navigate to the **Settings -> Server configuration**.
 
@@ -28,7 +28,7 @@ authenticate users via specific HTTP header fields.
 
 3. Save changes.
 
-#### Step 2.1: Reverse proxy identity provider configuration in Community Edition
+#### Reverse proxy identity provider configuration in Community Edition
 
 To configure reverse proxy authentication, follow these steps:
 
@@ -62,8 +62,10 @@ To configure reverse proxy authentication, follow these steps:
 > **Important**: Ensure you include the mandatory fields **id**, **provider**, and **displayName**. The `provider` name
 > must be set to `reverseProxy`.
 
-#### Step 2.2: Reverse proxy identity provider configuration in Enterprise and Team Editions
-To configure reverse proxy authentication in the Enterprise and Team Editions of CloudBeaver using the graphical user interface (GUI), follow these steps:
+#### Reverse proxy identity provider configuration in Enterprise and Team Editions
+
+To configure reverse proxy authentication in the Enterprise and Team Editions of CloudBeaver using the graphical user
+interface (GUI), follow these steps:
 
 1) Log in as an administrator.
 2) Navigate to **Settings -> Server configuration** in the CloudBeaver interface.
@@ -75,17 +77,18 @@ To configure reverse proxy authentication in the Enterprise and Team Editions of
 ![reverse proxy provider creation](images/authentication/reverse_proxy/reverse-proxy-identity-provider-creation.png)
 
 
-#### Step 3: Configuring default HTTP header fields
+#### Configuring default HTTP header fields
 
 Configure the standard HTTP header fields as follows:
 
-Header|Description
-----|-----
-X-User|user login
-X-Team|user teams
-X-First-name|user profile firstname
-X-Last-name|user profile lastname
-X-Role|user roles, only for [DBeaver Team edition](https://github.com/dbeaver/team-edition-deploy)
+| Header         | Description                                                                                 |
+|----------------|---------------------------------------------------------------------------------------------|
+| `X-User`       | user login                                                                                  |
+| `X-Team`       | user teams                                                                                  |
+| `X-First-name` | user profile firstname                                                                      |
+| `X-Last-name`  | user profile lastname                                                                       |
+| `X-Full-name`  | user profile fullname                                                                       |
+| `X-Role`       | user roles, only for [DBeaver Team edition](https://github.com/dbeaver/team-edition-deploy) |
 
 #### Header example
 
@@ -94,7 +97,7 @@ header authentication enabled, the following HTTP headers should be set in the r
 
 ```
 X-User: newuser
-X-Role: user|admin
+X-Team: user|admin
 X-First-name: John
 X-Last-name: Smith
 ```

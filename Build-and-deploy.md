@@ -19,6 +19,9 @@ It consists of two parts:
 
 This build process is relatively complicated (and also consists of two parts).
 
+> **Tip:** For a practical demonstration of CloudBeaver Enterprise Edition's capabilities, please refer to our demo
+> server. For more information, see [Demo Server](Demo-Server).
+
 ### Prerequisites
 
 - [Java 17](https://adoptium.net/)

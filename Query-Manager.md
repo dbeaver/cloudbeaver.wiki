@@ -1,5 +1,5 @@
-<!-- META products: [EE, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -51,6 +51,13 @@ The Query Manager offers several features to enhance usability:
 - **Search Functionality**: Use the **Search** function to locate specific queries by entering SQL text in
   the Search field above the table.
 
+- **Query Manager Options**: Customize view and behavior settings by clicking the **Query Manager Options**
+  button ![](images/query_manager/query-manager-options-button.png). For more information,
+  see [Query Manager Options](#query-manager-options).
+
+- **Column Manager**: Customize columns using the **Column Manager**
+  button ![](images/query_manager/column-manager-button.png).
+
 - **Refresh Query Manager**: Manually update the data displayed in the Query Manager by clicking the **Refresh**
   button ![](images/query_manager/refresh-button.png) located in the toolbar.
 
@@ -91,7 +98,6 @@ Control visibility of different system object types involved in the queries:
 | Option           | Description                                          |
 |------------------|------------------------------------------------------|
 | **Sessions**     | Include queries related to user sessions.            |
-| **Transactions** | Include queries that are part of transactions.       |
 | **Queries**      | Include individual query executions.                 |
 
 #### Filter by date
