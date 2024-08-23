@@ -55,6 +55,7 @@
      - [Grouping Panel](Grouping-Panel)
      - [Managing Charts](Managing-Charts) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [JSON and Document View](JSON-and-Document-View) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [Working with GIS data](Working-with-Spatial-GIS-data)
    - [Data export](Data-export)
    - [Data import](Data-import) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Entity Diagrams](Entity-Diagrams)  
