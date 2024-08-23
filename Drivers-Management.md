@@ -87,7 +87,8 @@ To access all filter options, click the filter button:
 
 ![](images/drivers_management/drivers-filters.png)
 
-> **Note:** Drivers can be disabled in the **Server configuration** tab.
+> **Note:** Drivers can be disabled in the **Server configuration** tab. For more information,
+> see [Server configuration administration](Server-configuration-administration#disabled-drivers).
 
 <!-- PRO versions: [EE, TE] start -->
 

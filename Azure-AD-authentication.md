@@ -40,9 +40,12 @@ To do this, you must have:
 This step is required for users to be able to use the authorization through Azure AD. However, it might not work immediately as you will need to configure the provider.
 
 1. Log into CloudBeaver as an administrator
-2. Go to the Administration menu and enable **Azure AD** in the Server configuration tab.
+2. Go to the Administration menu and enable **Azure** in the Server configuration tab.
 
 ![](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/identify_providers/aad/aad_switcher.png)
+
+> **Tip:** For more information, see [Server configuration administration](Server-configuration-administration#services-integration)
+
 
 # Azure Active Directory Configuration
 

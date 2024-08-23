@@ -25,6 +25,8 @@ Then enable 'Cloud storage' in the Server configuration. Ensure that the relevan
 
 ![File systems - server configuration](https://github.com/dbeaver/cloudbeaver/assets/139753579/6b213700-883c-4f4c-b874-7a9df02d647d)
 
+> **Tip:** For more information, see [Server configuration administration](Server-configuration-administration#services-integration)
+
 Navigate to the Tools menu on the main page of the app. Check the 'Cloud storage' option.
 
 ![File systems - main page](https://github.com/dbeaver/cloudbeaver/assets/139753579/b388a731-17a1-4b57-a38d-c2f040b615f7)
