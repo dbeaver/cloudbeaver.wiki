@@ -21,13 +21,13 @@ feature allows administrators to create and manage Teams effectively, grouping u
 project-based permissions and credential sharing.
 
 In the Team Edition, the process of managing team memberships differs slightly between the web and desktop
-versions, primarily in the user interface layout.
+interfaces, primarily in the user interface layout.
 
 ### Team creation
 
 To create a new Team, follow these steps:
 
-**Web version:**
+**Web interface:**
 
 ![](images/team_creation/te-team-creation.png)
 
@@ -35,7 +35,7 @@ To create a new Team, follow these steps:
 2. Click on the **+ Add** button.
 3. Fill in the necessary details in the provided fields.
 
-**Desktop version:**
+**Desktop interface:**
 
 ![](images/team_creation/te-desktop-team-creation.png)
 
@@ -46,12 +46,12 @@ To create a new Team, follow these steps:
 5. After creating the Team, select it from the list.
 6. Fill in the necessary details for the selected Team.
 
-| Field Name                                | Description                                                 | Additional Info                                                                              |
-|-------------------------------------------|-------------------------------------------------------------|----------------------------------------------------------------------------------------------|
-| **Team ID** (only in the web version)     | A unique identifier for the Team.                           |                                                                                              |
-| **Team Name**                             | The name of the Team.                                       |                                                                                              |
-| **Description** (only in the web version) | A brief description of the Team and its purpose.            |                                                                                              |
-| **Parameters**                            | Additional parameters based on the authentication provider. | Read more about [Integration with Identity Providers](#integration-with-identity-providers). |
+| Field Name                                  | Description                                                 | Additional Info                                                                              |
+|---------------------------------------------|-------------------------------------------------------------|----------------------------------------------------------------------------------------------|
+| **Team ID** (only in the web interface)     | A unique identifier for the Team.                           |                                                                                              |
+| **Team Name**                               | The name of the Team.                                       |                                                                                              |
+| **Description** (only in the web interface) | A brief description of the Team and its purpose.            |                                                                                              |
+| **Parameters**                              | Additional parameters based on the authentication provider. | Read more about [Integration with Identity Providers](#integration-with-identity-providers). |
 
 ### Predefined Team types
 
@@ -92,7 +92,7 @@ refreshing the Team memberships.
 
 ### User Management
 
-**Web version:**
+**Web interface:**
 
 In the **Users** tab, administrators can manage Team memberships:
 
@@ -101,7 +101,7 @@ In the **Users** tab, administrators can manage Team memberships:
 
 ![](images/team_creation/te-add-users-to-the-team.png)
 
-**Desktop version:**
+**Desktop interface:**
 
 In the **Administration** window, administrators can manage Team memberships:
 
@@ -118,7 +118,7 @@ Navigate to the **Teams -> Users** tab, here you can use the **Supervisor** chec
 supervisors. Supervisors can view their team's queries in the [Query Manager](Query-Manager).
 
 > **Note**: The checkbox for assigning supervisor roles is exclusive to the web interface, but the capabilities granted
-> by this permission are accessible in both the web and desktop versions.
+> by this permission are accessible in both the web and desktop interfaces.
 
 After you have been assigned as a supervisor, you can view your team's queries by following these steps:
 
@@ -129,7 +129,7 @@ After you have been assigned as a supervisor, you can view your team's queries b
 
 ### Project Management
 
-**Web version:**
+**Web interface:**
 
 In the **Projects** tab, administrators can manage which projects are available to the Team:
 
@@ -138,7 +138,7 @@ In the **Projects** tab, administrators can manage which projects are available 
 
 ![](images/team_creation/te-add-projects-to-the-team.png)
 
-**Desktop version:**
+**Desktop interface:**
 
 In the **Projects** tab, administrators can manage which projects are available to the Team:
 

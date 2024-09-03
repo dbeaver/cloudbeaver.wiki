@@ -1,5 +1,4 @@
-<!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+<!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -13,6 +12,7 @@
 - [Connection management](#connection-management)
 <!-- END doctoc -->
 
+
 ### Overview
 
 The CloudBeaver provides a team management feature, allowing administrators to create and manage teams. This feature is
@@ -24,19 +24,19 @@ integral for organizing users into groups and controlling their access to variou
 
 To create a new team, follow these steps:
 
-1. Navigate to the **Settings -> Administration -> Access Management -> Teams**.
+1. Navigate to the **Settings -> Administration -> Users and Teams -> Teams**.
 2. Click on the **+ Add** button.
 3. Fill in the necessary details in the provided fields.
 
 ![](images/team_creation/team-creation.png)
 
-| Field Name      | Description                                                 | Additional Info                                                                              |
-|-----------------|-------------------------------------------------------------|----------------------------------------------------------------------------------------------|
-| **Team ID**     | A unique identifier for the team.                           |                                                                                              |
-| **Team Name**   | The name of the team.                                       |                                                                                              |
-| **Description** | A brief description of the team and its purpose.            |                                                                                              |
-| **Permissions** | Specifies the level of access the team has.                 | **Admin Full Access** checkbox provides complete access to CloudBeaver configuration.        |
-| **Parameters**  | Additional parameters based on the authentication provider. | Read more about [Integration with Identity Providers](#integration-with-identity-providers). |
+| Field Name                       | Description                                                 | Additional Info                                                                              |
+|----------------------------------|-------------------------------------------------------------|----------------------------------------------------------------------------------------------|
+| **Team ID**                      | A unique identifier for the team.                           |                                                                                              |
+| **Team Name**                    | The name of the team.                                       |                                                                                              |
+| **Description**                  | A brief description of the team and its purpose.            |                                                                                              |
+| **Permissions**                  | Specifies the level of access the team has.                 | **Admin Full Access** checkbox provides complete access to CloudBeaver configuration.        |
+| **Parameters** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | Additional parameters based on the authentication provider. | Read more about [Integration with Identity Providers](#integration-with-identity-providers). |
 
 > **Note**: 
 > - The **Parameters** section is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview)
@@ -52,6 +52,8 @@ CloudBeaver includes two predefined Team types:
 |---------|------------------------------------------------------------------------------------------------------------------------------------|
 | `admin` | Members of this Team have full administrative privileges within CloudBeaver.                                                       |
 | `user`  | This Team is for regular users. Administrators assign access to databases (in **Team Edition**, access to projects) to this team.  |
+
+<!-- PRO versions: [EE, AWS, TE] start -->
 
 ### Integration with Identity Providers
 
@@ -75,6 +77,8 @@ roles and groups defined by your identity provider to manage Team memberships au
 Once the integration is set up, whenever a user authenticated by the configured identity provider logs into CloudBeaver,
 the application will check for matching identity attributes. If there is a match with any of the defined parameters
 within CloudBeaver's Teams, the user will be automatically assigned to the appropriate Team.
+
+<!-- PRO versions: [EE, AWS, TE] end -->
 
 #### Updating Team memberships
 

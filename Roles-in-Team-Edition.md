@@ -20,6 +20,8 @@ Roles in DBeaver Team Edition are designed to manage user access effectively and
 administrators to assign specific functionalities and access levels to different users, ensuring each team member has
 the necessary tools while maintaining tight control over sensitive data. 
 
+> **Tip:** For more information on settings Roles, see [Role management](Role-Management).
+
 Roles are structured in a tiered manner, each encompassing the functionalities of more task-specific roles:
 
 ### Administrator

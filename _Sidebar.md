@@ -12,7 +12,7 @@
    - [Connection Templates Management](Connection-Templates-Management)
    - Access Management
       - [Users](Users)
-      - [Teams](Teams) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Teams](Teams)
       - [Users Provisioning](Administration-Users-Provisioning) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       - [Password policy](Password-policy)
    - Authentication methods
@@ -41,6 +41,8 @@
    - [Drivers Management](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Supported databases](Supported-databases)
 - [Localization](CloudBeaver-localization)
+- [Accessibility](Accessibility-Guide)
+- [Keyboard shortcuts](Shortcuts)
 - Features
    - [Create Connection](Create-Connection)
    - [Database navigator](Database-Navigator)
@@ -55,7 +57,7 @@
      - [Grouping Panel](Grouping-Panel)
      - [Managing Charts](Managing-Charts) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [JSON and Document View](JSON-and-Document-View) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [Working with GIS data](Working-with-Spatial-GIS-data)
+     - [Working with GIS data](Working-with-spatial-GIS-data)
    - [Data export](Data-export)
    - [Data import](Data-import) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Entity Diagrams](Entity-Diagrams)  
@@ -76,7 +78,8 @@
 
 #### Configuration
 - [Server configuration](Server-configuration)
-   - [Query manager database configuration](Query-manager-database-configuration)  
+   - [Query manager database configuration](Query-manager-database-configuration)
+   - [Server database](Server-Database)
 - [Configuring server datasources](Configuring-server-datasources)
    - [Connection configuration](Connection-configuration) 
 - [CloudBeaver and Nginx](CloudBeaver-and-Nginx)
@@ -113,6 +116,7 @@
 - [Teams in Team Edition](Teams-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Team Edition Deployment](https://github.com/dbeaver/team-edition-deploy)
 - [Roles in Team Edition](Roles-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Role management](Role-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Git integration in Team Edition](Team-Edition-Git) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Datasets in Team Edition](Datasets-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 

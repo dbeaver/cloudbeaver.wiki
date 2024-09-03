@@ -27,7 +27,7 @@ The server configuration is in the JSONC format (JSON with comments and without 
 Additionally, configuration parameters can be specified in the file `workspace/.data/.cloudbeaver.runtime.conf`. It is convenient because the workspace can be deployed as a shared docker volume. `.cloudbeaver.runtime.conf` has the same structure as `cloudbeaver.conf`. However, it has a higher priority than `cloudbeaver.conf`.   
 
 
-Typical configuration:
+Default configuration:
 ```js
 {
     server: {
