@@ -44,7 +44,7 @@ After successful authentication with the administrator account, you can enter th
 On the administration page, select the **Connection Templates** tab. On the **Connection Templates** tab, you can create or delete templates. You can read more about it [here](https://github.com/dbeaver/cloudbeaver/wiki/Connection-Templates-Management).
 
 ### Access Management
-On the administration page, select the **Access Management** tab. On the **Users** tab, you can create, delete, and edit users. You can read more about it [here](https://github.com/dbeaver/cloudbeaver/wiki/Users).
+On the administration page, select the **Users and Teams** tab. On the **Users** tab, you can create, delete, and edit users. You can read more about it [here](https://github.com/dbeaver/cloudbeaver/wiki/Users).
 
 ### Server configuration
 On the administration page, select the **Server configuration** tab. On the **Server configuration** tab, you can edit the base application settings. You can read more about it [here](https://github.com/dbeaver/cloudbeaver/wiki/Server-configuration-administration).

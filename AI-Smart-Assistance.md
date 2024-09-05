@@ -47,7 +47,7 @@ To activate the AI features in CloudBeaver, configure the API token:
 
 For instructions on utilizing the AI features, visit the [AI Smart completion usage](#ai-smart-completion-usage) section.
 
-![AI Settings](https://github.com/dbeaver/cloudbeaver/wiki/images/ai/ai-settings-administration.png)
+![AI Settings](images/ai/ai-settings-administration.png)
 
 #### Data privacy
 
@@ -154,13 +154,13 @@ To interact with databases using the **AI Smart completion** feature:
 
 2.  Click on the **AI smart completion** icon ![](images/ai/ai_smart_assistance_10.png)located in the left toolbar of the **SQL Editor**. 
 
-![AI Settings](https://github.com/dbeaver/cloudbeaver/wiki/images/ai/ai-sql-editor-trigger.png)
+![AI Settings](images/ai/ai-sql-editor-trigger.png)
 
 3.  Input your natural language request in the **AI smart completion** window.
 
 4.  Click **Translate** to obtain the SQL query.
 
-![AI Settings](https://github.com/dbeaver/cloudbeaver/wiki/images/ai/ai-sql-editor-prompt-dialog.png)
+![AI Settings](images/ai/ai-sql-editor-prompt-dialog.png)
 
 ##### Accessing prompts history
 

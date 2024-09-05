@@ -25,7 +25,7 @@ desktop interfaces, primarily due to the user interface layout.
 
 **Web interface:**
 
-1. As an administrator, begin the user creation workflow. Navigate to **Settings -> Administration -> Access Management
+1. As an administrator, begin the user creation workflow. Navigate to **Settings -> Administration -> Users and Teams
    -> Users**.
 2. Click on the **+ Create** button to start creating a new user.
 3. Select the desired role from the dropdown menu labeled **Role**.
@@ -54,7 +54,7 @@ user.
 
 **Web interface:**
 
-1. As an administrator, navigate to **Settings -> Administration -> Access Management -> Users**.
+1. As an administrator, navigate to **Settings -> Administration -> Users and Teams -> Users**.
 2. Find the needed user.
 3. Select the desired role from the dropdown menu labeled **Role**.
 
