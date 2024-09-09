@@ -2,59 +2,65 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
-  - [Description](#description)
-  - [Structure](#structure)
-  - [Shortcuts](#shortcuts)
+- [Object tree](#object-tree)
+- [Context menu](#context-menu)
+- [Shortcuts](#shortcuts)
 <!-- END doctoc -->
 
 
-## Overview
+### Overview
 
-### Description
-The Database Navigator is the main tool to work with the structure and content of databases. It is located on the left-hand side of the page and has [the toolbar](https://github.com/dbeaver/cloudbeaver/wiki/DB-Navigator-toolbar), [the Settings menu](https://github.com/dbeaver/cloudbeaver/wiki/DB-Navigator-Settings-menu) and a tree of objects.
+The Database Navigator is a primary interface component for managing database structures and contents. It is positioned
+on the left-hand side of the application window. Key elements of the Database Navigator
+include the Toolbar, the Settings menu, and a hierarchical Object tree.
 
-![navigator_view](https://github.com/dbeaver/cloudbeaver/wiki/images/navigator_view.png)
+> For details about the options available in the Toolbar and the Settings menu,
+> see [the Toolbar](DB-Navigator-toolbar) and [the Settings menu](DB-Navigator-Settings-menu) guides.
 
-### Structure
+![](images/navigator-view.png)
 
-The Database Navigator contains a tree of objects. Each object in the tree has its own context menu. The tree can contain the following objects:
+### Object tree
 
--   Folders 
+The Database Navigator displays a hierarchical tree that includes the following types of objects:
 
--   Database connections
+- **Folders**
+- **Database connections**
+    - **Database objects** (varying by database type, such as Tables, Views, Indexes, etc.)
 
--   Database objects - various depending on the database type, such as Tables, Views, Indexes, etc.
+> **Tip:** You can store Database connections in folders. For more information,
+> see [Database Navigator folders](DB-Navigator-folders).
 
-To open the context menu for an object, hover your cursor over the object in the Database Navigator and click the sandwich button to the right of the object.
+### Context menu
 
-The following table summarizes the context menu items for all types of objects that may appear in the tree. Note that the presence or absence of the context menu items for an object depends on the database and object types.
+To access the context menu for an object, hover your cursor over the object in the Database Navigator and click the
+sandwich button to the right of the object. You can also access the context menu by right-clicking on the object in the
+Database Navigator.
 
-| Menu item       | Description                                                                                                                                                                                                                |
-|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Open            | Opens an object in a separate Document viewer                                                                                                                                                                              |
-| SQL Editor      | Opens a new SQL Editor for the connection                                                                                                                                                                                  |
-| Connection view | Changes the view of the Database Navigator                                                                                                                                                                                   |
-| Edit Connection | Opens the Connection Configuration window that allows the configuration of connection settings                                                                                                                                      |
-| Disconnect      | Disconnects from the database                                                                                                                                                                                              |
-| Delete          | Deletes an object.<br/> **WARNING!** The Delete menu item removes the object not only from the tree but from the database itself or the file system, and this action is irreversible.                              |
-| Refresh         | Refreshes the object’s subnodes – mostly used for refreshing schemas                                                                                                                                                           |
-| Rename          | Opens the Rename dialog box for an object                                                                                                                                                                                  |
-| Generate SQL    | Opens a submenu on which you can select the type of SQL query to generate:<br/>- SELECT<br/>- INSERT<br/>- UPDATE<br/>- DELETE<br/>- MERGE<br/>- DDL<br/> Clicking one of the items (for example INSERT) generates a relevant query in a separate window |
-| Export          | Opens the Export window for table data export                                                                                                                                                                              |
+The table below summarizes the available context menu items for each object type within the tree. The availability of
+these items depends on the specific database and object types.
 
-**To establish a database connection**, do one of the following:
+| Menu item            | Description                                                                                                                                                                                                                  |
+|----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Open**             | Opens an object in a separate Document viewer.                                                                                                                                                                               |
+| **Filter**           | Allows inclusion or exclusion of database objects based on specified criteria. You can apply masks (`%`, `_` and `*`) to define these criteria.                                                                              |
+| **SQL Editor**       | Opens a new SQL Editor for the connection. For more information, see [SQL Editor](SQL-Editor).                                                                                                                            |
+| **Connection view**  | Changes the view of the Database Navigator. For more information, see [Simple and advanced view](Simple-and-Advanced-View).                                                                                               |
+| **Edit Connection**  | Opens the Connection Configuration window that allows the configuration of connection settings. For more information, see [Connection Configuration](Create-Connection#configuring-connection-settings).                  |
+| **Disconnect**       | Disconnects from the database.                                                                                                                                                                                               |
+| **Disconnect all**   | Disconnects all database connections.                                                                                                                                                                                        |
+| **Delete**           | Deletes an object <sup>*</sup>.                                                                                                                                                                                              |
+| **Refresh**          | Refreshes the object’s subnodes – mostly used for refreshing schemas.                                                                                                                                                        |
+| **Rename**           | Opens the Rename dialog box for an object.                                                                                                                                                                                   |
+| **Generate SQL**     | Opens a submenu on which you can select the type of SQL query to generate: `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `MERGE`, DDL. Clicking one of the items (e.g., `INSERT`) generates a relevant query in a separate window. |
+| **Export**           | Opens the Export window for table data export. For more information, see [Data Export](Data-export).                                                                                                                      |
 
-- open the connection;
-
-- expand the connection in the Database Navigator;
-
-- open the SQL Editor for the connection.
-
-Users can store connections in [folders](https://github.com/dbeaver/cloudbeaver/wiki/DB-Navigator-folders).
+> <sup>*</sup> **Important:** The **Delete** action is irreversible and will remove the object from both the navigator tree and the
+> database or file system permanently.
 
 ### Shortcuts
-| Shortcut                         | Description                       |
-|----------------------------------|-----------------------------------|
-| Ctrl + F                         | Filtering elements in tree        |
-| Ctrl + Shift + ,                 | Link with Editor                  |
-| Ctrl + Shift + /                 | Collapse all                      |
+
+| Shortcut                     | Description      |
+|------------------------------|------------------|
+| <kbd>Ctrl + F</kbd>          | Enable filtering |
+| <kbd>Ctrl + Shift + ,</kbd>  | Link with editor |
+| <kbd>Ctrl + Shift + /</kbd>  | Collapse all     |

@@ -1,56 +1,75 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Database Navigator folders](#database-navigator-folders)
+- [Overview](#overview)
+- [Managing connections and folders](#managing-connections-and-folders)
+  - [Folder creation](#folder-creation)
+  - [Adding connections to folders](#adding-connections-to-folders)
+  - [Moving connections](#moving-connections)
+  - [Creating and managing subfolders](#creating-and-managing-subfolders)
+  - [Renaming a folder](#renaming-a-folder)
+  - [Deleting a folder](#deleting-a-folder)
+  - [Refreshing folder content](#refreshing-folder-content)
 <!-- END doctoc -->
 
 
-## Database Navigator folders
+### Overview
 
-Users can conveniently use folders to group and store connections in the Navigator tree.
+Users can conveniently group and store connections using folders in the Database Navigator. Folders can be created
+by any logged-in user in the Private project, and by administrators in the Shared project.
 
-Any logged user can create folders for their connections in the Private project.
+### Managing connections and folders
 
-Administrators can also create folders for shared connections in the Shared project. Folders for connections will only be available in the Navigator tree. The Connection Management view in the Administration will remain unchanged. 
+#### Folder creation
 
-Both, Private and Shared, projects are completely independent and it is not possible to move connections and folders between them.
-Any number of connections and other folders can be placed in one folder.
+To create a folder in the Database Navigator, follow these steps:
 
-To create a folder in the Database Navigator:
-1. Click a connection in the Navigator tree, then press the New folder button on the top Navigator toolbar.
+1. Press the **New folder** button on the top Navigator toolbar.
 
-![new_folder_button](https://github.com/dbeaver/cloudbeaver/wiki/images/navigator_folders/new_folder_button.png)
+   ![](images/navigator_folders/new_folder_button.png)
 
-2. Enter a folder name in the pop up dialog box and press the Create button.
+2. Enter a folder name in the popup dialog box and press the **Create** button.
 
-![new_folder_name](https://github.com/dbeaver/cloudbeaver/wiki/images/navigator_folders/new_folder_name.png)
+   ![](images/navigator_folders/new_folder_name.png)
 
-**Note**: a folder name can contain letters, numbers and the following symbols: _-$.()@. The folder name must be unique in the project. But a subfolder can have the same name as a folder at a level above.
-If a user uses unsupported characters or a non-unique name for the folder, an error message will appear and the user will need to change the name in order to create or rename the folder.                                         
+   > **Note:** Folder names may not contain the following symbols `?`, `U`, `[`, `^`, `/`, `:`, `'`, `"`, `\`, `<`,
+   > `>`, `|`, `?`, `]`, `+`,`*` and cannot start with a `.`. Each folder name must be unique within the project.
+   > If a user attempts to use unsupported characters or a non-unique name, an error message will prompt a name change.
 
-The new empty folder will appear in the Navigator tree. You can then place connections in this new folder. Just drag and drop the connection into it.                          
+   > **Tip:** If the option to enable private connections is activated in the [settings](Server-configuration-administration),
+   > you can select whether folders are shared or private during creation.
 
-![connection_in_the_folder](https://github.com/dbeaver/cloudbeaver/wiki/images/navigator_folders/connection_in_the_folder.png)
+#### Adding connections to folders
 
-Once a connection is placed into a folder, the information about it appears in the connection window.
+To add a connection to a folder, drag and drop the connection into the folder. The connection will then appear in the
+Database Navigator within the folder.
 
-![connection_dialog_with_folder](https://github.com/dbeaver/cloudbeaver/wiki/images/navigator_folders/connection_dialog_with_folder.png)
+![](images/navigator_folders/connection_in_the_folder.png)
+
+#### Moving connections
 
 To move a connection out of a folder, drag and drop it above the list of Navigator objects.
 
-![move_connection_from_a_folder](https://github.com/dbeaver/cloudbeaver/wiki/images/navigator_folders/move_connection_from_a_folder.png)                                                                                               
+![](images/navigator_folders/move_connection_from_a_folder.png)
 
-If you want to place a subfolder in a folder:
-drag and drop a folder into another folder or 
-click on a folder and create a new one.The created folder will be placed in the selected folder.
+#### Creating and managing subfolders
 
-If you want to move a subfolder out of a folder, drag and drop it above the list of Navigator objects or into another folder.
+To create a subfolder, drag and drop one folder into another, or click on a folder and create a new one. To move a
+subfolder, drag and drop it above the list of Navigator objects or into another folder.
 
-If you want to rename a folder, select Rename from the folder context menu and change the name in the pop up dialog box.
+#### Renaming a folder
 
-![navigator_folder_context_menu](https://github.com/dbeaver/cloudbeaver/wiki/images/navigator_folders/navigator_folder_context_menu.png) 
+To rename a folder, select **Rename** from the folder's context menu and change the name in the popup dialog box.
 
-To delete a folder, select Delete from the folder context menu and confirm the action in the pop up dialog box. 
-**Note**: only the folder and subfolders in it will be deleted. All the folder’s connections remain in the Navigator tree.
+![](images/navigator_folders/navigator_folder_context_menu.png)
 
-If you want to update a folder's content, select Refresh from the folder context menu.
+#### Deleting a folder
+
+To delete a folder, select **Delete** from the folder context menu and confirm the action in the popup dialog box.
+
+> **Note**: Deleting a folder will only remove the folder and any subfolders. All connections will remain in the
+> Database Navigator.
+
+#### Refreshing folder content
+
+To update a folder's content, select **Refresh** from the folder context menu.

@@ -19,7 +19,7 @@ Within the file browser, you can interact with it like a regular file system, al
 ![File systems - operations](https://github.com/dbeaver/cloudbeaver/assets/139753579/1e6f23f1-5684-45ba-addc-82c4486c15a8)
 
 ### Configure the Cloud storage
-To gain access to your storage, you should create a cloud configuration - [AWS](https://github.com/dbeaver/cloudbeaver/wiki/AWS-Settings) or [GCP](https://github.com/dbeaver/cloudbeaver/wiki/Google-authentication). 
+To gain access to your storage, you should create a cloud configuration - [AWS](AWS-Settings) or [GCP](Google-authentication). 
 
 Then enable 'Cloud storage' in the Server configuration. Ensure that the relevant service (AWS, GCP) is also enabled.
 

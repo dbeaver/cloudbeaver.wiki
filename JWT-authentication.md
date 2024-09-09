@@ -2,88 +2,119 @@
 **Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [JWT Token configuration](#jwt-token-configuration)
-    - [Enabling JWT Token authentication](#enabling-jwt-token-authentication)
-    - [Configuring identity provider](#configuring-identity-provider)
-    - [Testing JWTToken authentication](#testing-jwttoken-authentication)
-    - [instruction on what parameters to record in fields in case of encoded token](#instruction-on-what-parameters-to-record-in-fields-in-case-of-encoded-token)
+- [Overview](#overview)
+- [Configuration steps](#configuration-steps)
+  - [Step 1: Enabling JWT authentication](#step-1--enabling-jwt-authentication)
+  - [Step 2: Create JWT](#step-2--create-jwt)
+  - [Step 3: Adding an Identity Provider](#step-3--adding-an-identity-provider)
+  - [Step 4: Insert JWT in browser cookies](#step-4--insert-jwt-in-browser-cookies)
+  - [Step 5: Logging in](#step-5--logging-in)
 <!-- END doctoc -->
 
-# JWT Token configuration
-### Enabling JWT Token authentication
+### Overview
 
-Go to the Administration menu and enable **JWT Token** in the Server configuration tab.
-![image](https://github.com/dbeaver/cloudbeaver/assets/142215442/2b5118a2-bff9-4389-adb6-a3eadc8d6a71)
+In CloudBeaver and Team Edition, you can use JWT (JSON Web Tokens) authentication to securely exchange claims between
+the client and the server. This method allows you to authenticate using JWTs, which the server validates to grant access
+to its resources. This article outlines the basic settings necessary for JWT authentication in CloudBeaver and Team
+Edition.
 
-### Configuring identity provider
+> For more information on JWT standards, see [JWT official documentation](https://datatracker.ietf.org/doc/html/rfc7519)
 
-1. Create your jwt token necessarily with a valid and secure secret (big enough)
+### Configuration steps
 
-You can use our template for the payload:
-`{"email": "example@emal.com", "firstName": "Test", "lastName": "User"}`
+#### Step 1: Enabling JWT authentication
 
-In this template you can change/add the attributes as you want, but you will need to set them in point 2
+1. As an administrator, navigate to the **Settings -> Server configuration**.
 
-2. Go to the Identity Providers tab and create a new configuration using the JWT Token details.
+2. Locate the **JWT** option and activate this setting to allow JWT authentication.
 
-<img width="981" alt="Screenshot 2024-02-20 at 12 53 10 PM" src="https://github.com/dbeaver/cloudbeaver/assets/142215442/f3f88de5-4ac1-40e7-8b83-ffc85e8bfc63">
+    ![](images/authentication/jwt/jwt-enable.png)
 
-* **Cookie name** - is the name of the cookie that you will pass to your browser
-* **Email attribute** - is the name of the email attribute in your jwtToken, 'email' by default
-* **Team attribute** - is the name of the team attribute in your jwtToken, 'team' by default
-* **First name attribute** - is the name of the first name attribute in your jwtToken, 'firstName' by default
-* **Last name attribute** - is the name of the last name attribute in your jwtToken, 'lastName' by default
-* **Public key** - must be specified if you have encrypted your jwt token (carefully it is not a Secret key).
-* **Secret key** - parameter, specified when creating a jwt token, must be large enough and secure, otherwise it will be considered invalid (256 bit), e.g. on jwt.io:
+3. Save changes.
 
-![image](https://github.com/dbeaver/cloudbeaver/assets/142215442/35ee540d-f8f7-4c8e-ba01-8baddde883a1)
+#### Step 2: Create JWT
 
-### Testing JWTToken authentication
+1. Create the payload of your JWT. Use the template below and modify its values according to your needs:
 
-In order to test your authentication, you'll need to:
-1. Create a jwt token on jwt.io or any other method
-> Encrypt it if you need to do so
-### instruction on what parameters to record in fields in case of encoded token
-* 1.1. Private Key - in the case of encryption we write in the Secret key
-  The private key must 
+   ```json
+   {
+     "email": "example@email.com",
+     "firstName": "Name",
+     "lastName": "Surname",
+     "team": "user"
+   }
+   ```
+   
+   > **Tip:** For more information on teams, see [Teams](Teams) article.
 
-  begin with -----BEGIN PRIVATE KEY-----
+   Alongside the payload, create a sufficiently large and secure secret key. Here is an example of a robust secret key:
 
-  end -----END PRIVATE KEY-----
+   ```
+   8Sa8sdfkj980stCLyV6XICnI2TLoFcgzwtwgX94joMiaMnB8PTft6EDBXBqJpiIieeg7b26b9oiXKUx0Os9i1lmGDi1hpB2eOIiVuLQNxAZ9CMdSctnchzprIjgnKOeKaYHjUVZpNlnckxcOzzix4hLPsdfsdfsdffq2WyFNJ2Juw1OnEedA8MbgzSyfqbL0s02gXHLiRdakxbhsWg6NVvUMMTcsDLQZDxAzvLPD0MtKEIy6Vn8kSC0icog5Q187Uw0swlxNNAnt82cLcBaOwoHUFUOjZet3Rdu
+   ```
 
-  you can insert the key with or without these captions.
+2. Generate your JWT.
 
-* 1.2. Public Key - in the case of coding, we write in the Public key
+   > **Tip:** You can use [jwt.io](https://jwt.io). Enter the payload data in the `PAYLOAD:DATA` section and your secret
+   key in the `VERIFY SIGNATURE` section. `Jwt.io` will automatically create the encoded JWT for you.
 
-  The public key must 
+   ![](images/authentication/jwt/jwt-generation.png)
 
-  begin with -----BEGIN PUBLIC KEY-----
+#### Step 3: Adding an Identity Provider
 
-  end -----END PUBLIC KEY-----
+1. As an administrator, navigate to **Settings -> Identity Providers**.
 
-  you can insert the key with or without these captions.
+2. Click on the **+ Add** button.
 
-> You only need to specify the keys when encrypting 
+3. Fill in the following fields:
 
+    ![](images/authentication/jwt/jwt-identity-provider.png)
 
-2. Insert your jwtToken into your browser cookie, for example for google chrome:
+   | Field                     | Description                                                                                       |
+   |---------------------------|---------------------------------------------------------------------------------------------------|
+   | **Provider**              | Select `JWT` from the dropdown menu.                                                              |
+   | **ID**                    | Enter a unique identifier for the configuration.                                                  |
+   | **Configuration name**    | Enter a descriptive name for this configuration.                                                  |
+   | **Description**           | Provide a brief description of this identity provider configuration.                              |
+   | **Icon URL**              | Enter the URL of an icon to represent this provider.                                              |
+   | **Disabled**              | Leave unchecked to enable this identity provider.                                                 |
+   | **Cookie Name**           | Set the name of the cookie to store the JWT.                                                      |
+   | **Email Attribute**       | Specify the custom attribute that represents the user's email. Default value: `"email"`.          |
+   | **Team Attribute**        | Specify the custom attribute that represents the user's team. Default value: `"team"`.            |
+   | **First Name Attribute**  | Specify the custom attribute that represents the user's first name. Default value: `"firstName"`. |
+   | **Last Name Attribute**   | Specify the custom attribute that represents the user's last name. Default value: `"lastName"`.   |
+   | **Jwk token**             | Enable option for decrypting incoming tokens.                                                     |
+   | **Public Key**            | Enter the public key for validating the JWT signature.                                            |
+   | **Secret Key**            | Enter the secret key used in [Step 2](#step-2-create-jwt).                                        |
+   | **Use additional header** | Enable if additional headers for the JWT authentication requests.                                 |
+   | **Team Header**           | Set the custom header to be used for the team verification.                                       |
+   | **Decrypt RSA256 Header** | Enable if RSA256 decryption of the header is required.                                            |
+   | **Public Key RSA**        | Enter the RSA public key for additional security checks.                                          |
 
-2.1. Press F12 on Windows or CTRL + SHIFT + C on Linux, also you can right click on the page and click inspect
-2.2. Choose **Application** -> **Cookies** on your website
+   > **Tip:** You can insert the Public key with the `-----BEGIN PUBLIC KEY-----` and `-----END PUBLIC KEY-----`
+   headers, or without them.
 
-![Untitled](https://github.com/dbeaver/cloudbeaver/assets/142215442/a8a325de-cf4b-4d44-a98f-9164b70049ad)
-2.3. Add your cookie with your cookie name 
+4. Click on the **Create** button.
 
-![image](https://github.com/dbeaver/cloudbeaver/assets/142215442/d3d30409-6677-4803-ad78-eef8d5d72b47)
+#### Step 4: Insert JWT in browser cookies
 
-2.4. Insert your cookie name as name, and your jwt token as value, example:
+You need to insert the JWT into your browser cookies at this step. Below is a straightforward method to achieve this:
 
-![image](https://github.com/dbeaver/cloudbeaver/assets/142215442/6bd3b912-56b7-44b2-a70b-ba5449ee7172)
+1. Access the developer tools in your web browser. This is generally achieved by right-clicking on a web page and
+   selecting **Inspect** or by using shortcuts like <kbd>F12</kbd>.
 
-3. Refresh your page
+2. In the developer tools, go to the **Application** tab. Here, locate the **Cookies** section under the **Storage**
+   header on the left. This section allows you to view and manipulate cookies related to the current website.
 
-![image](https://github.com/dbeaver/cloudbeaver/assets/142215442/82ecc621-18b4-498d-9b18-e342ff678084)
+3. Add your cookie:
+    - Click on the **Add new** button in the cookies panel.
+    - In the `Name` field, enter the **Cookie Name**, used in [Step 3](#step-3-adding-an-identity-provider).
+    - In the `Value` field, paste your JWT token, generated in [Step 2](#step-2-create-jwt).
 
+4. After inputting your cookie's name and value, save the changes.
 
-***
-If you initially go in with a customized JWT and passed the jwt Token via cookie, you don't need to refresh the page, it will already use it, in my example setting up a manual jwt Token substitution
+#### Step 5: Logging in
+
+By entering the JWT token into the cookie, users can automatically authenticate upon visiting the CloudBeaver/Team
+Edition login page. This method eliminates the need for refreshing the page or manually logging in each time, providing
+a seamless access experience to the application.

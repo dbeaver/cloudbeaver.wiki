@@ -2,23 +2,50 @@
 **Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Authentication](#authentication)
-- [Federated Authentication](#federated-authentication)
-- [Regions](#regions)
+- [Overview](#overview)
+- [Steps to configure AWS services](#steps-to-configure-aws-services)
+  - [Access server configuration](#access-server-configuration)
+  - [Configure an Identity Provider](#configure-an-identity-provider)
+  - [Configure AWS regions](#configure-aws-regions)
 <!-- END doctoc -->
 
-## Authentication
-To get access to the AWS Services from the CloudBeaver you need to authenticate to your AWS Account. All CloudBeaver AWS settings will depend on this AWS account permissions. <u>You will not be able to change entered AWS credentials after the end of configuration process.</u> Also, these credentials will be automatically assigned to the administrator in CloudBeaver. We highly recommend to create a special AWS user with all required permissions for the administrator account.<br>
-You can learn more about AWS Authentication [[here|AWS-IAM]].
+### Overview
 
-![](images/AWS-settings-authentication.png)
+This article guides you through the initial steps to configure AWS integration in CloudBeaver. 
+Once AWS integration is configured, you can access [Cloud Explorer](Cloud-Explorer), and 
+[Cloud Storage](Cloud-Storage).
 
-## Federated Authentication
-Here you can setup a proxy user to be able to connect to the AWS Services via SSO. You can learn more about it in [[this article|Single-Sign-On]].
+### Steps to configure AWS services
 
-![](images/AWS-settings-sso.png)
+<!-- PRO versions: [EE, TE] start -->
 
-## Regions
-When you view your AWS Resources in the CloudBeaver, you see only the resources that are tied to the AWS Regions that you specified in this step. For example, when you search for the AWS databases in [[Cloud Explorer|AWS-Cloud-explorer]], you see only the databases that exist in these specific regions. Regions can be configurated later in the [[Administration|Administration]] section.
+#### Access server configuration
 
-![](images/AWS-settings-regions.png)
+1. As an administrator, go to **Settings -> Server Configuration (tab) -> Configuration**.
+2. Find the **AWS** checkbox and activate it.
+
+> **Tip:** For users of the AWS Edition, activating **AWS** is not required as it comes pre-enabled.
+
+![](images/aws/aws-access-server-configuration.png)
+
+<!-- PRO versions: [EE, TE] end -->
+
+#### Configure an Identity Provider
+
+Configuring an Identity Provider is essential for authenticating and authorizing user access to AWS resources.
+
+> For a list of available Identity Providers and detailed configuration instructions,
+> see [Authentication Methods](Authentication-methods).
+
+![](images/aws/configure-an-identity-provider.png)
+
+#### Configure AWS regions
+
+1. Go to **Settings -> AWS Settings (tab)**.
+2. Choose the AWS Region or Regions where your resources are located.
+3. Click **Save** to confirm and apply your region settings.
+
+![](images/aws/configure-aws-regions.png)
+
+> **Tip:** The GovCloud checkbox allows you to access AWS regions that are specifically isolated to host sensitive data
+> and regulated workloads in compliance with U.S. government security and compliance requirements. 

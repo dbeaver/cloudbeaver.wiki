@@ -23,8 +23,8 @@
 
 ### Overview
 
-CloudBeaver provides various authentication methods, configurable by administrators. These settings can be accessed and
-modified via **Settings -> Administration -> Server Configuration**, either during initial setup or at any later time.
+CloudBeaver provides various authentication methods, configurable by administrators in the **Settings ->
+Administration -> Server Configuration**. These settings apply to logging into the CloudBeaver interface.
 
 ### CloudBeaver Community Edition authentication types
 

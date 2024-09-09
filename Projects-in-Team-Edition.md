@@ -6,10 +6,12 @@
     - [Create new Project](#create-new-project)
     - [Edit access](#edit-access)
     - [Delete Project](#delete-project)
+    - [Importing Projects](#importing-projects)
   - [How to switch between Projects](#how-to-switch-between-projects)
   - [Multiple Projects](#multiple-projects)
   - [Private Project](#private-project)
 <!-- END doctoc -->
+
 
 ## Overview
 
@@ -101,6 +103,11 @@ To delete a project:
 1. As administrator, navigate to the **Projects** view.
 2. Select the project you wish to remove, right-click on it, and click **Delete** button.
 3. Confirm the deletion to permanently remove the project.
+
+#### Importing Projects
+
+Administrators can import projects from DBeaver Community, Lite, Enterprise, or Ultimate editions into Team Edition. 
+For more information, see [Team Edition Migration](https://dbeaver.com/docs/dbeaver/Team-Edition-Migration/#migration-steps).
 
 ### How to switch between Projects
 
