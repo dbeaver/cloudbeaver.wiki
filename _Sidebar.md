@@ -9,6 +9,7 @@
 - [Demo Server](Demo-Server)
 - Administration
    - [Server configuration](Server-configuration-administration)
+   - [Create Connection](Create-Connection)
    - [Connection Templates Management](Connection-Templates-Management)
    - Access Management
       - [Users](Users)
@@ -55,12 +56,13 @@
      - [Data Ordering](Data-Ordering)
      - [Value Panel](Value-Panel)
      - [Grouping Panel](Grouping-Panel)
+     - [Result details Panel](Result-Details-Panel) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Managing Charts](Managing-Charts) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [JSON and Document View](JSON-and-Document-View) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Working with GIS data](Working-with-spatial-GIS-data)
    - [Data export](Data-export)
-   - [Data import](Data-import) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-   - [Entity Diagrams](Entity-Diagrams)  
+   - [Data import](Data-import)
+   - [Entity Diagrams](Entity-Diagrams) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [SQL Editor](SQL-Editor)
      - [SQL Formatting](SQL-Formatting)
      - [Query Execution Plan](Query-Execution-Plan)
@@ -81,7 +83,6 @@
    - [Query manager database configuration](Query-manager-database-configuration)
    - [Server database](Server-Database)
 - [Configuring server datasources](Configuring-server-datasources)
-   - [Connection configuration](Connection-configuration) 
 - [CloudBeaver and Nginx](CloudBeaver-and-Nginx)
 - [Domain manager](Domain-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Configuring HTTPS for Jetty server](Configuring-HTTPS-for-Jetty-server)
@@ -109,7 +110,7 @@
 - [License Management](CloudBeaver-License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 #### Team Edition
-- [Team Edition Overview](DBeaver-TE-Overview)
+- [Team Edition Overview](DBeaver-TE-Overview) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Getting started with Team Edition](Getting-started-with-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Team Edition Server Configuration](TE-Server-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Projects in Team Edition](Projects-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>

@@ -33,12 +33,12 @@ via a browser.
   highlighting. [Learn more](SQL-Editor)
 - _Script Execution_: Execute and manage scripts efficiently. [Learn more](SQL-Editor#script-execution)
 - _Data Export_: Easily export your data to various formats. [Learn more](Data-export)
-- _Data Import_: Import files into your database with ease. [Learn more](Data-import) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- _Data Import_: Import files into your database with ease. [Learn more](Data-import)
 - _Data Types_: Manage and display diverse data types.
 
 ## Entity Relationship Diagrams and Visual Query Builder
 
-- _ER Diagrams_: Visualize database schemas and relationships. [Learn more](Entity-Diagrams)
+- _ER Diagrams_: Visualize database schemas and relationships. [Learn more](Entity-Diagrams) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - _Visual Query Builder_: Construct complex SQL queries effortlessly. [Learn more](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## Artificial Intelligence Support
@@ -62,6 +62,7 @@ via a browser.
 - [Demo Server](Demo-Server)
 - Administration
    - [Server configuration](Server-configuration-administration)
+   - [Create Connection](Create-Connection)
    - [Connection Templates Management](Connection-Templates-Management)
    - Access Management
       - [Users](Users)
@@ -97,7 +98,6 @@ via a browser.
 - [Accessibility](Accessibility-Guide)
 - [Keyboard shortcuts](Shortcuts)
 - Features
-   - [Create Connection](Create-Connection)
    - [Database navigator](Database-Navigator)
      - [DB Navigator toolbar](DB-Navigator-toolbar)
      - [DB Navigator Settings menu](DB-Navigator-Settings-menu)
@@ -108,12 +108,13 @@ via a browser.
      - [Data Ordering](Data-Ordering)
      - [Value Panel](Value-Panel)
      - [Grouping Panel](Grouping-Panel)
+     - [Result details Panel](Result-Details-Panel) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Managing Charts](Managing-Charts) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [JSON and Document View](JSON-and-Document-View) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Working with Spatial Geographic Information System (GIS) data](Working-with-spatial-GIS-data)
    - [Data export](Data-export)
-   - [Data import](Data-import) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-   - [Entity Diagrams](Entity-Diagrams)
+   - [Data import](Data-import)
+   - [Entity Diagrams](Entity-Diagrams) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [SQL Editor](SQL-Editor)
      - [SQL Formatting](SQL-Formatting)
      - [Query Execution Plan](Query-Execution-Plan)
@@ -134,7 +135,6 @@ via a browser.
    - [Query manager database configuration](Query-manager-database-configuration)
    - [Server database](Server-Database)
 - [Configuring server datasources](Configuring-server-datasources)
-   - [Connection configuration](Connection-configuration) 
 - [CloudBeaver and Nginx](CloudBeaver-and-Nginx)
 - [Domain manager](Domain-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Configuring HTTPS for Jetty server](Configuring-HTTPS-for-Jetty-server)
@@ -162,7 +162,7 @@ via a browser.
 - [License Management](CloudBeaver-License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## Team Edition
-- [Team Edition Overview](DBeaver-TE-Overview)
+- [Team Edition Overview](DBeaver-TE-Overview) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Getting started with Team Edition](Getting-started-with-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Team Edition Server Configuration](TE-Server-Configuration) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Projects in Team Edition](Projects-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>

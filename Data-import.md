@@ -1,4 +1,4 @@
-<!-- META products: [EE, AWS, TE] -->
+<!-- META products: [CE, EE, AWS, TE] -->
 **Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents

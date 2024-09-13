@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
