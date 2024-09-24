@@ -94,7 +94,6 @@ via a browser.
    - [Query Manager](Query-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Drivers Management](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Supported databases](Supported-databases)
-- [Localization](CloudBeaver-localization)
 - [Accessibility](Accessibility-Guide)
 - [Keyboard shortcuts](Shortcuts)
 - Features
@@ -141,7 +140,7 @@ via a browser.
 - [Product configuration parameters](Product-configuration-parameters)
    - [Authentication](Product-settings-authentication)
    - [Theming](Product-settings-theming)
-   - [Localization](Product-settings-localization)
+   - [Localization](CloudBeaver-localization)
    - [Database Navigator](Product-settings-navigation-tree)
    - [Data Editor](Product-settings-data-spreadsheet)
    - [SQL Editor](Product-settings-sql-editor)

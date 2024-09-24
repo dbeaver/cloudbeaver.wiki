@@ -1,49 +1,86 @@
 <!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Preparing for localization changes](#preparing-for-localization-changes)
+  - [Registering a new language](#registering-a-new-language)
+  - [Making changes](#making-changes)
+  - [Special formatting considerations](#special-formatting-considerations)
+  - [Submitting changes](#submitting-changes)
+  - [Pull request approval process](#pull-request-approval-process)
+<!-- END doctoc -->
 
-Not all localization comes from the Cloudbeaver source code. Some of it comes from the backend side. So, if you want to, for example, to change or create localization for database objects, you need to do it in another repository, at https://github.com/dbeaver/dbeaver. Here is a guide to how you can contribute to DBeaver's localization https://github.com/dbeaver/dbeaver/wiki/Localization.   To create or improve localization for the Cloudbeaver interface, follow these steps:
 
-_Note_: The images below are taken from [Fork](https://git-fork.com/). You can use another application to create pull-requests.
+### Overview
 
-1. Open https://github.com/dbeaver/cloudbeaver and fork repository
+CloudBeaver, as an open-source project, welcomes contributions from the community. If you're interested in adding or
+improving localization, you have the opportunity to enhance accessibility and usability for users worldwide. Here are
+the steps to help you contribute your own localizations to the CloudBeaver interface.
 
-![Screenshot 2021-08-12 at 15 14 33](https://user-images.githubusercontent.com/51405061/129194932-622192b0-a718-4575-ba8d-b4c526293932.png)
+### Preparing for localization changes
 
-2. Clone the forked repository https://github.com/.../cloudbeaver to your local system.
+1. Fork the [CloudBeaver repository](https://github.com/dbeaver/cloudbeaver) on GitHub.
+2. Clone your fork to your local system.
+3. Create a new branch specifically for your localization changes, for example, `italian-localization`.
 
+#### Registering a new language
 
-![3](https://user-images.githubusercontent.com/51405061/128645747-5d9ebd7b-1a3f-4357-adf0-01b2b82a6299.png)
+CloudBeaver allows you to add support for new languages by registering additional localization files. Follow the steps
+below to add new language:
 
-3. Create a new branch from _devel_ branch (name it, for example, italian-localization).
+1. Navigate to the desired package where you want to add the new language. Localization files are typically located in
+   the `locales` folder under `[package-name]/src/locales`.
 
-![4](https://user-images.githubusercontent.com/51405061/128645746-9581157f-3baa-44c7-a6b3-a25a2aa992b5.png)
+   Duplicate the existing `en.ts` file and rename it to `[locale-code].ts` (e.g., `it.ts` for Italian).
 
-4. Go to the local repository and find the localization files you want to translate.
+2. Open the newly created file and translate the tokens to the desired language. Each token is structured
+   as `['token-name', 'token-value']`. Modify the `'token-value'` to reflect your translation.
 
-In Cloudbeaver, all translatable resources are located in the locales folder. The path to the folder is `[package-name]\src\locales\[locale-code].ts`.<br/>
-Create a copy of `en.ts` file in the package you want to change the localization in and name it `[locale-code].ts` (e.g. `it.ts` for Italian)
+3. To register the new language in CloudBeaver, find the `LocalizationService.ts` (or similarly named service) in the
+   same package.
 
-Example: `../repository_name/webapp/packages/core-localization/src/locales`
+   Add a switch case for the `[locale-code]` following the format of the existing languages.
 
-5. Open the created file and translate the tokens to your language. Change _EN_ on `[locale-code]` in the top of the file `export const defaultENLocale` => `export const defaultITLocale`.
+4. Commit your changes to your branch and push them back to your repository.
 
-Here is the structure of the language tokens: `['token-name', 'token-value']`. You only need to change the second part: `'token-value'`. For example, if you wanted to translate the _Loading..._ token, which is `['ui_processing_loading', 'Loading...']`, it would look like this: `['ui_processing_loading', 'Caricamento in corso...']`.
+#### Making changes
 
-6. Find localization service (`LocalizationService.ts` or similar service name) in same package you just created localization file. Then register new locale analogously to other ones in the file. Use `[locale-code]` for this switch case
+To update existing translations, follow these steps:
 
-7. Open the branch changes and _stage_ them
+1. Navigate to the package where the localization needs modification. Translatable resources are stored in the `locales`
+   folder under `[package-name]/src/locales/[locale-code].ts`.
 
-![Screenshot 2021-08-12 at 15 16 59](https://user-images.githubusercontent.com/51405061/129195225-f18201dc-4323-43cb-b521-eb7a48d18152.png)
+2. Open the localization file for your target language.
 
-8. Commit the changes
+3. Each token is structured as `['token-name', 'token-value']`. Locate the token you want to modify and update
+   the `'token-value'` with the correct translation.
 
-![Screenshot 2021-08-12 at 15 19 08](https://user-images.githubusercontent.com/51405061/129195517-dfc52cef-e9a2-46d1-81a5-4e176f5265ac.png)
+4. Commit your changes to your branch and push them back to your repository.
 
-9. Push to origin
+> **Tip:** You can utilize the GitHub web interface to find the correct localization files by using the **Go to file**
+> feature and searching for `en.` to display all relevant localization files.
 
-![Screenshot 2021-08-12 at 15 21 39](https://user-images.githubusercontent.com/51405061/129195949-f78f9be0-1631-4a19-840c-265a1e1e1292.png)
+#### Special formatting considerations
 
-10. Go to Github and press _Compare & pull request_ in your repository
+- When you include words with apostrophes, such as `can't`, ensure the value is wrapped in double quotes, not single
+  quotes, within the localization files. This avoids syntax issues in the code.
 
-11. Write a description and create pull request
+   - Correct: `["ui_error_message", "Can't connect to the server"]`
+   - Incorrect: `['ui_error_message', 'Can't connect to the server']`
 
-Here is [Github instruction](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork). You can use different IDEs to create pull requests.
+#### Submitting changes
+
+After pushing your changes to your fork, navigate back to your GitHub repository. Click on **Compare & pull request**
+to initiate the process. 
+
+> **Note:** Make sure to select the original (parent) repository's `devel` branch as the base branch, and your fork’s
+> branch where you made changes as the compare branch. Follow the prompts to create a pull request to merge your changes
+> from your fork into the parent repository.
+
+#### Pull request approval process
+
+- Once you submit your pull request, it needs to go through a review process. At least two approvals are required
+  before merging. During this stage, you may receive requests for revisions based on feedback from our developers.
+- After approval, the ticket moves to the QA (Quality Assurance) team. The QA team checks the localization in the
+  product environment to ensure that the text fits within the UI elements and does not break the user interface.
+- If all checks are passed, your changes will be merged into the CloudBeaver repository.
