@@ -20,7 +20,7 @@ Here are the steps to configure Oracle Wallet authentication:
 2) Create an Oracle wallet if you do not already have one. For more information, see the official Oracle
    documentation: [Oracle Wallet Configuration Guide](https://docs.oracle.com/middleware/1213/wls/JDBCA/oraclewallet.htm#i1032267).
 
-   > **Tip:** For CloudBeaver, the Oracle Wallet files must be provided as a zip archive.
+> **Tip:** For CloudBeaver, the Oracle Wallet files must be provided as a zip archive.
 
 3) Enter the username and password that are associated with your database in the **User name** and **User password**
    fields respectively.

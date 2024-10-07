@@ -22,8 +22,8 @@ Here are the steps to configure MongoDB authentication:
 
 2. Enter the username and password in the **Username** and **Password** fields respectively.
 
-   > **Tip**: If you check the **Save credentials for the current user** option, you will not be asked to input your
-   > credentials every time you connect. For more details on connection settings, see [Create Connection](Create-Connection).
+> **Tip**: If you check the **Save credentials for the current user** option, you will not be asked to input your
+> credentials every time you connect. For more details on connection settings, see [Create Connection](Create-Connection).
 
 3. From the **Mechanism** dropdown menu, select an option. The following table outlines the available authentication
    mechanisms:
@@ -37,7 +37,7 @@ Here are the steps to configure MongoDB authentication:
    | **GSSAPI**        | Based on the Kerberos protocol, this mechanism offers secure password authentication.                                                       |
    | **NONE**          | No authentication is required. This method should only be used in secure, isolated environments.                                            |
 
-   > You can read more about these mechanisms on the [MongoDB documentation](https://www.mongodb.com/docs/drivers/go/current/fundamentals/auth/) page.
+> You can read more about these mechanisms on the [MongoDB documentation](https://www.mongodb.com/docs/drivers/go/current/fundamentals/auth/) page.
 
 4. Fill in the additional fields as necessary.
 

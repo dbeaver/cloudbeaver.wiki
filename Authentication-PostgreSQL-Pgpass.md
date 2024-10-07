@@ -40,9 +40,9 @@ configure it in a CloudBeaver.
    ```
    docker cp .pgpass "<container-id>":/root/.pgpass
    ```
-   > **Note:** This command is for Linux systems. Ensure the `.pgpass` file is placed in the `/root` directory.
+> **Note:** This command is for Linux systems. Ensure the `.pgpass` file is placed in the `/root` directory.
 
-   > **Tip:** In Team Edition, the file should be saved in the `dc` container.
+> **Tip:** In Team Edition, the file should be saved in the `dc` container.
 
 #### Create connection
 
