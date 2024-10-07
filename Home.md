@@ -14,47 +14,47 @@ via a browser.
 
 ## Multiple Database Support and Drivers Management
 
-- _Database Support_: Interact with different databases through a unified
+- **Database Support** Interact with different databases through a unified
   interface. [Learn more](https://dbeaver.com/docs/cloudbeaver/Supported-databases/)
-- _Drivers' Management_: Create custom drivers and edit existing ones. [Learn more](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- **Drivers' Management** Create custom drivers and edit existing ones. [Learn more](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## Secure Connectivity and Authentication
 
-- _Centralized Access_: Facilitate a centralized access management
+- **Centralized Access** Facilitate a centralized access management
   system. [Learn more](Administration-Users-Provisioning) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- _Connection Access Management_: Harness administrator privileges to manage user access for shared
+- **Connection Access Management** Harness administrator privileges to manage user access for shared
   connections. [Learn more](Create-Connection#connection-access-management)
 
 ## Data and SQL Management
 
-- _Data Management_: Use flexible data filters and switch between views for interactive data
+- **Data Management** Use flexible data filters and switch between views for interactive data
   handling. [Learn more](Data-editor)
-- _SQL Development Tools_: Enhance your SQL development with autocomplete and syntax
+- **SQL Development Tools** Enhance your SQL development with autocomplete and syntax
   highlighting. [Learn more](SQL-Editor)
-- _Script Execution_: Execute and manage scripts efficiently. [Learn more](SQL-Editor#script-execution)
-- _Data Export_: Easily export your data to various formats. [Learn more](Data-export)
-- _Data Import_: Import files into your database with ease. [Learn more](Data-import)
-- _Data Types_: Manage and display diverse data types.
+- **Script Execution** Execute and manage scripts efficiently. [Learn more](SQL-Editor#script-execution)
+- **Data Export** Easily export your data to various formats. [Learn more](Data-export)
+- **Data Import** Import files into your database with ease. [Learn more](Data-import)
+- **Data Types** Manage and display diverse data types.
 
 ## Entity Relationship Diagrams and Visual Query Builder
 
-- _ER Diagrams_: Visualize database schemas and relationships. [Learn more](Entity-Diagrams) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- _Visual Query Builder_: Construct complex SQL queries effortlessly. [Learn more](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- **ER Diagrams** Visualize database schemas and relationships. [Learn more](Entity-Diagrams) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- **Visual Query Builder** Construct complex SQL queries effortlessly. [Learn more](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## Artificial Intelligence Support
 
-- _AI Smart Assistance_: Enhance your SQL development with AI-powered smart
+- **AI Smart Assistance** Enhance your SQL development with AI-powered smart
   completion. [Learn more](AI-Smart-Assistance) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## Integrated Cloud Tools
 
-- _Cloud Explorer_: Access and manage resources from major cloud providers. [Learn more](AWS-Cloud-explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- _Cloud File Explorer_: Integrate smoothly with cloud-based file systems. [Learn more](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- **Cloud Explorer** Access and manage resources from major cloud providers. [Learn more](AWS-Cloud-explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- **Cloud File Explorer** Integrate smoothly with cloud-based file systems. [Learn more](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## User Interface Configuration
 
-- _Server Configuration_: Modify CloudBeaver's server settings. [Learn more](Server-configuration-administration)
-- _Product Configuration_: Customize various aspects of CloudBeaver. [Learn more](Product-configuration-parameters)
+- **Server Configuration** Modify CloudBeaver's server settings. [Learn more](Server-configuration-administration)
+- **Product Configuration** Customize various aspects of CloudBeaver. [Learn more](Product-configuration-parameters)
 
 # Table of contents
 
@@ -69,7 +69,7 @@ via a browser.
       - [Teams](Teams)
       - [Users Provisioning](Administration-Users-Provisioning) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       - [Password policy](Password-policy)
-   - [Authentication methods](Authentication-methods)
+   - [CloudBeaver authentication methods](Authentication-methods)
      - [Local Access Authentication](Local-Access-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Anonymous Access Configuration](Anonymous-Access-Configuration)
      - [Reverse proxy header authentication](Reverse-proxy-header-authentication)
@@ -88,6 +88,11 @@ via a browser.
      - [NTLM](NTLM-User-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Azure AD authentication](Azure-AD-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Google authentication](Google-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+   - Database authentication models
+     - [MongoDB](Authentication-MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [Oracle wallet](Authentication-Oracle-Wallet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
+     - [Salesforce](Authentication-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [User credentials storage](User-credentials-storage)
    - [Cloud Explorer](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Cloud storage](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
