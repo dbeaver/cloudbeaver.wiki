@@ -1,62 +1,142 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [AWS Marketplace](#aws-marketplace)
-- [IAM/EC2 installation](#iam/ec2-installation)
-- [Docker image](#docker-image)
-- [License](#license)
+- [Overview](#overview)
+  - [CloudBeaver AWS key features](#cloudbeaver-aws-key-features)
+- [Integrated database drivers](#integrated-database-drivers)
+- [Supported databases](#supported-databases)
+- [Subscription and licensing](#subscription-and-licensing)
+  - [Initial setup](#initial-setup)
+  - [CloudBeaver AWS updates](#cloudbeaver-aws-updates)
+- [Support](#support)
   - [Troubleshooting](#troubleshooting)
-- [Cloud explorer](#cloud-explorer)
 <!-- END doctoc -->
 
 
-## AWS Marketplace
+### Overview
 
-You can subscribe to CloudBeaver EE in the AWS Marketplace here: https://aws.amazon.com/marketplace/pp/B08QTY2JTF.  
+[CloudBeaver AWS](https://aws.amazon.com/marketplace/pp/prodview-kijugxnqada5i) is a multi-user web tool for managing
+databases, built to work with Amazon Web Services (AWS). It allows teams to collaborate easily and take advantage of AWS
+infrastructure. This edition is especially useful for teams and organizations using AWS cloud environments. It provides
+a shared, web-based platform for managing databases, making it easier to collaborate, access, and manage data while
+using AWS infrastructure.
 
-There is a one-month trial period.  
+#### CloudBeaver AWS key features
 
-## IAM/EC2 installation
+The CloudBeaver AWS Edition provides a powerful set of features tailored for database management within the AWS
+ecosystem. These features focus on seamless integration with AWS services, scalability, security, and collaboration.
 
-After launching EC2 instance based on CloudBeaver IAM, open the page `http://EE2_IP/` where `EE2_IP` is the IP address of your new EC2 machine.  
-On the first page you will see [[server configuration wizard|Administration]].  
+- **AWS Services**
+  - **Cloud Explorer**: A tool for managing and connecting cloud-hosted databases. [Learn more](Cloud-Explorer).
+  - **Amazon S3 support**: Manage cloud storage directly from CloudBeaver by integrating with Amazon
+    S3. [Learn more](Cloud-Storage).
 
-You can connect to your EC2 instance using SSH. You need to specify the SSH keypair during the EC2 instance launch. You can use the user name `ubuntu` to connect.  
+- **Secure access**
+  - **Access management**: CloudBeaver AWS integrates IAM, SAML, OpenID, and various security identity providers to
+    provide secure access. [Learn more](Authentication-methods).
+  - **User management**: Centralize access control with admin tools. Import users directly from identity providers like
+    Google, Okta, and Azure. [Learn more](Administration-Users-Provisioning).
 
-## Docker image
+- **Collaboration**
+  - **Multi-user collaboration**: Collaborate in real-time with multiple users, setting custom teams and permissions to
+    maintain data security.
+  - **Query history**: Track and review past queries. [Learn more](Query-History).
 
-Besides the AWS marketplace, you can run CloudBeaver AWS from the docker image.  
-In this case, you will need to specify a license during product configuration. A license can be purchased at https://cloudbeaver.io website.  
+- **Data management and SQL development**
+  - **Data filters and views**: Utilize flexible filters and interactive views for efficient data
+    handling. [Learn more](Data-editor).
+  - **SQL development tools**: Enhance SQL development with autocomplete, syntax highlighting, and script execution
+    capabilities. [Learn more](SQL-Editor).
 
-Docker images:
-- dbeaver/cloudbeaver-aws:latest - latest release build.
-- dbeaver/cloudbeaver-aws:dev - latest developer build.
-- dbeaver/cloudbeaver-aws:[version] - image of exact version of CloudBeaver AWS.  
+- **Data import/export**
+  - **Data export**: Export data to a variety of formats, including CSV, Excel, and more. [Learn more](Data-export).
+  - **Data import**: Import data from files directly into your database. [Learn more](Data-import).
 
-To install just run the command:
-```sh
-sudo docker pull dbeaver/cloudbeaver-aws:latest
-```
+- **Data Visualization**
+    - **Entity relationship diagrams**: Visualize database schemas through entity-relationship
+      diagrams. [Learn more](Entity-Diagrams).
 
-To run CloudBeaver in the terminal:
-```
-sudo docker run --name cloudbeaver --rm -ti -p 8080:8978 -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-aws:latest
-```
+- **Query development**
+    - **AI assistant in SQL Editor**: Integrates an AI assistant to offer guidance and automation within the
+      SQL Editor. [Learn more](AI-Smart-Assistance).
+    - **Search in query history**: Enables searching through previous queries for easier management and
+      reuse. [Learn more](Query-History)
+    - **Visual query builder**: Provides a graphical interface to construct SQL queries without writing
+      code. [Learn more](Visual-Query-Builder).
 
-## License
+### Integrated database drivers
 
-If you install CloudBeaver AWS from AWS Marketplace, you don't need a license, as it is part of the Marketplace agreement.  
-If you install it from the docker image, then you need to purchase a license.  
+CloudBeaver AWS has a comprehensive set of JDBC drivers, offering connectivity to various databases without needing
+separate downloads and configurations.
 
-### Troubleshooting
+### Supported databases
 
-If you installed CloudBeaver AWS from Marketplace but it still asks for a license, then it may be a result of problems with EC2 metadata service availability. This may happen if your AWS policy requires the use of IMDSV2 and restricts the use of IMDSV1.  
-As CloudBeaver runs in a Docker container, it has a different IP address and can't connect to the EC2 metadata service IMDSV2. Thus, it can't be determined that it was run from the Marketplace installation.  
+The CloudBeaver AWS provides support for a wide range of databases. For a full list of supported databases, refer
+to [Supported databases](Supported-databases).
 
-**Solution**: run docker container with parameter `--network host`. Thus, CloudBeaver will have the same IP address and can access EC2 metadata.  
+### Subscription and licensing
 
-## Cloud explorer
+CloudBeaver AWS is available for subscription through
+the [AWS Marketplace](https://aws.amazon.com/marketplace/pp/B08QTY2JTF). The subscription price depends on the instance
+size you choose. A bigger instance allows more users to work with the application at the same time.
 
-You can use an embedded [Cloud Explorer](Cloud-Explorer) in order to find and add existing AWS databases:
+You get a one-month free trial with access to all CloudBeaver features. After the trial, billing is managed based on the
+AWS pricing plan for the chosen instance size. You don’t need an extra license, as everything is handled through the AWS
+Marketplace subscription.
 
-![](images/cloud-explorer/Cloud-Explorer.png)
+> In rare cases, CloudBeaver AWS may request a license if access to the EC2 metadata service is restricted. This is
+> often due to enforced IMDSv2 policies by AWS. Since CloudBeaver runs inside a Docker container with a different network
+> interface, it might be unable to communicate with the EC2 instance metadata. Refer to
+> the [Troubleshooting](#troubleshooting) section for guidance on resolving this issue.
+
+#### Initial setup
+
+After subscribing, navigate to `http://<EC2_IP>/` in your browser, where `<EC2_IP>` is the public IP of your EC2
+instance. This will open the initial CloudBeaver configuration wizard, which guides you through the setup process.
+
+> For more information on initial configuration, see [Server configuration wizard](Administration).
+
+#### CloudBeaver AWS updates
+
+CloudBeaver AWS runs inside a Docker container on your EC2 instance. To update it manually, connect to your EC2 instance
+via SSH or the instance console, and pull the desired Docker image.
+
+To update CloudBeaver AWS:
+
+1. Access your EC2 instance via SSH.
+2. Once connected, stop the running CloudBeaver container, pull the latest Docker image, remove the old container, and
+   start the updated version.
+
+> Refer to the following documentation for additional guidance:
+> - [CloudBeaver AWS images and tags on Docker Hub](https://hub.docker.com/r/dbeaver/cloudbeaver-aws/tags)
+> - [AWS EC2: Connecting via SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-to-linux-instance.html)
+> - [AWS key pairs](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html)
+> - [Docker documentation](https://docs.docker.com/get-started/)
+
+### Support
+
+For technical support with CloudBeaver AWS, you will need to submit a ticket through the DBeaver customer portal
+on [dbeaver.com](https://dbeaver.com). When creating a support request, ensure to include your AWS **Agreement ID**, which
+is necessary for verifying your subscription.
+
+You can locate your **Agreement ID** by going to **AWS Marketplace > Manage Subscriptions** and selecting **CloudBeaver
+AWS**. This ID is essential for the CloudBeaver support team to handle your request properly.
+
+> **Tip:** If you need assistance on how to access the **Manage Subscriptions** section, refer
+> to [the official AWS documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/marketplace-manage-subscriptions.html).
+
+Once you have your Agreement ID, log into your account on the [DBeaver website](https://dbeaver.com/), navigate to 
+**Profile -> Tickets**, and create a new support ticket. Be sure to include all relevant details about the issue to allow
+the support team to assist you effectively.
+
+#### Troubleshooting
+
+CloudBeaver AWS installations from the AWS Marketplace may prompt for a license due to issues with EC2 metadata service
+availability. This can happen when AWS policies enforce the use of IMDSv2 and restrict access to IMDSv1.
+
+Since CloudBeaver runs inside a Docker container, it operates with a different IP address, which prevents it from
+connecting to the EC2 metadata service using IMDSv2. As a result, CloudBeaver cannot verify that it was launched through
+a Marketplace installation.
+
+**Solution**: To resolve this, ensure your Docker container is run with the `--network host` option, which allows
+CloudBeaver to access the EC2 metadata service by sharing the host's IP address.

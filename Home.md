@@ -88,8 +88,9 @@ via a browser.
      - [NTLM](NTLM-User-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Azure AD authentication](Azure-AD-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Google authentication](Google-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-   - Database authentication models
+   - Database authentication methods
      - [MongoDB](Authentication-MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Database Native](Authentication-Database-Native) 
      - [Oracle wallet](Authentication-Oracle-Wallet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
@@ -157,8 +158,8 @@ via a browser.
 - [Command line parameters](Command-line-parameters)
 - [Local Preferences](Local-Preferences)
 
-## CloudBeaver EE for AWS
-- [Overview](AWS-Overview)
+## CloudBeaver AWS
+- [Overview](AWS-Overview) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [AWS Settings](AWS-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Cloud Explorer](AWS-Cloud-explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 

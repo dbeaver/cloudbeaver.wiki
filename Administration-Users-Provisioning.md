@@ -1,5 +1,5 @@
-<!-- META products: [EE, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Provisioning](#provisioning)
@@ -10,6 +10,7 @@ Users can be provisioned from the third-party system. This is useful when you wa
 **Supported providers:**
 1. Microsoft AzureAD
 2. Okta OpenID
+3. Google OpenID
 
 ### Provisioning
 You can find the `+ Import` button on the Users management page in administration. (**only in Enterprise products**)
