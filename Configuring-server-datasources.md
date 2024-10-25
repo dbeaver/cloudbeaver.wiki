@@ -1,31 +1,53 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Configuring server "predefined" connections](#configuring-server-"predefined"-connections)
-  - [Overview](#overview)
-  - [Datasources configuration file](#datasources-configuration-file)
+- [Overview](#overview)
+- [Datasources configuration file](#datasources-configuration-file)
 <!-- END doctoc -->
 
 
-## Configuring server "predefined" connections
+### Overview
 
-See [[Connection configuration|Connection-configuration]] for descriptions of the different connection types.
+This article explains how to set up and manage pre-configured database connections for the CloudBeaver server. These
+connections are defined by the administrator and stored on the server, making them unmodifiable by end users. Users can
+choose from these pre-configured connections directly through the main CloudBeaver toolbar and only need to provide
+their username and password to access the datasource; no other parameters are necessary.
 
-### Overview 
-
-The CloudBeaver server may have a set of pre-configured database connections. 
-This configuration is stored on a server and cannot be changed by end-users.
-
-An End-user may choose one of the pre-configured connections on the main CloudBeaver toolbar. Then the user has to provide a username/password in order to connect to the pre-configured datasource. No other parameters are needed.
-
-See [[Server configuration|Server-configuration]] for information about the server and workspace configuration.
+> For information about server and workspace configuration, see [Server configuration](Server-configuration).
 
 ### Datasources configuration file
 
-All project-level configurations are stored in the folder, `${CLOUDBEAVER_WORKSPACE}/GlobalConfiguration/.dbeaver`.
-Datasources are configured in the file, `data-sources.json`.
+All project-level configurations are located in the `${CLOUDBEAVER_WORKSPACE}/GlobalConfiguration/.dbeaver` folder. The
+datasources themselves are defined within the `data-sources.json` file.
 
-It has the same format as [DBeaver](https://github.com/dbeaver/dbeaver) datasources configuration file.
-In version 1.0 CloudBeaver does not support UI for datasources configuration (mostly because it is quite complicated).
+This file contains the settings for each pre-configured connection, allowing the CloudBeaver server to manage and
+display these connections.
 
-You can create this configuration in DBeaver and then copy it to your server configuration folder. Then you can patch the configuration manually by editing the configuration json.
+**Example configuration:**
+
+```json
+{
+  "folders": {
+  },
+  "connections": {
+    "dbeaver-sample-database-sqlite-1": {
+      "provider": "sqlite",
+      "driver": "sqlite_jdbc",
+      "name": "DBeaver Sample Database (SQLite)",
+      "save-password": true,
+      "show-system-objects": true,
+      "configuration": {
+        "database": "/Users/user/Library/DBeaverData/workspace6/.metadata/sample-database-sqlite-1/Chinook.db",
+        "url": "jdbc:sqlite:/Users/user/Library/DBeaverData/workspace6/.metadata/sample-database-sqlite-1/Chinook.db",
+        "configurationType": "MANUAL",
+        "type": "dev",
+        "closeIdleConnection": true
+      }
+    }
+  }
+}
+```
+
+> **Tip:** This file follows the same format as
+> the [DBeaver](https://dbeaver.com/docs/dbeaver/Configuration-files-in-DBeaver/#other-configuration-files) datasources
+> configuration file. You can create this configuration in DBeaver and then copy it to your CloudBeaver server. 

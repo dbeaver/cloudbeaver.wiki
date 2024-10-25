@@ -5,6 +5,7 @@
 - [Object tree](#object-tree)
 - [Context menu](#context-menu)
 - [Shortcuts](#shortcuts)
+- [Configuring Database Navigator in the configuration file](#configuring-database-navigator-in-the-configuration-file)
 <!-- END doctoc -->
 
 
@@ -64,3 +65,11 @@ these items depends on the specific database and object types.
 | <kbd>Ctrl + F</kbd>          | Enable filtering |
 | <kbd>Ctrl + Shift + ,</kbd>  | Link with editor |
 | <kbd>Ctrl + Shift + /</kbd>  | Collapse all     |
+
+### Configuring Database Navigator in the configuration file
+
+Administrators can customize the Database Navigator settings in the `app.defaultNavigatorSettings` section of the
+configuration file. These settings control the visibility and organization of database objects within the navigator.
+
+> For more information on how to adjust Database Navigator settings through the configuration file, see
+> the [Server configuration](Server-configuration#navigator-settings).

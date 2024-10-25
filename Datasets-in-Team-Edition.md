@@ -14,7 +14,6 @@
   - [Editing Datasets](#editing-datasets)
 <!-- END doctoc -->
 
-note_pro_version_te
 A Dataset is a query result set presented in the form of a data grid that analytical team members can effectively and safely use with
 [Editor or Viewer roles](https://dbeaver.com/2023/03/24/roles-in-team-edition-manager-editor-viewer/) in Team Edition.
 
@@ -22,7 +21,7 @@ A Dataset is a query result set presented in the form of a data grid that analyt
 Datasets using existing tables for their non-technical colleagues so that they can conduct data analysis and create 
 reports without going deep into database mechanisms.
 
-**Note**: Dataset changes are immediately available to colleagues. If you delete or edit a **Dataset** in the web version of **Team Edition**, it will immediately disappear in the desktop version of **Team Edition**, and vice versa.
+> **Note**: Dataset changes are immediately available to colleagues. If you delete or edit a **Dataset** in the web version of **Team Edition**, it will immediately disappear in the desktop version of **Team Edition**, and vice versa.
 
 Datasets are stored in the **Resource Manager server** -> **Team workspace** -> **Project** -> **Datasets** folder.
 
@@ -78,8 +77,8 @@ There are also several ways to create a **Dataset** in the desktop version of Te
 You can access your existing table in the **Database Navigator**, open it in the main view, right-click inside **Data Editor** window, 
 and choose the **Create Dataset** option in the context menu. 
 
-**Tip**: After entering the name and saving, you can access your **Dataset** in the **Datasets** folder
-in the **Database Navigator**.
+> **Tip**: After entering the name and saving, you can access your **Dataset** in the **Datasets** folder
+> in the **Database Navigator**.
 
 ![](images/te/datasets/add-dataset-from-data-editor-desktop.png)
 

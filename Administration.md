@@ -29,7 +29,7 @@ After the initial server configuration, you can log in as an administrator:
  
   ![Login form](https://github.com/dbeaver/cloudbeaver/wiki/images/login-form.png)
 
-If you see the error "Unsupported authentication provider: local" then you need to enable local authentication in the server configuration and restart the server: [Server Configuration Documentation](https://github.com/dbeaver/cloudbeaver/wiki/Server-configuration):
+If you see the error "Unsupported authentication provider: local" then you need to enable local authentication in the server configuration and restart the server: [Server Configuration Documentation](Server-configuration):
 ```json
 "enabledAuthProviders": [
   "local"

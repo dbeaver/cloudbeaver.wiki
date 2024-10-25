@@ -25,7 +25,7 @@ the configuration steps.
 
 1. **Create an Application in Okta**:
   - Initiate the process by creating an application in Okta. For detailed steps, consult
-    the official [Okta documentation on application creation](https://help.okta.com/en-us/content/topics/apps/apps-access.htm).
+    the official [Okta documentation on application creation](https://help.okta.com/oie/en-us/content/topics/apps/apps_app_integration_wizard_oidc.htm).
 
     ![](images/authentication/aws_okta/okta-application-overview.png)
 

@@ -97,3 +97,6 @@ The Disabled Drivers section allows administrators to control the availability o
 - **Search for the driver**: Enter the name of a specific driver in the search field to quickly locate it.
 - **Disabling a driver**: Select the desired driver from the search results to disable it.
 - **Enabling a driver**: To re-enable a disabled driver, click on the `X` next to its name in the list.
+
+> **Tip:** For more information on how to manage these settings through the configuration file,
+see [Server configuration](Server-configuration#application-parameters).

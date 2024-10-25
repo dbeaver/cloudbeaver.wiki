@@ -2,16 +2,17 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
-    - [Opening the Resource Manager](#opening-the-resource-manager)
-      - [Resource manager settings menu](#resource-manager-settings-menu)
-    - [Saving a script](#saving-a-script)
-    - [Opening a script](#opening-a-script)
-    - [Deleting a script](#deleting-a-script)
-    - [Script size limit](#script-size-limit)
+- [Opening the Resource Manager](#opening-the-resource-manager)
+  - [Resource manager settings menu](#resource-manager-settings-menu)
+- [Saving a script](#saving-a-script)
+- [Opening a script](#opening-a-script)
+- [Deleting a script](#deleting-a-script)
+- [Script size limit](#script-size-limit)
+- [Deactivate Resource manager](#deactivate-resource-manager)
 <!-- END doctoc -->
 
 
-# Overview
+### Overview
 
 The Resource Manager allows users to store and manage scripts in the CloudBeaver server file system. Scripts can be saved in both projects, the Private or the Shared, and available to every user who has access to this project. 
 
@@ -21,9 +22,6 @@ Administrators can also create and manage scripts in the Shared project. All use
 Scripts can be associated with a specific connection. When a user opens such a script, the specified connection is displayed in the SQL Editor top toolbar and the user can immediately execute the script for the connection. **Note**: scripts can only be associated with connections from the same project.
 
 The Resource Manager is only available to logged users. Anonymous users may save scripts on a local machine.
-
-Administrators can deactivate the Resource Manager in the Server Settings in the Administration. The Resource Manager panel disappears from the CloudBeaver interface and users don’t have access to scripts on the server. 
-
 
 ### Opening the Resource Manager
 To open the Resource Manager select it in the Tools menu.
@@ -86,4 +84,18 @@ The deleted script cannot be restored.
 Scripts from the Shared project can only be deleted by the administrators.
 
 ### Script size limit
-You can configure the size limit for scripts in the Resource Manager. This can be useful if you need to control the amount of space on the CloudBeaver server. The limit also helps to improve the application performance, because opening big scripts can take quite a long time. If a user is saving a large script, they will see a message that the file size has been exceeded and the script will not be saved. [This article describes how to configure the limit](https://github.com/dbeaver/cloudbeaver/wiki/Server-configuration#resource-quotas).
+
+You can configure the size limit for scripts in the Resource Manager. This can be useful if you need to control the
+amount of space on the CloudBeaver server. The limit also helps to improve the application performance, because opening
+big scripts can take quite a long time. If a user is saving a large script, they will see a message that the file size
+has been exceeded and the script will not be saved. 
+
+> For more information, see [Resource quotas](Server-configuration#resource-quotas).
+
+### Deactivate Resource manager
+
+Administrators can deactivate the Resource Manager in the Server Settings. The Resource Manager
+panel disappears from the CloudBeaver interface, and users don’t have access to scripts on the server.
+
+> **Tip:** For more information on how to disable the Resource Manager through the configuration file,
+> see [Server configuration](Server-configuration#application-parameters).

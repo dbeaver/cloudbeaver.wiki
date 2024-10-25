@@ -53,6 +53,9 @@ CloudBeaver includes two predefined Team types:
 | `admin` | Members of this Team have full administrative privileges within CloudBeaver.                                                       |
 | `user`  | This Team is for regular users. Administrators assign access to databases (in **Team Edition**, access to projects) to this team.  |
 
+> **Tip:** Administrators can configure the predefined types in the Server Settings. For more information,
+> see [Initial data configuration](Initial-data-configuration).
+
 <!-- PRO versions: [EE, AWS, TE] start -->
 
 ### Integration with Identity Providers

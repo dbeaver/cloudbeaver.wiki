@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE, EE, AWS] -->
 <!-- DOCTOC SKIP -->
 
 #### CloudBeaver Documentation
@@ -15,7 +15,6 @@
       - [Users](Users)
       - [Teams](Teams)
       - [Users Provisioning](Administration-Users-Provisioning) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-      - [Password policy](Password-policy)
    - [Authentication methods](Authentication-methods)
      - [Local Access Authentication](Local-Access-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Anonymous Access Configuration](Anonymous-Access-Configuration)
@@ -78,10 +77,12 @@
 - [Workspace backup](CloudBeaver-Workspace-Backup)
 
 #### Configuration
-- [Server configuration](Server-configuration)
-   - [Query manager database configuration](Query-manager-database-configuration)
+- [Server configuration](Server-configuration)  
+   - [Configuring server datasources](Configuring-server-datasources)  
+   - [Initial data configuration](Initial-data-configuration)  
+   - [Password policy](Password-policy)  
+   - [Query manager database configuration](Query-manager-database-configuration)  
    - [Server database](Server-Database)
-- [Configuring server datasources](Configuring-server-datasources)
 - [CloudBeaver and Nginx](CloudBeaver-and-Nginx)
 - [Domain manager](Domain-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Configuring HTTPS for Jetty server](Configuring-HTTPS-for-Jetty-server)

@@ -99,7 +99,7 @@ Here is a list of the currently supported models:
 
 3. Generate and copy the credentials for the newly created service.
 
-4. Insert these credentials into ClouBeaver's **Engine Settings**.
+4. Insert these credentials into CloudBeaver's **Engine Settings**.
 
 ##### Credentials for Google Gemini
 
@@ -112,7 +112,7 @@ Here is a list of the currently supported models:
 4. Create credentials for your project by navigating to the **Credentials** page under **APIs & Services**. Choose 
    **Create credentials** and select the appropriate type for your Gemini integration.
 
-5. Insert these credentials into ClouBeaver's **Engine Settings**.
+5. Insert these credentials into CloudBeaver's **Engine Settings**.
 
 ##### Credentials for Ollama
 

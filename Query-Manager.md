@@ -21,6 +21,9 @@ The Query Manager in CloudBeaver is an administrative tool that allows only admi
 queries executed within the system. It provides comprehensive details on the execution statistics, such as duration,
 number of rows affected, and the outcome of each query.
 
+> **Tip:** For more information on how to adjust Query Manager settings through the configuration file,
+> see [Query Manager configuration](Query-manager-database-configuration).
+
 To access the **Query Manager**, navigate to **Settings -> Administration** and select the **Query Manager** tab.
 
 ![](images/query_manager/query-manager-overview.png)

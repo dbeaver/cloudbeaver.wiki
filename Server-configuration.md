@@ -1,58 +1,99 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
+- [Overview](#overview)
 - [Main server configuration](#main-server-configuration)
-  - [Server parameters:](#server-parameters:)
+  - [Server parameters](#server-parameters)
     - [Database configuration](#database-configuration)
-    - [Database connection pool configuration](#database-connection-pool-configuration)
-    - [Database Initial Data](#database-initial-data)
-  - [Application parameters:](#application-parameters:)
-    - [Resource quotas](#resource-quotas)
-    - [Navigator settings](#navigator-settings)
-- [Password Policy](#password-policy)
-- [Datasources configuration](#datasources-configuration)
-- [Query manager database configuration](#query-manager-database-configuration)
-- [Using environment variables](#using-environment-variables)
+  - [Database connection pool configuration](#database-connection-pool-configuration)
+  - [Application parameters](#application-parameters)
+  - [Resource quotas](#resource-quotas)
+  - [Navigator settings](#navigator-settings)
+  - [Initial data](#initial-data)
+  - [Password policy](#password-policy)
+  - [Datasource configuration](#datasource-configuration)
+  - [Query manager database configuration](#query-manager-database-configuration)
 - [Automatic server configuration](#automatic-server-configuration)
 <!-- END doctoc -->
 
 
-There are several configuration files in CloudBeaver.
+### Overview
 
-## Main server configuration 
+This article provides a guide to configuring CloudBeaver, using the main server configuration file 
+(`cloudbeaver.conf`) and additional runtime settings. It explains how to set up various server parameters, including
+database connections, authentication settings, and resource quotas.
 
-The primary configuration file is `cloudbeaver.conf`. By default, it is placed in the `/etc/cloudbeaver/` folder.  
-But in most cases, it is redefined for each server by the command line parameter, `-web-config <config-file-path>`.  
-The server configuration is in the JSONC format (JSON with comments and without redundant quotes). Most of the JSON parsers can parse it in lenient mode.  
-Additionally, configuration parameters can be specified in the file `workspace/.data/.cloudbeaver.runtime.conf`. It is convenient because the workspace can be deployed as a shared docker volume. `.cloudbeaver.runtime.conf` has the same structure as `cloudbeaver.conf`. However, it has a higher priority than `cloudbeaver.conf`.   
+> **Note:** Some configuration values support variables that can be set using command line arguments, optional settings
+> when running Docker Desktop, or defined within
+> the [Docker Compose file](https://docs.docker.com/compose/how-tos/environment-variables/best-practices/). For more
+> information on running CloudBeaver within Docker, see [Build and deploy](Build-and-deploy)
+> and [Run Docker container](Run-Docker-Container).
 
+### Main server configuration
 
-Default configuration:
-```js
+The main configuration file is `cloudbeaver.conf`. By default, you'll find it in the `/opt/cloudbeaver/` folder.  
+If you want to use a different file, you can specify its location with the command line parameter
+`-web-config <config-file-path>`.
+
+The server configuration uses a `JSONC` format (like `JSON`, but with comments and no extra quotes), so it's easy for
+most `JSON` parsers to handle.
+
+You can also set configuration options in another file: `/opt/cloudbeaver/workspace/.data/.cloudbeaver.runtime.conf`.
+This is handy if you're using a shared Docker volume for the workspace. This file works the same as `cloudbeaver.conf`
+but takes priority, meaning its settings will override those in `cloudbeaver.conf`.
+
+> **Tip:** If you're using Docker, the `.cloudbeaver.runtime.conf` file can be especially useful for customizing
+> configurations across different containers easily.
+
+> **Note:** All paths can be absolute or relative to the server start directory (or current directory).
+
+**Example configuration:**
+
+```JSONC
 {
     server: {
-        serverPort: 8978,
-        serverHost: "localhost",
-        serverName: "CloudBeaver Sample Server",
-
-        // Paths are absolute or relative to the server root folder
-        workspaceLocation: "workspace",
+        serverName: "CloudBeaver CE Server",
+        serverURL: "http://localhost:8090",
+        serverPort: "${CLOUDBEAVER_SERVICE_PORT:8978}",
+        workspaceLocation: "${CLOUDBEAVER_WORKSPACE_LOCATION:workspace}",
         contentRoot: "web",
         driversLocation: "drivers",
-
-        rootURI: "/",
+        sslConfigurationPath:"${CLOUDBEAVER_SSL_CONF_PATH:workspace/.data/ssl-config.xml}",
+        rootURI: "${CLOUDBEAVER_ROOT_URI:/}",
         serviceURI: "/api/",
-
-        // Webapp configuration file
-        productConfiguration: "conf/product.conf",
-
-        expireSessionAfterPeriod: 600000,
-
-        develMode: false,
-
+        expireSessionAfterPeriod: "${CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD:1800000}",
+        develMode: "${CLOUDBEAVER_DEVEL_MODE:true}",
+        productSettings: {
+            "core.localization.localization": "en",
+            "core.theming.theme": "light",
+            "plugin.log-viewer.disabled": false,
+            "plugin.log-viewer.logBatchSize": 1000.0,
+            "plugin.log-viewer.maxFailedRequests": 3.0,
+            "plugin.log-viewer.maxLogRecords": 2000.0,
+            "plugin.log-viewer.refreshTimeout": 3000.0,
+            "plugin.sql-editor.autoSave": true,
+            "plugin.sql-editor.disabled": false,
+            "plugin.sql-editor.maxFileSize": 10240.0,
+            "sql.proposals.insert.table.alias": "PLAIN"
+        },
+        database: {
+            driver: "${CLOUDBEAVER_DB_DRIVER:h2_embedded_v2}",
+            url: "${CLOUDBEAVER_DB_URL:jdbc:h2:${workspace}/.data/cb.h2v2.dat}",
+            schema: "${CLOUDBEAVER_DB_SCHEMA:''}",
+            user: "${CLOUDBEAVER_DB_USER:''}",
+            password: "${CLOUDBEAVER_DB_PASSWORD:''}",
+            initialDataConfiguration: "${CLOUDBEAVER_DB_INITIAL_DATA:conf/initial-data.conf}",
+            pool: {
+                minIdleConnections: "${CLOUDBEAVER_DB_MIN_IDLE_CONNECTIONS:4}",
+                maxIdleConnections: "${CLOUDBEAVER_DB_MAX_IDLE_CONNECTIONS:10}",
+                maxConnections: "${CLOUDBEAVER_DB_MAX_CONNECTIONS:100}",
+                validationQuery: "${CLOUDBEAVER_DB_VALIDATION_QUERY:SELECT 1}"
+            },
+            backupEnabled: "${CLOUDBEAVER_DB_BACKUP_ENABLED:true}"
+        },
         sm: {
             enableBruteForceProtection: "${CLOUDBEAVER_BRUTE_FORCE_PROTECTION_ENABLED:true}",
-            expiredAuthAttemptInfoTtl: 60,
+            expiredAuthAttemptInfoTtl: "${CLOUDBEAVER_EXPIRED_AUTH_ATTEMPT_INFO_TTL:60}",
             maxFailedLogin: "${CLOUDBEAVER_MAX_FAILED_LOGINS:10}",
             minimumLoginTimeout: "${CLOUDBEAVER_MINIMUM_LOGIN_TIMEOUT:1}",
             blockLoginPeriod: "${CLOUDBEAVER_BLOCK_PERIOD:300}",
@@ -62,202 +103,166 @@ Default configuration:
                 minNumberCount: "${CLOUDBEAVER_POLICY_MIN_NUMBER_COUNT:1}",
                 minSymbolCount: "${CLOUDBEAVER_POLICY_MIN_SYMBOL_COUNT:0}"
             }
-        },
-
-        database: {
-            url: "jdbc:h2:${workspace}/.data/cb.h2.dat",
-            initialDataConfiguration: "conf/initial-data.conf",
-            pool: {
-                minIdleConnections: 4, 
-                maxIdleConnections: 10,
-                maxConnections: 100,
-                validationQuery: "SELECT 1"
-            }
         }
     },
+    qm: {
+        driver: "${CLOUDBEAVER_QM_DB_DRIVER:h2_embedded_v2}",
+        url: "${CLOUDBEAVER_QM_DB_URL:jdbc:h2:${workspace}/.metadata/qmdb/qmdb}",
+        user: "${CLOUDBEAVER_QM_DB_USER:''}",
+        password: "${CLOUDBEAVER_QM_DB_PASSWORD:''}",
+        schema: "${CLOUDBEAVER_QM_DB_SCHEMA:''}",
+        pool: {
+            minIdleConnections: "${CLOUDBEAVER_QM_DB_MIN_IDLE_CONNECTIONS:4}",
+            maxIdleConnections: "${CLOUDBEAVER_QM_DB_MAX_IDLE_CONNECTIONS:10}",
+            maxConnections: "${CLOUDBEAVER_QM_DB_MAX_CONNECTIONS:100}",
+            validationQuery: "${CLOUDBEAVER_QM_DB_VALIDATION_QUERY:SELECT 1}"
+        },
+        backupEnabled: "${CLOUDBEAVER_QM_DB_BACKUP_ENABLED:true}"
+    },
     app: {
-        anonymousAccessAllowed: true,
-        anonymousUserTeam: "user",
-        supportsCustomConnections: false,
-        publicCredentialsSaveEnabled: true,
-        adminCredentialsSaveEnabled: true,
-        resourceManagerEnabled: true,
+        anonymousAccessEnabled: "${CLOUDBEAVER_APP_ANONYMOUS_ACCESS_ENABLED:true}",
+        supportsCustomConnections: "${CLOUDBEAVER_APP_SUPPORTS_CUSTOM_CONNECTIONS:false}",
+        publicCredentialsSaveEnabled: "${CLOUDBEAVER_APP_PUBLIC_CREDENTIALS_SAVE_ENABLED:true}",
+        adminCredentialsSaveEnabled: "${CLOUDBEAVER_APP_ADMIN_CREDENTIALS_SAVE_ENABLED:true}",
+        enableReverseProxyAuth: false,
+        forwardProxy: "${CLOUDBEAVER_APP_FORWARD_PROXY:false}",
+        linkExternalCredentialsWithUser: true,
+        redirectOnFederatedAuth: false,
+        resourceManagerEnabled: "${CLOUDBEAVER_APP_RESOURCE_MANAGER_ENABLED:false}",
+        showReadOnlyConnectionInfo: "${CLOUDBEAVER_APP_READ_ONLY_CONNECTION_INFO:false}",
+        grantConnectionsAccessToAnonymousTeam: "${CLOUDBEAVER_APP_GRANT_CONNECTIONS_ACCESS_TO_ANONYMOUS_TEAM:false}",
         systemVariablesResolvingEnabled: "${CLOUDBEAVER_SYSTEM_VARIABLES_RESOLVING_ENABLED:false}",
-
+        defaultUserTeam: "${CLOUDBEAVER_APP_DEFAULT_USER_TEAM:user}",
         resourceQuotas: {
-            dataExportFileSizeLimit: 10000000,
-            resourceManagerFileSizeLimit: 500000,
-            sqlMaxRunningQueries: 100,
-            sqlResultSetRowsLimit: 100000,
-            sqlResultSetMemoryLimit: 2000000,
-            sqlTextPreviewMaxLength: 4096,
-            sqlBinaryPreviewMaxLength: 261120
+            dataExportFileSizeLimit: "${CLOUDBEAVER_RESOURCE_QUOTA_DATA_EXPORT_FILE_SIZE_LIMIT:10000000}",
+            resourceManagerFileSizeLimit: "${CLOUDBEAVER_RESOURCE_QUOTA_RESOURCE_MANAGER_FILE_SIZE_LIMIT:500000}",
+            sqlMaxRunningQueries: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_MAX_RUNNING_QUERIES:100}",
+            sqlResultSetRowsLimit: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_RESULT_SET_ROWS_LIMIT:100000}",
+            sqlResultSetMemoryLimit: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_RESULT_SET_MEMORY_LIMIT:2000000}",
+            sqlTextPreviewMaxLength: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_TEXT_PREVIEW_MAX_LENGTH:4096}",
+            sqlBinaryPreviewMaxLength: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_BINARY_PREVIEW_MAX_LENGTH:261120}"
         },
         defaultNavigatorSettings: {
-            showSystemObjects: true,
-            showUtilityObjects: false,
-            showOnlyEntities: false,
-            mergeEntities: false,
-            hideFolders: false,
-            hideSchemas: false
+            showOnlyEntities: true,
+            hideFolders: true,
+            hideVirtualModel: true
         },
-        plugins: {
-
-        },
+        enabledFeatures: [],
         enabledAuthProviders: [
             "local"
         ],
-        enabledDrivers: [
-            
-        ],
+        enabledDrivers: [],
         disabledDrivers: [
-            "sqlite:sqlite_jdbc",
             "h2:h2_embedded",
-            "h2:h2_embedded_v2"
+            "h2:h2_embedded_v2",
+            "clickhouse:yandex_clickhouse",
+            "generic:duckdb_jdbc",
+            "sqlite:sqlite_jdbc"
         ]
-
     }
-
 }
 ```
 
-All paths can be absolute or are relative to the server start directory (or current directory).
+#### Server parameters
 
-### Server parameters:
+Configure main server settings directly in the file or using environment variables (when available). 
 
-Name|Description
----|---
-serverPort | Port CloudBeaver server listens on
-serverHost | The network interface CloudBeaver server binds to as an IP address or a hostname. If null or 0.0.0.0, then bind network interface to all available interfaces.
-serverURL | Server address (full URL). Used to generate links and for third-party services integration.
-workspaceLocation | Root folder for projects
-contentRoot | Path to directory with static content
-driversLocation | Optional path for driver jar files
-rootURI | Web application URI prefix. `/` by default
-serviceURI | Services API URI prefix (relative to rootURI). `/api/` by default.
-productConfiguration | Path to product (web interface) configuration file (json)
-develMode | When set to true extra debug, the information is printed in logs and the GraphQL console is enabled on the server.
-expireSessionAfterPeriod | Maximum idle time after which the user's session will be closed.
+| Name                       | Environment variable                      | Description                                                                                                                                        |
+|----------------------------|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| `serverPort`               | `CLOUDBEAVER_SERVICE_PORT`                | Port CloudBeaver server listens on.                                                                                                                |
+| `serverHost`               | Not available                             | The network interface CloudBeaver server binds to as an IP address or a hostname. If `null` or `0.0.0.0`, it binds to all available interfaces.    |
+| `serverURL`                | Not available                             | Server address (full URL). Used to generate links and for third-party services integration.                                                        |
+| `workspaceLocation`        | `CLOUDBEAVER_WORKSPACE_LOCATION`          | Root folder for projects.                                                                                                                          |
+| `contentRoot`              | Not available                             | Path to directory with static content.                                                                                                             |
+| `driversLocation`          | Not available                             | Optional path for driver `.jar` files.                                                                                                             |
+| `rootURI`                  | `CLOUDBEAVER_ROOT_URI`                    | Web application URI prefix. `/` by default.                                                                                                        |
+| `serviceURI`               | Not available                             | Services API URI prefix (relative to rootURI). `/api/` by default. For more information on Server API, see [API explorer](Server-API-explorer). |
+| `productConfiguration`     | Not available                             | Path to product (web interface) configuration file (`JSON`).                                                                                       |
+| `sslConfigurationPath`     | `CLOUDBEAVER_SSL_CONF_PATH`               | Path to the SSL configuration file for HTTPS connections.                                                                                          |
+| `develMode`                | `CLOUDBEAVER_DEVEL_MODE`                  | When set to true, extra debug information is printed in logs, and the GraphQL console is enabled on the server.                                    |
+| `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD` | Maximum idle time after which the user's session will be closed.                                                                                   |
 
-#### Database configuration
+##### Database configuration
 
-Configures CloudBeaver database where it keeps users, credentials and permission.  
-In the section `server.database`:
+Configures the database for storing users, credentials, and permissions in `server.database`.
 
-Name|Description
----|---
-driver | Database driver (e.g. `sqlite`, `h2_embedded`, `postgres-jdbc`, etc)
-url | Database JDBC URL (e.g. `jdbc:postgresql://localhost:5432/cb`
-user | Database user name
-password | Database user password
-initialDataConfiguration | Path to the initial data file (json) that will be loaded on the first time the server is run
+| Name                       | Environment variable            | Description                                                                                                                                                                                            |
+|----------------------------|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `driver`                   | `CLOUDBEAVER_DB_DRIVER`         | Database driver (e.g., `h2_embedded`, `postgres-jdbc`).                                                                                                                                                |
+| `url`                      | `CLOUDBEAVER_DB_URL`            | Database JDBC URL (e.g., `jdbc:postgresql://localhost:5432/cb`).                                                                                                                                       |
+| `schema`                   | `CLOUDBEAVER_DB_SCHEMA`         | Specifies the database schema where CloudBeaver will store its data (e.g., `public`).                                                                                                                  |
+| `user`                     | `CLOUDBEAVER_DB_USER`           | Database user name.                                                                                                                                                                                    |
+| `password`                 | `CLOUDBEAVER_DB_PASSWORD`       | Database user password.                                                                                                                                                                                |
+| `initialDataConfiguration` | `CLOUDBEAVER_DB_INITIAL_DATA`   | Path to the admin configuration and team data file (JSON) that will be loaded the first time the server runs. For more details, see [Initial data configuration guide](Initial-data-configuration). |
+| `backupEnabled`            | `CLOUDBEAVER_DB_BACKUP_ENABLED` | Whether database backups are enabled.                                                                                                                                                                  |
+
+> For more information on CloudBeaver's database, see [Server Database](Server-Database)
 
 #### Database connection pool configuration
 
-Configures connection pool to be used by the CloudBeaver database.  
-In the section `server.database.pool`:
+Configure the connection pool used by the CloudBeaver database in `server.database.pool`:
 
-Name|Description
----|---
-validationQuery | Query that will check the successful connection to the database
-minIdleConnections | Minimum number of idle connections that should be kept in the pool
-maxIdleConnections | Maximum number of idle connections that should be kept in the pool
-maxConnections | Maximum number of idle and active connections that should be kept in the pool
+| Name                 | Environment variable                  | Description                                                                    |
+|----------------------|---------------------------------------|--------------------------------------------------------------------------------|
+| `validationQuery`    | `CLOUDBEAVER_DB_VALIDATION_QUERY`     | Query that checks the successful connection to the database.                   |
+| `minIdleConnections` | `CLOUDBEAVER_DB_MIN_IDLE_CONNECTIONS` | Minimum number of idle connections that should be kept in the pool.            |
+| `maxIdleConnections` | `CLOUDBEAVER_DB_MAX_IDLE_CONNECTIONS` | Maximum number of idle connections that should be kept in the pool.            |
+| `maxConnections`     | `CLOUDBEAVER_DB_MAX_CONNECTIONS`      | Maximum number of idle and active connections that should be kept in the pool. |
 
-#### Database Initial Data
-
-Configures initial data containing administrator credentials and a list of teams and their permission.  
-Stored in a separate file. The path to which is specified in the `server.database.initialDataConfiguration` section.
-
-Name|Description
----|---
-adminName | Username for administrator
-adminPassword  | Password for administrator
-teams  | List of initial teams
-
-Teams schema
-
-Name|Description
----|---
-subjectId | Id for the team
-teamName | Name for the team
-description | Team description
-permissions | Set of available permissions for the team
-
-Configuration example:
-
-```js
-{
-    adminName: "cbadmin",
-    adminPassword: "cbadmin20",
-    teams: [
-        {
-            subjectId: "admin",
-            teamName: "Admin",
-            description: "Administrative access. Has total and full authority.",
-            permission: ["public", "admin"]
-        },
-        {
-            subjectId: "user",
-            teamName: "User",
-            description: "Standard user",
-            permission: ["public"]
-        }
-    ]
-}
-```
-
-### Application parameters:
+#### Application parameters
 
 In the section `app`:
 
-Name|Description
----|---
-anonymousAccessEnabled | Allows anonymous access. Anonymous users have a team `anonymousUserTeam`.
-anonymousUserTeam  | A team that will be assigned to the anonymous user, `user` by default.
-authenticationEnabled | Enables users' authentication. If disabled, then only anonymous access is allowed.
-supportsCustomConnections | Allows users to create custom connections to any databases. Otherwise only the CB administrator can create/edit connections.
-publicCredentialsSaveEnabled | Allows you to save user database credentials in a local cache.
-adminCredentialsSaveEnabled | Allows you to save global database credentials in a local cache.
-redirectOnFederatedAuth | If there is only one federation authentication configuration, then login attempt will automatically be made when the application is opened.
-forwardProxy | Identifies the originating IP address and other headers of a client connecting to a web server through an HTTP proxy.
-enabledDrivers | List of drivers that are allowed to be used. If the list is empty, all drivers are allowed.
-disabledDrivers  | List of drivers that are prohibited for use. If the list is empty, all drivers are allowed.
-defaultAuthProvider | The provider that will be used for authorization by default.
-enabledAuthProviders | List of allowed authorization providers. If the property is absent, all providers are allowed.
-defaultNavigatorSettings | Default database navigator settings.
-showReadOnlyConnectionInfo | Enables showing the information about a connection if the user has read-only permission for it.
-grantConnectionsAccessToAnonymousTeam | Provides access to the predefined shared connections for the "User" team.
-systemVariablesResolvingEnabled | Enables the ability to use environment variables in the connection configuration.
+| Name                                          | Environment variable                                          | Description                                                                                                                                                            |
+|-----------------------------------------------|---------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `anonymousAccessEnabled`                      | `CLOUDBEAVER_APP_ANONYMOUS_ACCESS_ENABLED`                    | Allows anonymous access. Anonymous users are assigned to the `anonymousUserTeam`.                                                                                      |
+| `supportsCustomConnections`                   | `CLOUDBEAVER_APP_SUPPORTS_CUSTOM_CONNECTIONS`                 | Allows users to create custom connections to any databases. Otherwise, only the CloudBeaver administrator can create/edit connections.                                 |
+| `publicCredentialsSaveEnabled`                | `CLOUDBEAVER_APP_PUBLIC_CREDENTIALS_SAVE_ENABLED`             | Allows saving user database credentials in a local cache.                                                                                                              |
+| `adminCredentialsSaveEnabled`                 | `CLOUDBEAVER_APP_ADMIN_CREDENTIALS_SAVE_ENABLED`              | Allows saving global database credentials in a local cache.                                                                                                            |
+| `forwardProxy`                                | `CLOUDBEAVER_APP_FORWARD_PROXY`                               | Identifies the originating IP address and other headers of a client connecting through an HTTP proxy.                                                                  |
+| `redirectOnFederatedAuth`                     | Not available                                                 | If there's only one federation authentication configuration, login attempts automatically when the application opens.                                                  |
+| `resourceManagerEnabled`                      | `CLOUDBEAVER_APP_RESOURCE_MANAGER_ENABLED`                    | Enables or disables the resource manager functionality in the application.                                                                                             |
+| `showReadOnlyConnectionInfo`                  | `CLOUDBEAVER_APP_READ_ONLY_CONNECTION_INFO`                   | Shows connection information if the user has read-only permission for it.                                                                                              |
+| `grantConnectionsAccessToAnonymousTeam`       | `CLOUDBEAVER_APP_GRANT_CONNECTIONS_ACCESS_TO_ANONYMOUS_TEAM`  | Provides access to predefined shared connections for the anonymous team.                                                                                               |
+| `systemVariablesResolvingEnabled`             | `CLOUDBEAVER_SYSTEM_VARIABLES_RESOLVING_ENABLED`              | Enables using environment variables in the connection configuration.                                                                                                   |
+| `defaultUserTeam`                             | `CLOUDBEAVER_APP_DEFAULT_USER_TEAM`                           | The team assigned to the anonymous user, `user` by default.                                                                                                            |
+| `enabledAuthProviders`                        | Not available                                                 | List of allowed authorization providers. If absent, all providers are allowed. For more information on providers, see [Identity providers](Authentication-methods). |
+| `enabledDrivers`                              | Not available                                                 | List of allowed drivers. If the list is empty, all drivers are allowed. For more details on drivers, see [Driver management](Drivers-Management)                    |
+| `disabledDrivers`                             | Not available                                                 | List of prohibited drivers. If the list is empty, all drivers are allowed.                                                                                             |
+| `defaultNavigatorSettings`                    | Not available                                                 | Default database navigator settings. For more information, see [Navigator settings](#navigator-settings).                                                              |
+
 #### Resource quotas
 
-You can configure the following resource quotes in the section `app.resourceQuotas`:
+Configure the following resource quotas in the `app.resourceQuotas` section:
 
-Name|Description
----|---
-dataExportFileSizeLimit | Maximum file size for data export operation (in bytes)
-resourceManagerFileSizeLimit | Maximum file size saved in the resource manager (in bytes)
-sqlMaxRunningQueries | Maximum number of simultaneous queries for a single user session. Includes data read queries (i.e. table data view)
-sqlResultSetRowsLimit | Maximum number of rows to select from a table or query
-sqlTextPreviewMaxLength | Maximum size for text file shown in value panel (in bytes)
-sqlQueryTimeout| Maximum time (in seconds) for SQL query execution (including table data read)
-sqlBinaryPreviewMaxLength| Maximum size for binary file (also affects JSON in the SQLite) shown in value panel (in bytes)
+| Name                           | Environment Variable                                             | Description                                                                                                            |
+|--------------------------------|------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
+| `dataExportFileSizeLimit`      | `${CLOUDBEAVER_RESOURCE_QUOTA_DATA_EXPORT_FILE_SIZE_LIMIT}`      | Maximum file size for data export operation (in bytes).                                                                |
+| `resourceManagerFileSizeLimit` | `${CLOUDBEAVER_RESOURCE_QUOTA_RESOURCE_MANAGER_FILE_SIZE_LIMIT}` | Maximum file size saved in the resource manager (in bytes).                                                            |
+| `sqlMaxRunningQueries`         | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_MAX_RUNNING_QUERIES}`          | Maximum number of simultaneous queries for a single user session, including data read queries (e.g., table data view). |
+| `sqlResultSetRowsLimit`        | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_RESULT_SET_ROWS_LIMIT}`        | Maximum number of rows to select from a table or query.                                                                |
+| `sqlResultSetMemoryLimit`      | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_RESULT_SET_MEMORY_LIMIT}`      | Maximum memory limit (in bytes) for SQL result sets to manage memory usage efficiently.                                |
+| `sqlTextPreviewMaxLength`      | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_TEXT_PREVIEW_MAX_LENGTH}`      | Maximum size for a text file shown in the value panel (in bytes).                                                      |
+| `sqlBinaryPreviewMaxLength`    | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_BINARY_PREVIEW_MAX_LENGTH}`    | Maximum size for a binary file (affects `JSON` in SQLite) shown in the value panel (in bytes).                         |
+
+> For more information on Resource Manager, see [our documentation](Resource-Manager).
 
 #### Navigator settings
 
-You can configure the following properties in the section `app.defaultNavigatorSettings`:
+Configure the following properties in the `app.defaultNavigatorSettings` section:
 
-Name|Description
----|---
-showSystemObjects | Show system objects.
-showUtilityObjects | Show "utility" objects.
-showOnlyEntities | Only show schemas and tables.
-mergeEntities | Show all types of database objects in one list (tables, sequences, etc.).
-hideFolders | Hide folders like "Tables", "Schemas", "Columns", etc.
-hideSchemas | Do not show schemas (all tables in one list).
+| Name                 | Description                                                               |
+|----------------------|---------------------------------------------------------------------------|
+| `showSystemObjects`  | Show system objects.                                                      |
+| `showUtilityObjects` | Show "utility" objects.                                                   |
+| `showOnlyEntities`   | Only show schemas and tables.                                             |
+| `mergeEntities`      | Show all types of database objects in one list (e.g., tables, sequences). |
+| `hideFolders`        | Hide folders like "Tables", "Schemas", "Columns".                         |
+| `hideSchemas`        | Do not show schemas (all tables in one list).                             |
 
-Simple view mode properties example:
-```js
+**Example configuration:**
+
+```JSONC
     defaultNavigatorSettings: {
         showOnlyEntities: true,
         hideFolders: true,
@@ -265,51 +270,43 @@ Simple view mode properties example:
     }
 ```
 
-## Password Policy
+> For more information on Database Navigator, see [our documentation](Database-Navigator).
 
-You can find information about password policy settings on [this](https://github.com/dbeaver/cloudbeaver/wiki/Password-policy) page.
+#### Initial data
 
-## Datasources configuration 
+For details on configuring initial data, see the [Initial data configuration guide](Initial-data-configuration).
 
-You can find a detailed description at [[here|Configuring-server-datasources]]
+#### Password policy
 
-## Query manager database configuration
+To configure password policies, refer to the [Password policy guide](Password-policy).
 
-You can find a detailed description at [[here|Query-manager-database-configuration]]
+#### Datasource configuration
 
-## Using environment variables
+For information on configuring server datasources, visit
+the [Datasource configuration guide](Configuring-server-datasources).
 
-You can use references on environment variables in most server configuration properties.
-For example:
+#### Query manager database configuration
 
-```js
-{
-    server: {
-        serverPort: ${cb.port},
-        serverHost: "${cb.host}",
-        serverName: "CloudBeaver Server",
+To learn about configuring the query manager database, see
+the [Query manager database configuration documentation](Query-manager-database-configuration).
 
-        rootURI: "${cb.prefix}",
-        serviceURI: "/api/",
+### Automatic server configuration
 
-        expireSessionAfterPeriod: ${cb.expire-time},
-    }
-}
-```
-## Automatic server configuration
+When you start the CloudBeaver server for the first time, an administrator interface guides you through the server
+setup. However, in some cases—like when running in a Kubernetes environment—you might need to configure the server
+automatically.
 
-When you start the CloudBeaver server for the first time, you will see the administrator interface for
-server configuration.  
-Sometimes, the server must be configured automatically (e.g., when it is run in the Kubernetes environment).  
-The following parameters must be specified in the configuration:
+To set up the server automatically, specify the following parameters:
 
-Name|Description|Example
----|---|---
-CB_SERVER_NAME | Server name | `Test Server`
-CB_SERVER_URL | Server base URL | `https://cloudbeaver.domain.com:10000/`
-CB_ADMIN_NAME | Administrator user name | `administrator`
-CB_ADMIN_PASSWORD | Administrator user password | `S0mePazzworD`
+| Name                | Description                  | Example                                 |
+|---------------------|------------------------------|-----------------------------------------|
+| `CB_SERVER_NAME`    | The server’s name.           | `Test Server`                           |
+| `CB_SERVER_URL`     | The base URL for the server. | `https://cloudbeaver.domain.com:10000/` |
+| `CB_ADMIN_NAME`     | Administrator username.      | `administrator`                         |
+| `CB_ADMIN_PASSWORD` | Administrator password.      | `S0mePazzworD`                          |
 
-These parameters can be specified in:
-- OS environment variables 
-- The configuration file `.cloudbeaver.auto.conf` must be placed in the exact location as the `cloudbeaver.conf` file.
+**How to specify these parameters:**
+
+- **OS environment variables:** Set these variables directly in your system’s environment settings.
+- **Configuration file:** Add them to a `.cloudbeaver.auto.conf` file, located in the same directory as the
+  `cloudbeaver.conf` file.

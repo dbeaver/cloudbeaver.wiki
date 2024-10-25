@@ -1,7 +1,6 @@
 <!-- META products: [TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Initial login](#initial-login)
 - [License import](#license-import)
 - [Authentication configuration](#authentication-configuration)
   - [Local users](#local-users)
@@ -17,17 +16,10 @@
 <!-- END doctoc -->
 
 
-## Initial login
-
-Use the default credentials to login:
-
-**User name**: `cbadmin`
-**User password**: `cbadmin20`
-
 ## License import
 
 You need a license in order to start working with CloudBeaver.  
-Use the same instruction as for other CloudBeaver products: [[License Management|CloudBeaver-License-Management]]
+For more details, see [License Management](CloudBeaver-License-Management).
 
 ## Authentication configuration
 
@@ -36,8 +28,7 @@ You can use different ways to manage and authenticate your users.
 ### Local users
 
 Local users are stored in CloudBeaver internal database. You need to create local users manually and specify username and password for them.  
-User can change its password later.
-See "<a href="#creating-users">creating users</a>" for more details.
+User can change its password later. See [Users](Users) for more details.
 
 ### Federated authentication
 
