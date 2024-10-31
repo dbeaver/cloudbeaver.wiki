@@ -20,7 +20,7 @@ git clone https://github.com/dbeaver/idea-workspace-cloudbeaver
 git clone https://github.com/dbeaver/idea-rcp-launch-config-generator
 ```
 - Build product with maven (it is needed to generate sources and assemble TypeScript frontend).  
-See prerequisites in [[Build-and-deploy]]
+See prerequisites in [Build-and-deploy](Build-and-deploy)
 ```sh
 cd cloudbeaver/deploy
 ./build.sh

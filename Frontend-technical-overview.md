@@ -3,7 +3,7 @@
 #### Table of contents
 - [Supported browsers](#supported-browsers)
 - [Development](#development)
-- [[[Frontend development guidelines]]](#[[frontend-development-guidelines]])
+- [Frontend development guidelines](#frontend-development-guidelines)
 - [Plugins](#plugins)
 <!-- END doctoc -->
 
@@ -45,7 +45,7 @@ yarn run dev -- --env server=http://localhost:8978
 
 3. Open `localhost:8080` in web browser
 
-### [[Frontend development guidelines]]
+### Frontend development guidelines
 
 ### Plugins
 The application consists of several plugins and submodules which are located in the `webapp\packages` folder.

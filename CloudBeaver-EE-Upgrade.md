@@ -7,7 +7,7 @@
 
 To upgrade the server, you need to pull a new image from Docker Hub and restart the server.
 
-Before upgrading, ensure you have a [[backup|CloudBeaver-Workspace-Backup]]. In some cases, you won't be able to downgrade if something goes wrong.
+Before upgrading, ensure you have a [backup](CloudBeaver-Workspace-Backup). In some cases, you won't be able to downgrade if something goes wrong.
 
 ### Pull new server version
 

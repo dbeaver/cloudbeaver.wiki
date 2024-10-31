@@ -12,7 +12,7 @@
 <!-- END doctoc -->
 
 ## Folder structure
-Plugin structure can be found on [[Frontend development guidelines]]
+Plugin structure can be found on [Frontend development guidelines](Frontend-development-guidelines)
 
 ## Commands
 Execute from `cloudbeaver/webapp`<br>
@@ -36,7 +36,7 @@ yarn lerna run build --stream --scope=@cloudbeaver/plugin-name
 ```
 
 ## Build product
-Product folder structure can be found on [[Frontend development guidelines]]<br/>
+Product folder structure can be found on [Frontend development guidelines](Frontend-development-guidelines)<br/>
 The only difference in the build command is:<br>
 `"build": "core-cli-build --mode=production --config ../core-cli/configs/webpack.product.config.js",`<br>
 it uses product config, also contains `dev` command for starting development local build <br>

@@ -33,7 +33,7 @@ see [Local preferences](Local-Preferences).
 ### Shortcuts
 
 Use keyboard shortcuts to improve your efficiency in CloudBeaver. For a detailed list of shortcuts, see 
-[Shortcuts](https://your-link-to-shortcuts-article).
+[Shortcuts](Shortcuts).
 
 ### Screen readers support
 

@@ -1,5 +1,5 @@
 <!-- META products: [CE, EE, AWS, TE] -->
-[[Product configuration parameters]]
+[Product configuration parameters](Product-configuration-parameters)
 
 This parameters only available in Enterprise and AWS products
 

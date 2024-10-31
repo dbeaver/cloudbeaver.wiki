@@ -23,7 +23,7 @@ This instruction describes how you can add a custom database driver to CloudBeav
 
 ## Introduction
 
-CloudBeaver Community Edition is based on the [[DBeaver |https://github.com/dbeaver/dbeaver]] platform. It reuses drivers provided by DBeaver plugins.  
+CloudBeaver Community Edition is based on the [DBeaver](https://github.com/dbeaver/dbeaver) platform. It reuses drivers provided by DBeaver plugins.  
 Thus, you cannot add a driver which is not configured in some DBeaver plugins.
 
 Out of the box, DBeaver supports more than 50 different database drivers. Some of them are pre-configured in CloudBeaver Community Edition as well, and some are not.  
@@ -36,7 +36,7 @@ If a driver is already included in DBeaver, then you can skip the first step.
 ### What is special about CloudBeaver Community Edition compared to DBeaver?
 
 DBeaver downloads database drivers (JDBC) on demand (after the first attempt to connect to the database). This approach does not work in CloudBeaver Community Edition, mostly because the driver download may require some user interactions + access to external resources + some local file system permissions.  
-CloudBeaver Community Edition must have all driver jars pre-downloaded in the folder set as `driversLocation` in the [[Server configuration]].  By default, it is a directory `drivers` in the root of CloudBeaver Community Edition deployment.
+CloudBeaver Community Edition must have all driver jars pre-downloaded in the folder set as `driversLocation` in the [Server configuration](Server-configuration).  By default, it is a directory `drivers` in the root of CloudBeaver Community Edition deployment.
 
 ## Configuring drivers in DBeaver
 
@@ -85,8 +85,8 @@ Note: for most non-standard drivers, you must add a new driver definition to the
 
 You can add a new driver configuration manually in the plugin.xml. But you can also generate this configuration in the DBeaver user interface.  
 
-Adding custom driver configuration in the UI is described here: [[Database Drivers|https://github.com/dbeaver/dbeaver/wiki/Database-drivers]].  
-After that, you can find your driver definition in the `drivers.xml` (see [[Administering drivers|https://github.com/dbeaver/dbeaver/wiki/Admin-Manage-Drivers]]). Then, you can copy it into the appropriate plugin.xml file.
+Adding custom driver configuration in the UI is described here: [Database Drivers](https://github.com/dbeaver/dbeaver/wiki/Database-drivers).  
+After that, you can find your driver definition in the `drivers.xml` (see [Administering drivers](https://github.com/dbeaver/dbeaver/wiki/Admin-Manage-Drivers) ). Then, you can copy it into the appropriate plugin.xml file.
 
 ### Maven
 
@@ -127,7 +127,7 @@ You need to configure the driver in CloudBeaver Community Edition separately bec
 
 You must include a driver in the server build. All 3rd party jars must be available for the server during the startup. By default, the CloudBeaver Community Edition build script downloads 3rd party jars from Maven Central, but you can add a custom logic there.
 
-- Explore directory [[server/drivers|https://github.com/dbeaver/cloudbeaver/tree/devel/server/drivers]].  
+- Explore directory [server/drivers](https://github.com/dbeaver/cloudbeaver/tree/devel/server/drivers).  
 - Create a new sub-folder `new-driver-id`. You can copy-paste some existing driver directory for simplification.
 - Add the `pom.xml` file to the new directory. It is a standard Maven pom. It can look like this:
 ```xml
@@ -153,11 +153,11 @@ You must include a driver in the server build. All 3rd party jars must be availa
     </dependencies>
 </project>
 ```
-- Add your new driver id (equal to the new directory name) to the main [[server/drivers/pom.xml|https://github.com/dbeaver/cloudbeaver/blob/devel/server/drivers/pom.xml]] in the `<modules>` section.  
+- Add your new driver id (equal to the new directory name) to the main [server/drivers/pom.xml](https://github.com/dbeaver/cloudbeaver/blob/devel/server/drivers/pom.xml) in the `<modules>` section.  
 
 ### Include driver in server configuration
 
-- Open file [[server/bundles/io.cloudbeaver.resources.drivers.base/plugin.xml|https://github.com/dbeaver/cloudbeaver/blob/devel/server/bundles/io.cloudbeaver.resources.drivers.base/plugin.xml]]
+- Open file [server/bundles/io.cloudbeaver.resources.drivers.base/plugin.xml](https://github.com/dbeaver/cloudbeaver/blob/devel/server/bundles/io.cloudbeaver.resources.drivers.base/plugin.xml)
 - Add line `<resource name="drivers/new-driver-id"/>` in the end of other resource references. It will tell CloudBeaver where to find your new driver's jars.
 - Add line `<bundle id="drivers.new-driver-id" label="New driver files"/>` in the end of bundle list. See <a href="#Drivers-and-bundles">bundle configuration description</a> for explanation.
 - Add line `<driver id="full-driver-id"/>` in the end of the enabled drivers list. Usually, your full driver ID will be something like `generic.new-driver-id`, and the new-driver-id **must match** the ID in DBeaver's plugin.xml file.
@@ -166,5 +166,5 @@ That's it.
 
 ## Deploy and test
 
-See [[Build and deploy|https://github.com/dbeaver/cloudbeaver/wiki/Build-and-deploy]]. Then just run the `deploy.sh` script in the `deploy` folder. You will get your brand new driver included in the CloudBeaver server configuration.  
+See [Build and deploy](https://github.com/dbeaver/cloudbeaver/wiki/Build-and-deploy). Then just run the `deploy.sh` script in the `deploy` folder. You will get your brand new driver included in the CloudBeaver server configuration.  
 Start the server. Examine log files - if something goes wrong, you will see warnings or error messages in the server log.  
