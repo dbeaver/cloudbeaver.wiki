@@ -49,14 +49,11 @@ these items depends on the specific database and object types.
 | **Edit Connection**  | Opens the Connection Configuration window that allows the configuration of connection settings. For more information, see [Connection Configuration](Create-Connection#configuring-connection-settings).                  |
 | **Disconnect**       | Disconnects from the database.                                                                                                                                                                                               |
 | **Disconnect all**   | Disconnects all database connections.                                                                                                                                                                                        |
-| **Delete**           | Deletes an object <sup>*</sup>.                                                                                                                                                                                              |
+| **Delete**           | Deletes an object. The **Delete** action is irreversible and will remove the object from both the navigator tree and the database or file system permanently.                                                                |
 | **Refresh**          | Refreshes the object’s subnodes – mostly used for refreshing schemas.                                                                                                                                                        |
 | **Rename**           | Opens the Rename dialog box for an object.                                                                                                                                                                                   |
 | **Generate SQL**     | Opens a submenu on which you can select the type of SQL query to generate: `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `MERGE`, DDL. Clicking one of the items (e.g., `INSERT`) generates a relevant query in a separate window. |
 | **Export**           | Opens the Export window for table data export. For more information, see [Data Export](Data-export).                                                                                                                      |
-
-> <sup>*</sup> **Important:** The **Delete** action is irreversible and will remove the object from both the navigator tree and the
-> database or file system permanently.
 
 ### Shortcuts
 

@@ -122,11 +122,11 @@
 - [Datasets in Team Edition](Datasets-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 #### Deployment
-- CloudBeaver Community
-  - [Docker image](CloudBeaver-Community-deployment-from-docker-image) 
-  - [AWS Marketplace](CloudBeaver-Community-deployment-on-the-AWS-Marketplace) 
-  - [Google Cloud](CloudBeaver-Community-deployment-in-Google-Cloud) 
-  - [Microsoft Azure](CloudBeaver-Community-deployment-in-Microsoft-Azure) 
+- CloudBeaver Community <!--CMD:SKIP-->
+  - [Docker image](CloudBeaver-Community-deployment-from-docker-image) <!--CMD:SKIP-->
+  - [AWS Marketplace](CloudBeaver-Community-deployment-on-the-AWS-Marketplace) <!--CMD:SKIP-->
+  - [Google Cloud](CloudBeaver-Community-deployment-in-Google-Cloud) <!--CMD:SKIP-->
+  - [Microsoft Azure](CloudBeaver-Community-deployment-in-Microsoft-Azure) <!--CMD:SKIP-->
 - CloudBeaver AWS 
   - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Docker image](CloudBeaver-AWS-deployment-from-docker-image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -135,9 +135,16 @@
   - [AWS AMI](CloudBeaver-Enterprise-deployment-in-AWS) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [Team Edition](Team-Edition-deployment) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Docker Compose](Team-Edition-deployment-with-Docker-Compose) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [AWS AMI](Team-Edition-deployment-with-AWS-AMI) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [GCP Image](Team-Edition-deployment-with-GCP-Image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Azure Image](Team-Edition-deployment-with-Azure-Image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - Deployment options 
   - [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration) 
   - [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)
+  - [Managing CloudBeaver server on AWS](Managing-CloudBeaver-server-on-AWS) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Managing Team Edition server on cloud](Managing-DBeaver-Team-Edition-server) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 - Development <!--CMD:SKIP-->
   - [Build and deploy from sources](Build-and-deploy) <!--CMD:SKIP-->

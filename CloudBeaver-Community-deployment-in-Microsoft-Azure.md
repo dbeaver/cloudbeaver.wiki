@@ -1,61 +1,64 @@
 <!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Minimum requirements:](#minimum-requirements:)
+- [Overview](#overview)
+- [Prerequisites](#prerequisites)
 - [Deployment](#deployment)
-- [Setup and control options](#setup-and-control-options)
-  - [CloudBeaver server manager](#cloudbeaver-server-manager)
-  - [Version update procedure](#version-update-procedure)
+  - [Select the CloudBeaver Community image](#select-the-cloudbeaver-community-image)
+  - [Configure the virtual machine](#configure-the-virtual-machine)
+  - [Start with CloudBeaver server setup](#start-with-cloudbeaver-server-setup)
 <!-- END doctoc -->
 
 
-## Minimum requirements:
-* 2 CPUs
-* 4GB RAM
-* 100GB Storage (SSD recommended)
+### Overview
 
-## Deployment
+This guide explains how to deploy CloudBeaver Community on Microsoft Azure using the Azure Portal.
 
-1. Log in to [Microsoft Azure Portal](https://portal.azure.com/) and navigate to **Azure -> Community images**.
+### Prerequisites
 
-![Alt text](images/cloud_deployment/Community-images-Azure.png)
+Before you begin, ensure you have a **Microsoft Azure account** for accessing Azure services.
 
-2. Enter `cloudbeaver-ee` in the search field, select location, then the version, and press **Create VM**.
+> **Tip:** If you don’t have an Azure account, sign up on
+> the [Azure signup page](https://azure.microsoft.com/en-us/free/).
 
-![Alt text](images/cloud_deployment/Azure-ce-choose-image-version.png)
+### Deployment
 
-3. Fill in the required fields:
+#### Select the CloudBeaver Community image
 
-![Alt text](images/cloud_deployment/Azure-ce-configure-instance.png)
+1. Log in to the [Azure Portal](https://portal.azure.com/) and search for **Community images** in the search bar.
+2. In the search bar on the left side under **Community images**, enter `cloudbeaver-ce`. Select the image for your
+   region from the list and click **Create VM**.
 
-- For field **Size** use recommended  [Minimum requirements](#minimum-requirements) resources for the best experience with this product.
+#### Configure the virtual machine
 
-- In the field **Inbound port rules** select 22, 80, and 443 ports.
+1. **Project details**:
+   - **Subscription**: Choose your Azure subscription.
+   - **Resource group**: Create a new group or select an existing one.
+   
+2. **Instance details**:
+   - **Virtual machine name**: Set a unique name for the VM.
+   - **Size**: Choose a VM with at least 2 vCPUs and 4 GiB RAM.
 
-![Alt text](images/cloud_deployment/Azure-port-rules.png)
+3. **Administrator account**:
+   - **Username**: Set to `ubuntu`.
+   - **SSH public key source**: Generate a new key pair or use an existing one.
 
-- You must configure the SSH user as `ubuntu` proper server management, and enter your SSH key or specify an existing one.
+4. **Inbound port rules**:
+   - **Select inbound ports**: Enable ports **SSH (22), HTTP (80), and HTTPS (443)**.
 
-![Alt text](images/cloud_deployment/Azure-configure-ssh.png)
+5. Double-check your configuration and click **Review + Create** to finalize.
 
-That's all done. The other fields are not required.
+#### Start with CloudBeaver server setup
 
-## Setup and control options
+1. After the virtual machine is created, retrieve its public IP address:
+    - In the **Azure Portal**, go to **Virtual Machines**.
+    - Select your virtual machine.
+    - In the **Overview** section, find the **Public IP address**.
+2. Use this public IP address to start configuring and accessing the CloudBeaver interface.
 
-### CloudBeaver server manager
+3. In your browser, go to `http://public-ip/`, where `<public-ip>` is the public IP address of your Azure instance.
 
-`cloudbeaver` is a utility to manage a CloudBeaver server. Using this manager, you can start or stop the server, as well as update its version.
+4. You’ll be redirected to CloudBeaver’s initial configuration wizard to complete the setup.
 
-How to use manager:
-
-1. Connect to your server through the terminal.
-2. Enter `cloudbeaver` or `cloudbeaver help` to see the help menu.
-
-### Version update procedure
-
-The update occurs with the help of the [manager](#cloudbeaver-server-manager).
-
-1. Connect to your server through the terminal.
-2. Enter `cloudbeaver update list`
-3. Choose the version you want to update.
-4. Run this command: `cloudbeaver update %version%`
+> **Tip:** For guidance on locating your instance's public IP address,
+> see [Azure: Find IP Address of a VM](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/virtual-network-public-ip-address).

@@ -36,6 +36,7 @@ CloudBeaver supports multiple output formats for data export:
 - **SQL**.
 - **TXT**.
 - **XML**.
+- **Parquet**. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - **XLSX**.
 - **HTML**.
 
@@ -113,11 +114,12 @@ you to customize the export process according to the requirements of the data fo
 
 #### JSON
 
-| Setting name             | Description                                        | Available options |
-|--------------------------|----------------------------------------------------|-------------------|
-| File extension           | The default file extension for the exported file.  | `json`            |
-| Format dates in ISO 8601 | Convert all date values to ISO 8601 format.        | `true`/`false`    |
-| Print table name         | Include the table name in the exported file.       | `true`/`false`    |
+| Setting name             | Description                                       | Available options |
+|--------------------------|---------------------------------------------------|-------------------|
+| File extension           | The default file extension for the exported file. | `json`            |
+| Format dates in ISO 8601 | Convert all date values to ISO 8601 format.       | `true`/`false`    |
+| Print table name         | Include the table name in the exported file.      | `true`/`false`    |
+| Export JSON values as    | Export values as text or as JSON objects.         | `string`/`JSON`   |
 
 #### Markdown
 

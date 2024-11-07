@@ -1,51 +1,62 @@
-<!-- META products: [AWS] -->
+<!-- META products: [EE] -->
 <!-- START doctoc -->
 #### Table of contents
-    - [Minimum requirements:](#minimum-requirements:)
-  - [How to deploy AMI in AWS](#how-to-deploy-ami-in-aws)
-- [Setup and control options](#setup-and-control-options)
-  - [CloudBeaver server manager](#cloudbeaver-server-manager)
-  - [Version update procedure](#version-update-procedure)
+- [Overview](#overview)
+- [Prerequisites](#prerequisites)
+- [Access the AMI catalog](#access-the-ami-catalog)
+- [Launch your instance](#launch-your-instance)
+- [Security group setup](#security-group-setup)
+- [Review and launch](#review-and-launch)
 <!-- END doctoc -->
 
-#### Minimum requirements:
 
-* 2 CPUs
-* 4 GB RAM
-* 100 GB Storage (SSD recommended)
+### Overview
 
+CloudBeaver can be deployed on AWS using a preconfigured Amazon Machine Image (AMI).
 
-### How to deploy AMI in AWS
+### Prerequisites
 
-- Go to [AWS EC2](https://console.aws.amazon.com/ec2/home) -> AMI Catalog -> Community AMIs  
-- Find `cloudbeaver-ee`  
-- Choose version  
+Before you start, ensure you have an **AWS account**. If you don’t have one, you can create it on
+the [AWS signup page](https://aws.amazon.com/resources/create-account/?p=ft&z=subnav&loc=4).
 
-![Alt text](images/cloud_deployment/AWS_CB_EE_image.png)  
+### Access the AMI catalog
 
-- **Launch Instance with AMI**  
-- In the **EC2 Instance Type** select `t2.medium` or another instance that meets the [minimum requirements](#minimum-requirements).  
-- In **Security group settings**, select `Allow SSH traffic`,  `Allow HTTPS traffic from the internet`,  `Allow HTTP traffic from the internet` fields.  
-Then press **Launch**.   
+1. Log in to your AWS account and go to the **EC2 Dashboard**.
+2. From the left-hand menu, select **AMI Catalog** under **Images**.
+3. In the AMI catalog, click on **Community AMIs**.
+4. In the **Search bar**, type `cloudbeaver-ee` and hit <kbd>Enter</kbd>.
+5. You’ll see a list of available AMIs. Select the version of CloudBeaver you’d like to deploy. 
+   
+   > **Tip:** Choose the most up-to-date version to get the latest features.
 
-Great! CloudBeaver instance is successfully deployed on EC2. 
+### Launch your instance
 
-## Setup and control options
+1. After selecting the AMI, click **Launch Instance with AMI**.
+2. Choose an **Instance Type** that meets the minimum requirements:
+    - 2 CPUs
+    - 4 GB RAM
+    - 100 GB SSD storage (recommended)
 
-### CloudBeaver server manager
+### Security group setup
 
-`cloudbeaver` is a utility to manage a CloudBeaver server. Using this manager, you can start or stop the server, as well as update its version.
+1. During instance configuration, set up your **security group**:
+    - For security reasons, it’s recommended **not to make the instance publicly accessible**.
+    - Limit inbound traffic to specific IPs (e.g., your office IP address) and only open the necessary ports:
+        - **Allow SSH traffic**: For administration and secure remote access.
+        - **Allow HTTPS traffic from the internet**: To securely serve content over the web.
+        - **Allow HTTP traffic from the internet**: For basic web traffic access.
 
-How to use manager:
+> **Tip**: Learn more about AWS security group best practices in
+> the [AWS Security Groups documentation](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html).
 
-1. Connect to your server through the terminal. Use SSH user as `ubuntu` if you use Ubuntu distributive, or `ec2-user` if RHEL distributive.
-2. Enter `cloudbeaver` or `cloudbeaver help` to see the help menu.
+### Review and launch
 
-### Version update procedure
+1. After configuring all the settings, review your instance details.
+2. Click **Launch** and select or create a
+   new [key pair](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html) to access the instance later
+   via [SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-to-linux-instance.html).
+3. Once the instance launches, monitor its status in the EC2 dashboard.
+4. Begin the initial setup of the CloudBeaver.
 
-The update occurs with the help of the [manager](#cloudbeaver-server-manager).
-
-1. Connect to your server through the terminal.
-2. Enter `cloudbeaver update list`
-3. Choose the version you want to update.
-4. Run this command: `cloudbeaver update %version%`
+> **Tip:** For detailed steps on the initial setup and server management, see
+> the [Managing cloud deployed services](Managing-CloudBeaver-server-on-AWS) guide.

@@ -88,9 +88,10 @@ via a browser.
      - [Azure AD authentication](Azure-AD-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Google authentication](Google-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - Database authentication methods
+     - [Database Native](Authentication-Database-Native) 
+     - [Kerberos](Kerberos-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [MongoDB](Authentication-MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [Database Native](Authentication-Database-Native) 
      - [Oracle wallet](Authentication-Oracle-Wallet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
      - [Salesforce](Authentication-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -181,11 +182,17 @@ via a browser.
 - [Datasets in Team Edition](Datasets-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## Deployment
-- CloudBeaver Community
-  - [Docker image](CloudBeaver-Community-deployment-from-docker-image) 
-  - [AWS Marketplace](CloudBeaver-Community-deployment-on-the-AWS-Marketplace) 
-  - [Google Cloud](CloudBeaver-Community-deployment-in-Google-Cloud) 
-  - [Microsoft Azure](CloudBeaver-Community-deployment-in-Microsoft-Azure) 
+[//]: # (After edits on the site regarding the <!--CMD:SKIP--> tag, these committed lines need to be restored.)
+
+[//]: # (- CloudBeaver Community <!--CMD:SKIP-->)
+
+[//]: # (  - [Docker image]&#40;CloudBeaver-Community-deployment-from-docker-image.md&#41;  <!--CMD:SKIP-->)
+
+[//]: # (  - [AWS Marketplace]&#40;CloudBeaver-Community-deployment-on-the-AWS-Marketplace.md&#41;  <!--CMD:SKIP-->)
+
+[//]: # (  - [Google Cloud]&#40;CloudBeaver-Community-deployment-in-Google-Cloud.md&#41;  <!--CMD:SKIP-->)
+
+[//]: # (  - [Microsoft Azure]&#40;CloudBeaver-Community-deployment-in-Microsoft-Azure.md&#41;  <!--CMD:SKIP-->)
 - CloudBeaver AWS 
   - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Docker image](CloudBeaver-AWS-deployment-from-docker-image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -194,6 +201,13 @@ via a browser.
   - [AWS AMI](CloudBeaver-Enterprise-deployment-in-AWS) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [Team Edition](Team-Edition-deployment) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Docker Compose](Team-Edition-deployment-with-Docker-Compose) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [AWS AMI](Team-Edition-deployment-with-AWS-AMI) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [GCP Image](Team-Edition-deployment-with-GCP-Image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Azure Image](Team-Edition-deployment-with-Azure-Image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - Deployment options 
   - [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration) 
   - [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)
+  - [Managing CloudBeaver server on AWS](Managing-CloudBeaver-server-on-AWS) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Managing Team Edition server on cloud](Managing-DBeaver-Team-Edition-server) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>

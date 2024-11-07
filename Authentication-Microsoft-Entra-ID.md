@@ -18,9 +18,13 @@ CloudBeaver includes support for Microsoft Entra ID authentication, enabling sec
 Here are the steps to configure Microsoft Entra ID authentication:
 
 1) From the **Authentication** dropdown menu, select the **Microsoft Entra ID** method.
-2) Click the **Authenticate** button that appears. You’ll be prompted to log in through Azure.  
-   1) Alternatively, log in using the [Entra ID](Azure-AD-authentication) identity provider directly.
+
+2) Click the **Authenticate** button that appears. You’ll be prompted to log in through Azure.
+
+   * Alternatively, log in using the [Entra ID](Azure-AD-authentication) identity provider directly.
+
 3) If necessary, provide the **Azure Group Name** for group-based access.
+
 4) Once you have input database connection details, click the **Test** button to verify your settings. If
    everything is configured correctly, CloudBeaver should now be able to connect to your database using the Microsoft
    Entra ID authentication method.

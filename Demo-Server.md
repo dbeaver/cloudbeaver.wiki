@@ -3,7 +3,7 @@
 #### Table of contents
 - [Overview](#overview)
 - [Demo server](#demo-server)
-- [Custom connections](#custom-connections)
+- [Custom Connections](#custom-connections)
 - [Security](#security)
 <!-- END doctoc -->
 
@@ -23,10 +23,19 @@ with the following databases:
 - PostgreSQL
 - SQLite
 
-### Custom connections
+### Custom Connections
 
-The demo server does not support the creation of custom connections. To utilize CloudBeaver with your own databases, you
-must install CloudBeaver within your infrastructure. For more information, see [Build and Deploy](Build-and-deploy).
+The CloudBeaver Enterprise demo server doesn’t support creating custom connections. To connect CloudBeaver to your
+databases, install CloudBeaver in your infrastructure. Deploy your own server instance to enable custom connection
+features using one of these methods:
+
+- [Deploy from a Docker image](CloudBeaver-Enterprise-deployment-from-docker-image)
+- [Use AWS AMI deployment](CloudBeaver-Enterprise-deployment-in-AWS)
+- [Deploy in Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud)
+- [Deploy on Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure)
+
+> **Note:** An Enterprise license is required to deploy a custom server instance. For more details,
+> see [CloudBeaver licensing](CloudBeaver-License-Management).
 
 ### Security
 

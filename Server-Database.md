@@ -22,7 +22,7 @@ If you have previously used the H2 database and are transitioning to new Docker 
 migration to PostgreSQL will be triggered. This migration is designed to seamlessly transfer all server data from H2 to
 PostgreSQL with minimal intervention required.
 
-> **Tip:** Update only the database login and password to ensure a smooth migration.
+> **Warning:** Update only the database login and password. Any other changes will break the migration.
 
 ### Automated migration from H2 to PostgreSQL
 
