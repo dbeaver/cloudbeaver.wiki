@@ -182,17 +182,6 @@ via a browser.
 - [Datasets in Team Edition](Datasets-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 ## Deployment
-[//]: # (After edits on the site regarding the <!--CMD:SKIP--> tag, these committed lines need to be restored.)
-
-[//]: # (- CloudBeaver Community <!--CMD:SKIP-->)
-
-[//]: # (  - [Docker image]&#40;CloudBeaver-Community-deployment-from-docker-image.md&#41;  <!--CMD:SKIP-->)
-
-[//]: # (  - [AWS Marketplace]&#40;CloudBeaver-Community-deployment-on-the-AWS-Marketplace.md&#41;  <!--CMD:SKIP-->)
-
-[//]: # (  - [Google Cloud]&#40;CloudBeaver-Community-deployment-in-Google-Cloud.md&#41;  <!--CMD:SKIP-->)
-
-[//]: # (  - [Microsoft Azure]&#40;CloudBeaver-Community-deployment-in-Microsoft-Azure.md&#41;  <!--CMD:SKIP-->)
 - CloudBeaver AWS 
   - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Docker image](CloudBeaver-AWS-deployment-from-docker-image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>

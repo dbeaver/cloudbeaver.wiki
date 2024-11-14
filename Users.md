@@ -5,14 +5,12 @@
 - [Creating user](#creating-user)
   - [Local users](#local-users)
   - [Connection access](#connection-access)
-  - [Project access](#project-access)
   - [Enabling Federated authentication for local users](#enabling-federated-authentication-for-local-users)
   - [AWS and Federated users](#aws-and-federated-users)
   - [Managing users in CloudBeaver AWS Edition](#managing-users-in-cloudbeaver-aws-edition)
 - [Editing user](#editing-user)
   - [Auth methods](#auth-methods)
   - [Deleting a user](#deleting-a-user)
-- [Team Edition desktop interface](#team-edition-desktop-interface)
 <!-- END doctoc -->
 
 
@@ -74,21 +72,6 @@ the **Connection Access** tab.
 
 <!-- PRO versions: [CE, EE] end -->
 
-<!-- PRO versions: [TE] start -->
-
-#### Project access
-
-If necessary, you can provide the user with access to specific projects. This setting can be adjusted within the
-**Project** tab.
-
-![](images/administration/access_management/user-project-access.png)
-
-> For additional information on managing projects, see [Project Management](Projects-in-Team-Edition).
-
-> Remember, user management is an important aspect of maintaining system security. Always ensure that users are granted
-> only the access and permissions necessary for their tasks.
-
-<!-- PRO versions: [TE] end -->
 
 #### Enabling Federated authentication for local users
 
@@ -151,31 +134,3 @@ attempt to delete a user, a confirmation dialog will appear to ensure that this 
 
    > **Tip:** If you prefer to keep the user but prevent their access, consider using the **Disable** option in the
    dialog. Alternatively, you can disable a user by selecting the checkbox in the **Info** section of the user profile.
-
-<!-- PRO versions: [TE] start -->
-
-### Team Edition desktop interface
-
-In the Team Edition desktop, the functionality remains similar but the user interface (UI) differs. To
-access the user management section navigate as an administrator to **Window -> Show View -> Administration -> Users**.
-
-![](images/administration/access_management/team-edition-desktop-edition.png)
-
-In desktop interface, administrator have access to several management options:
-
-| Button                | Description                                           |
-|-----------------------|-------------------------------------------------------|
-| **Context Search**    | Search for users within the system.                   |
-| **Show Inactive**     | Toggle to display or hide inactive users.             |
-| **Create**            | Create a new user.                                    |
-| **Delete**            | Remove selected user from the system.                 |
-| **Disable**           | Temporarily disable access for selected user.         |
-| **Configure Columns** | Customize which columns are visible in the user list. |
-
-> **Tip:** Administrators have the ability to assign users to **Teams** and **Projects**.
-> - **Teams**: Administrators can add or remove users from teams to manage group-based permissions. For more
-> information about team management, see [Teams](Teams-in-Team-Edition).
-> - **Projects**: Administrators can include users in different projects, which allows for controlled access to various
-> resources. For more details on project management, see [Projects](Projects-in-Team-Edition).
-
-<!-- PRO versions: [TE] end -->

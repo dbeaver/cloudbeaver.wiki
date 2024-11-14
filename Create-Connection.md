@@ -10,7 +10,6 @@
   - [Expert settings](#expert-settings)
   - [Additional settings](#additional-settings)
   - [Manage access permissions](#manage-access-permissions)
-  - [Share credentials in Team Edition](#share-credentials-in-team-edition)
 <!-- END doctoc -->
 
 
@@ -138,26 +137,3 @@ in the **Server configuration** settings:
 > with access, but if saved during login, they are retained only for the current session.
 
 <!-- PRO versions: [CE, EE, AWS] end -->
-
-<!-- PRO versions: [TE] start -->
-
-#### Share credentials in Team Edition
-
-In the Team Edition, you can share credentials with teams.
-
-![](images/connection_management/shared-credentials.png)
-
-To create a shared connection, follow these steps:
-
-1. Start creating a new database connection.
-2. In the **Authentication** section, check the **Share credentials with teammates** checkbox.
-3. Select the required type of credentials.
-4. Navigate to the **Credentials** tab.
-5. In the **Credentials** tab, select the team with which you want to share the credentials.
-6. Fill in the necessary fields based on the selected type of credentials.
-
-> **Note:** For Private projects, credentials saved during connection editing or database login are permanently stored
-> for the current user. In Shared projects, credentials saved during connection editing are accessible to all users with
-> access.
-
-<!-- PRO versions: [TE] end -->

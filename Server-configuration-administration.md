@@ -60,15 +60,6 @@ The sections within the Server Configuration include:
 
 <!-- PRO versions: [EE, AWS, TE] end -->
 
-<!-- PRO versions: [TE] start -->
-
-**Note**: This feature is available in [Team](Getting-started-with-Team-Edition) edition only.
-
-| Setting name      | Description                                                    | Additional article                                   |
-|-------------------|----------------------------------------------------------------|------------------------------------------------------|
-| **Git**           | Integrates Team Edition with Git services for version control. | [Team Edition Git integration](Team-Edition-Git). |
-
-<!-- PRO versions: [TE] end -->
 
 #### Resource management
 
