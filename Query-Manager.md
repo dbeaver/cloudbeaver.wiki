@@ -13,6 +13,7 @@
   - [Sorting and Settings](#sorting-and-settings)
   - [Auto Refresh](#auto-refresh)
   - [Restore defaults](#restore-defaults)
+- [Cleanup old records](#cleanup-old-records)
 <!-- END doctoc -->
 
 ### Overview
@@ -151,3 +152,10 @@ Configure automatic refresh of query information:
 
 To restore the default settings, press the **Restore Defaults** button at the bottom of the Query Manager Options
 window.
+
+### Cleanup old records
+
+CloudBeaver can automatically remove old query history records. This helps keep your query history clean and manageable
+by deleting outdated entries based on a set number of days.
+
+> For more details, see the [Local Preferences](Local-Preferences#query-manager).

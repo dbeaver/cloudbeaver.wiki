@@ -4,6 +4,7 @@
 - [Overview](#overview)
 - [Supported databases](#supported-databases)
 - [How to use](#how-to-use)
+  - [Session details](#session-details)
 <!-- END doctoc -->
 
 
@@ -37,12 +38,17 @@ To open the **Session Manager**:
 
 Once you have opened the **Session Manager**, you will have an ability to view all active database sessions.
 
+To terminate a session, click the **Terminate Session** button ![](images/session_manager/terminate-session-button.png)
+at the bottom of the **Session Manager** window.
+
+#### Session details
+
 For more detailed information, click the context menu button on a session and select **Show in value panel** from the
 context menu:
+
+![](images/session_manager/session-manager-value-panel.png)
 
 Available tabs:
 
 - **Details**: Detailed information about the session. 
 - **Query**: A summary of the SQL query associated with the session.
-
-![](images/session_manager/session-manager-value-panel.png)

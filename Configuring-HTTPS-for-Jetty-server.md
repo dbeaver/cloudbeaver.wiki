@@ -17,7 +17,7 @@
 
 ```XML
 <!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "http://www.eclipse.org/jetty/configure_10_0.dtd">
-<Configure id="Server" class="io.cloudbeaver.server.jetty.CBJettyServer$JettyServer">
+<Configure id="Server" class="org.eclipse.jetty.server.Server">
     <New id="httpConfig" class="org.eclipse.jetty.server.HttpConfiguration">
         <Set name="sendServerVersion">false</Set>
         <Set name="sendDateHeader">false</Set>

@@ -143,7 +143,7 @@
 - Deployment options 
   - [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration) 
   - [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)
-  - [Managing CloudBeaver server on AWS](Managing-CloudBeaver-server-on-AWS) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Managing CloudBeaver server on AWS](Managing-CloudBeaver-server-on-AWS)
   - [Managing Team Edition server on cloud](Managing-DBeaver-Team-Edition-server) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 - Development <!--CMD:SKIP-->

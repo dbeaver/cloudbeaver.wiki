@@ -114,11 +114,10 @@ results and display only those rows where the `COUNT` is greater than `1`.
 
 ### Charts
 
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview)
-and [Team](Getting-started-with-Team-Edition) editions only.
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
 
 You can create and manage various charts directly within the **Grouping Panel**. For more information, refer to
-the [Managing Charts](Managing-Charts#creating-charts-in-grouping-panel) article.
+the [Managing Charts](Managing-Charts#creating-charts-in-the-grouping-panel) article.
 
 ### Export grouped data
 

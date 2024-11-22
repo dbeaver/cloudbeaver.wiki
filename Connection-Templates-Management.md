@@ -10,6 +10,8 @@
 <!-- END doctoc -->
 
 
+> **Important:** This feature will be removed in version `25.0`.
+
 ## Overview
 
 ### The Purpose
@@ -18,11 +20,11 @@ The templates enable administrators to define various reusable connection parame
 ### Description
 You can add, edit, or remove database templates on the `Connection Templates` page in administration.
 
-![Connection Management](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/templates_management/connection-management.png)
+![Connection Management](images/administration/templates_management/connection-management.png)
 
 ### Creation
 
-![Custom](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/templates_management/new_custom.png)
+![Custom](images/administration/templates_management/new_custom.png)
 
 To create a new template, follow the steps below:
 
@@ -40,13 +42,17 @@ Below are the detailed steps to set the template parameters:
 3. To verify the template connection, click the `Test` button. If SSH is configured, the test will use it to establish the connection.
 4. When users attempt to establish a connection using the template, they will be prompted to enter credentials.
 
-![Connection Form](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/templates_management/new_form.png)
+![Connection Form](images/administration/templates_management/new_form.png)
 
 You can manage access to the database at the `Access` tab. You can select users or roles to provide access to.
 
-![Connection Form](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/templates_management/new_form_access.png)
+![Connection Form](images/administration/templates_management/new_form_access.png)
 
 ### Usage
 Once a template is prepared, connections can be created using the template from the public section of the CloudBeaver.
 
-![Create from template button](https://github.com/dbeaver/cloudbeaver/wiki/images/administration/templates_management/create-from-template-trigger-public.png)
+1. In the toolbar, select **Connection**.
+2. From the dropdown menu, select **From a template**.
+3. Choose the desired template.
+
+![Create from template button](images/administration/templates_management/create-from-template-trigger-public.png)

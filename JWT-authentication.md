@@ -70,26 +70,27 @@ Edition.
 
     ![](images/authentication/jwt/jwt-identity-provider.png)
 
-   | Field                     | Description                                                                                       |
-   |---------------------------|---------------------------------------------------------------------------------------------------|
-   | **Provider**              | Select `JWT` from the dropdown menu.                                                              |
-   | **ID**                    | Enter a unique identifier for the configuration.                                                  |
-   | **Configuration name**    | Enter a descriptive name for this configuration.                                                  |
-   | **Description**           | Provide a brief description of this identity provider configuration.                              |
-   | **Icon URL**              | Enter the URL of an icon to represent this provider.                                              |
-   | **Disabled**              | Leave unchecked to enable this identity provider.                                                 |
-   | **Cookie Name**           | Set the name of the cookie to store the JWT.                                                      |
-   | **Email Attribute**       | Specify the custom attribute that represents the user's email. Default value: `"email"`.          |
-   | **Team Attribute**        | Specify the custom attribute that represents the user's team. Default value: `"team"`.            |
-   | **First Name Attribute**  | Specify the custom attribute that represents the user's first name. Default value: `"firstName"`. |
-   | **Last Name Attribute**   | Specify the custom attribute that represents the user's last name. Default value: `"lastName"`.   |
-   | **Jwk token**             | Enable option for decrypting incoming tokens.                                                     |
-   | **Public Key**            | Enter the public key for validating the JWT signature.                                            |
-   | **Secret Key**            | Enter the secret key used in [Step 2](#step-2-create-jwt).                                        |
-   | **Use additional header** | Enable if additional headers for the JWT authentication requests.                                 |
-   | **Team Header**           | Set the custom header to be used for the team verification.                                       |
-   | **Decrypt RSA256 Header** | Enable if RSA256 decryption of the header is required.                                            |
-   | **Public Key RSA**        | Enter the RSA public key for additional security checks.                                          |
+   | Field                                     | Description                                                                                       |
+   |-------------------------------------------|---------------------------------------------------------------------------------------------------|
+   | **Provider**                              | Select `JWT` from the dropdown menu.                                                              |
+   | **ID**                                    | Enter a unique identifier for the configuration.                                                  |
+   | **Configuration name**                    | Enter a descriptive name for this configuration.                                                  |
+   | **Description**                           | Provide a brief description of this identity provider configuration.                              |
+   | **Icon URL**                              | Enter the URL of an icon to represent this provider.                                              |
+   | **Disabled**                              | Leave unchecked to enable this identity provider.                                                 |
+   | **Cookie Name**                           | Set the name of the cookie to store the JWT.                                                      |
+   | **Email Attribute**                       | Specify the custom attribute that represents the user's email. Default value: `"email"`.          |
+   | **Team Attribute**                        | Specify the custom attribute that represents the user's team. Default value: `"team"`.            |
+   | **First Name Attribute**                  | Specify the custom attribute that represents the user's first name. Default value: `"firstName"`. |
+   | **Last Name Attribute**                   | Specify the custom attribute that represents the user's last name. Default value: `"lastName"`.   |
+   | **Name of an AWS role claim attribute**   | Use this attribute to identify the AWS IAM role claim within the JWT.                             |
+   | **Jwk token**                             | Enable option for decrypting incoming tokens.                                                     |
+   | **Public Key**                            | Enter the public key for validating the JWT signature.                                            |
+   | **Secret Key**                            | Enter the secret key used in [Step 2](#step-2-create-jwt).                                        |
+   | **Use additional header**                 | Enable if additional headers for the JWT authentication requests.                                 |
+   | **Team Header**                           | Set the custom header to be used for the team verification.                                       |
+   | **Decrypt RSA256 Header**                 | Enable if RSA256 decryption of the header is required.                                            |
+   | **Public Key RSA**                        | Enter the RSA public key for additional security checks.                                          |
 
    > **Tip:** You can insert the Public key with the `-----BEGIN PUBLIC KEY-----` and `-----END PUBLIC KEY-----`
    headers, or without them.
