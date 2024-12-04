@@ -9,7 +9,7 @@
 - [Development](#development)
 - [Static assets](#static-assets)
 - [Localization](#localization)
-- [How to add custom plugin](#custom-plugin)
+- [Creating a Custom Plugin](#custom-plugin)
 <!-- END doctoc -->
 
 ## Folder structure
