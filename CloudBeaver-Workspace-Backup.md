@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE, EE, AWS] -->
 
 By default CloudBeaver keeps all data on disk in a volume `/opt/cloudbeaver/workspace`. By default this volume mounted to host machine folder `/var/cloudbeaver/workspace` or `/var/cloudbeaver-ee/workspace`.
 

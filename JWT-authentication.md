@@ -13,10 +13,9 @@
 
 ### Overview
 
-In CloudBeaver and Team Edition, you can use JWT (JSON Web Tokens) authentication to securely exchange claims between
+In CloudBeaver, you can use JWT (JSON Web Tokens) authentication to securely exchange claims between
 the client and the server. This method allows you to authenticate using JWTs, which the server validates to grant access
-to its resources. This article outlines the basic settings necessary for JWT authentication in CloudBeaver and Team
-Edition.
+to its resources. This article outlines the basic settings necessary for JWT authentication in CloudBeaver.
 
 > For more information on JWT standards, see [JWT official documentation](https://datatracker.ietf.org/doc/html/rfc7519)
 
@@ -116,6 +115,6 @@ You need to insert the JWT into your browser cookies at this step. Below is a st
 
 #### Step 5: Logging in
 
-By entering the JWT token into the cookie, users can automatically authenticate upon visiting the CloudBeaver/Team
-Edition login page. This method eliminates the need for refreshing the page or manually logging in each time, providing
+By entering the JWT token into the cookie, users can automatically authenticate upon visiting the CloudBeaver login
+page. This method eliminates the need for refreshing the page or manually logging in each time, providing
 a seamless access experience to the application.

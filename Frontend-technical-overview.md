@@ -30,8 +30,9 @@ older than one year:
 For the best performance, use the latest version of these browsers. Browsers older than one year may not provide the optimal
 experience.
 
+
 ### Development
-1. Run the local server as described in the [Build and deploy](https://github.com/dbeaver/cloudbeaver/wiki/Build-and-deploy) section
+1. Run the local server as described in the [Build and deploy](Build-and-deploy) section
 2. Execute
 ```
 cd webapp/

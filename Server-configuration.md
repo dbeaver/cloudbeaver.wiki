@@ -54,7 +54,7 @@ but takes priority, meaning its settings will override those in `cloudbeaver.con
     server: {
         serverName: "CloudBeaver CE Server",
         serverURL: "http://localhost:8090",
-        serverPort: "${CLOUDBEAVER_WEB_SERVER_PORT:8978}",
+        serverPort: "${CLOUDBEAVER_SERVICE_PORT:8978}",
         workspaceLocation: "${CLOUDBEAVER_WORKSPACE_LOCATION:workspace}",
         contentRoot: "web",
         driversLocation: "drivers",
@@ -167,20 +167,20 @@ but takes priority, meaning its settings will override those in `cloudbeaver.con
 
 Configure main server settings directly in the file or using environment variables (when available). 
 
-| Name                       | Environment variable                      | Description                                                                                                                                        |
-|----------------------------|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| `serverPort`               | `CLOUDBEAVER_WEB_SERVER_PORT`             | Port CloudBeaver server listens (`CLOUDBEAVER_SERVICE_PORT` in ver < `24.3`)   on.                                                                                                                |
-| `serverHost`               | Not available                             | The network interface CloudBeaver server binds to as an IP address or a hostname. If `null` or `0.0.0.0`, it binds to all available interfaces.    |
-| `serverURL`                | Not available                             | Server address (full URL). Used to generate links and for third-party services integration.                                                        |
-| `workspaceLocation`        | `CLOUDBEAVER_WORKSPACE_LOCATION`          | Root folder for projects.                                                                                                                          |
-| `contentRoot`              | Not available                             | Path to directory with static content.                                                                                                             |
-| `driversLocation`          | Not available                             | Optional path for driver `.jar` files.                                                                                                             |
-| `rootURI`                  | `CLOUDBEAVER_ROOT_URI`                    | Web application URI prefix. `/` by default.                                                                                                        |
-| `serviceURI`               | Not available                             | Services API URI prefix (relative to rootURI). `/api/` by default. For more information on Server API, see [API explorer](Server-API-explorer). |
-| `productConfiguration`     | Not available                             | Path to product (web interface) configuration file (`JSON`).                                                                                       |
-| `sslConfigurationPath`     | `CLOUDBEAVER_SSL_CONF_PATH`               | Path to the SSL configuration file for HTTPS connections.                                                                                          |
-| `develMode`                | `CLOUDBEAVER_DEVEL_MODE`                  | When set to true, extra debug information is printed in logs, and the GraphQL console is enabled on the server.                                    |
-| `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD` | Maximum idle time after which the user's session will be closed.                                                                                   |
+| Name                       | Environment variable                      | Description                                                                                                                                          |
+|----------------------------|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `serverPort`               | `CLOUDBEAVER_SERVICE_PORT`                | Port CloudBeaver server listens on.                                                                                                             |
+| `serverHost`               | Not available                             | The network interface CloudBeaver server binds to as an IP address or a hostname. If `null` or `0.0.0.0`, it binds to all available interfaces. |
+| `serverURL`                | Not available                             | Server address (full URL). Used to generate links and for third-party services integration.                                                          |
+| `workspaceLocation`        | `CLOUDBEAVER_WORKSPACE_LOCATION`          | Root folder for projects.                                                                                                                            |
+| `contentRoot`              | Not available                             | Path to directory with static content.                                                                                                               |
+| `driversLocation`          | Not available                             | Optional path for driver `.jar` files.                                                                                                               |
+| `rootURI`                  | `CLOUDBEAVER_ROOT_URI`                    | Web application URI prefix. `/` by default.                                                                                                          |
+| `serviceURI`               | Not available                             | Services API URI prefix (relative to rootURI). `/api/` by default. For more information on Server API, see [API explorer](Server-API-explorer).   |
+| `productConfiguration`     | Not available                             | Path to product (web interface) configuration file (`JSON`).                                                                                         |
+| `sslConfigurationPath`     | `CLOUDBEAVER_SSL_CONF_PATH`               | Path to the SSL configuration file for HTTPS connections.                                                                                            |
+| `develMode`                | `CLOUDBEAVER_DEVEL_MODE`                  | When set to true, extra debug information is printed in logs, and the GraphQL console is enabled on the server.                                      |
+| `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD` | Maximum idle time after which the user's session will be closed.                                                                                     |
 
 ##### Database configuration
 

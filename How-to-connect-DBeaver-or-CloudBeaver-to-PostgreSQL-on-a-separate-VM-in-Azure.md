@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE, EE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Connect your VM with CloudBeaver to PostgreSQL](#connect-your-vm-with-cloudbeaver-to-postgresql)
@@ -66,7 +66,7 @@ If everything was done correctly in the previous steps, you will get the result 
 
 ![Alt text](images/cloud_deployment/connect_vm_to_db_in_azure/image-7.png)
 
-You can learn more about CloudBeaver deployment in our [documentation](https://github.com/dbeaver/cloudbeaver/wiki/Run-Docker-Container).
+You can learn more about CloudBeaver deployment in our [documentation](Run-Docker-Container).
 
 #### Step 2. Configure your network to access CloudBeaver
 

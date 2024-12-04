@@ -1,54 +1,66 @@
-<!-- META products: [AWS] -->
+<!-- META products: [CE, EE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Permissions](#permissions)
-- [Deployment](#deployment)
+- [Overview](#overview)
+- [How it works](#how-it-works)
 <!-- END doctoc -->
 
-## Permissions
 
-To use this method, you need an account on Amazon Marketplace with the following permissions: 
-- [FAWSMarketplaceRead-only](https://us-east-1.console.aws.amazon.com/iamv2/home?region=eu-central-1#/policies/details/arn%3Aaws%3Aiam%3A%3Aaws%3Apolicy%2FAWSMarketplaceRead-only)
+### Overview 
 
-## Deployment
+We are using [React Suspense](https://17.reactjs.org/docs/concurrent-mode-suspense.html) for data loading. (It's part of [Concurrent Mode](https://17.reactjs.org/docs/concurrent-mode-intro.html))
 
-1. Log in to [Amazon Marketplace](https://aws.amazon.com/marketplace), find [CloudBeaver AWS](https://aws.amazon.com/marketplace/pp/prodview-kijugxnqada5i), and press **Continue to Subscribe** button.
+```js
+export const ExtendedDDLViewerTabPanel: NavNodeTransformViewComponent = observer(function ExtendedDDLViewerTabPanel({
+  nodeId, folderId
+}) {
+  const extendedDDLResource = useResource(ExtendedDDLViewerTabPanel, ExtendedDDLResource, nodeId);
+  const connectionDialectResource = useResource(ExtendedDDLViewerTabPanel, ConnectionDialectResource, connectionParam);
 
-![Alt text](images/cloud_deployment/CB_AWS_deployment/image.png)
+  return styled(style)(
+    <wrapper>
+      <SQLCodeEditorLoader
+        value={extendedDDLResource.data}
+        dialect={connectionDialectResource.data}
+        readonly
+      />
+      <MenuBar menu={menu} style={MENU_BAR_DEFAULT_STYLES} />
+    </wrapper>
+  );
+});
+```
 
-Then press **Continue to Configuration**.
+1. We are loading resources with `useResource`
+2. when we access `extendedDDLResource.data` and `connectionDialectResource.data` it triggers `suspense` API
+3. `<Loader suspense>` used in `TabPanel` will display loading states
 
-![Alt text](images/cloud_deployment/CB_AWS_deployment/image-1.png)
+### How it works
 
-2. Select CloudBeaver version you need in **Software version** field, select region, 
-and press **Continue to Launch**.
+`useResource` will load data and track resource outdating. It's returning state with data and `isLoading`, `isLoaded`, `isOutdated`, `tryGetData`<br/>
+`tryGetData` is equivalent to `data` but it will not trigger `suspense` API and can be used to track loading states manually<br/>
+The closest `Loader` will display states of loading.
 
+* useResource(component, resource, key)
+**component** - can be React Component, React Functional Component, or React Hook<br>
+**resource** - resource instance or class<br>
+**key** - null (skip resource loading) or any other valid value
 
-3. Select the desired configuration:
-- In the **EC2 Instance Type** select t2.medium or more.
-- In **Security group settings**, press **Create New Based On Seller Settings**.
-Then press **Launch**. 
+* useResource.**data**
+Returns `undefined` or loaded data (observable, suspense)
 
-![Alt text](images/cloud_deployment/CB_AWS_deployment/image-2.png)
+* useResource.**tryGetData**
+Returns `undefined` or loaded data (observable). Accessing this method will not trigger React Suspense.
 
+* useResource.**exception**`: Error | Error[] | null`
 
-4. Great! CloudBeaver instance is successfully deployed on EC2. 
+* useResource.**.isLoading()**
+Returns `true` when the resource is in the progress of loading data.
 
-![Alt text](images/cloud_deployment/CB_AWS_deployment/image-3.png)
+* useResource.**isOutdated()**
+Returns `true` when the resource is outdated.
 
-5. Click **EC2 Console** link, and you will see the list of your instances. The new instance will be the last one and without a name. 
-- Click on the empty field to give the instance a name. 
-- Click on the Instance ID, and you will see the Instance summary. 
+* useResource.**isLoaded()**
+Returns `true` when data is loaded and can be accessed via `.data` or `.tryGetData`. New data can be in the progress of loading or be outdated at the same time.
 
-![Alt text](images/cloud_deployment/CB_AWS_deployment/image-4.png)
-
-6. Click on the open address link in the **Public IPv4 DNS** section.
-
-![Alt text](images/cloud_deployment/CB_AWS_deployment/image-5.png)
-
-7. The page in your default web browser will be opened. You need to agree to use the self-signed certificate and change it later. [How to change certificate](#how-to-change-certificate)
-
-That's all done! CloudBeaver AWS instance is ready to use. On the first page, you will see the [server configuration wizard](https://github.com/dbeaver/cloudbeaver/wiki/Administration).
-
-> **Tip:** For detailed steps on the initial setup and server management, see
-> the [Managing cloud deployed services](Managing-CloudBeaver-server-on-AWS) guide.
+* useResource.**isError()**
+Returns `true` when an error occurred when loading.

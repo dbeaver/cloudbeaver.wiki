@@ -4,7 +4,7 @@
 #### Table of contents
 - [Overview](#overview)
 - [Configuration steps](#configuration-steps)
-  - [For CloudBeaver Enterprise and Team editions](#for-cloudbeaver-enterprise-and-team-editions)
+  - [For CloudBeaver](#for-cloudbeaver)
     - [Step 1: Enabling AWS Authentication](#step-1--enabling-aws-authentication)
     - [Step 2: Adding an Identity Provider](#step-2--adding-an-identity-provider)
     - [Step 3: Logging in](#step-3--logging-in)
@@ -17,15 +17,17 @@
 
 CloudBeaver supports AWS IAM authentication to enhance security for database operations within AWS environments.
 
+
 This guide details the configuration process for AWS IAM authentication, applicable to all CloudBeaver versions, with
 an emphasis on the initial setup required for the AWS version.
+
 
 For comprehensive setup information of AWS IAM itself, refer to
 the [official AWS IAM documentation](https://docs.aws.amazon.com/iam/).
 
 ### Configuration steps
 
-#### For CloudBeaver Enterprise and Team editions
+#### For CloudBeaver
 
 ##### Step 1: Enabling AWS Authentication
 
@@ -84,6 +86,7 @@ the [official AWS IAM documentation](https://docs.aws.amazon.com/iam/).
 > databases. This is done by navigating to **Connections -> Cloud Connections** and including them in the Database
 > Navigator.
 
+
 #### For CloudBeaver AWS Edition
 
 When configuring the CloudBeaver AWS Edition for the first time, AWS IAM credentials are mandatory. This version is
@@ -94,21 +97,22 @@ Access Key to establish the necessary AWS integrations.
 
 ![](images/authentication/aws_iam/cloudbeaver-aws-initial-launch.png)
 
+
 ### Special characteristics
 
-* **No Server-Side Key Storage**: CloudBeaver Enterprise is designed not to store AWS access and secret keys on the
+* **No Server-Side Key Storage**: CloudBeaver is designed not to store AWS access and secret keys on the
   server, ensuring they are not held in databases or configuration files. This approach is crucial for maintaining the
   security of your data.
 
-* **Automatic administrator role assignment**: The AWS user responsible for configuring CloudBeaver Enterprise automatically
-  receives administrator privileges in the CloudBeaver Enterprise instance. This user will have comprehensive control over the
+* **Automatic administrator role assignment**: The AWS user responsible for configuring CloudBeaver automatically
+  receives administrator privileges in the CloudBeaver instance. This user will have comprehensive control over the
   instance's settings and configurations.
 
 * **AWS account association**: Upon completing the server configuration, the AWS account of the administrator is
-  associated with the CloudBeaver Enterprise instance. This means that only AWS users belonging to this specific account can
-  authenticate and access this instance of CloudBeaver Enterprise.
+  associated with the CloudBeaver instance. This means that only AWS users belonging to this specific account can
+  authenticate and access this instance of CloudBeaver.
 
-* **User management within AWS scope**: CloudBeaver Enterprise for AWS does not support the creation of new users within its
+* **User management within AWS scope**: CloudBeaver for AWS does not support the creation of new users within its
   platform. It solely operates with existing AWS user accounts. Consequently, every user who needs access must
   authenticate through their AWS account.
 
@@ -118,7 +122,7 @@ Access Key to establish the necessary AWS integrations.
 
 ### IAM permissions
 
-CloudBeaver Enterprise uses the following AWS services in order to operate with databases (most of them are optional):
+CloudBeaver uses the following AWS services in order to operate with databases (most of them are optional):
 
 - STS (required): used for user authentication
 - RDS: list RDS/Aurora instances for cloud databases explorer (describeDBInstances)
@@ -127,5 +131,5 @@ CloudBeaver Enterprise uses the following AWS services in order to operate with 
 - DocumentDB: list DocumentDB clusters for cloud databases explorer (describeDBClusters)
 - IAM (optional): additional user/organization information read (like account organization name)
 
-CloudBeaver Enterprise uses native database clients to connect and operate with most databases. It uses AWS services only to find  database instances and configure database connection.  
+CloudBeaver uses native database clients to connect and operate with most databases. It uses AWS services only to find  database instances and configure database connection.  
 The only exception is the DynamoDB service which is a database driver by itself. You can limit DynamoDB access directly in the AWS console.

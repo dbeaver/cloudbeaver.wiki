@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -40,9 +40,9 @@ To create a new team, follow these steps:
 
 > **Note**: 
 > - The **Parameters** section is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview)
-> and [Team](Getting-started-with-Team-Edition) editions only and becomes accessible when configuring
+> and [Team](../team_edition/Getting-started) editions only and becomes accessible when configuring
 > certain [authentication providers](Authentication-methods).
-> - In CloudBeaver [Team Edition](Getting-started-with-Team-Edition), **Permissions** are set through assigned [Roles](Roles-in-Team-Edition).
+> - In CloudBeaver [Team Edition](../team_edition/Getting-started), **Permissions** are set through assigned [Roles](../team_edition/Roles).
 
 #### Predefined Team types
 
@@ -113,4 +113,4 @@ In the Connections tab, you can manage which connections are available to the Te
 
 ![](images/team_creation/add-connections-to-the-team.png)
 
-> **Note**: In [Team Edition](Teams-in-Team-Edition), teams are granted access to projects, not directly to connections.
+> **Note**: In [Team Edition](../team_edition/Teams), teams are granted access to projects, not directly to connections.

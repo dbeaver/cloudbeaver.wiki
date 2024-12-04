@@ -7,6 +7,7 @@
   - [Use the template connections](#use-the-template-connections)
   - [Use the Cloud Explorer](#use-the-cloud-explorer)
 - [Configuring connection settings](#configuring-connection-settings)
+  - [Credential saving options](#credential-saving-options)
   - [Expert settings](#expert-settings)
   - [Additional settings](#additional-settings)
   - [Manage access permissions](#manage-access-permissions)
@@ -77,17 +78,24 @@ In the **New connection** wizard, on the Main tab, you need to set all primary c
 
 Here's what you typically need to configure:
 
-| Setting                                   | Description                                                                                                            |
-|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
-| **Host**                                  | The address of your database server.                                                                                   |
-| **Port**                                  | The port number used to connect.                                                                                       |
-| **Database**                              | The name of the database you want to connect to.                                                                       |
-| **Connection name**                       | A name you choose for this connection. It shows up in the Database Navigator.                                          |
-| **Project**                               | Links the connection to a specific project. You can label it as "Shared" or "Private".                                 |
-| **Description**                           | A short description of the connection.                                                                                 |
-| **Authentication**                        | Choose the type of authentication the database requires.                                                               |
-| **Save credentials for the current user** | An option to save your login details on your local machine for faster connections in the future.                       |
-| **Keep alive**                            | The time in seconds between signals sent to keep the connection open. Set this to `0` to disable automatic keep-alive. |
+| Setting                                   | Description                                                                                |
+|-------------------------------------------|--------------------------------------------------------------------------------------------|
+| **Host**                                  | The address of your database server.                                                       |
+| **Port**                                  | The port number used to connect.                                                           |
+| **Database**                              | The name of the database you want to connect to.                                           |
+| **Connection name**                       | A name you choose for this connection. It shows up in the Database Navigator.              |
+| **Project**                               | Links the connection to a specific Project. You can choose between "Shared" and "Private". |
+| **Description**                           | A short description of the connection.                                                     |
+| **Authentication**                        | Choose the type of authentication the database requires.                                   |
+
+#### Credential saving options
+
+This table describes how credential options vary based on the project type:
+
+| Project      | Option | Description                                                                 |
+|--------------|--------|-----------------------------------------------------------------------------|
+| **Private**  | Save credentials for the current user.              | These credentials will be used to make automatic connection. |
+| **Shared**   | Save credentials for all users with access.         | These credentials will be used to make automatic connection for all users having access. For more details, see [Users](Users#connection-access) and [Teams](Teams#connection-management).       |
 
 #### Expert settings
 
@@ -111,7 +119,6 @@ When setting up a new connection, you may need to configure additional options:
 > **Tip**: For secure database connections, store your SSH credentials in `data-sources.json` as follows:
 > - **SSH Key**: Assign your SSH key to `connections.configuration.handlers.ssh_tunnel.properties.keyValue`.
 > - **SSH Username**: Store your SSH username under `connections.configuration.handlers.ssh_tunnel.user`.
-
 <!-- PRO versions: [CE, EE, AWS] start -->
 
 #### Manage access permissions

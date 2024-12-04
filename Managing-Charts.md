@@ -14,7 +14,7 @@
 
 ### Overview
 
-The default grid view of query results may look unremarkable. Use CLoudBeaver's Charts feature to transform your
+The default grid view of query results may look unremarkable. Use CloudBeaver's Charts feature to transform your
 `SELECT` queries into colorized Charts. You can visualize data in **Bar**, **Line**, or **Pie** formats.
 
 Create a chart directly in the [SQL Editor](SQL-Editor), [Data Editor](Data-editor)

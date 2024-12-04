@@ -9,7 +9,6 @@
   - [Filter by date](#filter-by-date)
   - [Filter by users](#filter-by-users)
   - [Filter by drivers](#filter-by-drivers)
-  - [Filter by Projects](#filter-by-projects)
   - [Sorting and Settings](#sorting-and-settings)
   - [Auto Refresh](#auto-refresh)
   - [Restore defaults](#restore-defaults)
@@ -45,11 +44,6 @@ The following table describes each field in the Query Manager:
 | **Context**    | Provides additional information about the environment or session in which the query was executed. |
 | **Schema**     | Indicates the database schema used for the query.                                                 |
 | **Catalog**    | Represents the database catalog being accessed during the query.                                  |
-
-> **Tip**: In the Team Edition, supervisors also have the ability to use the Query Manager to monitor their team’s
-> queries. For more detailed information on the supervisory functions within the Query Manager, refer to the article
-> on [Teams in Team Edition](Teams-in-Team-Edition#supervisor).
-
 The Query Manager offers several features to enhance usability:
 
 - **Search Functionality**: Use the **Search** function to locate specific queries by entering SQL text in
@@ -120,14 +114,6 @@ tailor the display of queries according to your needs.
 
 This feature enables you to filter queries based on the database drivers. Search for and select the drivers that you are
 interested in to narrow down the results of displayed queries.
-
-#### Filter by Projects
-
-> **Note**: This feature is available in the [Team Edition](Getting-started-with-Team-Edition) only.
-
-You can filter the displayed queries by projects. This option allows you to search for and select the projects that are
-relevant to the queries you are interested in.
-
 #### Sorting and Settings
 
 Adjust how query results are sorted and displayed:

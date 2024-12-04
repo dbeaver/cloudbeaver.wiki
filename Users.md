@@ -16,7 +16,7 @@
 
 ### Overview
 
-This article gives you an overview of how to create user in CloudBeaver and Team Edition.
+This article gives you an overview of how to create user in CloudBeaver.
 
 ### Creating user
 
@@ -43,9 +43,9 @@ To create a new local user, follow these steps:
    | **Username**                                      | Enter the desired username for the account.      |                                                                                                                                                                                            |
    | **User password**                                 | Set a password for the account.                  | The user can change their password after initial setup.                                                                                                                                    |
    | **Repeat password**                               | Re-enter the password for verification.          |                                                                                                                                                                                            |
-   | **Role** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> (only in Team Edition) | Select the user's role from the dropdown.        | For more information about roles, see [Roles in Team Edition](Roles-in-Team-Edition).                                                                                                   |
+   | **Role** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> (only in Team Edition) | Select the user's role from the dropdown.        | For more information about roles, see [Roles in Team Edition](../team_edition/Roles).                                                                                                   |
    | **User Status**                                   | Toggle to enable or disable the user.            | Default status is Enabled.                                                                                                                                                                 |
-   | **User Team**                                     | (Optional) Assign the user to one or more teams. | A team defines the permissions a user has within the system. For more information on teams, see [Teams](Teams) and [Teams in Team Edition](Teams-in-Team-Edition) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>. |
+   | **User Team**                                     | (Optional) Assign the user to one or more teams. | A team defines the permissions a user has within the system. For more information on teams, see [Teams](Teams) and [Teams in Team Edition](../team_edition/Teams) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>. |
    | **First Name**                                    | (Optional) Provide the user's first name.        |                                                                                                                                                                                            |
    | **Last Name**                                     | (Optional) Provide the user's last name.         |                                                                                                                                                                                            |
    | **AWS Role ARN** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>                | (Optional) Enter the AWS Role ARN.               | For more information about AWS roles, see [AWS Settings](AWS-Settings).                                                                                                                 |
@@ -85,16 +85,15 @@ authentication process to succeed.
 
 #### AWS and Federated users
 
-When a user logs in using AWS or Federated authentication for the first time, CloudBeaver and Team Edition
+When a user logs in using AWS or Federated authentication for the first time, CloudBeaver
 automatically creates a user profile assigned to the default team. Administrators can later change this team assignment
 as necessary.
 
-> **Note:** Administrators cannot create AWS or Federated users directly in the application. CloudBeaver and Team 
-> Edition only works with existing AWS and Federated users. For more information on Identity providers,
+> **Note:** Administrators cannot create AWS or Federated users directly in the application. CloudBeaver
+> only works with existing AWS and Federated users. For more information on Identity providers,
 > see [Authentication methods](Authentication-methods).
 
 <!-- PRO versions: [EE, AWS, TE] end -->
-
 #### Managing users in CloudBeaver AWS Edition
 
 CloudBeaver AWS Edition is designed to support only [AWS and Federated users](#aws-and-federated-users), excluding
@@ -102,7 +101,6 @@ local user access. Therefore, it is not possible to create local users within th
 into the system.
 
 > For more information, refer to [Administration Users Provisioning](Administration-Users-Provisioning).
-
 ### Editing user
 
 The process of editing a user is similar to [creating](#creating-user) one, except you need to access an existing user.

@@ -27,7 +27,9 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
 
     ![](images/authentication/aws_openid/aws-openid-enable.png)
 
-    > **Note**: In CloudBeaver AWS Edition, the **AWS** option is enabled by default.
+
+> **Note**: In CloudBeaver AWS Edition, the **AWS** option is enabled by default.
+
 
 3. Save the changes.
 

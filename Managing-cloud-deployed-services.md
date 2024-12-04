@@ -14,7 +14,7 @@
 
 ### Overview
 
-This guide covers the initial launch, management, and maintenance of CloudBeaver and DBeaver Team Edition in cloud
+This guide covers the initial launch, management, and maintenance of CloudBeaver in cloud
 environments, including server configuration, updates, and backups.
 
 ### Launch your instance
@@ -32,15 +32,10 @@ After launching your cloud instance, follow these steps to access the product:
 
 ### Managing your server with the server manager utility
 
-**CloudBeaver** and **Team Edition** provide a server manager utility to help you manage your server. You can use it to
+CloudBeaver provide a server manager utility to help you manage your server. You can use it to
 start, stop, update, configure, and back up the server.
 
-For **CloudBeaver** and **Team Edition** the manager utility is available by default in cloud deployments. 
-
-> **Tip:** If you're using Docker Compose, the manager utility needs to be installed separately.
-> See [Team Edition deployment repository](https://github.com/dbeaver/team-edition-deploy/blob/main/manager/README) for
-> more details.
-
+For CloudBeaver the manager utility is available by default in cloud deployments. 
 #### Using the server manager
 
 To see available commands and options, enter the relevant command for your product:

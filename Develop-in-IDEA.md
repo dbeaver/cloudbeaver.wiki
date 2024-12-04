@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Eclipse RCP launcher generator for IDEA](#eclipse-rcp-launcher-generator-for-idea)

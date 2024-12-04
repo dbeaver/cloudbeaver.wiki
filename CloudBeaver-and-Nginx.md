@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Configuring CloudBeaver with Nginx](#configuring-cloudbeaver-with-nginx)
@@ -37,5 +37,5 @@ The default Nginx config file is `/etc/nginx/sites-enabled/default`.
   }
 ```
 
-To identify the information (_real IP address_) of client connected to the web server through NGINX, add the parameter `forwardProxy:true` into your [server configuration](https://github.com/dbeaver/cloudbeaver/wiki/Server-configuration#application-parameters).
+To identify the information (_real IP address_) of client connected to the web server through NGINX, add the parameter `forwardProxy:true` into your [server configuration](Server-configuration#application-parameters).
  

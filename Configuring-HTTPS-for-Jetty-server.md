@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE, EE, AWS] -->
 
 **IMPORTANT**: You must replace `{...}` blocks with your own values.
 

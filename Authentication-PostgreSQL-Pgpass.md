@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, TE] -->
+<!-- META products: [CE, EE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -41,9 +41,6 @@ configure it in a CloudBeaver.
    docker cp .pgpass "<container-id>":/root/.pgpass
    ```
 > **Note:** This command is for Linux systems. Ensure the `.pgpass` file is placed in the `/root` directory.
-
-> **Tip:** In Team Edition, the file should be saved in the `dc` container.
-
 #### Create connection
 
 After transferring the `.pgpass` file to the container, follow these steps to finalize the configuration:

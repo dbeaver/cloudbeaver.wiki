@@ -90,7 +90,7 @@ To access all filter options, click the filter button:
 > **Note:** Drivers can be disabled in the **Server configuration** tab. For more information,
 > see [Server configuration administration](Server-configuration-administration#disabled-drivers).
 
-<!-- PRO versions: [EE, TE] start -->
+<!-- PRO versions: [EE] start -->
 
 ### Adding a new driver through server configuration
 
@@ -172,6 +172,6 @@ To make the new driver available within the CloudBeaver platform, perform the fo
   <driver id="generic:driver-name"/>
   ```
   This line enables the DBeaver driver in CloudBeaver. The driver ID should match the one specified in the
-  database-specific `plugin.xml` files on the DBeaver platform.
+  database-specific `plugin.xml` files on the CloudBeaver platform.
 
-<!-- PRO versions: [EE, TE] end -->
+<!-- PRO versions: [EE] end -->

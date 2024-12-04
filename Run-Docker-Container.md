@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE, EE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Docker repositories](#docker-repositories)

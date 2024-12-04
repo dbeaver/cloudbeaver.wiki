@@ -25,8 +25,11 @@ save them as files, and reuse them later.
 To start working with the SQL Editor, you have two options:
 
 1. **Create a new SQL script**:
-   - click **Open SQL Editor** button in the top toolbar. For more information about toolbar,
-     see [Toolbar in CloudBeaver](CloudBeaver-overview#toolbar).
+   - click **Open SQL Editor** button in the top toolbar. 
+
+
+> For more information about toolbar, see [Toolbar in CloudBeaver](CloudBeaver-overview#toolbar).
+
 
 2. **Open recent SQL script**:
     - Select **Tools -> Show scripts** from the top toolbar.

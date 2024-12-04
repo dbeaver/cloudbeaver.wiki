@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -22,7 +22,7 @@ The CloudBeaver window contains a **Toolbar** and a workspace with one or more *
 
 The **Toolbar** may contain the following menus and buttons:
 
-- The **Project Selector** contains a list of user's projects. [Learn more about the Projects](Projects-in-Team-Edition)
+- The **Project Selector** contains a list of user's projects. [Learn more about the Projects](../team_edition/Projects)
 - The **Connection** menu contains buttons for [creating new connections](Create-Connection), finding local databases,
   and opening [Cloud Explorer](Cloud-Explorer).
 - The **SQL Editor** button is for opening the [SQL Editor](SQL-Editor).
@@ -51,7 +51,7 @@ buttons:
 - **[Scripts viewer](Resource-Manager)**: Manages and organizes your SQL scripts.
 - **[Cloud Storage](Cloud-Storage)**: Enables you to interact with files stored in cloud services.
 - **Log viewer**: Displays the CloudBeaver logs. 
-- **[Datasets viewer](Datasets-in-Team-Edition)**: Presents the list of saved Datasets.
+- **[Datasets viewer](../team_edition/Datasets)**: Presents the list of saved Datasets.
 
 Except for the Database Navigator, to access these views, click on the **Tools** button and choose the necessary **View**
 from the list.

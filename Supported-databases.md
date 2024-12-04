@@ -21,12 +21,10 @@
 * SQLite
 * Trino
 
-
 --------------------------------------------------
 **CloudBeaver PRO products**
 
 Include all databases from the list above and  the following databases:
-
 * Altibase  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 * Apache Arrow  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 * Apache Calcite Avatica  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -109,4 +107,4 @@ Include all databases from the list above and  the following databases:
 * Yugabyte CQL  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 * YugabyteDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
-**Note**: you can add other drivers manually using [the instruction](https://github.com/dbeaver/cloudbeaver/wiki/Adding-new-database-drivers).
+**Note**: you can add other drivers manually using [the instruction](Adding-new-database-drivers).

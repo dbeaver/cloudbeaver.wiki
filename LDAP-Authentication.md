@@ -2,7 +2,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
-- [Configuration steps for Enterprise, AWS, and Team Editions](#configuration-steps-for-enterprise-aws-and-team-editions)
+- [Configuration steps](#configuration-steps)
   - [Step 1: Enabling LDAP Authentication](#step-1--enabling-ldap-authentication)
   - [Step 2: Adding an Identity Provider](#step-2--adding-an-identity-provider)
   - [Step 3: Logging in](#step-3--logging-in)
@@ -20,7 +20,7 @@ and policy settings.
 > For comprehensive guidance on configuring and managing LDAP, refer to
 > the [official LDAP documentation](https://ldap.com/).
 
-### Configuration steps for Enterprise, AWS, and Team Editions
+### Configuration steps
 
 #### Step 1: Enabling LDAP Authentication
 
@@ -81,6 +81,7 @@ and policy settings.
    when managing multiple users.
 
 5. After entering the required information, click **Login** to access the application.
+
 
 ### Configuration steps for CloudBeaver Community Edition
 

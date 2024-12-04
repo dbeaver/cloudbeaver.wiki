@@ -166,5 +166,5 @@ That's it.
 
 ## Deploy and test
 
-See [Build and deploy](https://github.com/dbeaver/cloudbeaver/wiki/Build-and-deploy). Then just run the `deploy.sh` script in the `deploy` folder. You will get your brand new driver included in the CloudBeaver server configuration.  
+See [Build and deploy](Build-and-deploy). Then just run the `deploy.sh` script in the `deploy` folder. You will get your brand new driver included in the CloudBeaver server configuration.  
 Start the server. Examine log files - if something goes wrong, you will see warnings or error messages in the server log.  

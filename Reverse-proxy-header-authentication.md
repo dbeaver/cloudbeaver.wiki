@@ -64,7 +64,7 @@ To configure reverse proxy authentication, follow these steps:
 
 #### Reverse proxy identity provider configuration in Enterprise and Team Editions
 
-To configure reverse proxy authentication in the Enterprise and Team Editions of CloudBeaver using the graphical user
+To configure reverse proxy authentication in the CloudBeaver using the graphical user
 interface (GUI), follow these steps:
 
 1) Log in as an administrator.

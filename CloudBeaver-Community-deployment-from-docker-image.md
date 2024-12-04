@@ -37,4 +37,4 @@ Add the following parameters:
 ```
 -d --restart unless-stopped 
 ```
-More information can be found on the [Run Docker Container page](https://github.com/dbeaver/cloudbeaver/wiki/Run-Docker-Container)
+More information can be found on the [Run Docker Container page](Run-Docker-Container)

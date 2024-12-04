@@ -48,7 +48,7 @@ Then press **Launch**.
 
 7. The page in your default web browser will be opened. You need to agree to use the self-signed certificate and change it later. [How to change certificate](#how-to-change-certificate)
 
-That's all done! CloudBeaver AWS instance is ready to use. On the first page, you will see the [server configuration wizard](https://github.com/dbeaver/cloudbeaver/wiki/Administration).
+That's all done! CloudBeaver AWS instance is ready to use. On the first page, you will see the [server configuration wizard](Administration).
 
 > **Tip:** For detailed steps on the initial setup and server management, see
 > the [Managing cloud deployed services](Managing-CloudBeaver-server-on-AWS) guide.

@@ -61,8 +61,10 @@ To begin the configuration process, access the Administration panel by navigatin
 -> **Server Configuration**. In the **Configuration** section, enable the checkbox for the appropriate cloud service
 provider (**AWS**, **GCP**, **Microsoft Entra ID (Azure)**) that you wish to configure.
 
+
 > **Note**: In the CloudBeaver AWS Edition, the **AWS** option is enabled by default. Additionally, the **GCP** and 
 > **Microsoft Entra ID (Azure)** configurations are not available in this edition.
+
 
 #### Identity provider configuration
 
@@ -86,7 +88,7 @@ your [Database Navigator](Database-Navigator).
 
 2. In the center of the dialog, you will see cloud databases displayed
    in a hierarchical view. All databases are grouped by database/service type. When you expand one of the top elements,
-   DBeaver will search for cloud databases in the configured availability zones/regions.
+   CloudBeaver will search for cloud databases in the configured availability zones/regions.
 
    ![](images/cloud-explorer/Cloud-Explorer.png)
 

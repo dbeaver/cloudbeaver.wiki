@@ -83,7 +83,7 @@ To add a column:
 
 #### Removing a column
 
-- To remove a column, in the same **Grouping Configuration** window, click the cross (X) icon and then click **Apply**.
+- To remove a column, in the same **Grouping Configuration** window, click the cross (`X`) icon and then click **Apply**.
 
 - Alternatively, you can remove a column by clicking the column name and then clicking the **Remove**
   button ![](images/panels/grouping_panel/Delete_button.png) in the Grouping panel's toolbar.

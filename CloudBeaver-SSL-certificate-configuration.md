@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, AWS, TE] --> 
+<!-- META products: [CE, EE, AWS] --> 
 <!-- START doctoc -->
 #### Table of contents
 - [Proxy and SSL configuration](#proxy-and-ssl-configuration)

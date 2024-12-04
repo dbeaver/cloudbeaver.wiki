@@ -26,12 +26,12 @@ The Resource Manager is only available to logged users. Anonymous users may save
 ### Opening the Resource Manager
 To open the Resource Manager select it in the Tools menu.
 
-![sql_scripts_manager_open](https://github.com/dbeaver/cloudbeaver/wiki/images/resource_manager/sql_scripts_manager_open.png)
+![sql_scripts_manager_open](images/resource_manager/sql_scripts_manager_open.png)
 
 The Resource Manager panel will appear to the right of the SQL Editor. 
 The panel contains the list of saved user’s scripts in ascending order. Every script has the context menu with tools.
 
-![sql_scripts_manager](https://github.com/dbeaver/cloudbeaver/wiki/images/resource_manager/sql_scripts_manager.png)
+![sql_scripts_manager](images/resource_manager/sql_scripts_manager.png)
 
 #### Resource manager settings menu 
 
@@ -49,14 +49,16 @@ The table below describes each tool within the Resource Manager:
 | Group by Project | Omits project names from the Resource Manager tree view, simplifying the display of scripts and folders.                                                                                                                        |
 
 ### Saving a script
-To save an SQL script to the Resource Manager, press the Save button ![Resource Manager Save button](https://github.com/dbeaver/cloudbeaver/wiki/images/resource_manager/rm_save.png) on the left SQL Editor toolbar:
+To save an SQL script to the Resource Manager, press the Save button ![Resource Manager Save button](images/resource_manager/rm_save.png) on the left SQL Editor toolbar:
+
 
 For users: the script will be saved to the Private project in the CloudBeaver server.
+
 
 For administrators: 
 * if a connection for the script is not selected, the script will be saved to the project selected by the administrator in the pop up dialog box. 
  
-![sql_scripts_manager_save](https://github.com/dbeaver/cloudbeaver/wiki/images/resource_manager/sql_scripts_manager_save.png)
+![sql_scripts_manager_save](images/resource_manager/sql_scripts_manager_save.png)
 
 * if a connection for the script is selected, the script will be saved to the project where the connection is stored.
 
@@ -74,7 +76,7 @@ To remove the connection, disconnect from the database in the Navigator tree and
 ### Opening a script
 To open a saved script, double click the script name in the Resource Manager panel or select Open in the script context menu.  
 
-![sql_scripts_manager_context_menu](https://github.com/dbeaver/cloudbeaver/wiki/images/resource_manager/sql_scripts_manager_context_menu.png)
+![sql_scripts_manager_context_menu](images/resource_manager/sql_scripts_manager_context_menu.png)
 
 The script will be opened in a separate SQL Editor and its name will be displayed on the SQL Editor tab. If a connection has not  been specified for the script, users will need to select a connection name in the SQL Editor top toolbar before execution. 
 

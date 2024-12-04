@@ -30,9 +30,11 @@ In CloudBeaver, data import is accessible through the [Data Editor](Data-editor)
 
 The import process in CloudBeaver includes several key features and limitations:
 
+
 - The Community Edition (CE) only allows for `CSV` files. Pro versions include `CSV`, `XLSX`, and `XML` files.
 
-- In CloudBeaver Team Edition, data import is available to users with the roles of Editor, Manager, Developer,
+
+- In CloudBeaver, data import is available to users with the roles of Editor, Manager, Developer,
   and Administrator.
 
 - `CSV` files should be comma-delimited.

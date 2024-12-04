@@ -6,7 +6,7 @@
 - [Shortcuts](#shortcuts)
 - [Screen readers support](#screen-readers-support)
   - [Structure and navigation](#structure-and-navigation)
-- [DBeaver Views and wizards](#dbeaver-views-and-wizards)
+- [CloudBeaver Views and wizards](#cloudbeaver-views-and-wizards)
   - [Database Navigator](#database-navigator)
   - [New connection](#new-connection)
   - [Properties Editor](#properties-editor)
@@ -63,9 +63,9 @@ When you are within a text area, such as the **SQL Editor** or a **Value Panel**
 changes. Instead of navigating to the next interactive element, pressing <kbd>Tab</kbd> will insert an indent in the
 typed text. To navigate out of the text area, press <kbd>Tab</kbd> + <kbd>Esc</kbd>.
 
-### DBeaver Views and wizards
+### CloudBeaver Views and wizards
 
-Learn how to use the most popular Views in DBeaver, focusing on navigation and operation with keyboard shortcuts and
+Learn how to use the most popular Views in CloudBeaver, focusing on navigation and operation with keyboard shortcuts and
 screen readers.
 
 #### Database Navigator

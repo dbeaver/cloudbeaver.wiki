@@ -9,9 +9,7 @@
 ### Overview
 
 CloudBeaver stores all executed queries in the internal database. You can view all your queries in the Query History.
-
 > For more information on an internal database, see [Server Database](Server-Database).
-
 To access the **Query History**, navigate to the **Tools** menu in the top toolbar and select the **Query History**
 option.
 
