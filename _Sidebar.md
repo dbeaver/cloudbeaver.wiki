@@ -136,7 +136,6 @@
     - [Frontend development guidelines](Frontend-development-guidelines) <!--CMD:SKIP-->
     - [Styling components](CloudBeaver-Styling-components) <!--CMD:SKIP-->
     - [Plugin system](Plugin-system) <!--CMD:SKIP-->
-    - [Create Custom Plugin](Custom-plugin) <!--CMD:SKIP-->
     - [Package localization](Package-localization) <!--CMD:SKIP-->
     - API <!--CMD:SKIP-->
       - [Resource Loading](Resource-Loading) <!--CMD:SKIP-->

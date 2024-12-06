@@ -38,11 +38,9 @@ To create a new team, follow these steps:
 | **Permissions**                  | Specifies the level of access the team has.                 | **Admin Full Access** checkbox provides complete access to CloudBeaver configuration.        |
 | **Parameters** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | Additional parameters based on the authentication provider. | Read more about [Integration with Identity Providers](#integration-with-identity-providers). |
 
-> **Note**: 
-> - The **Parameters** section is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview)
-> and [Team](../team_edition/Getting-started) editions only and becomes accessible when configuring
+> **Note**: The **Parameters** section is available in [Enterprise](CloudBeaver-EE-Overview)
+> and [AWS](AWS-Overview) editions only and becomes accessible when configuring
 > certain [authentication providers](Authentication-methods).
-> - In CloudBeaver [Team Edition](../team_edition/Getting-started), **Permissions** are set through assigned [Roles](../team_edition/Roles).
 
 #### Predefined Team types
 
@@ -112,5 +110,3 @@ In the Connections tab, you can manage which connections are available to the Te
 - To remove connections from the Team, select the connection and click **Delete**.
 
 ![](images/team_creation/add-connections-to-the-team.png)
-
-> **Note**: In [Team Edition](../team_edition/Teams), teams are granted access to projects, not directly to connections.

@@ -46,9 +46,8 @@ The sections within the Server Configuration include:
 | **Enable private connections** | Allows users to create private connections that are not visible to other users. | [Anonymous access configuration](Anonymous-Access-Configuration). |
 | **Navigator simple view**      | Shows only basic information in new connections within the navigation tree.     | [Simple and advanced view](Simple-and-Advanced-View).             |
 
-#### Services integration
-
 <!-- PRO versions: [EE, AWS, TE] start -->
+#### Services integration
 
 | Setting name      | Description                                                          | Additional article                             |
 |-------------------|----------------------------------------------------------------------|------------------------------------------------|
@@ -57,9 +56,7 @@ The sections within the Server Configuration include:
 | **AWS**           | Enables the server to connect with AWS services.                     | [AWS Settings](AWS-Settings).               |
 | **Azure**         | Allows integration with Microsoft Azure services.                    | [Cloud Explorer](Cloud-Explorer).           |
 | **GCP**           | Enables integration with Google Cloud Platform services.             | [Cloud Explorer](Cloud-Explorer).           |
-
 <!-- PRO versions: [EE, AWS, TE] end -->
-
 
 #### Resource management
 

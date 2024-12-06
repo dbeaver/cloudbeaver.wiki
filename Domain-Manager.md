@@ -33,7 +33,7 @@ Follow the instructions below based on your preferred method.
     environment variable `CLOUDBEAVER_DMSVC_URL` by passing it directly to the container when running it. For detailed
     instructions on setting environment variables in Docker, refer to
     the [official Docker documentation](https://docs.docker.com/reference/cli/docker/container/run/).
- 
+
 #### Automatic domain generation
 
 When using automatic generation, the domain you create will have the
