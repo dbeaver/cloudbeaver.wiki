@@ -161,6 +161,9 @@ via a browser.
      * [Connections](Product-settings-connections)
   * [Command line parameters](Command-line-parameters)
   * [Local Preferences](Local-Preferences)
+  * ### API 
+    * [Server architecture](Server-Architecture)
+    * [Server API explorer](Server-API-explorer)
 
 * ## CloudBeaver AWS 
   * [Overview](AWS-Overview) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -189,3 +192,19 @@ via a browser.
     * [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration) 
     * [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)
     * [Managing CloudBeaver server on AWS](Managing-CloudBeaver-server-on-AWS)
+
+- Development <!--CMD:SKIP-->
+  - [Build and deploy from sources](Build-and-deploy) <!--CMD:SKIP-->
+  - Frontend <!--CMD:SKIP-->
+    - [Frontend technical overview](Frontend-technical-overview) <!--CMD:SKIP-->
+    - [Frontend development guidelines](Frontend-development-guidelines) <!--CMD:SKIP-->
+    - [Styling components](CloudBeaver-Styling-components) <!--CMD:SKIP-->
+    - [Plugin system](Plugin-system) <!--CMD:SKIP-->
+    - [Package localization](Package-localization) <!--CMD:SKIP-->
+    - [Resource Loading](Resource-Loading) <!--CMD:SKIP-->
+  - [API token generation](Generate-API-access-token) <!--CMD:SKIP--> <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Adding new database drivers](Adding-new-database-drivers) <!--CMD:SKIP-->
+  - [Code of Conduct](Code-of-Conduct) <!--CMD:SKIP-->
+  - [Develop in Eclipse](Develop-in-Eclipse) <!--CMD:SKIP-->
+  - [Develop in IDEA](Develop-in-IDEA) <!--CMD:SKIP-->
+  - [Develop in VS Code](Develop-in-VS-Code) <!--CMD:SKIP-->

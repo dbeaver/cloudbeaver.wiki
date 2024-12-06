@@ -4,9 +4,9 @@
 #### Table of contents
 - [Overview](#overview)
 - [Configuration steps](#configuration-steps)
-  - [Step 1: Enabling OpenID Authentication](#step-1--enabling-openid-authentication)
-  - [Step 2: Adding an Identity Provider](#step-2--adding-an-identity-provider)
-  - [Step 3: Logging in](#step-3--logging-in)
+  - [Enabling OpenID Authentication](#enabling-openid-authentication)
+  - [Adding an Identity Provider](#adding-an-identity-provider)
+  - [Logging in](#logging-in)
 <!-- END doctoc -->
 
 ### Overview
@@ -21,7 +21,7 @@ the [official site](https://openid.net/developers/how-connect-works/).
 
 ### Configuration steps
 
-#### Step 1: Enabling OpenID Authentication
+#### Enabling OpenID Authentication
 
 1. As an administrator, go to **Settings -> Server Configuration**.
 
@@ -31,7 +31,7 @@ the [official site](https://openid.net/developers/how-connect-works/).
 
 3. Save the changes.
 
-#### Step 2: Adding an Identity Provider
+#### Adding an Identity Provider
 
 1. As an administrator, navigate to **Settings -> Identity Providers**.
 
@@ -41,18 +41,23 @@ the [official site](https://openid.net/developers/how-connect-works/).
 
     ![](images/authentication/openid/openid-identity-provider.png)
 
-   | Field                      | Description                                                          |
-   |----------------------------|----------------------------------------------------------------------|
-   | **Provider**               | Select `OpenID` from the dropdown menu.                              |
-   | **ID**                     | Enter a unique identifier for the configuration.                     |
-   | **Configuration name**     | Enter a descriptive name for this configuration.                     |
-   | **Description**            | Provide a brief description of this identity provider configuration. |
-   | **Icon URL**               | Enter the URL of an icon to represent this provider.                 |
-   | **Disabled**               | Leave unchecked to enable this identity provider.                    |
-   | **Client ID**              | The client identifier provided by the OpenID Connect provider.       |
-   | **Client Secret**          | A secret key associated with the client ID for authentication.       |
-   | **IDP auth endpoint URL**  | The endpoint for initiating the authentication process.              |
-   | **IDP token endpoint URL** | The endpoint for obtaining access and refresh tokens.                |
+   | Field                                 | Description                                                                                                                                                                                                             |
+   |---------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+   | **Provider**                          | Select `OpenID` from the dropdown menu.                                                                                                                                                                                 |
+   | **ID**                                | Enter a unique identifier for the configuration.                                                                                                                                                                        |
+   | **Configuration name**                | Enter a descriptive name for this configuration.                                                                                                                                                                        |
+   | **Description**                       | Provide a brief description of this identity provider configuration.                                                                                                                                                    |
+   | **Icon URL**                          | Enter the URL of an icon to represent this provider.                                                                                                                                                                    |
+   | **Disabled**                          | Leave unchecked to enable this identity provider.                                                                                                                                                                       |
+   | **Client ID**                         | The client identifier provided by the OpenID Connect provider.                                                                                                                                                          |
+   | **Client Secret**                     | A secret key associated with the client ID for authentication.                                                                                                                                                          |
+   | **IDP auth endpoint URL**             | The endpoint for initiating the authentication process.                                                                                                                                                                 |
+   | **IDP token endpoint URL**            | The endpoint for obtaining access and refresh tokens.                                                                                                                                                                   |
+   | **Custom scopes**                     | The custom scopes. Use with `;` delimiter.                                                                                                                                                                              |
+   | **Name of the user groups attribute** | Name of the attribute which includes user groups.                                                                                                                                                                       |
+   | **Name of the user id attribute**     | Name of the attribute containing the user id value. Use if your identity provider doesn’t pass the user id to the standard claims `[email, preferred_username, sub]` or you want to use a custom field for the user id. |
+   | **Read user info**                    | Check this box to read user profile data using the `userinfo` endpoint URL.                                                                                                                                             |
+   | **Name of an AWS role claim**         | Name of the AWS role claim that contains the name of the AWS role.                                                                                                                                                      |
 
    > **Note**: The values for the **Client ID**, **Client Secret**, **IDP auth endpoint URL**, and **IDP token endpoint URL**
    > depend on the specific OpenID Connect provider being used.
@@ -65,7 +70,7 @@ the [official site](https://openid.net/developers/how-connect-works/).
 
 6. **Update Redirect URIs in your service**.
 
-#### Step 3: Logging in
+#### Logging in
 
 1. With the OpenID configuration now established, proceed to the login screen.
 

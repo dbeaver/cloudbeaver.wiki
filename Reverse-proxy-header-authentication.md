@@ -5,7 +5,7 @@
 - [Configuration Steps](#configuration-steps)
   - [Enabling Reverse proxy authentication](#enabling-reverse-proxy-authentication)
   - [Reverse proxy identity provider configuration in Community Edition](#reverse-proxy-identity-provider-configuration-in-community-edition)
-  - [Reverse proxy identity provider configuration in Enterprise and Team Editions](#reverse-proxy-identity-provider-configuration-in-enterprise-and-team-editions)
+  - [Reverse proxy identity provider configuration](#reverse-proxy-identity-provider-configuration)
   - [Configuring default HTTP header fields](#configuring-default-http-header-fields)
   - [Header example](#header-example)
 <!-- END doctoc -->
@@ -61,8 +61,9 @@ To configure reverse proxy authentication, follow these steps:
 ```
 > **Important**: Ensure you include the mandatory fields **id**, **provider**, and **displayName**. The `provider` name
 > must be set to `reverseProxy`.
+<!-- PRO versions: [EE, AWS, TE] start -->
 
-#### Reverse proxy identity provider configuration in Enterprise and Team Editions
+#### Reverse proxy identity provider configuration
 
 To configure reverse proxy authentication in the CloudBeaver using the graphical user
 interface (GUI), follow these steps:
@@ -75,7 +76,7 @@ interface (GUI), follow these steps:
 6) Click on **Save** to apply the changes.
 
 ![reverse proxy provider creation](images/authentication/reverse_proxy/reverse-proxy-identity-provider-creation.png)
-
+<!-- PRO versions: [EE, AWS, TE] end -->
 
 #### Configuring default HTTP header fields
 

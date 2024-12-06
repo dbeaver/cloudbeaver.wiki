@@ -60,12 +60,12 @@ supports:
 To begin the configuration process, access the Administration panel by navigating to **Settings** -> **Administration**
 -> **Server Configuration**. In the **Configuration** section, enable the checkbox for the appropriate cloud service
 provider (**AWS**, **GCP**, **Microsoft Entra ID (Azure)**) that you wish to configure.
-
-
-> **Note**: In the CloudBeaver AWS Edition, the **AWS** option is enabled by default. Additionally, the **GCP** and 
-> **Microsoft Entra ID (Azure)** configurations are not available in this edition.
-
-
+<!-- PRO versions: [AWS] start -->
+> **Note**: In the CloudBeaver AWS Edition, the **AWS** option is enabled by default. The **GCP** and
+> **Microsoft Entra ID (Azure)** configurations are not available.
+> **Tip:** You can use default instance credentials for Cloud Explorer authentication. For more details,
+> see [AWS Settings](AWS-Settings#aws-settings-for-default-instance-credentials).
+<!-- PRO versions: [AWS] end -->
 #### Identity provider configuration
 
 Each cloud service provider requires specific settings for the identity provider. Below is a table outlining the basic 

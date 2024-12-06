@@ -100,6 +100,9 @@
    - [Connections](Product-settings-connections)
 - [Command line parameters](Command-line-parameters)
 - [Local Preferences](Local-Preferences)
+- API
+  - [Server API explorer](Server-API-explorer)
+  - [API token generation](Generate-API-access-token) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 #### CloudBeaver AWS
 - [Overview](AWS-Overview) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -137,10 +140,8 @@
     - [Styling components](CloudBeaver-Styling-components) <!--CMD:SKIP-->
     - [Plugin system](Plugin-system) <!--CMD:SKIP-->
     - [Package localization](Package-localization) <!--CMD:SKIP-->
-    - API <!--CMD:SKIP-->
-      - [Resource Loading](Resource-Loading) <!--CMD:SKIP-->
+    - [Resource Loading](Resource-Loading) <!--CMD:SKIP-->
   - [Server architecture](Server-Architecture) <!--CMD:SKIP-->
-  - [Server API explorer](Server-API-explorer) <!--CMD:SKIP-->
   - [Adding new database drivers](Adding-new-database-drivers) <!--CMD:SKIP-->
   - [Code of Conduct](Code-of-Conduct) <!--CMD:SKIP-->
   - [Develop in Eclipse](Develop-in-Eclipse) <!--CMD:SKIP-->

@@ -123,12 +123,15 @@ the [NTLM Authentication](NTLM-User-Authentication) article.
 CloudBeaver Enterprise Edition for AWS offers compatibility with a range of authentication methods that facilitate
 integration with AWS services and other identity solutions. Below is the list of the supported authentication methods:
 
+* [Anonymous access configuration](Anonymous-Access-Configuration)
+* [Local access](Local-Access-Authentication) 
 * ADFS OpenID
 * AWS SAML
 * [AWS IAM](AWS-IAM)
 * [AWS OpenID](AWS-OpenID-Authentication)
 * [Cognito OpenID](Cognito-OpenID-Authentication)
 * [Microsoft Entra ID](Azure-AD-authentication)
+* [Reverse Proxy Header Authentication](Reverse-proxy-header-authentication)
 * [Google](Google-authentication)
 * [JWT](JWT-authentication)
 * [NTLM](NTLM-User-Authentication)

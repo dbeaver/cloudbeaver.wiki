@@ -20,7 +20,10 @@ Within the file browser, you can interact with it like a regular file system, al
 
 ### Configure the Cloud storage
 To gain access to your storage, you should create a cloud configuration - [AWS](AWS-Settings) or [GCP](Google-authentication). 
-
+<!-- PRO versions: [AWS] start -->
+> **Tip:** In the CloudBeaver AWS Edition, you can use default instance credentials for Cloud Storage authentication.
+> For more details, see [AWS Settings](AWS-Settings#aws-settings-for-default-instance-credentials).
+<!-- PRO versions: [AWS] end -->
 Then enable 'Cloud storage' in the Server configuration. Ensure that the relevant service (AWS, GCP) is also enabled.
 
 ![File systems - server configuration](https://github.com/dbeaver/cloudbeaver/assets/139753579/6b213700-883c-4f4c-b874-7a9df02d647d)

@@ -1,11 +1,11 @@
-<!-- META products: [EE, TE] -->
+<!-- META products: [EE, AWS, TE] -->
 **Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
 - [Configuration steps](#configuration-steps)
-  - [Step 1: Enabling local authentication](#step-1--enabling-local-authentication)
-  - [Step 2: Granting local access](#step-2--granting-local-access)
+  - [Step 1 Enabling local authentication](#step-1-enabling-local-authentication)
+  - [Step 2 Granting local access](#step-2-granting-local-access)
 - [Recovering from disabled authentication methods](#recovering-from-disabled-authentication-methods)
 <!-- END doctoc -->
 
@@ -15,7 +15,7 @@ Local access authentication is a method for validating users based on usernames 
 
 ### Configuration steps
 
-#### Step 1: Enabling local authentication
+#### Step 1 Enabling local authentication
 
 1. As an administrator, navigate to the **Settings -> Server configuration**.
 
@@ -25,14 +25,13 @@ Local access authentication is a method for validating users based on usernames 
 
 3. Save changes.
 
-#### Step 2: Granting local access
+#### Step 2 Granting local access
 
 To grant local access, administrators set up individual user accounts. This involves creating each
 account with a unique username and a secure password in the Administration section. For detailed guidance on creating
 user accounts, refer to the [Users](Users) article.
 
 ![](images/authentication/local_access/create-user-dialog.png)
-
 ### Recovering from disabled authentication methods
 
 If an administrator disables all types of authentication, including **Local**, the administrator cannot log

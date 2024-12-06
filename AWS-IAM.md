@@ -40,7 +40,7 @@ the [official AWS IAM documentation](https://docs.aws.amazon.com/iam/).
 
 3. Save the changes.
 
-> For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#configure-aws-regions).
+> For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#configure-aws-partitions-and-regions).
 
 ##### Step 2: Adding an Identity Provider
 

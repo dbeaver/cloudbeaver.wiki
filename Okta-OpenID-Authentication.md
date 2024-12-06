@@ -52,7 +52,8 @@ Connect, refer to the [official Okta documentation](https://help.okta.com/en-us/
    | **Okta Domain**                 | Organization domain in Okta.                                                                                               |
    | **Read Okta group information** | If checked than Active Directory user group information will be claimed. May be required for Okta permissions integration. |
    | **Read user info**              | Read user profile data, using `userinfo` endpoint URL.                                                                     |
-   | **Name of AWS role claim**      | Name of AWS role claim that contains the name of the AWS role.                                                             |
+   | **Custom scopes**               | The custom scopes. Use with `;` delimiter.                                                                                 |
+   | **Name of an AWS role claim**   | Name of the AWS role claim that contains the name of the AWS role.                                                         |
 
 4. Click on the **Create** button.
 

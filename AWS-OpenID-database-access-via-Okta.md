@@ -52,7 +52,7 @@ the configuration steps.
 
 
 5. **Enable AWS Services and AWS OpenID Provider**:
-   - Navigate to **Settings -> Administration -> Server Configuration** and select the checkboxes for both **AWS** and
+   - Navigate to **Settings -> Administration -> Server Configuration** and select the checkboxes for both **Cloud (AWS)** and
      **AWS OpenID**.
 
 
@@ -64,18 +64,20 @@ the configuration steps.
 
    Below is the table with fields to be completed for configuring the identity provider:
 
- | Field                      | Description                                                                  |
- |----------------------------|------------------------------------------------------------------------------|
- | **Provider**               | Select **AWS OpenID** from the dropdown menu.                                |
- | **ID**                     | Enter a custom name for the identity provider.                               |
- | **Configuration name**     | Specify the configuration name.                                              |
- | **Description** (optional) | Provide a brief description of the identity provider.                        |
- | **Icon URL** (optional)    | Enter the URL of an icon to represent this identity provider in CloudBeaver. |
- | **Client ID**              | Use the Client ID from the Okta application.                                 |
- | **Client Secret**          | Use the Client Secret from the Okta application.                             |
- | **IDP auth endpoint URL**  | Format as `https://{okta_domain}/oauth2/v1/authorize`.                       |
- | **IDP token endpoint URL** | Format as `https://{okta_domain}/oauth2/v1/token`.                           |
- | **Role ARN**               | Enter the ARN for the WebIdentity role from AWS.                             |
+ | Field                         | Description                                                                       |
+ |-------------------------------|-----------------------------------------------------------------------------------|
+ | **Provider**                  | Select `AWS OpenID` from the dropdown menu.                                       |
+ | **ID**                        | Enter a custom name for the identity provider.                                    |
+ | **Configuration name**        | Specify the configuration name.                                                   |
+ | **Description** (optional)    | Provide a brief description of the identity provider.                             |
+ | **Icon URL** (optional)       | Enter the URL of an icon to represent this identity provider in CloudBeaver. |
+ | **Client ID**                 | Use the Client ID from the Okta application.                                      |
+ | **Client Secret**             | Use the Client Secret from the Okta application.                                  |
+ | **IDP auth endpoint URL**     | Format as `https://{okta_domain}/oauth2/v1/authorize`.                            |
+ | **IDP token endpoint URL**    | Format as `https://{okta_domain}/oauth2/v1/token`.                                |
+ | **Custom scopes**             | The custom scopes. Use with `;` delimiter.                                        |
+ | **Role ARN**                  | Enter the ARN for the WebIdentity role from AWS.                                  |
+ | **Name of an AWS role claim** | Name of the AWS role claim that contains the name of the AWS role.                |
 
    > **Important**: The **Role ARN** added during this step acts as the default role. It's not advisable to use an
    > administrator role at this step. It is recommended to use a role with minimum privileges during provider setup.
@@ -85,7 +87,7 @@ the configuration steps.
 
    - After filling in the fields, click on the **Create** button to complete the identity provider configuration.
    
-   > For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#configure-aws-regions).
+   > For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#configure-aws-partitions-and-regions).
 
 
 7. **Copy Redirect and Sign out Links**:

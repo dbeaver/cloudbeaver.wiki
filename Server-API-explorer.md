@@ -3,6 +3,7 @@
 #### Table of contents
 - [Overview](#overview)
 - [Accessing the GraphQL console](#accessing-the-graphql-console)
+- [Generating API tokens](#generating-api-tokens)
 <!-- END doctoc -->
 
 
@@ -27,3 +28,11 @@ Replace `${serverPort}` and `${serviceURI}` with the actual server port and serv
 configuration.
 
 > For information on configuring these variables, see the [Server configuration](Server-configuration) guide.
+
+<!-- PRO versions: [EE, TE] start -->
+
+### Generating API tokens
+
+To generate an API token for authentication, see the [Generate API access token](Generate-API-access-token) guide.
+
+<!-- PRO versions: [EE, TE] end -->

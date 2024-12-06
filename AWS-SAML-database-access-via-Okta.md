@@ -29,7 +29,7 @@ generate static keys in AWS.
 1. **Log in to CloudBeaver as an Administrator**.
 
 2. **Enable AWS services and AWS SAML provider**:
-  - Navigate to **Settings -> Administration -> Server Configuration** and select the checkboxes for both **AWS** and
+  - Navigate to **Settings -> Administration -> Server Configuration** and select the checkboxes for both **Cloud (AWS)** and
     **AWS SAML**.
    ![](images/authentication/aws_saml/Enable-Services.png)
 
@@ -40,7 +40,7 @@ generate static keys in AWS.
   remaining fields will be completed later.
 - After filling in the fields, click on the **Create** button to complete the blank identity provider configuration.
 
-> For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#configure-aws-regions).
+> For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#configure-aws-partitions-and-regions).
 
 4. **Copy links**:
    1. Enter the newly created identity provider.
