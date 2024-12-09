@@ -21,7 +21,7 @@ Here are the steps to configure Microsoft Entra ID authentication:
 
 2) Click the **Authenticate** button that appears. You’ll be prompted to log in through Azure.
 
-   * Alternatively, log in using the [Entra ID](Azure-AD-authentication) identity provider directly.
+   * Alternatively, log in using the [Entra ID](Microsoft-Entra-ID-authentication) identity provider directly.
 
 3) If necessary, provide the **Azure Group Name** for group-based access.
 

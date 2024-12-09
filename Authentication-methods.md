@@ -96,8 +96,8 @@ identity providers. For more information, refer to the [Cognito OpenID Authentic
 
 Microsoft Entra ID, previously known as Azure AD, is a service that allows you to use Microsoft's cloud-based identity
 and access management service as an identity provider. By integrating Microsoft Entra ID with CloudBeaver, users can
-sign in using their Microsoft accounts, leveraging Azure Active Directory (Azure AD) for authentication. For more details, please consult the
-[Azure AD Authentication](Azure-AD-authentication) article.
+sign in using their Microsoft accounts, leveraging Azure Active Directory (Azure AD) for authentication. For more
+details, see the [Microsoft Entra ID Authentication](Microsoft-Entra-ID-authentication) article.
 
 #### Google
 
@@ -130,7 +130,7 @@ integration with AWS services and other identity solutions. Below is the list of
 * [AWS IAM](AWS-IAM)
 * [AWS OpenID](AWS-OpenID-Authentication)
 * [Cognito OpenID](Cognito-OpenID-Authentication)
-* [Microsoft Entra ID](Azure-AD-authentication)
+* [Microsoft Entra ID](Microsoft-Entra-ID-authentication)
 * [Reverse Proxy Header Authentication](Reverse-proxy-header-authentication)
 * [Google](Google-authentication)
 * [JWT](JWT-authentication)

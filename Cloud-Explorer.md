@@ -71,11 +71,11 @@ provider (**AWS**, **GCP**, **Microsoft Entra ID (Azure)**) that you wish to con
 Each cloud service provider requires specific settings for the identity provider. Below is a table outlining the basic 
 guides on configuring these settings.
 
-| Provider  | Additional article                                             |
-|-----------|----------------------------------------------------------------|
-| **AWS**   | [AWS Settings](AWS-Settings).                               |
-| **GCP**   | [Google setup](Google-authentication#gcp-configuration).    |
-| **Azure** | [Microsoft Entra ID (Azure) setup](Azure-AD-authentication) |
+| Provider  | Additional article                                               |
+|-----------|------------------------------------------------------------------|
+| **AWS**   | [AWS Settings](AWS-Settings).                                 |
+| **GCP**   | [Google setup](Google-authentication#gcp-configuration).      |
+| **Azure** | [Microsoft Entra ID setup](Microsoft-Entra-ID-authentication) |
 
 ### Cloud Explorer
 

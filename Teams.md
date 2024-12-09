@@ -66,12 +66,12 @@ roles and groups defined by your identity provider to manage Team memberships au
 1. When creating or editing a Team, navigate to the **Parameters** section.
 2. Here, depending on your identity provider, you can associate the Team with a specific identity attribute:
 
-| Provider               | Attribute                     | Related articles                                                                                    |
-|------------------------|-------------------------------|-----------------------------------------------------------------------------------------------------|
+| Provider               | Attribute                     | Related articles                                                                                          |
+|------------------------|-------------------------------|-----------------------------------------------------------------------------------------------------------|
 | **AWS**                | `AWS Role ARN`                | [AWS OpenID](AWS-OpenID-Authentication), [AWS OpenID via Okta](AWS-OpenID-database-access-via-Okta) |
-| **SAML**               | `SAML Group ID`               | [SAML configuration](SAML)                                                                          |
-| **Microsoft Entra ID** | `Microsoft Entra ID Group ID` | [Microsoft Entra ID](Azure-AD-authentication)                                                       |
-| **Okta OpenID**        | `OKTA Group ID`               | [Okta OpenID](Okta-OpenID-Authentication)                                                           |
+| **SAML**               | `SAML Group ID`               | [SAML configuration](SAML)                                                                             |
+| **Microsoft Entra ID** | `Microsoft Entra ID Group ID` | [Microsoft Entra ID](Microsoft-Entra-ID-authentication)                                                |
+| **Okta OpenID**        | `OKTA Group ID`               | [Okta OpenID](Okta-OpenID-Authentication)                                                              |
 
 #### Automatic membership management
 

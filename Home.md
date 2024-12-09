@@ -88,7 +88,7 @@ via a browser.
     * [JWT authentication](JWT-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Kerberos authentication](Kerberos-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [NTLM](NTLM-User-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    * [Azure AD authentication](Azure-AD-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Google authentication](Google-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * ### Database authentication methods 
     * [Database Native](Authentication-Database-Native) 
@@ -200,6 +200,7 @@ via a browser.
     - [Frontend development guidelines](Frontend-development-guidelines) <!--CMD:SKIP-->
     - [Styling components](CloudBeaver-Styling-components) <!--CMD:SKIP-->
     - [Plugin system](Plugin-system) <!--CMD:SKIP-->
+      - [Custom Plugin](Custom-Plugin) <!--CMD:SKIP-->
     - [Package localization](Package-localization) <!--CMD:SKIP-->
     - [Resource Loading](Resource-Loading) <!--CMD:SKIP-->
   - [API token generation](Generate-API-access-token) <!--CMD:SKIP--> <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>

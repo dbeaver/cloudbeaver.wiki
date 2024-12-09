@@ -3,6 +3,7 @@
 #### Table of contents
 - [Folder structure](#folder-structure)
 - [Commands](#commands)
+- [Custom plugin](#custom-plugin)
 - [Build plugin](#build-plugin)
 - [Build product](#build-product)
   - [Commands](#commands)
@@ -28,6 +29,10 @@ Lint all code<br>
 ```yarn run lint-fix```
 
 Lint all code and fix
+
+## Custom plugin
+
+For information on creating a custom plugin, see the [Guide](Custom-Plugin).
 
 ## Build plugin
 To build a single plugin execute
