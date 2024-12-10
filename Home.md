@@ -164,6 +164,7 @@ via a browser.
   * ### API 
     * [Server architecture](Server-Architecture)
     * [Server API explorer](Server-API-explorer)
+    * [API token generation](Generate-API-access-token) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 * ## CloudBeaver AWS 
   * [Overview](AWS-Overview) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -203,7 +204,6 @@ via a browser.
       - [Custom Plugin](Custom-Plugin) <!--CMD:SKIP-->
     - [Package localization](Package-localization) <!--CMD:SKIP-->
     - [Resource Loading](Resource-Loading) <!--CMD:SKIP-->
-  - [API token generation](Generate-API-access-token) <!--CMD:SKIP--> <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Adding new database drivers](Adding-new-database-drivers) <!--CMD:SKIP-->
   - [Code of Conduct](Code-of-Conduct) <!--CMD:SKIP-->
   - [Develop in Eclipse](Develop-in-Eclipse) <!--CMD:SKIP-->
