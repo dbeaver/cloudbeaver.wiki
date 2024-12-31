@@ -136,6 +136,7 @@ via a browser.
 * ## Installation 
   * [Installation](Run-Docker-Container)
   * [Version upgrade](CloudBeaver-EE-Upgrade) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  * [Workspace location](Workspace-Location)
   * [Workspace backup](CloudBeaver-Workspace-Backup)
 
 * ## Configuration 

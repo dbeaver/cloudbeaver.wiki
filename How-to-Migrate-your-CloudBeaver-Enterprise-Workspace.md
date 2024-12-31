@@ -11,7 +11,7 @@
 
 ### Overview
 
-This article provides a guide on how to migrate the CloudBeaver Enterprise Edition (EE) workspace. The process
+This article provides a guide on how to migrate the CloudBeaver Enterprise Edition workspace. The process
 involves stopping the server, copying the workspace folder, and then restarting the server.
 
 > **Tip**: For detailed deployment
@@ -34,11 +34,10 @@ command:
 docker run --name cloudbeaver-ee --rm -ti -p 8080:8978 -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:latest
 ```
 
-You will need to copy all files from this directory:
+You will need to copy all files from the workspace. Make sure to transfer all files to the new location where you wish
+to migrate your CloudBeaver workspace.
 
-- `/var/cloudbeaver/workspace`
-
-Make sure to transfer these files to the new location where you wish to migrate your CloudBeaver workspace.
+> **Tip:** For more details, see [Workspace location](Workspace-Location).  
 
 #### Step 3: Start the CloudBeaver EE server
 

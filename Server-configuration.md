@@ -31,7 +31,7 @@ database connections, authentication settings, and resource quotas.
 
 ### Main server configuration
 
-The main configuration file is `cloudbeaver.conf`. By default, you'll find it in the `/opt/cloudbeaver/` folder.  
+The main configuration file is `cloudbeaver.conf`. By default, you'll find it in the `/opt/cloudbeaver/conf/` folder.  
 If you want to use a different file, you can specify its location with the command line parameter
 `-web-config <config-file-path>`.
 

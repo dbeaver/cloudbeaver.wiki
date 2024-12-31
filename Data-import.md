@@ -1,48 +1,56 @@
 <!-- META products: [CE, EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Import process steps](#import-process-steps)
-- [Import configuration details](#import-configuration-details)
+- [Overview](#overview)
+- [Supported formats](#supported-formats)
+- [Steps to import data](#steps-to-import-data)
+- [Configuration details](#configuration-details)
 <!-- END doctoc -->
 
-In CloudBeaver, data import is accessible through the [Data Editor](Data-editor) when a table is open.
 
-### Import process steps
+### Overview
 
-1. Click the **Import** button to open a pop-up window for the import process.
+You can import data into CloudBeaver from various file formats. Start the import process from
+the [Data Editor](Data-editor).
+
+### Supported formats
+
+CloudBeaver supports the following formats for data import:
+
+- **CSV**
+- **XML** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- **XLSX** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+
+> **Note:** The Community Edition supports only `CSV` files.
+### Steps to import data
+
+To import data to the CloudBeaver, follow these steps:
+
+1. Select the table where you want to import data and click **Import** in the bottom toolbar.
 
    ![](images/import/data-import-button.png)
 
-2. Choose the file type for import.
+   > **Important:** Make sure the table has a Primary Key or a Unique Key, as the import
+   > is only available for such tables. 
+
+2. Pick the format you need from the list of available options.
 
    ![](images/import/data-import-type-selection.png)
 
-3. Choose the file from local storage and press **Import**.
+3. Upload the file from your local storage, then click **Import**.
 
    ![](images/import/data-import-upload-the-file.png)
 
-4. Upon successful import, a confirmation message will appear.
+   > **Note:** The import runs in the background, so you can keep working without interruptions.
 
-   ![](images/import/data-import-confirmation-message.png)
+4. Check for a confirmation message indicating the import was successful.
 
-### Import configuration details
+### Configuration details
 
-The import process in CloudBeaver includes several key features and limitations:
+When importing data:
 
+- Use `CSV` files with **comma delimiters**.
 
-- The Community Edition (CE) only allows for `CSV` files. Pro versions include `CSV`, `XLSX`, and `XML` files.
+- Make sure the table structure (columns) in your file matches the target table. Mismatched columns will cause errors.
 
-
-- In CloudBeaver, data import is available to users with the roles of Editor, Manager, Developer,
-  and Administrator.
-
-- `CSV` files should be comma-delimited.
-
-- The structure (DDL) of the uploaded table must match the existing table, specifically in terms of columns.
-
-- Only unique primary key values are accepted to ensure data integrity and avoid duplicates.
-
-- The import operation does not block the interface, allowing for continued work while the import is processed.
-
-- The system currently supports uploading one file at a time.
+- Ensure primary key values are **unique** to avoid duplicate entries and maintain data integrity.
