@@ -143,6 +143,7 @@ via a browser.
   * [Server configuration](Server-configuration)  
      * [Configuring server datasources](Configuring-server-datasources)  
      * [Initial data configuration](Initial-data-configuration)  
+     * [Admin password recovery](Admin-Password-Recovery)
      * [Password policy](Password-policy)  
      * [Query manager database configuration](Query-manager-database-configuration)  
      * [Server database](Server-Database)

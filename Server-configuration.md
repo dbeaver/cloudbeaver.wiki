@@ -25,10 +25,9 @@ database connections, authentication settings, and resource quotas.
 
 > **Note:** Some configuration values support variables that can be set using command line arguments, optional settings
 > when running Docker Desktop, or defined within
-> the [Docker Compose file](https://docs.docker.com/compose/how-tos/environment-variables/best-practices/). For more
-> information on running CloudBeaver within Docker, see [Build and deploy](Build-and-deploy)
+> the [Docker Compose file](https://docs.docker.com/compose/how-tos/environment-variables/best-practices/). 
+> For more information on running CloudBeaver within Docker, see [Build and deploy](Build-and-deploy)
 > and [Run Docker container](Run-Docker-Container).
-
 ### Main server configuration
 
 The main configuration file is `cloudbeaver.conf`. By default, you'll find it in the `/opt/cloudbeaver/conf/` folder.  
@@ -190,11 +189,11 @@ Configures the database for storing users, credentials, and permissions in `serv
 |----------------------------|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `driver`                   | `CLOUDBEAVER_DB_DRIVER`         | Database driver (e.g., `h2_embedded`, `postgres-jdbc`).                                                                                                                                                |
 | `url`                      | `CLOUDBEAVER_DB_URL`            | Database JDBC URL (e.g., `jdbc:postgresql://localhost:5432/cb`).                                                                                                                                       |
-| `schema`                   | `CLOUDBEAVER_DB_SCHEMA`         | Specifies the database schema where CloudBeaver will store its data (e.g., `public`).                                                                                                                  |
+| `schema`                   | `CLOUDBEAVER_DB_SCHEMA`         | Specifies the database schema where CloudBeaver will store its data (e.g., `public`).                                                                                                             |
 | `user`                     | `CLOUDBEAVER_DB_USER`           | Database user name.                                                                                                                                                                                    |
 | `password`                 | `CLOUDBEAVER_DB_PASSWORD`       | Database user password.                                                                                                                                                                                |
-| `initialDataConfiguration` | `CLOUDBEAVER_DB_INITIAL_DATA`   | Path to the admin configuration and team data file (JSON) that will be loaded the first time the server runs. For more details, see [Initial data configuration guide](Initial-data-configuration). |
 | `backupEnabled`            | `CLOUDBEAVER_DB_BACKUP_ENABLED` | Whether database backups are enabled.                                                                                                                                                                  |
+| `initialDataConfiguration` | `CLOUDBEAVER_DB_INITIAL_DATA`   | Path to the admin configuration and team data file (JSON) that will be loaded the first time the server runs. For more details, see [Initial data configuration guide](Initial-data-configuration). |
 
 > For more information on CloudBeaver's database, see [Server Database](Server-Database)
 
@@ -271,7 +270,6 @@ Configure the following properties in the `app.defaultNavigatorSettings` section
 ```
 
 > For more information on Database Navigator, see [our documentation](Database-Navigator).
-
 #### Initial data
 
 For details on configuring initial data, see the [Initial data configuration guide](Initial-data-configuration).
@@ -279,12 +277,10 @@ For details on configuring initial data, see the [Initial data configuration gui
 #### Password policy
 
 To configure password policies, refer to the [Password policy guide](Password-policy).
-
 #### Datasource configuration
 
 For information on configuring server datasources, visit
 the [Datasource configuration guide](Configuring-server-datasources).
-
 #### Query manager database configuration
 
 To learn about configuring the query manager database, see
