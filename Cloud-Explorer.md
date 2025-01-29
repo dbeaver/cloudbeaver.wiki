@@ -23,10 +23,11 @@ Authentication is centralized. You can use your cloud account to access your clo
 **Cloud Explorer**, you need to [set up your identity provider](#cloud-configuration) access. This setup includes access
 credentials, availability zones for database search, and other cloud-specific settings.
 
+> **Tip**: Use [Cloud Storage](Cloud-Storage) to manage files and work with `.sql` scripts in your cloud provider.
+
 ### Supported databases
 
-The **Cloud Explorer** allows you to easily connect with and manage various databases. Here is the list of databases it
-supports:
+The **Cloud Explorer** allows you to connect with and manage various databases:
 
 | Providers                      | Databases                  |
 |--------------------------------|----------------------------|
@@ -57,13 +58,14 @@ supports:
 
 ### Cloud configuration
 
-To begin the configuration process, access the Administration panel by navigating to **Settings** -> **Administration**
--> **Server Configuration**. In the **Configuration** section, enable the checkbox for the appropriate cloud service
-provider (**AWS**, **GCP**, **Microsoft Entra ID (Azure)**) that you wish to configure.
+1. As an administrator, go to **Settings -> Administration -> Server Configuration**.  
+2. In the **Configuration** section, enable the relevant cloud service provider.  
+3. Save the changes.
+
 <!-- PRO versions: [AWS] start -->
 > **Note**: In the CloudBeaver AWS Edition, the **AWS** option is enabled by default. The **GCP** and
 > **Microsoft Entra ID (Azure)** configurations are not available.
-> **Tip:** You can use default instance credentials for Cloud Explorer authentication. For more details,
+> You can use default instance credentials for **Cloud Explorer** authentication. For more details,
 > see [AWS Settings](AWS-Settings#aws-settings-for-default-instance-credentials).
 <!-- PRO versions: [AWS] end -->
 #### Identity provider configuration
@@ -84,25 +86,24 @@ your [Database Navigator](Database-Navigator).
 
 1. Navigate to **Connection** -> **Cloud Explorer**. 
 
-   ![](images/cloud-explorer/Cloud-explorer-button.png)
+    ![](images/cloud-explorer/Cloud-explorer-button.png)
 
 2. In the center of the dialog, you will see cloud databases displayed
    in a hierarchical view. All databases are grouped by database/service type. When you expand one of the top elements,
    CloudBeaver will search for cloud databases in the configured availability zones/regions.
 
-   ![](images/cloud-explorer/Cloud-Explorer.png)
+    ![](images/cloud-explorer/Cloud-Explorer.png)
 
 3. Select the cloud service provider. Depending on the type of authentication configured, you may need to log in using
    the appropriate identity provider in the opened window.
 
-   ![](images/cloud-explorer/Additional-authentication-in-Cloud-Explorer.png)
+    ![](images/cloud-explorer/Additional-authentication-in-Cloud-Explorer.png)
 
 4. After authentication, select the database you want to add.
 
-   ![](images/cloud-explorer/Select-the-database-in-Cloud-Explorer.png)
+    ![](images/cloud-explorer/Select-the-database-in-Cloud-Explorer.png)
 
-> **Tip**: If you have a large number of databases in your cloud, you can search for them using the search bar located
-> above the Cloud Explorer.
+    > **Tip**: If you have a large number of databases in your cloud, you can search for them using the search bar located above the **Cloud Explorer**.
 
 5. Click on the **Create** button located in the bottom right corner of the **Cloud Explorer** dialog. Your database
    will then appear in the Database Navigator.

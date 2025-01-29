@@ -28,20 +28,17 @@ To import data to the CloudBeaver, follow these steps:
 
 1. Select the table where you want to import data and click **Import** in the bottom toolbar.
 
-   ![](images/import/data-import-button.png)
-
-   > **Important:** Make sure the table has a Primary Key or a Unique Key, as the import
-   > is only available for such tables. 
+    ![](images/import/data-import-button.png)
 
 2. Pick the format you need from the list of available options.
 
-   ![](images/import/data-import-type-selection.png)
+    ![](images/import/data-import-type-selection.png)
 
 3. Upload the file from your local storage, then click **Import**.
 
-   ![](images/import/data-import-upload-the-file.png)
+    ![](images/import/data-import-upload-the-file.png)
 
-   > **Note:** The import runs in the background, so you can keep working without interruptions.
+    > **Note:** The import runs in the background, so you can keep working without interruptions.
 
 4. Check for a confirmation message indicating the import was successful.
 

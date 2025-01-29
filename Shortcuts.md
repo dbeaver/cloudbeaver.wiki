@@ -35,6 +35,7 @@ the detailed list provided in this article below.
 | Execute script                              | `OPTION + X`                       | `ALT + X`                            |
 | Show Execution plan                         | `SHIFT + CMD + E`                  | `SHIFT + CTRL + E`                   |
 | Format script                               | `SHIFT + CMD + F`                  | `SHIFT + CTRL + F`                   |
+| Save as script                              | `CMD + S`                          | `CTRL + S`                           |
 | Undo                                        | `CMD + Z`                          | `CTRL + Z`                           |
 | Redo                                        | `CMD + Y` or `CMD + SHIFT + Z`     | `CTRL + Y` or `CTRL + SHIFT + Z`     |
 | Open SQL Editor in the separate browser Tab | `OPTION + T`                       | `ALT + T`                            |

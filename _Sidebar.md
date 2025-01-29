@@ -10,6 +10,9 @@
 - Administration
    - [Server configuration](Server-configuration-administration)
    - [Create Connection](Create-Connection)
+   - Network configuration settings
+      - [SSH configuration](SSH-Configuration)
+      - [SSL configuration](SSL-Configuration)
    - [Connection Templates Management](Connection-Templates-Management)
    - Access Management
       - [Users](Users)
@@ -128,7 +131,7 @@
   - [Docker image](CloudBeaver-Enterprise-deployment-from-docker-image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [AWS AMI](CloudBeaver-Enterprise-deployment-in-AWS) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   - [Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure)\ <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - Deployment options 
   - [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration) 
   - [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)

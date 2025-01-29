@@ -56,7 +56,8 @@ and policy settings.
    | **Base Distinguished Name**   | (Optional) Enter the Base Distinguished Name (DN) for LDAP queries. It should be in the format appropriate for your LDAP directory, such as `dc=example,dc=com`. If not explicitly specified, this value will be automatically appended to the end of the **User DN** during authorization. | `ldap-dn`: ""                                                  |
    | **Bind User DN**              | (Optional) Enter the Distinguished Name (DN) of the user who has permissions to search for entries (e.g., users) in the directory. This user will be used to verify access to the application with the specified filter.                                                                    | `ldap-bind-user`: ""                                           |
    | **Bind User Password**        | (Optional) Enter the password associated with the Bind User DN account.                                                                                                                                                                                                                     | `ldap-bind-user-pwd`: ""                                       |
-   | **User Filter**               | (Optional) Specify criteria for searching specific entries (users, groups, attributes). The filter must always be written in parentheses. Logical operators are supported.                                                                                                                  | `ldap-filter`: "()"                                            |
+   | **User Filter**               | (Optional) Specify criteria for searching specific entries (users, groups, attributes). The filter must always be written in parentheses. Logical operators are supported. Bind User DN and Bind User Password must be configured for this field to work.                                   | `ldap-filter`: "()"                                            |
+   | **User login parameter**      | (Optional) Enter the LDAP attribute to be used as the user login. The attribute must be unique. This parameter enables users to log in with the specified LDAP attribute `sAMAccountName`. Bind User DN and Bind User Password must be configured for this field to work.                   | `ldap-login`: ""                                               |
 
    > **Tip**: You can specify organizational units within the Base Distinguished Name to streamline access, such
    > as `ou=unit1,dc=example,dc=com`. These can be set during the Identity Provider setup or during login in CloudBeaver.
@@ -71,17 +72,19 @@ and policy settings.
 
    ![](images/authentication/ldap/ldap-authentication.png)
 
-3. In the **User DN** field, enter the Distinguished Name (DN) of the user who is logging in. This specifies the exact
+3. In the **User login** field, enter the Distinguished Name (DN) of the user who is logging in. This specifies the exact
    entry within the LDAP directory associated with your user account.
 
+   > **Tip:** If the **User login parameter** was configured during the setup, you can alternatively enter the value of
+   the specified login attribute instead of the full **User DN**.
+   
 4. Enter your **User password** in the corresponding field to authenticate.
 
-   > **Note**: If the **Base Distinguished Name** was specified during the setup of your LDAP configuration, it will be
+   > **Note:** If the **Base Distinguished Name** was specified during the setup of your LDAP configuration, it will be
    automatically appended to the **User DN** if not explicitly included. This can simplify the login process, especially
    when managing multiple users.
 
 5. After entering the required information, click **Login** to access the application.
-
 
 ### Configuration steps for CloudBeaver Community Edition
 
@@ -111,6 +114,7 @@ Instead, settings must be configured directly within the workspace configuration
         "parameters": {
           "ldap-host": "ldap.example.com",
           "ldap-port": "1389",
+          "ldap-login": "AttributeName"
           "ldap-dn": "ou=users,dc=company,dc=com",
           "ldap-identifier-attr": "cn",
           "ldap-bind-user": "cn=serviceAccount1,ou=serviceAccounts,dc=company,dc=com",

@@ -9,7 +9,7 @@
   - [Azure Active Directory configuration](#azure-active-directory-configuration)
   - [Optional configuration](#optional-configuration)
   - [Add an Identity Provider](#add-an-identity-provider)
-  - [Logg in](#logg-in)
+  - [Login](#login)
 <!-- END doctoc -->
 
 ### Overview
@@ -111,7 +111,7 @@ to configure optional claims.
 
 ![](images/authentication/entra/entra-redirect-link.png)
 
-#### Logg in
+#### Login
 
 1. Once the **Microsoft Entra ID** configuration is complete, navigate to the login screen to test authentication.
 

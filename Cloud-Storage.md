@@ -1,45 +1,57 @@
-<!-- META products: [EE, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
-- [Configure the Cloud storage](#configure-the-cloud-storage)
-- [Work with SQL scripts](#work-with-sql-scripts)
+- [Configuration](#configuration)
+- [Cloud storage](#cloud-storage)
+  - [Work with SQL scripts](#work-with-sql-scripts)
 <!-- END doctoc -->
 
 ### Overview
-CloudBeaver provides the ability to use your cloud storage services through a web interface. Currently, we support Amazon Simple Storage Service and Google Cloud Storage. 
 
-Within the file browser, you can interact with it like a regular file system, allowing you to: 
-- upload new files to the bucket from your local storage;
-- download files to your local storage;
-- delete and rename files;
-- drag-and-drop files between buckets and different file systems.
+**Cloud Storage** lets you manage files and work with `.sql` scripts in [Amazon S3](https://aws.amazon.com/s3/)
+and [Google Cloud Storage](https://cloud.google.com/storage/).
 
-![File systems - operations](https://github.com/dbeaver/cloudbeaver/assets/139753579/1e6f23f1-5684-45ba-addc-82c4486c15a8)
+### Configuration
 
-### Configure the Cloud storage
-To gain access to your storage, you should create a cloud configuration - [AWS](AWS-Settings) or [GCP](Google-authentication). 
-<!-- PRO versions: [AWS] start -->
-> **Tip:** In the CloudBeaver AWS Edition, you can use default instance credentials for Cloud Storage authentication.
-> For more details, see [AWS Settings](AWS-Settings#aws-settings-for-default-instance-credentials).
-<!-- PRO versions: [AWS] end -->
-Then enable 'Cloud storage' in the Server configuration. Ensure that the relevant service (AWS, GCP) is also enabled.
 
-![File systems - server configuration](https://github.com/dbeaver/cloudbeaver/assets/139753579/6b213700-883c-4f4c-b874-7a9df02d647d)
+1. As an administrator, go to **Settings -> Administration -> Server Configuration**.
+2. In the **Configuration** section, enable the relevant cloud service provider.
+3. Save the changes.
+4. Set up the cloud service provider:
 
-> **Tip:** For more information, see [Server configuration administration](Server-configuration-administration#services-integration)
+    * [Cloud (AWS)](AWS-Settings)
+    * [Cloud (GCP)](Google-authentication)
 
-Navigate to the Tools menu on the main page of the app. Check the 'Cloud storage' option.
+> **Tip**: Use preconfigured authentication, like [AWS OpenID](AWS-OpenID-Authentication), to simplify access. For
+> more details, see [Authentication methods](Authentication-methods).
+> In the CloudBeaver AWS Edition, you can use default instance credentials. For more details,
+> see [AWS Settings](AWS-Settings#aws-settings-for-default-instance-credentials).
 
-![File systems - main page](https://github.com/dbeaver/cloudbeaver/assets/139753579/b388a731-17a1-4b57-a38d-c2f040b615f7)
+### Cloud storage
 
-And finally, to view your buckets, expand the file system tree. If you are not logged in under the required provider, a login window will appear. Use the preconfigured authentication. 
+After configuring your cloud provider, you can work with the data files. Navigate to **Tools -> Cloud Storage** to
+access it.
 
-![File systems - authentication](https://github.com/dbeaver/cloudbeaver/assets/139753579/e5358503-543c-4120-9236-4deab9c8e0b5)
+![](images/cloud-storage/Cloud-storage.png)
 
-### Work with SQL scripts
+In the **Cloud Storage** you can manage files like in a regular file system. Right-click a file or folder to open the
+context menu and access options such as:
 
-The file type is recognized automatically. Only SQL scripts (.sql) could be opened in the app. Double-click on the file to open it in SQL editor. You can easily execute statements or make changes and save them directly to the cloud storage.
+* Upload files from your local storage to a bucket.
+* Download files to your local storage.
+* Delete or rename files.
+* Drag and drop files between buckets or file systems.
 
-![File systems - scripts](https://github.com/dbeaver/cloudbeaver/assets/139753579/a95fd289-54c4-41da-9841-9e0d8ff7bf1a)
+> **Tip**: Use the **Settings** button ![](images/settings-button.png) for additional configuration options. For more
+> details, see the [Settings menu](DB-Navigator-Settings-menu).
+
+#### Work with SQL scripts
+
+**Cloud Storage** allows you to work with `.sql` files. Double-click a file to open it in
+the [SQL editor](SQL-Editor), where you can:
+
+* View and edit the script.
+* Execute SQL statements.
+* Save changes directly back to **Cloud Storage**.

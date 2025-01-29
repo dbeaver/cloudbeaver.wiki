@@ -110,11 +110,11 @@ This table describes how credential options vary based on the project type:
 
 When setting up a new connection, you may need to configure additional options:
 
-| Additional tab        | Description                                                            |
-|-----------------------|------------------------------------------------------------------------|
-| **Driver Properties** | Each driver has its own set of additional properties.                  |
-| **SSH Tunnel**        | Configure an SSH tunnel if your database requires a secure connection. |
-| **SSL**               | Enable and configure SSL if your connection requires encryption.       |
+| Additional tab                         | Description                                                            |
+|----------------------------------------|------------------------------------------------------------------------|
+| **Driver Properties**                  | Each driver has its own set of additional properties.                  |
+| **[SSH Tunnel](SSH-Configuration)** | Configure an SSH tunnel if your database requires a secure connection. |
+| **[SSL](SSL-Configuration)**        | Enable and configure SSL if your connection requires encryption.       |
 
 > **Tip**: For secure database connections, store your SSH credentials in `data-sources.json` as follows:
 > - **SSH Key**: Assign your SSH key to `connections.configuration.handlers.ssh_tunnel.properties.keyValue`.

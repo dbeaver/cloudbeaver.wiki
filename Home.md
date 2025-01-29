@@ -65,6 +65,9 @@ via a browser.
 * ## Administration 
   * [Server configuration](Server-configuration-administration)
   * [Create Connection](Create-Connection)
+  * ### Network configuration settings 
+    * [SSH configuration](SSH-Configuration)
+    * [SSL configuration](SSL-Configuration)
   * [Connection Templates Management](Connection-Templates-Management)
   * ### Access Management 
      * [Users](Users)
