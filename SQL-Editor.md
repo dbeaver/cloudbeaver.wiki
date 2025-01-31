@@ -10,8 +10,6 @@
 - [Script Execution](#script-execution)
 - [Resource manager](#resource-manager)
 - [Auto and Manual commit](#auto-and-manual-commit)
-  - [Switching to Manual commit](#switching-to-manual-commit)
-  - [Limitations of Rollback capabilities](#limitations-of-rollback-capabilities)
 - [SQL Editor preferences](#sql-editor-preferences)
 - [Shortcuts](#shortcuts)
 <!-- END doctoc -->
@@ -93,34 +91,9 @@ see [Resource Manager](Resource-Manager).
 
 ### Auto and Manual commit
 
-By default, all database connections in the SQL Editor operate in **Auto-commit** mode, meaning that changes are
-automatically committed after each SQL statement is executed. To gain precise control over your transactions, you may
-switch to **Manual commit** mode.
+By default, all database connections in the SQL Editor operate in **Auto-commit** mode.
 
-#### Switching to Manual commit
-
-In **Manual commit** mode, you manually determine when to commit or rollback transactions. This mode is essential when
-batch operations need to be treated as a single unit or when you need to inspect changes before making them permanent.
-
-Here is a table outlining the actions and their corresponding icons in **Manual commit** mode:
-
-| Action                      | Icon                                                      | Description                                                                                                          |
-|-----------------------------|-----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
-| **Switch to manual commit** | ![](images/sql_editor/switch-to-manual-commit-button.png) | Click to open a menu for manual transaction control. You will need to **Commit** or **Rollback** changes explicitly. |
-| **Commit**                  | ![](images/sql_editor/commit-button.png)                  | Click after executing SQL statements to save the changes to the database.                                            |
-| **Rollback**                | ![](images/sql_editor/rollback-button.png)                | Click to revert changes made by your SQL statements, undoing current transaction changes.                            |
-| **Switch to auto-commit**   | ![](images/sql_editor/switch-to-auto-commit-button.png)   | Click to return to **Auto-commit** mode, where changes are automatically committed.                                  |
-
-> **Tip**: After committing in **Manual commit** mode, performing a **Refresh** is necessary to see the newly added data in the Result tab.
-
-#### Limitations of Rollback capabilities
-
-In database management, not all commands support rollback operations. It is crucial to understand that Data Definition
-Language (DDL) commands—such as `CREATE`, `DROP`, or `ALTER` cannot be reversed with transactions for some databases.
-This means that once these commands are executed, they cannot be reversed even in manual commit mode.
-
-> **Important**: Always check the transaction support for the specific database you are working with to avoid
-> irreversible operations.
+> See more information on [Auto and Manual commit modes](Auto-and-Manual-commit-modes).
 
 ### SQL Editor preferences
 
@@ -137,14 +110,5 @@ or **Settings -> Administration -> Global Preferences**.
 
 ### Shortcuts
 
-| Shortcut                                                                                   | Description                             |
-|--------------------------------------------------------------------------------------------|-----------------------------------------|
-| <kbd>Ctrl+Enter</kbd>                                                                      | Execute SQL statement                   |
-| <kbd>Ctrl+\</kbd> or <kbd>Ctrl+Shift+Enter</kbd>                                           | Execute SQL statement in new tab        |
-| <kbd>Alt+X</kbd>                                                                           | Execute script                          |
-| <kbd>Shift+Ctrl+E</kbd>                                                                    | Show execution plan                     |
-| <kbd>Alt+T</kbd>                                                                           | Open SQL Editor in separate browser tab |
-| <kbd>Shift+Ctrl+F</kbd>                                                                    | Format script                           |
-| <kbd>Ctrl+Z</kbd> or <kbd>CMD+Z</kbd>                                                      | Undo                                    |
-| <kbd>Ctrl+Y</kbd> or <kbd>Ctrl+Shift+Z</kbd> or <kbd>Shift+CMD+Z</kbd> or <kbd>CMD+Y</kbd> | Redo                                    |
-| <kbd>Esc+Tab</kbd>                                                                         | Remove focus from the SQL Editor        |
+You can use keyboard shortcuts to speed up your work in the SQL Editor. See the full list in
+the [Shortcuts](Shortcuts#sql-editor) article.

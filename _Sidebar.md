@@ -70,6 +70,7 @@
      - [Query Execution Plan](Query-Execution-Plan)
      - [Visual Query Builder](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [AI Smart Assistance](AI-Smart-Assistance) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [Auto and Manual commit modes](Auto-and-Manual-commit-modes)
    - [Log Viewer](Log-Viewer)
    - [Query History](Query-History) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Resource Manager](Resource-Manager)

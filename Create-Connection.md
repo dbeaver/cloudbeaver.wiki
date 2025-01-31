@@ -99,10 +99,10 @@ This table describes how credential options vary based on the project type:
 
 #### Expert settings
 
-| Setting                     | Description                                                                                                                                             |
-|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Keep alive (in seconds)** | Sets the interval in seconds for sending signals to keep the connection active. Set to `0` to disable.                                                  |
-| **Auto commit**             | Automatically commits changes during a transaction if enabled. For more information, see [Auto and Manual commit](SQL-Editor#auto-and-manual-commit) |
+| Setting                     | Description                                                                                                                                          |
+|-----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Keep alive (in seconds)** | Sets the interval in seconds for sending signals to keep the connection active. Set to `0` to disable.                                               |
+| **Auto commit**             | Automatically commits changes during a transaction if enabled. For more information, see [Auto and Manual commit](Auto-and-Manual-commit-modes)   |
 
 > **Note:** The number and type of connection properties are very dependent on the driver.
 

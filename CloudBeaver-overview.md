@@ -26,7 +26,7 @@ The **Toolbar** may contain the following menus and buttons:
 - The **SQL Editor** button is for opening the [SQL Editor](SQL-Editor).
 - The **Tools** menu provides options to open the Cloud Storage view, Scripts viewer, Query history,
   and Log viewer and Datasets viewer.
-- The menu for switching between [**Auto and Manual commit mode**](SQL-Editor#auto-and-manual-commit).
+- The menu for switching between [**Auto and Manual commit mode**](Auto-and-Manual-commit-modes).
 - The **Database** menu allows for the management of database drivers and connections.
 - The **Profile** menu contains user info, [preferences](Local-Preferences), and capability for password management.
 - The **Shortcuts** button contains shortcuts for CloudBeaver usage.

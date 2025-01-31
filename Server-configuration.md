@@ -26,8 +26,7 @@ database connections, authentication settings, and resource quotas.
 > **Note:** Some configuration values support variables that can be set using command line arguments, optional settings
 > when running Docker Desktop, or defined within
 > the [Docker Compose file](https://docs.docker.com/compose/how-tos/environment-variables/best-practices/). 
-> For more information on running CloudBeaver within Docker, see [Build and deploy](Build-and-deploy)
-> and [Run Docker container](Run-Docker-Container).
+> For more information on running CloudBeaver within Docker, see [CloudBeaver Enterprise deployment](CloudBeaver-Enterprise-deployment-from-docker-image).
 ### Main server configuration
 
 The main configuration file is `cloudbeaver.conf`. By default, you'll find it in the `/opt/cloudbeaver/conf/` folder.  
