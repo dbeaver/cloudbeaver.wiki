@@ -4,6 +4,7 @@
 - [Overview](#overview)
 - [Setting up SSL configuration](#setting-up-ssl-configuration)
 - [Setting up SSL configuration via Driver properties](#setting-up-ssl-configuration-via-driver-properties)
+- [Import SSL certificates on startup](#import-ssl-certificates-on-startup)
 <!-- END doctoc -->
 
 
@@ -16,7 +17,7 @@ CloudBeaver supports the ability to establish connections using Secure Socket La
 ### Setting up SSL configuration
 
 1. Start by [creating a connection](Create-Connection).
-2. Go to the **SSl** tab in the connection settings.
+2. Go to the **SSL** tab in the connection settings.
 3. Enable the checkbox **Enable SSL**
 4. Configure the required settings:
 
@@ -57,3 +58,15 @@ This approach allows access to additional or driver-specific SSL options that ma
 
 3. If all other necessary connection settings are configured, complete the setup by clicking **Finish**, or test the
    configuration by clicking **Test Connection** to ensure that SSL is functioning correctly.
+
+### Import SSL certificates on startup
+
+CloudBeaver can import certificates from a predefined folder at startup. This method is useful for databases protected by self-signed certificates. It ensures secure connections without manual setup, especially when a firewall or internal security policies require specific certificates.
+
+To add a certificate, place the file in the `{workspace}/.data/custom-certs` folder on the server.
+CloudBeaver will detect and import it on startup. For more details on `workspace` location,
+see [Workspace location](Workspace-Location)
+
+For more details on configuration, see [Server configuration](Server-configuration#main-server-configuration).
+
+> **Note**: Only certificates are imported, not private keys.

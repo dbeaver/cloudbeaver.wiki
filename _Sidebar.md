@@ -117,7 +117,7 @@
 
 #### CloudBeaver Enterprise Edition
 - [Overview](CloudBeaver-EE-Overview)
-- [License Management](CloudBeaver-License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- [License Management](License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 #### Deployment
 - CloudBeaver Community <!--CMD:SKIP-->

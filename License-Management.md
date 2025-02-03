@@ -1,4 +1,4 @@
-<!-- META products: [EE, AWS, TE] -->
+<!-- META products: [EE, TE] -->
 **Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
@@ -7,13 +7,11 @@
 - [License upgrade](#license-upgrade)
 <!-- END doctoc -->
 
-
 ## CloudBeaver Licenses
 
 Following products need a license:
 - CloudBeaver EE
 - CloudBeaver AWS in a custom host
-
 ## License installation
   
 You need to get a license from your profile on https://dbeaver.com/cloudbeaver-enterprise/ web site.  
@@ -23,12 +21,11 @@ You add your license when you first start CloudBeaver
 during [Server configuration](Server-configuration-administration). Also, it's possible to return to
 the [Administration panel](Administration) anytime and import the license. This can be done in two ways: by adding
 the license text or by uploading the license file. In the first case, please note that you need to copy-paste the full
-license text (not just the license ID). The license text starts with '–' and ends with '==' characters.
+license text (not just the license ID). The license text starts with `–` and ends with `==` characters.
 
 ![license](https://user-images.githubusercontent.com/49681450/231415076-a5f8ce8d-d13d-4dcf-8adc-5cf0511e27e5.png)
 
-
-Once you have the license text in the filed, click 'Import'.  
+Once you have the license text in the filed, click **Import**.  
 
 ## License upgrade
 

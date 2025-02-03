@@ -35,7 +35,7 @@ features using one of these methods:
 - [Deploy on Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure)
 
 > **Note:** An Enterprise license is required to deploy a custom server instance. For more details,
-> see [CloudBeaver licensing](CloudBeaver-License-Management).
+> see [CloudBeaver licensing](License-Management).
 
 ### Security
 
