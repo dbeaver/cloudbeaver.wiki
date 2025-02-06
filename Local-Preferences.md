@@ -28,26 +28,30 @@ Upon accessing the preference page, you will encounter the following settings fo
 
 #### Interface
 
-| Setting      | Description                                     | Admin only |
-|--------------|-------------------------------------------------|------------|
-| **Language** | Sets the application's language.                | No         |
-|              | Available languages:                            |            |
-|              | - **English**                                   |            |
-|              | - **French**                                    |            |
-|              | - **German**                                    |            |
-|              | - **Italian**                                   |            |
-|              | - **Japanese**                                  |            |
-|              | - **Korean**                                    |            |
-|              | - **Brazilian Portuguese**                      |            |
-|              | - **Romanian**                                  |            |
-|              | - **Russian**                                   |            |
-|              | - **Simplified Chinese**                        |            |
-|              | - **Spanish**                                   |            |
-|              | - **Traditional Chinese**                       |            |
-|              | - **Ukrainian**                                 |            |
-| **Theme**    | Application color theme. <br/>Available themes: | No         |
-|              | -**Light**                                      |            |
-|              | -**Dark**                                       |            |
+| Setting      | Description                                | Admin only | Variable values |
+|--------------|--------------------------------------------|------------|-----------------|
+| **Language** | Sets the application's language.           | No         |                 |
+|              | Available languages:                       |            |                 |
+|              | - **English**                              |            | `en`            |
+|              | - **Arabic**                               |            | `ar`            |
+|              | - **French**                               |            | `fr`            |
+|              | - **German**                               |            | `de`            |
+|              | - **Italian**                              |            | `it`            |
+|              | - **Japanese**                             |            | `jp`            |
+|              | - **Korean**                               |            | `ko`            |
+|              | - **Portuguese (BR)**                      |            | `pt_BR`         |
+|              | - **Romanian**                             |            | `ro`            |
+|              | - **Russian**                              |            | `ru`            |
+|              | - **Simplified Chinese**                   |            | `zh`            |
+|              | - **Spanish**                              |            | `es`            |
+|              | - **Traditional Chinese**                  |            | `tw`            |
+|              | - **Ukrainian**                            |            | `uk`            |
+| **Theme**    | Application color theme. Available themes: | No         |                 |
+|              | - **Light**                                |            | `light`         |
+|              | - **Dark**                                 |            | `dark`          |
+
+> **Tip:** Variables are part of **Product settings parameters**. For more details,
+> see [Product settings parameters](Product-configuration-parameters).
 
 #### Data viewer
 

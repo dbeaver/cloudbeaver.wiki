@@ -3,12 +3,17 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
-- [Managing a new driver through user interface](#managing-a-new-driver-through-user-interface)
-  - [Creating a custom driver](#creating-a-custom-driver)
-  - [Uploading binary files](#uploading-binary-files)
-  - [Editing an existing driver](#editing-an-existing-driver)
-  - [Deleting an existing driver](#deleting-an-existing-driver)
+- [Driver Manager](#driver-manager)
+  - [Create a custom driver](#create-a-custom-driver)
+    - [Upload binary files](#upload-binary-files)
+    - [Generic driver](#generic-driver)
+    - [URL template](#url-template)
+  - [Download binary files](#download-binary-files)
+  - [Edit an existing driver](#edit-an-existing-driver)
+    - [Restore default driver settings](#restore-default-driver-settings)
+  - [Delete an existing driver](#delete-an-existing-driver)
   - [Filtering drivers](#filtering-drivers)
+  - [Driver parameters](#driver-parameters)
 - [Adding a new driver through server configuration](#adding-a-new-driver-through-server-configuration)
   - [Driver dependencies](#driver-dependencies)
   - [Registering the new driver in the server](#registering-the-new-driver-in-the-server)
@@ -17,63 +22,101 @@
 
 ### Overview
 
-This guide provides step-by-step instructions for managing drivers, including creating, editing, and deleting drivers.
+CloudBeaver includes a selection of built-in drivers, but not all are preloaded with `.jar` files. This keeps the installation lightweight while allowing you to manage drivers as needed.  
 
-> **Important:** Only users with administrator rights can perform these actions.
+You can:
 
-### Managing a new driver through user interface
+- [Download missing driver files](#download-binary-files) from official Maven and Git repositories if a listed driver isn’t fully installed.
+- [Add a custom driver](#create-a-custom-driver) if the one you need isn’t included.
 
-#### Creating a custom driver
+> **Important**: Only an administrator can perform these actions.
 
-![](images/drivers_management/administration-drivers-management.png)
+### Driver Manager
 
-Follow the steps below to create a new custom driver:
+To begin adding a new driver, navigate to **Administration -> Driver Management**.
 
-1. Navigate to the **Administration** page of the interface.
-2. Select the **Driver Management** tab.
-3. Click on the **Add** button.
-4. A form will appear in which you will have to fill in the necessary fields with the appropriate information.
-5. Once completed, click **Create**.
+#### Create a custom driver
 
-#### Uploading binary files
+1. Click **Add** to start adding a new driver.
+2. In the form, select a driver from the **Driver Type** dropdown menu.
+3. Fill in the necessary fields. For more details, see [Driver parameters](#driver-parameters).
+4. Click **Create** to save the driver.
+
+##### Upload binary files
+
+After creating the driver, upload binary files:
+
+1. Find your driver in the **Driver Management** list and select it.
+2. Open the **Libraries** tab.
+3. Click **Add File** to upload the required `.jar` files.
+4. Confirm that the files appear in the table.
+5. Click **Save**.
+
+> Once the binary files are uploaded, you can [create a connection](Create-Connection).
 
 ![](images/drivers_management/driver-libraries.png)
 
-To make your new custom driver functional, you need to upload the `.jar` binary files. Follow these steps:
+##### Generic driver
 
-1. Locate your newly created driver in the **Driver Management** tab.
-2. Click on your custom driver to open it.
-3. Navigate to the **Libraries** tab.
-4. Click **Upload Files** and select your `.jar` files.
-5. Confirm that your files have appeared in the table.
+The **Generic** driver allows you to connect to databases that do not have a predefined JDBC driver. It works with any
+database that supports JDBC, giving you control to manually load the required JDBC library.
+
+This driver is useful for connecting to custom or uncommon databases. It ensures flexibility in setting connection
+parameters, but you must ensure that the JDBC driver you provide is fully compatible with the database to avoid issues
+with connections or queries.
+
+##### URL template
+
+JDBC drivers use URLs to connect to databases, similar to web URLs. These URLs typically follow the
+format `jdbc:vendor:host:port/database`. 
+
+> **Example**: PostgreSQL database might use `jdbc:postgresql:localhost:5432/postgres`.
+
+#### Download binary files
+
+If the required driver exists in the **Driver Management** list but its libraries haven’t been installed, you can
+download them.
+
+1. Go to **Settings -> Administration -> Server Configuration**.
+2. Enable **Allow drivers downloading**.
+3. Open the **Libraries** tab of the required driver in **Administration -> Driver Management**.
+4. Click **Download** to fetch `.jar` files from an official Maven or Git repository.
+5. Confirm that the files appear in the table.
 6. Click **Save**.
+7. [Create a connection](Create-Connection).
 
-Once the binary files are uploaded, your custom driver will be ready to use.
+#### Edit an existing driver  
 
-> **Tip:** For detailed instructions on creating a connection for your custom driver,
-> see [Create Connection](Create-Connection).
+1. Open the required driver in **Administration -> Driver Management**.
+2. Update the necessary fields. For more details, see [Driver parameters](#driver-parameters).
 
-#### Editing an existing driver
+    > **Warning:** Changing the driver class will delete the existing driver.  
+
+3. Click **Save**.  
 
 ![](images/drivers_management/driver-editing.png)
 
-You can edit any existing driver by following these steps:
+##### Restore default driver settings  
 
-1. Open the desired driver from the **Driver Management** tab.
-2. Modify the fields as required.
-3. Click **Save** to preserve your changes.
+To reset a driver to its original settings:  
 
-> **Note**: Ensure you have the appropriate permissions and understand the potential impact before proceeding with these
-> modifications.
+1. Open the required driver in **Administration -> Driver Management**.  
+2. Click **Reset to default**.  
 
-#### Deleting an existing driver
+> **Note:** This option is only available for built-in drivers. Custom drivers cannot be restored to default.
 
-To delete an existing driver, follow these steps:
+#### Delete an existing driver
+
+> **Note**: This action removes only the driver reference from the configuration file. To delete the driver file itself,
+> go to your [workspace](Workspace-Location) and remove it manually.
 
 1. Open the **Driver Management** tab.
 2. Locate the driver you want to delete in the list.
 3. Check the checkbox next to the driver's name.
 4. Click the **Delete** button to remove the driver.
+
+> **Tip:** Instead of deleting a driver, you can disable it in the **Server Configuration** tab. For more details,
+> see [Server configuration administration](Server-configuration-administration#disabled-drivers).
 
 #### Filtering drivers
 
@@ -83,12 +126,21 @@ You can filter drivers using three options:
 - Custom/Default drivers
 - Driver State (`Enabled`/`Disabled`/`All`)
 
-To access all filter options, click the filter button:
+To access filter options, click the filter button:
 
 ![](images/drivers_management/drivers-filters.png)
 
-> **Note:** Drivers can be disabled in the **Server configuration** tab. For more information,
-> see [Server configuration administration](Server-configuration-administration#disabled-drivers).
+#### Driver parameters
+
+| Parameter            | Description                                                                                                                                                                                                                                                                                  |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Driver Name**      | The name you assign to the driver. This can be any descriptive name that helps you identify the driver among others.                                                                                                                                                                         |
+| **Driver Type**      | Specifies the type of the driver used for connecting to the database. Users typically select the appropriate driver type based on the database being connected to. For unsupported databases, the **Generic** type is often used. For more information see [section](#generic-driver) below. |
+| **Class Name**       | The fully qualified name of the Java class for the JDBC driver. This is the main class that Java uses to interact with the database. It can often be found in the driver's documentation or by inspecting the `.jar` file.                                                                   |
+| **URL Template**     | A template for the database connection URL. If left empty, you must specify the JDBC URL manually for each connection. It's recommended to provide a template to simplify connection setup. For more information see [section](#url-template) below.                                         |
+| **Default Port**     | The port number typically used by the database. This is optional and can be left blank if the port is non-standard or varies between installations.                                                                                                                                          |
+| **Default Database** | The default database name to use for connections. This can simplify the setup process by pre-filling the database field when creating connections. Leave blank if no default database is applicable.                                                                                         |
+| **Description**      | A brief explanation or notes about the driver. This is useful for adding contextual information, such as the database type, special requirements, or any custom configurations.                                                                                                              |
 
 <!-- PRO versions: [EE] start -->
 

@@ -11,7 +11,6 @@
   - [Create a service](#create-a-service)
   - [Register the service](#register-the-service)
   - [Connect plugin to product](#connect-plugin-to-product)
-  - [Run commands](#run-commands)
   - [Final result](#final-result)
 <!-- END doctoc -->
 
@@ -130,18 +129,13 @@ export const helloWorldPlugin: PluginManifest = {
 
 #### Connect plugin to product
 
-Open `/webapp/packages/product-default/index.ts` and include your new plugin:
+Run the following command from `/webapp` and choose the name of your plugin:
 
-```ts
-import { helloWorldPlugin } from '@cloudbeaver/plugin-hello-world';
-
-const PLUGINS: PluginManifest[] = [
-  ...existingPlugins,
-  helloWorldPlugin,
-];
+```bash
+yarn add-plugin
 ```
 
-#### Run commands
+Alternatively, if you're using **VSCode**, run the **"Add Custom Plugin"** workspace command.
 
 In `/webapp`, run:
 

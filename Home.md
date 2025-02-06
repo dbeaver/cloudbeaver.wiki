@@ -108,6 +108,7 @@ via a browser.
   * [Drivers Management](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Accessibility](Accessibility-Guide)
   * [Keyboard shortcuts](Shortcuts)
+  * [Azure Permissions](Azure-Permissions) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 * ## Features 
    * [Database navigator](Database-Navigator)
      * [DB Navigator toolbar](DB-Navigator-toolbar)
@@ -151,20 +152,16 @@ via a browser.
      * [Password policy](Password-policy)  
      * [Query manager database configuration](Query-manager-database-configuration)  
      * [Server database](Server-Database)
+     * [Product settings parameters](Product-configuration-parameters)
+       * [Authentication](Product-settings-authentication)
+       * [Database Navigator](Product-settings-navigation-tree)
+       * [Data Editor](Product-settings-data-spreadsheet)
+       * [Data Export](Product-settings-data-export)
+       * [ERD](Product-settings-erd)
+       * [Connections](Product-settings-connections)
   * [CloudBeaver and Nginx](CloudBeaver-and-Nginx)
   * [Domain manager](Domain-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Configuring HTTPS for Jetty server](Configuring-HTTPS-for-Jetty-server)
-  * [Product configuration parameters](Product-configuration-parameters)
-     * [Authentication](Product-settings-authentication)
-     * [Theming](Product-settings-theming)
-     * [Localization](CloudBeaver-localization)
-     * [Database Navigator](Product-settings-navigation-tree)
-     * [Data Editor](Product-settings-data-spreadsheet)
-     * [SQL Editor](Product-settings-sql-editor)
-     * [Log Viewer](Product-settings-log-viewer)
-     * [Data Export](Product-settings-data-export)
-     * [ERD](Product-settings-erd)
-     * [Connections](Product-settings-connections)
   * [Command line parameters](Command-line-parameters)
   * [Local Preferences](Local-Preferences)
   * ### API 

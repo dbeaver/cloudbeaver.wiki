@@ -13,3 +13,6 @@ The Log Viewer shows user logs during a session. It can be opened via the Tools 
 The Log Viewer contains the logs’ times and descriptions. If you want to see the full information about an error, click the error link. The error details will be displayed in a separate panel on the right.
 
 ![Log Viewer](images/log_viewer.png)
+
+> **Tip**: You can configure default logging settings for the server. For details,
+> see [Product settings parameters](Product-configuration-parameters).

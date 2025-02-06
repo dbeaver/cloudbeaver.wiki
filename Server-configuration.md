@@ -4,6 +4,7 @@
 - [Overview](#overview)
 - [Main server configuration](#main-server-configuration)
   - [Server parameters](#server-parameters)
+    - [Product settings](#product-settings)
     - [Database configuration](#database-configuration)
   - [Database connection pool configuration](#database-connection-pool-configuration)
   - [Application parameters](#application-parameters)
@@ -62,17 +63,15 @@ but takes priority, meaning its settings will override those in `cloudbeaver.con
         expireSessionAfterPeriod: "${CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD:1800000}",
         develMode: "${CLOUDBEAVER_DEVEL_MODE:true}",
         productSettings: {
-            "core.localization.localization": "en",
-            "core.theming.theme": "light",
-            "plugin.log-viewer.disabled": false,
-            "plugin.log-viewer.logBatchSize": 1000.0,
-            "plugin.log-viewer.maxFailedRequests": 3.0,
-            "plugin.log-viewer.maxLogRecords": 2000.0,
-            "plugin.log-viewer.refreshTimeout": 3000.0,
-            "plugin.sql-editor.autoSave": true,
-            "plugin.sql-editor.disabled": false,
-            "plugin.sql-editor.maxFileSize": 10240.0,
-            "sql.proposals.insert.table.alias": "PLAIN"
+            "core.localization.localization": "${CLOUDBEAVER_CORE_LOCALIZATION:en}",
+            "core.theming.theme": "${CLOUDBEAVER_CORE_THEMING_THEME:light}",
+            "plugin.log-viewer.disabled": "${CLOUDBEAVER_LOG_VIEWER_DISABLED:false}",
+            "plugin.log-viewer.logBatchSize": "${CLOUDBEAVER_LOG_VIEWER_LOG_BATCH_SIZE:2}",
+            "plugin.log-viewer.maxLogRecords": "${CLOUDBEAVER_LOG_VIEWER_MAX_LOG_RECORDS:2000}",
+            "plugin.sql-editor.autoSave": "${CLOUDBEAVER_SQL_EDITOR_AUTOSAVE:true}",
+            "plugin.sql-editor.disabled": "${CLOUDBEAVER_SQL_EDITOR_DISABLED:false}",
+            "plugin.sql-editor.maxFileSize": "${CLOUDBEAVER_SQL_EDITOR_MAX_FILE_SIZE:10240}",
+            "sql.proposals.insert.table.alias": "${CLOUDBEAVER_SQL_PROPOSALS_INSERT_TABLE_ALIAS:PLAIN}"
         },
         database: {
             driver: "${CLOUDBEAVER_DB_DRIVER:h2_embedded_v2}",
@@ -179,6 +178,10 @@ Configure main server settings directly in the file or using environment variabl
 | `sslConfigurationPath`     | `CLOUDBEAVER_SSL_CONF_PATH`               | Path to the SSL configuration file for HTTPS connections.                                                                                            |
 | `develMode`                | `CLOUDBEAVER_DEVEL_MODE`                  | When set to true, extra debug information is printed in logs, and the GraphQL console is enabled on the server.                                      |
 | `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD` | Maximum idle time after which the user's session will be closed.                                                                                     |
+
+##### Product settings
+
+For details on configuring `productSettings`, see the [Product settings parameters](Product-configuration-parameters).
 
 ##### Database configuration
 

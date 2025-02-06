@@ -30,8 +30,9 @@ To establish a new connection, follow these steps:
 
 2. Select the appropriate driver from the available options.
 
-   > **Tip**: If you cannot find a driver for your database, then probably there is no suitable driver, and you need to
-   create one. Please see the [Database Drivers](Drivers-Management) article.
+    > **Note**: If no driver is available for your database, you may need
+    > to [create a custom driver](Drivers-Management#create-a-custom-driver). By default, some drivers require [downloading](Drivers-Management#download-binary-files).
+    > If a driver is missing, you’ll see a warning message.
 
 3. Enter all necessary details in the form fields provided. For detailed steps on filling out these fields, refer to
    the [section below](#configuring-connection-settings).

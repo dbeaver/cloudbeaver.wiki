@@ -26,6 +26,8 @@ Make sure you have:
 - An active Azure account with the appropriate permissions.
 - Access to the Microsoft Entra admin center.
 
+> For more details on permissions, see [Azure permissions](Azure-Permissions).
+
 ### Configuration steps
 
 #### Enable Entra ID Authentication
