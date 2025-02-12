@@ -90,7 +90,7 @@ download them.
 1. Open the required driver in **Administration -> Driver Management**.
 2. Update the necessary fields. For more details, see [Driver parameters](#driver-parameters).
 
-    > **Warning:** Changing the driver class will delete the existing driver.  
+   > **Warning:** Changing the driver class will delete the existing driver.  
 
 3. Click **Save**.  
 

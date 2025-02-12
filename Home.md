@@ -131,8 +131,12 @@ via a browser.
      * [SQL Formatting](SQL-Formatting)
      * [Query Execution Plan](Query-Execution-Plan)
      * [Visual Query Builder](Visual-Query-Builder) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     * [AI Smart Assistance](AI-Smart-Assistance) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     * [Auto and Manual commit modes](Auto-and-Manual-commit-modes)
+   * [AI Assistance](AI-Smart-Assistance) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     * [AI Smart-completion](AI-smart-completion) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     * [AI Commands](AI-command) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     * [AI Assistance settings](AI-Assistance-settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+   * [Client Side Commands](Client-Side-Scripting)
+   * [Auto and Manual commit modes](Auto-and-Manual-commit-modes)
    * [Log Viewer](Log-Viewer)
    * [Query History](Query-History) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    * [Resource Manager](Resource-Manager)
