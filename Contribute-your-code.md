@@ -33,7 +33,7 @@ Good options include:
 You can find code examples of all these features in our [codebase](https://github.com/dbeaver/cloudbeaver).
 
 > **Important:** When suggesting new features, be aware that if a feature already exists in
-> the [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview),
+> the [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview),
 > or [Team](https://dbeaver.com/dbeaver-team-edition) Editions, we may not merge it into the Community Edition.
 
 ### Can I fix a bug by myself

@@ -40,7 +40,7 @@ The following tags determine the version you install on your machine:
   - `xx`: Specifying just the major version number, like `24` will download the latest version within the major version
     `24` family.
 
-> **Tip**: Instruction for deploying CloudBeaver using Docker images can be found in our [article](Run-Docker-Container).
+> **Tip**: For instruction on deployment, see [CloudBeaver Deployment](CloudBeaver-Deployment).
 
 #### Subscription license updates comparison
 

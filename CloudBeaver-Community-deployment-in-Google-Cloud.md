@@ -27,7 +27,7 @@ Before you begin, make sure you have:
 - A **Google Cloud account** for accessing GCP services.
 - **Compute Engine** set up in your project. 
 
-> If you don’t have a GCP account, sign up on the [Google Cloud signup page](https://cloud.google.com/free).
+> If you don’t have a GCP account, sign up on the [Google Cloud signup page](https://cloud.google.com/).
 
 #### Permissions
 
@@ -51,7 +51,7 @@ like virtual machines, disks, and networks. Ensure you have the necessary permis
    - Select **Virtual disk (VMDK, VHD)** as the source and enter the following URI: `cloudbeaver-ce-server/` in the
      **Virtual disk file** field. Click **BROWSE** to select your version.
 
-> **Tip:** Replace `%version%` with the desired version number, such as `24-2-0`.
+    > **Tip:** Replace `%version%` with the desired version number, such as `24-2-0`.
 
 3. Click **Create**. The image import process can take up to 15 minutes.
 
@@ -72,9 +72,6 @@ like virtual machines, disks, and networks. Ensure you have the necessary permis
    browser.
 
 5. Begin the initial configuration of the CloudBeaver server in your browser.
-
-> **Tip:** For more detailed steps on configuring and managing the server, see
-> the [Managing cloud deployed services](Managing-CloudBeaver-server-on-AWS) guide.
 
 ### Deployment with Google Cloud CLI
 
@@ -108,11 +105,11 @@ the [official documentation](https://cloud.google.com/sdk/gcloud/reference/beta/
 
 1. After the instance is created, retrieve its external IP (needed for accessing the CloudBeaver server):
 
-```bash
-gcloud compute instances list --filter="name:cloudbeaver-ce-server" --format="get(networkInterfaces[0].accessConfigs[0].natIP)"
-```
+    ```bash
+    gcloud compute instances list --filter="name:cloudbeaver-ce-server" --format="get(networkInterfaces[0].accessConfigs[0].natIP)"
+    ```
 
-This command will return the `external-ip`, which you’ll need to begin the initial setup.
+    This command will return the `external-ip`, which you’ll need to begin the initial setup.
 
 2. Use the `external-ip` to start configuring and accessing the CloudBeaver interface.
 
@@ -121,8 +118,7 @@ This command will return the `external-ip`, which you’ll need to begin the ini
 4. You’ll be redirected to CloudBeaver’s initial configuration wizard to complete the setup.
 
 > **Tip:** For guidance on locating your instance's public IP address,
-> see [GCP: Viewing IP Addresses](https://cloud.google.com/compute/docs/instances/view-ip-address).
-
+> see [GCP: Viewing IP Addresses](https://cloud.google.com/compute/docs/instances).
 
 ### CloudBeaver public image URIs
 

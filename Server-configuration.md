@@ -26,11 +26,11 @@ database connections, authentication settings, and resource quotas.
 
 > **Note:** Some configuration values support variables that can be set using command line arguments, optional settings
 > when running Docker Desktop, or defined within
-> the [Docker Compose file](https://docs.docker.com/compose/how-tos/environment-variables/best-practices/). 
-> For more information on running CloudBeaver within Docker, see [CloudBeaver Enterprise deployment](CloudBeaver-Enterprise-deployment-from-docker-image).
+> the [Docker Compose file](https://docs.docker.com/compose/how-tos/environment-variables/best-practices/).
+
 ### Main server configuration
 
-The main configuration file is `cloudbeaver.conf`. By default, you'll find it in the `/opt/cloudbeaver/conf/` folder.  
+The main configuration file is `cloudbeaver.conf`. By default, you'll find it in the `/opt/cloudbeaver/` folder.  
 If you want to use a different file, you can specify its location with the command line parameter
 `-web-config <config-file-path>`.
 
@@ -135,7 +135,6 @@ but takes priority, meaning its settings will override those in `cloudbeaver.con
             resourceManagerFileSizeLimit: "${CLOUDBEAVER_RESOURCE_QUOTA_RESOURCE_MANAGER_FILE_SIZE_LIMIT:500000}",
             sqlMaxRunningQueries: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_MAX_RUNNING_QUERIES:100}",
             sqlResultSetRowsLimit: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_RESULT_SET_ROWS_LIMIT:100000}",
-            sqlResultSetMemoryLimit: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_RESULT_SET_MEMORY_LIMIT:2000000}",
             sqlTextPreviewMaxLength: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_TEXT_PREVIEW_MAX_LENGTH:4096}",
             sqlBinaryPreviewMaxLength: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_BINARY_PREVIEW_MAX_LENGTH:261120}"
         },
@@ -194,8 +193,8 @@ Configures the database for storing users, credentials, and permissions in `serv
 | `schema`                   | `CLOUDBEAVER_DB_SCHEMA`         | Specifies the database schema where CloudBeaver will store its data (e.g., `public`).                                                                                                             |
 | `user`                     | `CLOUDBEAVER_DB_USER`           | Database user name.                                                                                                                                                                                    |
 | `password`                 | `CLOUDBEAVER_DB_PASSWORD`       | Database user password.                                                                                                                                                                                |
-| `backupEnabled`            | `CLOUDBEAVER_DB_BACKUP_ENABLED` | Whether database backups are enabled.                                                                                                                                                                  |
 | `initialDataConfiguration` | `CLOUDBEAVER_DB_INITIAL_DATA`   | Path to the admin configuration and team data file (JSON) that will be loaded the first time the server runs. For more details, see [Initial data configuration guide](Initial-data-configuration). |
+| `backupEnabled`            | `CLOUDBEAVER_DB_BACKUP_ENABLED` | Enables or disables backups of the database.                                                                                                                                                           |
 
 > For more information on CloudBeaver's database, see [Server Database](Server-Database)
 
@@ -241,8 +240,7 @@ Configure the following resource quotas in the `app.resourceQuotas` section:
 | `dataExportFileSizeLimit`      | `${CLOUDBEAVER_RESOURCE_QUOTA_DATA_EXPORT_FILE_SIZE_LIMIT}`      | Maximum file size for data export operation (in bytes).                                                                |
 | `resourceManagerFileSizeLimit` | `${CLOUDBEAVER_RESOURCE_QUOTA_RESOURCE_MANAGER_FILE_SIZE_LIMIT}` | Maximum file size saved in the resource manager (in bytes).                                                            |
 | `sqlMaxRunningQueries`         | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_MAX_RUNNING_QUERIES}`          | Maximum number of simultaneous queries for a single user session, including data read queries (e.g., table data view). |
-| `sqlResultSetRowsLimit`        | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_RESULT_SET_ROWS_LIMIT}`        | Maximum number of rows to select from a table or query.                                                                |
-| `sqlResultSetMemoryLimit`      | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_RESULT_SET_MEMORY_LIMIT}`      | Maximum memory limit (in bytes) for SQL result sets to manage memory usage efficiently.                                |
+| `sqlResultSetRowsLimit`        | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_RESULT_SET_ROWS_LIMIT}`        | Maximum number of rows to select from a table or query.                                                               |               
 | `sqlTextPreviewMaxLength`      | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_TEXT_PREVIEW_MAX_LENGTH}`      | Maximum size for a text file shown in the value panel (in bytes).                                                      |
 | `sqlBinaryPreviewMaxLength`    | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_BINARY_PREVIEW_MAX_LENGTH}`    | Maximum size for a binary file (affects `JSON` in SQLite) shown in the value panel (in bytes).                         |
 
@@ -272,6 +270,7 @@ Configure the following properties in the `app.defaultNavigatorSettings` section
 ```
 
 > For more information on Database Navigator, see [our documentation](Database-Navigator).
+
 #### Initial data
 
 For details on configuring initial data, see the [Initial data configuration guide](Initial-data-configuration).
@@ -279,10 +278,12 @@ For details on configuring initial data, see the [Initial data configuration gui
 #### Password policy
 
 To configure password policies, refer to the [Password policy guide](Password-policy).
+
 #### Datasource configuration
 
 For information on configuring server datasources, visit
 the [Datasource configuration guide](Configuring-server-datasources).
+
 #### Query manager database configuration
 
 To learn about configuring the query manager database, see

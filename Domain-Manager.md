@@ -25,15 +25,6 @@ the [administration interface](#adjusting-domain-settings-in-admin-panel).
 When setting up your server, you have two options for configuring the domain: automatic generation and manual setup.
 Follow the instructions below based on your preferred method.
 
-> **Important:** The Domain Manager won’t work without a configured Nginx server provided by CloudBeaver.
-> - You can use the full Docker Compose setup from
-    our [deployment repository](https://github.com/dbeaver/cloudbeaver-deploy/).
-> - Alternatively, download our pre-configured Nginx Docker image
-    from [Docker Hub](https://hub.docker.com/r/dbeaver/cloudbeaver-nginx). Make sure to set the Nginx URL using the
-    environment variable `CLOUDBEAVER_DMSVC_URL` by passing it directly to the container when running it. For detailed
-    instructions on setting environment variables in Docker, refer to
-    the [official Docker documentation](https://docs.docker.com/reference/cli/docker/container/run/).
-
 #### Automatic domain generation
 
 When using automatic generation, the domain you create will have the
@@ -84,7 +75,7 @@ If you prefer to set up the domain manually, using a custom SSL certificate, fol
 
 2) Click the **Set Up Manually** button.
 
-   ![](images/domain_manager/domain-manager-custom-ssl.png)
+    ![](images/domain_manager/domain-manager-custom-ssl.png)
 
 3) Fill in the necessary fields:
 
@@ -128,6 +119,7 @@ To delete a domain, follow these steps:
 3) Select the **Delete** option.
 
 > **Notes**:
+> 
 > - If you’re using a Let's Encrypt certificate, you don’t need to delete the Organization subdomain to assign a new
     one. Simply update the subdomain name and click **Save** to apply the changes.
 > - Ensure that [local access](Local-Access-Authentication) is configured, as changes might disrupt SSO
@@ -155,9 +147,9 @@ restrictions:
 
 1) Modify the fields under the Deployment or Organization subdomains, respecting the limits on changes.
 
-   > **Note**: You can change the Deployment Subdomain up to three times per calendar month.
+    > **Note**: You can change the Deployment Subdomain up to three times per calendar month.
 
-   ![](images/domain_manager/domain-manager-setup.png)
+    ![](images/domain_manager/domain-manager-setup.png)
 
 2) Submit your settings and wait for the domain registration to complete. There may be a waiting period.
 

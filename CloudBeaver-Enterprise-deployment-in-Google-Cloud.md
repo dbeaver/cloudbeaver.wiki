@@ -1,4 +1,5 @@
 <!-- META products: [EE] -->
+**Note**: This deployment method is available in the [Enterprise](CloudBeaver-EE-Overview) edition only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -13,7 +14,6 @@
   - [Start with CloudBeaver server setup](#start-with-cloudbeaver-server-setup)
 - [CloudBeaver public image URIs](#cloudbeaver-public-image-uris)
 <!-- END doctoc -->
-
 
 ### Overview
 
@@ -72,9 +72,6 @@ like virtual machines, disks, and networks. Ensure you have the necessary permis
    browser.
 
 5. Begin the initial configuration of the CloudBeaver server in your browser.
-
-> **Tip:** For more detailed steps on configuring and managing the server, see
-> the [Managing cloud deployed services](Managing-CloudBeaver-server-on-AWS) guide.
 
 ### Deployment with Google Cloud CLI
 

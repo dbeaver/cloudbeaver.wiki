@@ -1,11 +1,24 @@
-<!-- META products: [CE, EE, AWS] -->
+<!-- META products: [CE, EE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Overview](#overview)
+- [Configuration steps](#configuration-steps)
+<!-- END doctoc -->
 
-**IMPORTANT**: You must replace `{...}` blocks with your own values.
+
+### Overview
+
+This guide walks you through creating and configuring SSL certificates, setting up Jetty server configuration, and
+running your application with SSL enabled.
+
+> **Important**: You must replace `{...}` blocks with your own values.
+
+### Configuration steps
 
 1. Open the terminal and navigate to the workspace directory
 
 2. Type the following commands:
-    1.  `openssl genrsa -des3 -passout pass:1 -out {your domain}.pass.key 2048`
+    1. `openssl genrsa -des3 -passout pass:1 -out {your domain}.pass.key 2048`
     2. `openssl rsa -passin pass:1 -in {your domain}.pass.key -out {your domain}.key`
     3. `rm {your domain}.pass.key` (or `del {your domain}.pass.key` on Windows)
     4. `openssl req -key {your domain}.key -sha256 -new -out {your domain}.csr`

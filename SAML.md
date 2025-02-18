@@ -24,17 +24,17 @@ Go to the Administration menu and enable **SAML** in the Server configuration ta
 
 1.  Go to the Identity Providers tab and create a new configuration using the SAML IdP details.
 
-![identify_providers_saml_configuration_creation](images/authentication/saml/identify_providers_saml_configuration_creation.png)
+    ![identify_providers_saml_configuration_creation](images/authentication/saml/identify_providers_saml_configuration_creation.png)
 
 2.  Add details from your SAML IdP into the new configuration in CloudBeaver.
 
 #### Configuring CloudBeaver integration in an external identity provider
 
-1.  Open the created configuration in CloudBeaver and download the metadata file.
+1.  Open the created configuration in CloudBeaver and copy the **ACS** and **Entity ID** links.
 
-![identify_providers_saml_configuration_metadata_file](images/authentication/saml/identify_providers_saml_configuration_metadata_file.png)
+    ![identify_providers_saml_configuration_metadata_file](images/authentication/saml/identify_providers_saml_configuration_metadata_file.png)
 
-2.  Go to the SAML IdP website and add the metadata parameters from the file (entityID and Location) to the SSO access settings, assign users and add the attribute mappings according to the SAML IdP requirements.
+2.  Go to the SAML IdP website and add the **ACS** and **Entity ID** links to the SSO access settings, assign users and add the attribute mappings according to the SAML IdP requirements.
 
 **Each identity provider has its own configuration procedure, we will show how to do it in AWS in the next chapter**.
 
@@ -45,23 +45,19 @@ Go to the Administration menu and enable **SAML** in the Server configuration ta
 1.  Go to the Identity Providers tab and create a new configuration using the SAML IdP details as it is described above.
 
 2.  Add details from your SAML IdP into the new configuration in CloudBeaver.
+    
+    | Configuration in Amazon | Configuration in CloudBeaver |
+    |-------------------------|-----------------------------------|
+    | AWS SSO sign-in URL     | IDP sign on URL                   |
+    | AWS SSO sign-out URL    | IDP logout URL                    |
+    | AWS SSO issuer URL      | IDP Entity ID                     |
 
-| Configuration in Amazon | Configuration in CloudBeaver |
-|-------------------------|------------------------------|
-| AWS SSO sign-in URL     | IDP sign on URL               |
-| AWS SSO sign-out URL    | IDP logout URL               |
-| AWS SSO issuer URL      | IDP Entity ID                |
+3.  Specify parameters:
 
-3.  You can upload the metadata file to fill parameters automatically.
-
-4.  Or you can specify parameters manually:
-
-| Parameter                 | Value                                           |
-|---------------------------|-------------------------------------------------|
-| Application ACS URL       | `https://HOST_NAME/api/saml/CONFIG_ID/acs`      |
-| Application SAML audience | `https://HOST_NAME/api/saml/CONFIG_ID/metadata` |
-
-Where HOST_NAME is the host name of your CloudBeaver installation, CONFIG_ID is the identifier of your SAML configuration.
+    | Parameter                 | Value                                       |
+    |---------------------------|---------------------------------------------|
+    | Application ACS URL       | **ACS** link from CloudBeaver          |
+    | Application SAML audience | **Entity ID** link from CloudBeaver    |
 
 **Attributes**
 

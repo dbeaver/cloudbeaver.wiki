@@ -62,11 +62,11 @@ If everything was done correctly in the previous steps, you will get the result 
 
 4. Run CloudBeaver with this command:
 
- `docker run -d --name cloudbeaver-ee --rm -ti -p 8080:8978 -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:latest`
+ `docker run -d --name cloudbeaver-ee --rm -ti -p 8978:8978 -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:latest`
 
 ![Alt text](images/cloud_deployment/connect_vm_to_db_in_azure/image-7.png)
 
-You can learn more about CloudBeaver deployment in our [documentation](Run-Docker-Container).
+You can learn more about CloudBeaver deployment in our [documentation](CloudBeaver-Deployment).
 
 #### Step 2. Configure your network to access CloudBeaver
 

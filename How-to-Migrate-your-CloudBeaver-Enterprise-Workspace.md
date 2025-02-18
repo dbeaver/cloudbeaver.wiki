@@ -31,7 +31,7 @@ container is launched. For example, to start the container with a specific works
 command:
 
 ```shell
-docker run --name cloudbeaver-ee --rm -ti -p 8080:8978 -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:latest
+docker run --name cloudbeaver-ee --rm -ti -p 8978:8978 -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:latest
 ```
 
 You will need to copy all files from the workspace. Make sure to transfer all files to the new location where you wish
@@ -46,7 +46,7 @@ container, it is essential to specify the correct path to the moved workspace to
 Docker run command with the updated volume path, like so:
 
 ```shell
-docker run --name cloudbeaver-ee --rm -ti -p 8080:8978 -v [new-workspace-path]:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:latest
+docker run --name cloudbeaver-ee --rm -ti -p 8978:8978 -v [new-workspace-path]:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:latest
 ```
 
 This command ensures that the CloudBeaver server operates with the workspace in its new environment, maintaining all

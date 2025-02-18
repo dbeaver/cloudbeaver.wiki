@@ -1,65 +1,46 @@
 <!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Permissions](#permissions)
-- [Deployment](#deployment)
+- [Overview](#overview)
+- [Deployment steps](#deployment-steps)
+- [Initial setup](#initial-setup)
 <!-- END doctoc -->
 
 
-## Permissions
+### Overview
 
-To use this method, you need an account on Amazon Marketplace with the following permissions: 
-- [FAWSMarketplaceRead-only](https://us-east-1.console.aws.amazon.com/iamv2/home?region=eu-central-1#/policies/details/arn%3Aaws%3Aiam%3A%3Aaws%3Apolicy%2FAWSMarketplaceRead-only)
-- aws-marketplace:Subscribe on resource
+This guide provides step-by-step instructions for deploying CloudBeaver Community on Amazon Web Services Marketplace. 
 
-## Deployment
+### Deployment steps
 
-1. Log in to [Amazon Marketplace](https://aws.amazon.com/marketplace), find [CloudBeaver AWS](https://aws.amazon.com/marketplace/pp/prodview-kijugxnqada5i), and press **Continue to Subscribe** button.
+1. Log in to [Amazon Marketplace](https://aws.amazon.com/marketplace). Search for `cloudbeaver community`, then
+   select [CloudBeaver Community](https://aws.amazon.com/marketplace/pp/prodview-44ibqklm4oiwy).
+2. Click **Launce new instance**.
 
-![Alt text](images/cloud_deployment/CB_CE_AWS_deployment/image.png)
+3. Configure your software contract, then click **Continue to launch through EC2**.
 
+4. Select the required CloudBeaver version in the **Software version** field, choose your region, and click **Continue
+   to Launch**.
 
-2. Accept DBeaver Corporation offer by pressing **Accept Terms** and wait for request processing. 
+5. In **Instance Type**, select `t2.medium` or higher.
+ 
+6. (Optional) Select or create a
+   new [key pair](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html) to access the instance later
+   via [SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-to-linux-instance.html).
 
-![Alt text](images/cloud_deployment/CB_CE_AWS_deployment/image-1.png)
+7. Set up your **Network settings**:
+    - For security reasons, it’s recommended **not to make the instance publicly accessible**.
+    - Limit inbound traffic to specific traffic from IPs (e.g., your office IP address) or subnets and only open the
+      necessary ports:
 
+        - **Allow SSH traffic** (Optional): For administration and secure remote access.
+        - **Allow HTTPS traffic from the internet**: To securely serve content over the web.
+        - **Allow HTTP traffic from the internet**: For basic web traffic access.
 
-Then press **Continue to Configuration**.
+8. Click **Launch instance**. 
 
-![Alt text](images/cloud_deployment/CB_CE_AWS_deployment/image-2.png)
+### Initial setup
 
+1. In your browser, go to `http://<Instance_IP>/`, where `<Instance_IP>` is the public IP address of your instance.
 
-3. Select CloudBeaver version you need in **Software version** field, select region, 
-and press **Continue to Launch**.
-
-
-4. Select the desired configuration:
-- In the **EC2 Instance Type** select t2.medium or more.
-- In **Security group settings**, press **Create New Based On Seller Settings**.
-Then press **Launch**. 
-
-![Alt text](images/cloud_deployment/CB_CE_AWS_deployment/image-3.png)
-
-
-5. Great! CloudBeaver instance is successfully deployed on EC2. 
-
-![Alt text](images/cloud_deployment/CB_CE_AWS_deployment/image-4.png)
-
-
-
-6. Click **EC2 Console** link, and you will see the list of your instances. The new instance will be the last one, and without a name. 
-- Click on the empty field to give the instance a name. 
-- Click on the Instance ID, and you will see the Instance summary. 
-
-![Alt text](images/cloud_deployment/CB_CE_AWS_deployment/image-5.png)
-
-7. Click on the open address link in the **Public IPv4 DNS** section.
-
-![Alt text](images/cloud_deployment/CB_CE_AWS_deployment/image-6.png)
-
-7. The page in your default web browser will be opened. You need to agree to use the self-signed certificate and change it later. [How to change certificate](#CloudBeaver-SSL-certificate-configuration)
-
-That's all done! CloudBeaver Community instance is ready to use. On the first page, you will see the [server configuration wizard](Administration).
-
-> **Tip:** For detailed steps on the initial setup and server management, see
-> the [Managing cloud deployed services](Managing-CloudBeaver-server-on-AWS) guide.
+2. You’ll be redirected to CloudBeaver’s initial configuration wizard to complete the setup.

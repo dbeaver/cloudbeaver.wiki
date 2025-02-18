@@ -1,4 +1,5 @@
 <!-- META products: [EE] -->
+**Note**: This deployment method is available in the [Enterprise](CloudBeaver-EE-Overview) edition only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -6,9 +7,8 @@
 - [Deployment](#deployment)
   - [Select the CloudBeaver Enterprise image](#select-the-cloudbeaver-enterprise-image)
   - [Configure the virtual machine](#configure-the-virtual-machine)
-  - [Start with CloudBeaver server setup](#start-with-cloudbeaver-server-setup)
+  - [Initial setup](#initial-setup)
 <!-- END doctoc -->
-
 
 ### Overview
 
@@ -48,17 +48,10 @@ Before you begin, ensure you have a **Microsoft Azure account** for accessing Az
 
 5. Double-check your configuration and click **Review + Create** to finalize.
 
-#### Start with CloudBeaver server setup
+6. Begin the initial setup of the CloudBeaver server in your browser.
 
-1. After the virtual machine is created, retrieve its public IP address:
-    - In the **Azure Portal**, go to **Virtual Machines**.
-    - Select your virtual machine.
-    - In the **Overview** section, find the **Public IP address**.
-2. Use this public IP address to start configuring and accessing the CloudBeaver interface.
+#### Initial setup
 
-3. In your browser, go to `http://public-IP>/`, where `<public-IP>` is the public IP address of your Azure instance.
+1. In your browser, go to `http://<Instance_IP>/`, where `<Instance_IP>` is the public IP address of your instance.
 
-4. You’ll be redirected to CloudBeaver’s initial configuration wizard to complete the setup.
-
-> **Tip:** For guidance on locating your instance's public IP address,
-> see [Azure: Find IP Address of a VM](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/virtual-network-public-ip-address).
+2. You’ll be redirected to CloudBeaver’s initial configuration wizard to complete the setup.

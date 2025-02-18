@@ -1,20 +1,128 @@
 <!-- META products: [CE, EE, AWS] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Backup and restore data](#backup-and-restore-data)
+  - [Access a running container](#access-a-running-container)
+  - [Backup the database](#backup-the-database)
+  - [Copy workspace files from the container](#copy-workspace-files-from-the-container)
+  - [Restore the database](#restore-the-database)
+  - [Restore the workspace](#restore-the-workspace)
+<!-- END doctoc -->
 
-By default CloudBeaver keeps all data on disk in the workspace.
 
-> **Tip:** For more details on locating the workspace, see [Workspace location](Workspace-Location).  
+### Backup and restore data
 
-It makes sense to backup this directly from time to time and also before product version upgrade.
+CloudBeaver stores all data on disk in the `/opt/cloudbeaver/workspace` directory, which is typically mounted to a
+folder on the host machine (`/var/cloudbeaver/workspace` or `/var/cloudbeaver-ee/workspace`).
 
-To archive entire workspace run
-```sh
-tar czvf backup.tgz /var/cloudbeaver/workspace
+For additional information on these commands, see the
+official [Docker CLI Documentation](https://docs.docker.com/reference/cli/docker/).
+
+To back up this data, follow these Docker commands for common tasks:
+
+#### Access a running container
+
+List services:
+
+```bash
+docker-compose config --services
 ```
-or
-```sh
-tar czvf backup.tgz /var/cloudbeaver-ee/workspace
+
+- This command lists all services defined in your `docker-compose.yml` file.  
+- Find the name of the CloudBeaver service from the output.
+
+Access the CloudBeaver container's shell:
+
+```bash
+docker-compose exec -it <service_name> /bin/bash
 ```
 
-then move `backup.tgz` to a safe place.
+- Replace `<service_name>` with the exact name of your CloudBeaver service from the previous command.  
+- If your container uses a different shell (like `sh` instead of `bash`), adjust the command accordingly:
 
-Note: if your server has high load it makes sense to stop it before making a backup. Just run `docker stop cloudbeaver-ee` before backup and `docker start cloudbeaver-ee` after.  
+  ```bash
+  docker-compose exec -it <service_name> sh
+  ```
+
+#### Backup the database
+
+If CloudBeaver uses a PostgreSQL database, back up the database to a dump file before stopping the container.
+
+> For more details on an internal database, see [Server Database](Server-Database).
+
+To create a backup of all PostgreSQL databases:
+
+```bash
+docker-compose exec <service_name> pg_dump -C -d cloudbeaver -U postgres > postgres_backup.sql
+```
+
+#### Copy workspace files from the container
+
+First, create a backup of the workspace inside the running container:
+
+```bash
+docker-compose exec cloudbeaver tar -czvf /var/backups/backup.tgz -C /opt/cloudbeaver/workspace .
+```
+
+- This command compresses the `workspace` directory into `backup.tgz`.
+
+To copy the backup file (`backup.tgz`) from the container to your local machine:
+
+```bash
+docker cp $(docker-compose ps -q <service_name>):/opt/cloudbeaver/backup.tgz /path/to/backup/location/
+```
+
+- Replace `/path/to/backup/location/` with the desired local destination.
+
+#### Restore the database
+
+> **Important**: Ensure you have a PostgreSQL cluster running. If PostgreSQL isn't running, start it with:
+>
+> ```bash
+> docker-compose up -d postgres
+> ```
+>
+> If this is a new installation, clone the deployment repository and navigate to the directory:
+>
+> ```bash
+> git clone https://github.com/dbeaver/cloudbeaver-deploy.git
+> cd cloudbeaver-deploy
+> ```
+
+To restore the PostgreSQL database:
+
+1. Copy the database dump file back to the PostgreSQL container:
+
+   ```bash
+   docker cp ./postgres_backup.sql $(docker-compose ps -q postgres):/postgres_backup.sql
+   ```
+
+2. Restore the database inside the PostgreSQL container:
+
+   ```bash
+   docker-compose exec postgres psql -U postgres -f /postgres_backup.sql
+   ```
+
+3. Optionally, delete the dump file from the PostgreSQL container to free up space:
+
+   ```bash
+   docker-compose exec postgres rm /postgres_backup.sql
+   ```
+
+#### Restore the workspace
+
+To restore the workspace data:
+
+1. Copy the workspace backup file back to the container:
+
+   ```bash
+   docker cp /path/to/backup/location/backup.tgz $(docker-compose ps -q <service_name>)":/opt/cloudbeaver/backup.tgz"
+   ```
+
+   - Replace `/path/to/backup/location/` with the desired local destination.
+
+2. Extract the backup in the container:
+
+   ```bash
+   docker-compose exec <service_name> tar -xvf /var/backups/backup.tgz -C /opt/cloudbeaver/workspace/
+   ```

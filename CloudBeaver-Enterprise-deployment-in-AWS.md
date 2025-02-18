@@ -1,4 +1,5 @@
 <!-- META products: [EE] -->
+**Note**: This deployment method is available in the [Enterprise](CloudBeaver-EE-Overview) edition only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -7,12 +8,12 @@
 - [Launch your instance](#launch-your-instance)
 - [Security group setup](#security-group-setup)
 - [Review and launch](#review-and-launch)
+- [Initial setup](#initial-setup)
 <!-- END doctoc -->
-
 
 ### Overview
 
-CloudBeaver can be deployed on AWS using a preconfigured Amazon Machine Image (AMI).
+CloudBeaver Enterprise can be deployed on AWS using a preconfigured Amazon Machine Image (AMI).
 
 ### Prerequisites
 
@@ -42,7 +43,7 @@ the [AWS signup page](https://aws.amazon.com/resources/create-account/?p=ft&z=su
 1. During instance configuration, set up your **security group**:
     - For security reasons, it’s recommended **not to make the instance publicly accessible**.
     - Limit inbound traffic to specific IPs (e.g., your office IP address) and only open the necessary ports:
-        - **Allow SSH traffic**: For administration and secure remote access.
+        - **Allow SSH traffic** (Optional): For administration and secure remote access.
         - **Allow HTTPS traffic from the internet**: To securely serve content over the web.
         - **Allow HTTP traffic from the internet**: For basic web traffic access.
 
@@ -52,11 +53,15 @@ the [AWS signup page](https://aws.amazon.com/resources/create-account/?p=ft&z=su
 ### Review and launch
 
 1. After configuring all the settings, review your instance details.
-2. Click **Launch** and select or create a
+2. (Optional) Select or create a
    new [key pair](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html) to access the instance later
    via [SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-to-linux-instance.html).
-3. Once the instance launches, monitor its status in the EC2 dashboard.
-4. Begin the initial setup of the CloudBeaver.
+3. Click **Launch instance**.
+4. Once the instance launches, monitor its status in the EC2 dashboard.
+5. Begin the initial setup of the CloudBeaver.
 
-> **Tip:** For detailed steps on the initial setup and server management, see
-> the [Managing cloud deployed services](Managing-CloudBeaver-server-on-AWS) guide.
+### Initial setup
+
+1. In your browser, go to `http://<Instance_IP>/`, where `<Instance_IP>` is the public IP address of your instance.
+
+2. You’ll be redirected to CloudBeaver’s initial configuration wizard to complete the setup.

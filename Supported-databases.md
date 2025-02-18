@@ -1,110 +1,164 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Supported databases:](#supported-databases:)
+- [Overview](#overview)
+- [Relational databases](#relational-databases)
+- [NoSQL databases](#nosql-databases)
 <!-- END doctoc -->
 
 
-### Supported databases:
-* Apache Kyuubi
-* ClickHouse
-* Db2 iSeries/AS 400 for IBM i
-* Db2 LUW
-* DuckDB
-* Firebird
-* H2 Embedded
-* MariaDB
-* MySQL
-* Oracle
-* PostgreSQL
-* SQL Server
-* SQLite
-* Trino
+### Overview
 
---------------------------------------------------
-**CloudBeaver PRO products**
+CloudBeaver supports a wide range of databases, including relational, NoSQL, and embedded, providing easy integration with different systems and business needs.
 
-Include all databases from the list above and  the following databases:
-* Altibase  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Apache Arrow  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Apache Calcite Avatica  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Apache Drill  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Apache Hive  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Apache Ignite  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Athena  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Azure Databricks  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Azure SQL Server  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Babelfish  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Cache  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Cassandra  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* CloudSQL - MySQL  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* CloudSQL - PostgreSQL  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* CloudSQL - SQL Server  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* CockroachDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* CosmosDB (Cassandra)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* CosmosDB (MongoDB)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Couchbase  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Couchbase 5+  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* CouchDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* CrateDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* CUBRID  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Dameng  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Db2 for z/OS  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* DocumentDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Dremio  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* DynamoDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* EDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Elasticsearch  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Exasol  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Firestore  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Fujitsu  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Google AlloyDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Google BigQuery  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Google Cloud Bigtable  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Google Cloud Spanner  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Greenplum  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* HANA  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* HSQL Sever  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Huawei GaussDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* InfluxDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* InfluxDB 2  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* InfluxDB 3  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Informix  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Ingres  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* InterSystems IRIS  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Kafka (ksqlDB)  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Keyspaces  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Materialize  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* MaxDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* MongoDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* NDB Cluster  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Neo4j  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Neptune  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Netezza  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* NetSuite  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* OceanBase  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* OpenSearch  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Raima  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Redis  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Redshift  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* RisingWave  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Salesforce  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Salesforce CDP  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* SAP ASE jConnect  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* ScyllaDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* SingleStore  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Snowflake  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* StarRocks  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Sybase  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* TDengine  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* TDengine Cloud  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Teradata  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* TiDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* TimescaleDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Timestream  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Vertica  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Yellowbrick  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* Yugabyte CQL  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-* YugabyteDB  <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+> **Note**: Not all databases in the list are available for connection by default. If you don't see the database you
+> need, contact your server administrator. For instructions on adding new database drivers, refer
+> to [the instruction](Drivers-Management).
 
-**Note**: you can add other drivers manually using [the instruction](Adding-new-database-drivers).
+### Relational databases
+- Apache Kyuubi
+- ClickHouse
+- Db2 iSeries/AS 400 for IBM i
+- Db2 LUW
+- DuckDB
+- Firebird
+- H2 Embedded
+- MariaDB
+- MySQL
+- Oracle
+- PostgreSQL
+- SQL Server
+- SQLite
+- Trino
+**CloudBeaver Enterprise and AWS Editions** include all databases supported in the Community Edition and additional
+databases for broader compatibility:
+<!-- PRO versions: [EE, AWS, TE] start -->
+- Altibase
+- Apache Arrow
+- Apache Calcite Avatica
+- Apache Kylin
+- Azure Databricks
+- Azure SQL Server
+- Babelfish via TDS (beta)
+- CUBRID
+- Cache
+- ClickHouse (Legacy)
+- CloudSQL - MySQL
+- CloudSQL - PostgreSQL
+- CloudSQL - SQL Server
+- CockroachDB
+- CrateDB
+- CrateDB (Legacy)
+- Dameng
+- Db2 for z/OS
+- Denodo 8
+- Derby Embedded
+- Derby Server
+- Dremio
+- EDB
+- Exasol
+- Fujitsu Enterprise Postgres
+- GaussDB
+- Google AlloyDB
+- Google Cloud Spanner
+- Greenplum
+- H2 Embedded V.2
+- H2 Server
+- H2GIS Embedded
+- H2GIS Server
+- HANA
+- HSQL Embedded
+- HSQL Server
+- Informix
+- Ingres
+- InterSystems IRIS
+- JDBCX
+- Jennifer
+- MS Access (UCanAccess)
+- Materialize
+- MaxDB
+- Mimer SQL
+- MonetDB
+- MySQL 5 (Legacy)
+- NDB Cluster
+- NetSuite
+- Netezza
+- NuoDB
+- ODBC
+- OceanBase
+- Ocient
+- OmniSci (formerly MapD)
+- OpenEdge
+- OpenSearch
+- Pervasive SQL
+- PrestoDB
+- PrestoSQL
+- Raima
+- Redshift
+- RisingWave
+- SAP ASE jConnect
+- SQL Server (Old driver, jTDS)
+- SQLite Crypt
+- SQream DB
+- Salesforce
+- Salesforce Data Cloud
+- SingleStore
+- Snowflake
+- StarRocks
+- Sybase jConnect
+- Sybase jTDS
+- Teradata
+- TiDB
+- Vertica
+- Virtuoso
+- Yellowbrick
+- YugabyteDB
+
+### NoSQL databases
+- Apache Drill
+- Apache Hive
+- Apache Ignite
+- Apache Phoenix
+- Apache Spark
+- Athena
+- Cassandra
+- Cloudera Impala
+- CosmosDB (Cassandra)
+- CosmosDB (MongoDB)
+- CouchDB
+- Couchbase
+- Couchbase 5+
+- CSV 
+- CUBRID
+- DBF
+- DocumentDB
+- DynamoDB
+- Elasticsearch
+- Firestore
+- Gemfire XD
+- Google BigQuery
+- Google Cloud Bigtable
+- InfluxDB
+- InfluxDB 2
+- InfluxDB 3
+- Kafka (ksqlDB)
+- Keyspaces
+- Machbase
+- MongoDB
+- Neo4j
+- Neptune
+- Open Distro Elasticsearch
+- OrientDB
+- Parquet
+- Raima
+- Redis
+- ScyllaDB
+- SnappyData
+- Solr
+- TDengine
+- TDengine Cloud
+- TimescaleDB
+- Timestream
+- XLSX
+- Yugabyte CQL
+<!-- PRO versions: [EE, AWS, TE] end -->

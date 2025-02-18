@@ -38,7 +38,7 @@ To create a new team, follow these steps:
 | **Permissions**                  | Specifies the level of access the team has.                 | **Admin Full Access** checkbox provides complete access to CloudBeaver configuration.        |
 | **Parameters** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | Additional parameters based on the authentication provider. | Read more about [Integration with Identity Providers](#integration-with-identity-providers). |
 
-> **Note**: The **Parameters** section is available in [Enterprise](CloudBeaver-EE-Overview)
+> **Note**: The **Parameters** section is available in [Enterprise](CloudBeaver-Enterprise)
 > and [AWS](AWS-Overview) editions only and becomes accessible when configuring
 > certain [authentication providers](Authentication-methods).
 

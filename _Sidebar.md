@@ -6,7 +6,9 @@
 #### User Guide  
 
 - [Application overview](CloudBeaver-overview)
+- [License Management](License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Demo Server](Demo-Server)
+- [Supported databases](Supported-databases)
 - Administration
    - [Server configuration](Server-configuration-administration)
    - [Create Connection](Create-Connection)
@@ -39,19 +41,20 @@
      - [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      - [Google authentication](Google-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [User credentials storage](User-credentials-storage)
-   - [Cloud Explorer](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-   - [Cloud storage](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+   - Cloud databases configuration
+     - [Cloud Explorer](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [Cloud storage](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+     - [AWS Settings](AWS-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Query Manager](Query-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Drivers Management](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- [Supported databases](Supported-databases)
 - [Accessibility](Accessibility-Guide)
 - [Keyboard shortcuts](Shortcuts)
 - Features
    - [Create Connection](Create-Connection)
    - [Database navigator](Database-Navigator)
-     - [DB Navigator toolbar](DB-Navigator-toolbar)
-     - [DB Navigator Settings menu](DB-Navigator-Settings-menu)
-     - [DB Navigator folders](DB-Navigator-folders)
+     - [Toolbar](DB-Navigator-toolbar)
+     - [Settings menu](DB-Navigator-Settings-menu)
+     - [Folders](DB-Navigator-folders)
      - [Simple and Advanced View](Simple-and-Advanced-View)
    - [Data editor](Data-editor)
      - [Data Filters](Data-Filters)
@@ -76,59 +79,36 @@
    - [Resource Manager](Resource-Manager)
    - [Session Manager](Session-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
-#### Installation
-- [Installation](Run-Docker-Container)
-- [Version upgrade](CloudBeaver-EE-Upgrade) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- [Workspace location](Workspace-Location)
-- [Workspace backup](CloudBeaver-Workspace-Backup)
-
-#### Configuration
+#### Server configuration
 - [Server configuration](Server-configuration)  
    - [Configuring server datasources](Configuring-server-datasources)  
    - [Initial data configuration](Initial-data-configuration)  
-   - [Admin password recovery](Admin-Password-Recovery)
    - [Password policy](Password-policy)  
    - [Query manager database configuration](Query-manager-database-configuration)  
    - [Server database](Server-Database)
-   - [Product settings parameters](Product-configuration-parameters)
-- [CloudBeaver and Nginx](CloudBeaver-and-Nginx)
 - [Domain manager](Domain-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- [Configuring HTTPS for Jetty server](Configuring-HTTPS-for-Jetty-server)
+- [Product configuration parameters](Product-configuration-parameters)
 - [Command line parameters](Command-line-parameters)
 - [Local Preferences](Local-Preferences)
 - API
   - [Server API explorer](Server-API-explorer)
   - [API token generation](Generate-API-access-token) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
-#### CloudBeaver AWS
-- [Overview](AWS-Overview) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- [AWS Settings](AWS-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- [Cloud Explorer](AWS-Cloud-explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-
-#### CloudBeaver Enterprise Edition
-- [Overview](CloudBeaver-EE-Overview)
-- [License Management](License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+#### CloudBeaver editions
+  - [AWS edition](AWS-Overview) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  - [Enterprise edition](CloudBeaver-Enterprise) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 #### Deployment
-- CloudBeaver Community <!--CMD:SKIP-->
-  - [Docker image](CloudBeaver-Community-deployment-from-docker-image) <!--CMD:SKIP-->
-  - [AWS Marketplace](CloudBeaver-Community-deployment-on-the-AWS-Marketplace) <!--CMD:SKIP-->
-  - [Google Cloud](CloudBeaver-Community-deployment-in-Google-Cloud) <!--CMD:SKIP-->
-  - [Microsoft Azure](CloudBeaver-Community-deployment-in-Microsoft-Azure) <!--CMD:SKIP-->
-- CloudBeaver AWS 
-  - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Docker image](CloudBeaver-AWS-deployment-from-docker-image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- CloudBeaver Enterprise 
-  - [Docker image](CloudBeaver-Enterprise-deployment-from-docker-image) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [AWS AMI](CloudBeaver-Enterprise-deployment-in-AWS) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  - [Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- Deployment options 
-  - [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration) 
-  - [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)
-  - [Managing CloudBeaver server on AWS](Managing-CloudBeaver-server-on-AWS)
+  - [Deployment options](CloudBeaver-Deployment)
+  - Additional setup and management
+    - [Version update](CloudBeaver-Enterprise-Update) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [Workspace backup](CloudBeaver-Workspace-Backup)
+    - [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration)
+    - [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)
+    - [Nginx configuration](CloudBeaver-and-Nginx)
+    - [Configuring HTTPS for Jetty server](Configuring-HTTPS-for-Jetty-server)
 
-- Development <!--CMD:SKIP-->
+#### Development <!--CMD:SKIP-->
   - [Build and deploy from sources](Build-and-deploy) <!--CMD:SKIP-->
   - Frontend <!--CMD:SKIP-->
     - [Frontend technical overview](Frontend-technical-overview) <!--CMD:SKIP-->
