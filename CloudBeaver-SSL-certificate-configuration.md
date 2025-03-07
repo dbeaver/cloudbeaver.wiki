@@ -17,6 +17,8 @@ To set up a connection via HTTPS with domain:
 - Enter in terminal `sudo systemctl reload nginx.service` to reload Nginx proxy
 - Now you can open your `CloudBeaver Server` from the browser using your domain address. 
 
+> **Tip**: If you need to change Java security properties, for example, to enable TLS 1.0,
+> see [how to change Java security properties](How-to-change-Java-security-properties) for details.
 
 ### Create self-signed certificate
 

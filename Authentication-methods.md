@@ -17,6 +17,7 @@
   - [Google](#google)
   - [JWT](#jwt)
   - [NTLM](#ntlm)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
 - [CloudBeaver Enterprise Edition for AWS](#cloudbeaver-enterprise-edition-for-aws)
 <!-- END doctoc -->
 
@@ -117,6 +118,10 @@ NTLM (New Technology LAN Manager), is a suite of Microsoft security protocols us
 protection in Windows networks. It operates on a challenge-response mechanism to verify user identity without
 transmitting passwords directly. For more information on configuration, refer to 
 the [NTLM Authentication](NTLM-User-Authentication) article.
+
+#### Secure Storage with Secret Providers  
+
+CloudBeaver supports various cloud-based secret providers to retrieve database credentials. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 
 ### CloudBeaver Enterprise Edition for AWS
 

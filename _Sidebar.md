@@ -8,43 +8,49 @@
 - [Application overview](CloudBeaver-overview)
 - [License Management](License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Demo Server](Demo-Server)
-- [Supported databases](Supported-databases)
 - Administration
    - [Server configuration](Server-configuration-administration)
    - [Create Connection](Create-Connection)
-   - Network configuration settings
-      - [SSH configuration](SSH-Configuration)
-      - [SSL configuration](SSL-Configuration)
    - [Connection Templates Management](Connection-Templates-Management)
    - Access Management
       - [Users](Users)
       - [Teams](Teams)
       - [Users Provisioning](Administration-Users-Provisioning) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Authentication methods](Authentication-methods)
-     - [Local Access Authentication](Local-Access-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [Anonymous Access Configuration](Anonymous-Access-Configuration)
-     - [Reverse proxy header authentication](Reverse-proxy-header-authentication)
-     - [LDAP](LDAP-Authentication)
-     - [Single Sign On](Single-Sign-On) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [SAML](SAML) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [OpenID](OpenID) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [AWS OpenID](AWS-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [AWS SAML](AWS-SAML-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [AWS IAM](AWS-IAM) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [AWS OpenId via Okta](AWS-OpenID-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [Snowflake SSO](Snowflake-OpenID-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [Okta OpenId](Okta-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [Cognito OpenId](Cognito-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [JWT authentication](JWT-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [Kerberos authentication](Kerberos-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [NTLM](NTLM-User-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [Google authentication](Google-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Local Access Authentication](Local-Access-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Anonymous Access Configuration](Anonymous-Access-Configuration)
+      - [Reverse proxy header authentication](Reverse-proxy-header-authentication)
+      - [LDAP](LDAP-Authentication)
+      - [Single Sign On](Single-Sign-On) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [SAML](SAML) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [OpenID](OpenID) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [AWS OpenID](AWS-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [AWS SAML](AWS-SAML-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [AWS IAM](AWS-IAM) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [AWS OpenId via Okta](AWS-OpenID-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Snowflake SSO](Snowflake-OpenID-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Okta OpenId](Okta-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Cognito OpenId](Cognito-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [JWT authentication](JWT-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Kerberos authentication](Kerberos-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [NTLM](NTLM-User-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Google authentication](Google-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+   - Database authentication methods
+      - [Database Native](Authentication-Database-Native) 
+      - [MongoDB](Authentication-MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Oracle wallet](Authentication-Oracle-Wallet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
+      - [Salesforce](Authentication-Salesforce) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+   - Network configuration settings
+      - [SSH configuration](SSH-Configuration)
+      - [SSL configuration](SSL-Configuration)
    - [User credentials storage](User-credentials-storage)
    - Cloud databases configuration
-     - [Cloud Explorer](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [Cloud storage](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-     - [AWS Settings](AWS-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Cloud Explorer](Cloud-Explorer) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [Cloud storage](Cloud-Storage) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+      - [AWS Settings](AWS-Settings) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Query Manager](Query-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Drivers Management](Drivers-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Accessibility](Accessibility-Guide)
@@ -56,6 +62,8 @@
      - [Settings menu](DB-Navigator-Settings-menu)
      - [Folders](DB-Navigator-folders)
      - [Simple and Advanced View](Simple-and-Advanced-View)
+   - [Metadata editor](Database-Object-Editor)
+   - [Properties editor](Properties-Editor)
    - [Data editor](Data-editor)
      - [Data Filters](Data-Filters)
      - [Data Ordering](Data-Ordering)
@@ -79,11 +87,21 @@
    - [Resource Manager](Resource-Manager)
    - [Session Manager](Session-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
+- [Supported databases](Supported-databases)
+  - File drivers
+    - [Multi Source](Database-driver-Files-MultiSource) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [CSV](Database-driver-CSV) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [JSON](Database-driver-JSON) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [Parquet](Database-driver-Parquet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [XLSX](Database-driver-XLSX) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    - [XML](Database-driver-XML) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+
 #### Server configuration
 - [Server configuration](Server-configuration)  
    - [Configuring server datasources](Configuring-server-datasources)  
    - [Initial data configuration](Initial-data-configuration)  
    - [Password policy](Password-policy)  
+   - [Secret Providers](Secret-Providers) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    - [Query manager database configuration](Query-manager-database-configuration)  
    - [Server database](Server-Database)
 - [Domain manager](Domain-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>

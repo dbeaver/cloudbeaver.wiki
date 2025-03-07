@@ -9,6 +9,7 @@
 - [Authentication settings](#authentication-settings)
 - [Security](#security)
 - [Disabled drivers](#disabled-drivers)
+  - [Insecure drivers](#insecure-drivers)
 <!-- END doctoc -->
 
 
@@ -87,4 +88,15 @@ The Disabled Drivers section allows administrators to control the availability o
 - **Enabling a driver**: To re-enable a disabled driver, click on the `X` next to its name in the list.
 
 > **Tip:** For more information on how to manage these settings through the configuration file,
-see [Server configuration](Server-configuration#application-parameters).
+> see [Server configuration](Server-configuration#application-parameters).
+
+#### Insecure drivers
+
+Certain database drivers are disabled by default due to security risks. This primarily affects **embedded databases**,
+which have direct access to the local file system. If enabled, these drivers may allow users to read local files with
+the same permissions as the system user running the application. As a result, this could lead to **unauthorized access
+to sensitive data** and **potential security vulnerabilities**.
+
+If an administrator enables one of these drivers, a **warning notification** will appear to highlight the associated
+security risks. Before enabling such drivers, it is strongly recommended to assess whether they are necessary and
+implement appropriate security controls to mitigate potential threats.  

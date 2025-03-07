@@ -1,28 +1,96 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Features](#features)
-- [Shortcuts](#shortcuts)
+- [Overview](#overview)
+- [Filter field](#filter-field)
+- [Left sidebar](#left-sidebar)
+- [Right sidebar](#right-sidebar)
+- [Bottom toolbar](#bottom-toolbar)
+- [Cell context menu](#cell-context-menu)
 <!-- END doctoc -->
 
 
-### Features
+### Overview
 
-* [Shortcuts](#shortcuts)
-* [Data Filters](Data-Filters)
-* [Data Ordering](Data-Ordering)
-* [Value Panel](Value-Panel)
-* [Grouping panel](Grouping-Panel)
-* [JSON and Document View](JSON-and-Document-View)
-* [Working with spatial/GIS data](Working-with-spatial-GIS-data)
+The Data editor appears:
 
-### Shortcuts
-| Shortcut                         | Description                       |
-|----------------------------------|-----------------------------------|
-| Enter Backspace a-Z and 0-9 keys | Start inline editing              |
-| Alt+Insert                       | Add a new row                     |
-| Ctrl+Alt+Insert                  | Duplicate row                     |
-| Delete                           | Delete row                        |
-| Escape                           | Revert changes                    |
-| Ctrl+V                           | Past value to cell from clipboard |
-| Ctrl+C                           | Copy data to clipboard            |
+* as the **Data** tab of the [Database Object Editor](Database-Object-Editor), which is only available for tables and
+  views;
+* as the **Results** tab when you run a custom SQL query in [SQL Editor](SQL-Editor).
+
+The Data editor allows to view and edit data of a database table or view. The central part of the Data editor is the
+data grid. The editor also
+provides [filter field](#filter-field), [bottom toolbar](#bottom-toolbar), [left sidebar](#left-sidebar), [right sidebar](#right-sidebar)
+and [cell context menu](#cell-context-menu):
+
+![](images/data_editor/data-editor.png)
+
+> See all Data Editor [shortcuts](Shortcuts#data-viewer)
+
+### Filter field
+
+The top toolbar contains the following buttons:
+
+| Button                                                           | Name                          | Description                                                                |
+|------------------------------------------------------------------|-------------------------------|----------------------------------------------------------------------------|
+| ![](images/data_editor/buttons/filters/apply-changes-button.png) | **Apply**                     | Applies filters/sorting from filter field.                                 |
+| ![](images/data_editor/buttons/filters/reset-filters-button.png) | **Reset all filters/sorting** | Removes all filters and orderings applied to the data in the filter field. |
+
+### Left sidebar
+
+The left sidebar contains the following tabs:
+
+| Button                                                        | Name                        | Description                                             |
+|---------------------------------------------------------------|-----------------------------|---------------------------------------------------------|
+| ![](images/data_editor/buttons/left_sidebar/table-button.png) | **Table**                   | Switches to the grid view of data.                      |
+| ![](images/data_editor/buttons/left_sidebar/chart-button.png) | **Chart** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | Switches to the [Chart view](Managing-Charts).       |
+| ![](images/data_editor/buttons/left_sidebar/json-button.png)  | **JSON** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>  | Switches to the [JSON view](JSON-and-Document-View). |
+
+### Right sidebar
+
+The right sidebar contains the following tabs:
+
+| Button                                                                  | Name                                   | Description                                                                                                                                     |
+|-------------------------------------------------------------------------|----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](images/data_editor/buttons/right_sidebar/value-panel-button.png)    | **Value**                              | Opens [Value panel](Value-Panel).                                                                                                            |
+| ![](images/data_editor/buttons/right_sidebar/grouping-button.png)       | **Grouping**                           | Opens [Grouping panel](Grouping-Panel) window tools.                                                                                         |
+| ![](images/data_editor/buttons/right_sidebar/result-details-button.png) | **Result Details**                     | Opens the [Result Details panel](Result-Details-Panel). The **Result Details** panel is compatible with specific databases such as BigQuery. |
+| ![](images/data_editor/buttons/right_sidebar/sub-collection-button.png) | **Sub Collections** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>  | Enables a hierarchical structure for data organization with specific databases such as Firestore.                                               |
+
+> **Tip**: For more details on working with GIS data in right sidebar, see [Spatial data](Working-with-spatial-GIS-data)
+
+### Bottom toolbar
+
+The bottom toolbar provides the following buttons:
+
+| Button                                                                          | Name                          | Description                                                                                                                                                                          |
+|---------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](images/data_editor/buttons/bottom_toolbar/refresh-button.png)               | **Refresh**                   | Refreshes the whole results set, including all items that are not visible on the screen, while its dropdown option allows to customize the refresh frequency over a specific period. |
+| ![](images/data_editor/buttons/bottom_toolbar/fetch-size-window.png)            | **Result-set fetch size**     | Displays the initial fetch number of rows in the result set on loading or refreshing.                                                                                                |
+| ![](images/data_editor/buttons/bottom_toolbar/get-total-count.png)              | **Calculate total row count** | Calculates the total number of rows in the table.                                                                                                                                    |
+| ![](images/data_editor/buttons/bottom_toolbar/add-button.png)                   | **Add new row**               | Adds a new empty row below the current row.                                                                                                                                          |
+| ![](images/data_editor/buttons/bottom_toolbar/duplicate-button.png)             | **Duplicate current row**     | Copies the current rows and pastes the copy below the current row.                                                                                                                   |
+| ![](images/data_editor/buttons/bottom_toolbar/delete-selected-button.png)       | **Delete current row**        | Colors the rows in focus in red to mark them for deletion.                                                                                                                           |
+| ![](images/data_editor/buttons/bottom_toolbar/cancel-selected-button.png)       | **Cancel selected**           | Discards selected changes to the data.                                                                                                                                               |
+| ![](images/data_editor/buttons/bottom_toolbar/save-button.png)                  | **Save**                      | Saves all unsaved changes to the data such as adding, duplicating, deleting rows, inline editing of values.                                                                          |
+| ![](images/data_editor/buttons/bottom_toolbar/cancel-usaved-changes-button.png) | **Cancel**                    | Discards all unsaved changes to the data.                                                                                                                                            |
+| ![](images/data_editor/buttons/bottom_toolbar/script-button.png)                | **Script**                    | Opens a window with the **Preview Changes** script.                                                                                                                                  |
+| ![](images/data_editor/buttons/bottom_toolbar/export-button.png)                | **Export**                    | Opens the [Export](Data-export) wizard.                                                                                                                                           |
+| ![](images/data_editor/buttons/bottom_toolbar/import-button.png)                | **Import**                    | Opens the [Import](Data-import) wizard.                                                                                                                                           |
+
+> **Note**: Some of these buttons may be disabled if you are using a read-only connection, connecting to a read-only
+> database, viewing the result of a complex query (such as a join on multiple tables), or working with a table that
+> doesn't have a primary or unique key.
+### Cell context menu
+
+Every cell in the table has a context menu. Click the cell's context menu icon to open it. The menu includes the
+following options:
+
+| Menu item               | Description                                                                                  |
+|-------------------------|----------------------------------------------------------------------------------------------|
+| **Sorting**             | Sorts table data by the selected column. See the [Data Ordering](Data-Ordering) article.  |
+| **Filters**             | Filters data based on specified conditions. See the [Data Filters](Data-Filters) article. |
+| **Edit**                | Opens additional editing options.                                                            |
+| **Show in value panel** | Displays the selected cell's content in the value panel.                                     |
+| **Download**            | Available for XML and JSON cell data types. Downloads the cell content as a file.            |
+| **Download and Upload** | Available for BLOB cell data types. Allows downloading and uploading cell content.           |

@@ -72,6 +72,7 @@ roles and groups defined by your identity provider to manage Team memberships au
 | **SAML**               | `SAML Group ID`               | [SAML configuration](SAML)                                                                             |
 | **Microsoft Entra ID** | `Microsoft Entra ID Group ID` | [Microsoft Entra ID](Microsoft-Entra-ID-authentication)                                                |
 | **Okta OpenID**        | `OKTA Group ID`               | [Okta OpenID](Okta-OpenID-Authentication)                                                              |
+| **LDAP**               | `LDAP Group name`             | [LDAP](LDAP-Authentication)                                                                            |
 
 #### Automatic membership management
 

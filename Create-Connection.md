@@ -10,6 +10,7 @@
   - [Credential saving options](#credential-saving-options)
   - [Expert settings](#expert-settings)
   - [Additional settings](#additional-settings)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
   - [Manage access permissions](#manage-access-permissions)
 <!-- END doctoc -->
 
@@ -98,6 +99,8 @@ This table describes how credential options vary based on the project type:
 | **Private**  | Save credentials for the current user.              | These credentials will be used to make automatic connection. |
 | **Shared**   | Save credentials for all users with access.         | These credentials will be used to make automatic connection for all users having access. For more details, see [Users](Users#connection-access) and [Teams](Teams#connection-management).       |
 
+> **Note**: **Save credentials** checkbox ignored when using [Secret Providers](Secret-Providers).
+
 #### Expert settings
 
 | Setting                     | Description                                                                                                                                          |
@@ -120,6 +123,13 @@ When setting up a new connection, you may need to configure additional options:
 > **Tip**: For secure database connections, store your SSH credentials in `data-sources.json` as follows:
 > - **SSH Key**: Assign your SSH key to `connections.configuration.handlers.ssh_tunnel.properties.keyValue`.
 > - **SSH Username**: Store your SSH username under `connections.configuration.handlers.ssh_tunnel.user`.
+
+<!-- PRO versions: [EE, AWS, TE] start -->
+#### Secure Storage with Secret Providers  
+
+CloudBeaver supports various cloud-based secret providers to retrieve database credentials securely. For detailed setup instructions, see [Secret Providers](Secret-Providers).
+<!-- PRO versions: [EE, AWS, TE] end -->
+
 <!-- PRO versions: [CE, EE, AWS] start -->
 
 #### Manage access permissions

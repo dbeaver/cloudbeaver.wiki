@@ -61,6 +61,10 @@ and policy settings.
 
    > **Tip**: You can specify organizational units within the Base Distinguished Name to streamline access, such
    > as `ou=unit1,dc=example,dc=com`. These can be set during the Identity Provider setup or during login in CloudBeaver.
+   > For automatic mapping of **Teams** to LDAP groups, fill in the [**LDAP Group name**](Teams#configuration-steps)
+   > field. Use the `cn` attribute containing one of the following: `memberOf`, `member`, `uniqueMember`, or
+   > `gidNumber`. For example, if you specify `cn=groupName` in **LDAP Group name**, only users whose `member` attribute
+   > is listed in `cn=groupName` will be mapped.
 
 4. Click on the **Create** button.
 
@@ -102,30 +106,30 @@ Instead, settings must be configured directly within the workspace configuration
 4. Insert the following configuration snippet into your configuration file under the `app.authConfigurations` section.
    Adjust the parameters according to your LDAP server details.
 
-```json
-"authConfigurations": [
-      {
-        "id": "ldap",
-        "provider": "ldap",
-        "displayName": "LDAP",
-        "disabled": false,
-        "iconURL": "",
-        "description": "",
-        "parameters": {
-          "ldap-host": "ldap.example.com",
-          "ldap-port": "1389",
-          "ldap-login": "AttributeName"
-          "ldap-dn": "ou=users,dc=company,dc=com",
-          "ldap-identifier-attr": "cn",
-          "ldap-bind-user": "cn=serviceAccount1,ou=serviceAccounts,dc=company,dc=com",
-          "ldap-bind-user-pwd": "serviceAccount1password",
-          "ldap-filter": "(givenName=*)"
-        }
-      }
-    ]
-```
-
-> **Important**: Ensure that the `provider` is set to `ldap`.
+   ```json
+   "authConfigurations": [
+         {
+           "id": "ldap",
+           "provider": "ldap",
+           "displayName": "LDAP",
+           "disabled": false,
+           "iconURL": "",
+           "description": "",
+           "parameters": {
+             "ldap-host": "ldap.example.com",
+             "ldap-port": "1389",
+             "ldap-login": "AttributeName"
+             "ldap-dn": "ou=users,dc=company,dc=com",
+             "ldap-identifier-attr": "cn",
+             "ldap-bind-user": "cn=serviceAccount1,ou=serviceAccounts,dc=company,dc=com",
+             "ldap-bind-user-pwd": "serviceAccount1password",
+             "ldap-filter": "(givenName=*)"
+           }
+         }
+       ]
+   ```
+   
+   > **Important**: Ensure that the `provider` is set to `ldap`.
 
 5. After editing the configuration file, restart CloudBeaver for the changes to take effect.
 

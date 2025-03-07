@@ -31,13 +31,13 @@ of the [main server configuration file](Server-configuration#database-configurat
             subjectId: "admin",
             teamName: "Admin",
             description: "Administrative access. Has total and full authority.",
-            permissions: ["admin"]
+            permission: ["admin"]
         },
         {
             subjectId: "user",
             teamName: "User",
             description: "Standard user",
-            permissions: []
+            permission: []
         }
     ]
 }

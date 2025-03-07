@@ -9,6 +9,7 @@
 - [Security group setup](#security-group-setup)
 - [Review and launch](#review-and-launch)
 - [Initial setup](#initial-setup)
+- [Domain setup](#domain-setup)
 <!-- END doctoc -->
 
 ### Overview
@@ -65,3 +66,14 @@ the [AWS signup page](https://aws.amazon.com/resources/create-account/?p=ft&z=su
 1. In your browser, go to `http://<Instance_IP>/`, where `<Instance_IP>` is the public IP address of your instance.
 
 2. You’ll be redirected to CloudBeaver’s initial configuration wizard to complete the setup.
+
+### Domain setup
+
+After the initial setup, you can configure the domain.
+
+1. To automatically generate a domain, navigate to **Settings -> Administration -> [AWS Settings](AWS-Settings)** and enter
+   your [Agreement ID](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/marketplace-manage-subscriptions.html).
+
+   > If you're setting up the domain manually, the Agreement ID is not required.
+
+2. Navigate to the **Domain Manager** tab and follow the [instructions](Domain-Manager) to set up your domain.

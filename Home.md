@@ -25,15 +25,11 @@ Out-of-the-box CloudBeaver offers:
 * ## Getting started 
   * [Application overview](CloudBeaver-overview)
   * [License Management](License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-  * [Supported databases](Supported-databases)
   * [Demo Server](Demo-Server)
 
 * ## Administration 
   * [Server configuration](Server-configuration-administration)
   * [Create Connection](Create-Connection)
-  * ### Network configuration settings 
-    * [SSH configuration](SSH-Configuration)
-    * [SSL configuration](SSL-Configuration)
   * [Connection Templates Management](Connection-Templates-Management)
   * ### Access Management 
      * [Users](Users)
@@ -52,16 +48,18 @@ Out-of-the-box CloudBeaver offers:
     * [AWS IAM](AWS-IAM) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [AWS OpenId via Okta](AWS-OpenID-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Snowflake SSO](Snowflake-OpenID-database-access-via-Okta) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    * [Okta OpenId](Okta-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-    * [Cognito OpenId](Cognito-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [Okta OpenID](Okta-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [Cognito OpenID](Cognito-OpenID-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [JWT authentication](JWT-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Kerberos authentication](Kerberos-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [NTLM](NTLM-User-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Google authentication](Google-authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+  * ### Network configuration settings 
+    * [SSH configuration](SSH-Configuration)
+    * [SSL configuration](SSL-Configuration)
   * ### Database authentication methods 
     * [Database Native](Authentication-Database-Native) 
-    * [Kerberos](Kerberos-Authentication) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [MongoDB](Authentication-MongoDB) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
     * [Oracle wallet](Authentication-Oracle-Wallet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -83,6 +81,8 @@ Out-of-the-box CloudBeaver offers:
      * [Settings menu](DB-Navigator-Settings-menu)
      * [Folders](DB-Navigator-folders)
      * [Simple and Advanced View](Simple-and-Advanced-View)
+   * [Metadata editor](Database-Object-Editor)
+   * [Properties editor](Properties-Editor)
    * [Data editor](Data-editor)
      * [Data Filters](Data-Filters)
      * [Data Ordering](Data-Ordering)
@@ -110,11 +110,22 @@ Out-of-the-box CloudBeaver offers:
    * [Resource Manager](Resource-Manager)
    * [Session Manager](Session-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
+* ## Databases 
+  * [Supported databases](Supported-databases)
+  * ### File drivers 
+    * [Multi Source](Database-driver-Files-MultiSource) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [CSV](Database-driver-CSV) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [JSON](Database-driver-JSON) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [Parquet](Database-driver-Parquet) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [XLSX](Database-driver-XLSX) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+    * [XML](Database-driver-XML) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+
 * ## Server configuration 
   * [Server configuration](Server-configuration)  
      * [Configuring server datasource's](Configuring-server-datasources)  
      * [Initial data configuration](Initial-data-configuration)  
      * [Password policy](Password-policy)  
+     * [Secret Providers](Secret-Providers) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      * [Query manager database configuration](Query-manager-database-configuration)  
      * [Server database](Server-Database)
   * [Domain manager](Domain-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
@@ -157,6 +168,7 @@ Out-of-the-box CloudBeaver offers:
       * [Version update](CloudBeaver-Enterprise-Update) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
       * [Workspace backup](CloudBeaver-Workspace-Backup)
       * [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration)
+      * [How to change Java security properties](How-to-change-Java-security-properties)
       * [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)
       * [Nginx configuration](CloudBeaver-and-Nginx)
       * [Configuring HTTPS for Jetty server](Configuring-HTTPS-for-Jetty-server)

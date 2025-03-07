@@ -47,10 +47,14 @@ You can configure how AWS credentials are applied for authentication in Cloud Ex
 | **Use default instance credentials** | Enable to use AWS instance credentials for authentication.                                                              |
 | **Shared Access Role**               | Specify an IAM role that will be assumed for user access. Requires **Use default instance credentials** to be enabled.  |
 
-> **Tips:** 
+> **Tips**:
+> 
 > - Enable **Use default machine credentials** to simplify authentication by automatically using credentials from
 > your AWS instance. 
 > - Specify a **Shared Access Role** to provide limited permissions for users, separate from the instance role.
+> - CloudBeaver supports various cloud-based [Secret Providers](Secret-Providers) to retrieve database credentials.
+
+
 <!-- PRO versions: [AWS] end -->
 
 ### Configure AWS partitions and regions

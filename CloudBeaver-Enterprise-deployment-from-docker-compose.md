@@ -3,6 +3,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
+  - [Deploying with host networking](#deploying-with-host-networking)
 - [Installation on Ubuntu](#installation-on-ubuntu)
   - [Required tools setup](#required-tools-setup)
   - [Configuring and starting CloudBeaver Enterprise](#configuring-and-starting-cloudbeaver-enterprise)
@@ -27,6 +28,12 @@ setting up CloudBeaver Enterprise on Ubuntu, macOS, and Windows.
 > the [Advanced settings guide](https://github.com/dbeaver/cloudbeaver-deploy).
 
 > **Note:** CloudBeaver Enterprise's Docker Compose setup includes a pre-configured web service.
+
+#### Deploying with host networking
+
+By default, CloudBeaver Enterprise runs using `docker-compose.yml`, which uses Docker's bridge network. If you need
+containers to run directly on the host network (for example, to bind CloudBeaver to a specific network
+interface), use `docker-compose-host.yml`.
 
 ### Installation on Ubuntu
 

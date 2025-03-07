@@ -64,8 +64,23 @@ This approach allows access to additional or driver-specific SSL options that ma
 CloudBeaver can import certificates from a predefined folder at startup. This method is useful for databases protected by self-signed certificates. It ensures secure connections without manual setup, especially when a firewall or internal security policies require specific certificates.
 
 To add a certificate, place the file in the `{workspace}/.data/custom-certs` folder on the server.
-CloudBeaver will detect and import it on startup. For more details on `workspace` location,
-see [Workspace location](Workspace-Location)
+CloudBeaver will detect and import it on startup. 
+
+> For more details on `workspace` location, see [Workspace location](Workspace-Location)
+
+To manually copy a certificate, use the following command from the Compose project directory:
+
+```sh
+docker compose cp /path/to/cacert/root.chain.pem cloudbeaver:/opt/cloudbeaver/workspace/.data/custom/
+```
+After copying the certificate, restart the cluster (if it is already running) to apply the changes:
+
+```sh
+docker compose restart
+```
+
+Read more about [CloudBeaver deployment](CloudBeaver-Deployment).
+
 
 For more details on configuration, see [Server configuration](Server-configuration#main-server-configuration).
 

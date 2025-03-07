@@ -1,5 +1,5 @@
-<!-- META products: [EE, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+<!-- META products: [EE, AWS, TE] -->
+**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -47,11 +47,12 @@ follow these steps:
 
 3) Fill in the necessary fields as detailed in the [table](#configuration-fields) below.
 
-4) Submit your settings and wait for the domain registration to complete. There may be a waiting period for domain
-   registration.
+4) Submit your settings and wait for the domain registration to complete. 
 
 5) Once the domain is active, you will be redirected to your server at the newly constructed domain,
    `<deployment_subdomain>.<organization_subdomain>.databases.team`.
+
+> **Note**: Domain registration and certificate generation can take time. DNS updates might take more than a minute.
 
 ![](images/domain_manager/domain-manager-initial-configuration.png)
 
@@ -75,7 +76,7 @@ If you prefer to set up the domain manually, using a custom SSL certificate, fol
 
 2) Click the **Set Up Manually** button.
 
-    ![](images/domain_manager/domain-manager-custom-ssl.png)
+   ![](images/domain_manager/domain-manager-custom-ssl.png)
 
 3) Fill in the necessary fields:
 
@@ -147,9 +148,9 @@ restrictions:
 
 1) Modify the fields under the Deployment or Organization subdomains, respecting the limits on changes.
 
-    > **Note**: You can change the Deployment Subdomain up to three times per calendar month.
+   > **Note**: You can change the Deployment Subdomain up to three times per calendar month.
 
-    ![](images/domain_manager/domain-manager-setup.png)
+   ![](images/domain_manager/domain-manager-setup.png)
 
 2) Submit your settings and wait for the domain registration to complete. There may be a waiting period.
 
