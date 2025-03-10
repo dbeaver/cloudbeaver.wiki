@@ -14,7 +14,7 @@
 
 CloudBeaver is a web server which provides a rich web interface.  
 It consists of two parts:
-- Server back-end. It is written in Java and reuses "platform" libraries of <a href="https://github/.com/dbeaver/dbeaver">DBeaver</a>.
+- Server back-end. It is written in Java and reuses "platform" libraries of <a href="https://github.com/dbeaver/dbeaver">DBeaver</a>.
 - Front-end part. It is written in TypeScript and JavaScript.
 
 This build process is relatively complicated (and also consists of two parts).
@@ -24,7 +24,7 @@ This build process is relatively complicated (and also consists of two parts).
 
 ### Prerequisites
 
-- [Java 17](https://adoptium.net/)
+- [Java 21](https://adoptium.net/)
 - [Apache Maven (3.9.0+)](https://maven.apache.org/download.cgi)
 - [Node.js (20.x)](https://nodejs.org/en/)
 - [Yarn](https://classic.yarnpkg.com/en/docs/install#windows-stable) (1.22.x)
@@ -44,7 +44,7 @@ Add Node.js (version 20.x) and Yarn 1.22.x version repo:
 Install packages:
 ```bash
 sudo apt update
-sudo apt install openjdk-17-jdk
+sudo apt install openjdk-21-jdk
 sudo apt install maven
 sudo apt install yarn
 sudo apt install nodejs
@@ -53,7 +53,7 @@ sudo apt install npm
 
 #### Install prerequisites on Windows:
 
-- Download and install [AdoptOpenJDK](https://adoptopenjdk.net/?variant=openjdk17&jvmVariant=hotspot)
+- Download and install [AdoptOpenJDK](https://adoptium.net/)
 - Download and extract [Maven](https://maven.apache.org/download.cgi). 
 - Add path to Maven bin folder in system PATH
 - Download and install [Node.js](https://nodejs.org/en/). NPM comes along with Node.js, NPX/Lerna will be installed in the build script.

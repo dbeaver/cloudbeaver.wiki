@@ -95,6 +95,7 @@ databases for broader compatibility:
 - PrestoSQL
 - Raima
 - Redshift
+- Redshift Serverless
 - RisingWave
 - SAP ASE jConnect
 - SQL Server (Old driver, jTDS)
