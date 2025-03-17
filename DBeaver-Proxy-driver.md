@@ -3,6 +3,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
+- [Download](#download)
 - [Set up DBeaver Proxy Driver](#set-up-dbeaver-proxy-driver)
   - [Connecting to the database](#connecting-to-the-database)
     - [JDBC URL](#jdbc-url)
@@ -24,9 +25,14 @@ It is useful for:
 
 > See the [Tableau connection example](Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver).
 
+### Download
+
+The DBeaver Proxy Driver repository is available on [GitHub](https://github.com/dbeaver/jdbc-driver-upd). You can
+download the latest version on the [releases page](https://github.com/dbeaver/jdbc-driver-upd/releases).
+
 ### Set up DBeaver Proxy Driver
 
-1. [Download the driver](https://github.com/dbeaver/jdbc-driver-upd/releases/).
+1. [Download](#download) the driver.
 2. Add the driver to your tool. You can configure the Proxy Driver in any JDBC-compatible tool by adding the `jar` files
    to the tool’s driver settings.
 4. As an administrator, enable the Proxy Driver in **Settings -> Administration -> Server Configuration -> DBeaver Proxy
@@ -76,9 +82,9 @@ Use the following driver class name - `com.dbeaver.jdbc.upd.driver.UPDDriver`.
 
 Currently, the driver supports only basic queries and database operations. It does not yet support:  
 
+- Opening more than five connections.
 - Editing **date/time values**.
 - Performing **dump/restore operations**.
 - Switching **schemas**.
 - Handling **special data types** (e.g., `timestamp`, `arrays`).
 - Executing **complex queries** (e.g., `JOIN` operations).
-- Opening more than five connections.
