@@ -6,7 +6,7 @@
 - [Steps](#steps)
 <!-- END doctoc -->
 
-To connect [Tableau](https://www.tableau.com/) to a database via the [DBeaver Proxy Driver](Dbeaver-Proxy-driver),
+To connect [Tableau](https://www.tableau.com/) to a database via the [DBeaver Proxy Driver](DBeaver-Proxy-driver),
 follow these steps:
 
 #### Prerequisites
@@ -25,7 +25,7 @@ Before you start, ensure you have:
 
    ![](images/drivers_management/tableau-connection.png)
 
-3. Enter the [JDBC URL](Dbeaver-Proxy-driver#jdbc-url), choose the database **dialect**, and enter your database **username and password**.
+3. Enter the [JDBC URL](DBeaver-Proxy-driver#jdbc-url), choose the database **dialect**, and enter your database **username and password**.
    **Example JDBC URL:**  
    ```
    jdbc:dbeaver-upd:your-domain.com:443:Shared:postgres-jdbc-194f450b17f-63a1de2f34b44deb

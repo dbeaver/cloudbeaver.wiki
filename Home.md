@@ -109,7 +109,7 @@ Out-of-the-box CloudBeaver offers:
    * [Query History](Query-History) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
    * [Resource Manager](Resource-Manager)
    * [Session Manager](Session-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-   * [Dbeaver Proxy driver](Dbeaver-Proxy-driver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+   * [DBeaver Proxy driver](DBeaver-Proxy-driver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
      * [Connect Tableau to a database using DBeaver Proxy Driver](Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 
 * ## Databases 
