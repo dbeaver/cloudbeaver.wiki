@@ -26,7 +26,7 @@ It is useful for:
 
 ### Set up DBeaver Proxy Driver
 
-1. Download the driver (link coming soon).
+1. [Download the driver](https://github.com/dbeaver/jdbc-driver-upd/releases/).
 2. Add the driver to your tool. You can configure the Proxy Driver in any JDBC-compatible tool by adding the `jar` files
    to the tool’s driver settings.
 4. As an administrator, enable the Proxy Driver in **Settings -> Administration -> Server Configuration -> DBeaver Proxy
