@@ -63,7 +63,7 @@ but takes priority, meaning its settings will override those in `cloudbeaver.con
         expireSessionAfterPeriod: "${CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD:1800000}",
         develMode: "${CLOUDBEAVER_DEVEL_MODE:true}",
         productSettings: {
-            "core.localization.localization": "${CLOUDBEAVER_CORE_LOCALIZATION:en}",
+            "core.localization.language": "${CLOUDBEAVER_CORE_LOCALIZATION:en}",
             "core.theming.theme": "${CLOUDBEAVER_CORE_THEMING_THEME:light}",
             "plugin.log-viewer.disabled": "${CLOUDBEAVER_LOG_VIEWER_DISABLED:false}",
             "plugin.log-viewer.logBatchSize": "${CLOUDBEAVER_LOG_VIEWER_LOG_BATCH_SIZE:2}",

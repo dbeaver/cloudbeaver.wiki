@@ -30,9 +30,10 @@ CloudBeaver supports a wide range of databases, including relational, NoSQL, and
 - SQL Server
 - SQLite
 - Trino
+
 **CloudBeaver Enterprise and AWS Editions** include all databases supported in the Community Edition and additional
 databases for broader compatibility:
-<!-- PRO versions: [EE, AWS, TE] start -->
+
 - Altibase
 - Apache Arrow
 - Apache Calcite Avatica
@@ -43,6 +44,7 @@ databases for broader compatibility:
 - CUBRID
 - Cache
 - ClickHouse (Legacy)
+- Cloudberry
 - CloudSQL - MySQL
 - CloudSQL - PostgreSQL
 - CloudSQL - SQL Server
@@ -162,4 +164,3 @@ databases for broader compatibility:
 - Timestream
 - XLSX
 - Yugabyte CQL
-<!-- PRO versions: [EE, AWS, TE] end -->

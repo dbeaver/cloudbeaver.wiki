@@ -26,7 +26,7 @@ the [main server configuration file](Server-configuration#main-server-configurat
 
 ```JSONC
 productSettings: {
-    "core.localization.localization": "${CLOUDBEAVER_CORE_LOCALIZATION:en}",
+    "core.localization.language": "${CLOUDBEAVER_CORE_LOCALIZATION:en}",
     "core.theming.theme": "${CLOUDBEAVER_CORE_THEMING_THEME:light}",
     "plugin.log-viewer.disabled": "${CLOUDBEAVER_LOG_VIEWER_DISABLED:false}",
     "plugin.log-viewer.logBatchSize": "${CLOUDBEAVER_LOG_VIEWER_LOG_BATCH_SIZE:2}",
@@ -44,7 +44,7 @@ productSettings: {
 
 | Name                             | Environment variable             | Description                         | Allowed values                                   |
 |----------------------------------|----------------------------------|-------------------------------------|--------------------------------------------------|
-| `core.localization.localization` | `CLOUDBEAVER_CORE_LOCALIZATION`  | Default language for the interface. | See [Languages](Local-Preferences#interface). |
+| `core.localization.language` | `CLOUDBEAVER_CORE_LOCALIZATION`  | Default language for the interface. | See [Languages](Local-Preferences#interface). |
 | `core.theming.theme`             | `CLOUDBEAVER_CORE_THEMING_THEME` | Default application theme.          | See [Themes](Local-Preferences#interface).    |
 
 #### Log viewer

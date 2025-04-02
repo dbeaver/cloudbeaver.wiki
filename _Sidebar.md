@@ -4,10 +4,11 @@
 #### CloudBeaver Documentation
 
 #### User Guide  
-
-- [Application overview](CloudBeaver-overview)
-- [License Management](License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- [Demo Server](Demo-Server)
+- Getting started
+   - [Application overview](CloudBeaver-overview)
+   - [License Management](License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+   - [Demo Server](Demo-Server)
+   - [FAQ](FAQ)
 - Administration
    - [Server configuration](Server-configuration-administration)
    - [Create Connection](Create-Connection)

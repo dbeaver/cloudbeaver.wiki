@@ -26,6 +26,7 @@ Out-of-the-box CloudBeaver offers:
   * [Application overview](CloudBeaver-overview)
   * [License Management](License-Management) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
   * [Demo Server](Demo-Server)
+  * [FAQ](FAQ)
 
 * ## Administration 
   * [Server configuration](Server-configuration-administration)

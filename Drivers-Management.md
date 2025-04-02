@@ -92,7 +92,11 @@ download them.
 
    > **Warning:** Changing the driver class will delete the existing driver.  
 
-3. Click **Save**.  
+3. Go to the **Libraries** tab to manage driver files:
+   - Remove old files.
+   - Upload new ones.
+
+4. Click **Save**.
 
 ![](images/drivers_management/driver-editing.png)
 
