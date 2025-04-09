@@ -140,6 +140,7 @@ Out-of-the-box CloudBeaver offers:
      * [Data Export](Product-settings-data-export)
      * [ERD](Product-settings-erd)
      * [Connections](Product-settings-connections)
+  * [Log customization](Log-customization)
   * [Command line parameters](Command-line-parameters)
   * [Local Preferences](Local-Preferences)
   * ### API 

@@ -55,7 +55,7 @@ productSettings: {
 | `plugin.log-viewer.logBatchSize`  | `CLOUDBEAVER_LOG_VIEWER_LOG_BATCH_SIZE`  | Number of log entries retrieved per request. | Integer         |
 | `plugin.log-viewer.maxLogRecords` | `CLOUDBEAVER_LOG_VIEWER_MAX_LOG_RECORDS` | Maximum number of log records stored.        | Integer         |
 
-> For more details on logging, see [Log viewer](Log-Viewer).
+> For details on customizing logging level and pattern, see [Log customization](Log-customization).
 
 #### SQL editor
 

@@ -109,6 +109,7 @@
 - [Domain manager](Domain-Manager) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
 - [Product configuration parameters](Product-configuration-parameters)
 - [Command line parameters](Command-line-parameters)
+- [Log customization](Log-customization)
 - [Local Preferences](Local-Preferences)
 - API
   - [Server API explorer](Server-API-explorer)

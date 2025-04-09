@@ -1,18 +1,41 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Log Viewer](#log-viewer)
+- [Overview](#overview)
+- [Open the Log Viewer](#open-the-log-viewer)
+- [View log details](#view-log-details)
+- [Disable log viewer for users](#disable-log-viewer-for-users)
 <!-- END doctoc -->
 
-## Log Viewer
-The Log Viewer shows user logs during a session. It can be opened via the Tools menu on the main page of the application.
 
-![Tools](https://github.com/dbeaver/cloudbeaver/assets/79170253/bc1ec917-2cdd-406c-a2a1-0e273d547eec)
+### Overview
 
+CloudBeaver supports viewing and analyzing user logs through the built-in **Log Viewer** tool. You can use it
+to quickly identify issues and get detailed error information.
 
-The Log Viewer contains the logs’ times and descriptions. If you want to see the full information about an error, click the error link. The error details will be displayed in a separate panel on the right.
+### Open the Log Viewer
 
-![Log Viewer](images/log_viewer.png)
+1. Go to the **Tools** menu on the top [toolbar](CloudBeaver-overview#toolbar).
+2. Select **Log Viewer**.
 
-> **Tip**: You can configure default logging settings for the server. For details,
-> see [Product settings parameters](Product-configuration-parameters).
+### View log details
+
+Logs appear with timestamps and brief descriptions. To get detailed info on a specific error:
+
+1. Click the error link in the log.
+2. View the detailed information in the panel displayed on the right.
+
+![](images/log_viewer.png)
+
+> **Tip**: You can customize the default logging settings for your server. For information on configuring logs,
+> see [Product settings parameters](Product-configuration-parameters#log-viewer).
+
+### Disable log viewer for users
+
+To prevent users from viewing logs:
+
+1. Open **Settings -> Administration -> Global preferences**.
+2. Under **Tools**, select **Disable log viewer**.
+3. Save your changes.
+
+When enabled, all users won't have access to logs. Only administrators will retain access through the server.

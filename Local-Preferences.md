@@ -87,9 +87,9 @@ Upon accessing the preference page, you will encounter the following settings fo
 
 #### Logger
 
-| Setting                     | Description                                                                             | Admin only |
-|-----------------------------|-----------------------------------------------------------------------------------------|------------|
-| **Enable detailed logging** | Enables detailed logging of GraphQL queries in the server log, including all variables. | Yes        |
+| Setting                     | Description                                                                             | Admin only | Additional articles                                                                                                            |
+|-----------------------------|-----------------------------------------------------------------------------------------|------------|--------------------------------------------------------------------------------------------------------------------------------|
+| **Enable detailed logging** | Enables detailed logging of GraphQL queries in the server log, including all variables. | Yes        | - [Log customization](Log-customization) </br> - [Log viewer configuration](Product-configuration-parameters#log-viewer) |
 
 <!-- PRO versions: [EE, AWS, TE] start -->
 #### Diagram
