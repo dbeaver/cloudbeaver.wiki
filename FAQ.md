@@ -43,11 +43,11 @@ To check logs for errors or connection issues:
 - In the UI: go to **Tools → [Log Viewer](Log-Viewer)**.
 - On the server: use Docker logs.
 
-    Example:
-    ```sh
-    docker compose ps  # find service name
-    docker compose logs <service_name> >> logs.txt
-    ```
+Example:
+```sh
+docker compose ps  # find service name
+docker compose logs <service_name> >> logs.txt
+```
 
 > **Tip**: If the server won’t start after an update, run `docker compose ps -a` to list all containers (even stopped
 > ones).
