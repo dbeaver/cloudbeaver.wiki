@@ -19,8 +19,6 @@ Back-end parts depend on [DBeaver](https://github.com/dbeaver/dbeaver).
 DBeaver is a multiplatform desktop application. It is also based on OSGI/Eclipse.  
 CloudBeaver uses a "headless" part of it - everything related to database connectivity and project management.
 
-> **Tip:** For information on building and deploying, see [Build and Deploy](Build-and-deploy).
-
 ## Libraries
 
 - [Equinox](https://www.eclipse.org/equinox/) as OSGi container.
@@ -33,4 +31,4 @@ CloudBeaver uses a "headless" part of it - everything related to database connec
 ## Supported databases
 
 In the CloudBeaver Community we support only free and open-source databases. For more information,
-see [Supported databases](Supported-databases#supported-databases)
+see [Supported databases](Supported-databases)

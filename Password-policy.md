@@ -13,13 +13,12 @@
 This document provides guidelines for configuring the password policy in CloudBeaver. Administrators can define rules
 for user passwords to enhance security and comply with organizational requirements. These settings, applied globally,
 ensure passwords meet the specified standards during creation and update processes.
-
 > For more details on configuration, see the [CloudBeaver server configuration](Server-configuration).
 
 ### Example configuration
 
 The Password Policy configuration is located under the `server.sm` section of
-the [main server configuration file](Server-configuration#main-server-configuration).
+the main server configuration file.
 
 ```JSONC
 sm: {

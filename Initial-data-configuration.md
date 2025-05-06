@@ -12,15 +12,14 @@
 This document provides guidelines for configuring details about administrator credentials and
 predefined [teams](Teams#predefined-team-types) in the CloudBeaver, including their IDs, names, descriptions, and
 assigned permissions.
-
-> **Tip:** For more information on server configuration, see [Server Configuration](Server-configuration).
+> For more details on configuration, see the [CloudBeaver server configuration](Server-configuration).
 
 ### Example configuration
 
 The path to the initial data configuration file is specified in the `server.database.initialDataConfiguration` section
-of the [main server configuration file](Server-configuration#database-configuration).
+of the main server configuration file.
 
-> **Tip:** By default, the file is located at `/opt/cloudbeaver/conf/initial-data.conf`.
+> **Tip**: By default, the file is located at `/opt/cloudbeaver/conf/initial-data.conf`.
 
 ```JSONC
 {
@@ -54,4 +53,4 @@ of the [main server configuration file](Server-configuration#database-configurat
 | `description`    | Team description.                                                                                                                  |
 | `permissions`    | Permissions for the team. Only two roles are available: administrators and other users. To assign admin access, specify `"admin"`. |
 
-> **Note:** By default, admin configurations are not created automatically, but you can create them manually if needed.
+> **Note**: By default, admin configurations are not created automatically, but you can create them manually if needed.

@@ -32,9 +32,9 @@ authenticate users via specific HTTP header fields.
 
 To configure reverse proxy authentication, follow these steps:
 
-1) Open your `.cloudbeaver.runtime.conf` configuration file.
-2) Locate the `app` section within the file.
-3) Add a new entry to the `authConfigurations` array with the following structure:
+1. Open your `.cloudbeaver.runtime.conf` configuration file.
+2. Locate the `app` section within the file.
+3. Add a new entry to the `authConfigurations` array with the following structure:
 
 ```
   "app": {
@@ -68,12 +68,12 @@ To configure reverse proxy authentication, follow these steps:
 To configure reverse proxy authentication in the CloudBeaver using the graphical user
 interface (GUI), follow these steps:
 
-1) Log in as an administrator.
-2) Navigate to **Settings -> Server configuration** in the CloudBeaver interface.
-3) Click on the **+ Add** button to create a new authentication provider.
-4) In the Provider dropdown menu, select **Reverse Proxy**.
-5) Enter a unique identifier in the ID field and a name for the configuration in the **Configuration name** field.
-6) Click on **Save** to apply the changes.
+1. Log in as an administrator.
+2. Navigate to **Settings -> Server configuration** in the CloudBeaver interface.
+3. Click on the **+ Add** button to create a new authentication provider.
+4. In the Provider dropdown menu, select **Reverse Proxy**.
+5. Enter a unique identifier in the ID field and a name for the configuration in the **Configuration name** field.
+6. Click on **Save** to apply the changes.
 
 ![reverse proxy provider creation](images/authentication/reverse_proxy/reverse-proxy-identity-provider-creation.png)
 <!-- PRO versions: [EE, AWS, TE] end -->

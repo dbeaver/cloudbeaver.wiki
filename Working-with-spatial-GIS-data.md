@@ -19,22 +19,22 @@ understanding of spatial data, you can refer to this [detailed explanation](http
 CloudBeaver's support of spatial data covers the following databases:
 
 - PostgreSQL (PostGIS)
-- Greenplum <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- CockroachDB <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- Greenplum ![](images/commercial.png)
+- CockroachDB ![](images/commercial.png)
 - MySQL
 - MariaDB
 - SQLite (GeoPackage)
-- H2GIS <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- SAP HANA <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- H2GIS ![](images/commercial.png)
+- SAP HANA ![](images/commercial.png)
 - DuckDB
-- Redshift <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- Exasol <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- Altibase <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- BigQuery <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- Oracle <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- SQL Server <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- Snowflake <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-- AlloyDB <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- Redshift ![](images/commercial.png)
+- Exasol ![](images/commercial.png)
+- Altibase ![](images/commercial.png)
+- BigQuery ![](images/commercial.png)
+- Oracle ![](images/commercial.png)
+- SQL Server ![](images/commercial.png)
+- Snowflake ![](images/commercial.png)
+- AlloyDB ![](images/commercial.png)
 
 ### Spatial data viewer
 

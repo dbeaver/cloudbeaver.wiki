@@ -60,7 +60,7 @@ CloudBeaver supports deployment on major cloud platforms:
 
 CloudBeaver Community Edition can be deployed on various platforms and environments:
 
-- [Docker image](CloudBeaver-Community-deployment-from-docker-image)
-- [AWS Marketplace](CloudBeaver-Community-deployment-on-the-AWS-Marketplace)
-- [Google Cloud](CloudBeaver-Community-deployment-in-Google-Cloud)
-- [Microsoft Azure](CloudBeaver-Community-deployment-in-Microsoft-Azure)
+- [Docker image](https://github.com/dbeaver/cloudbeaver/wiki/CloudBeaver-Community-deployment-from-docker-image)
+- [AWS Marketplace](https://github.com/dbeaver/cloudbeaver/wiki/CloudBeaver-Community-deployment-on-the-AWS-Marketplace)
+- [Google Cloud](https://github.com/dbeaver/cloudbeaver/wiki/CloudBeaver-Community-deployment-in-Google-Cloud)
+- [Microsoft Azure](https://github.com/dbeaver/cloudbeaver/wiki/CloudBeaver-Community-deployment-in-Microsoft-Azure)

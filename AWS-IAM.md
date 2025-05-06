@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -63,7 +63,7 @@ the [official AWS IAM documentation](https://docs.aws.amazon.com/iam/).
    | **Account IDs**          | Enter AWS Account IDs, separated by commas. Only users from these accounts are allowed. |
    | **AWS session lifetime** | Specify the duration for the AWS session in seconds.                                    |
 
-> **Tip for Account IDs:** You can create entries for different Identity Providers for a more flexible configuration.
+    > **Tip for Account IDs:** You can create entries for different Identity Providers for a more flexible configuration.
 
 4. Click on the **Create** button.
 
@@ -76,11 +76,11 @@ the [official AWS IAM documentation](https://docs.aws.amazon.com/iam/).
    - If using credentials that change regularly, select `Temporary access keys`.
 
 3. Input your `Access Key` and `Secret Key` in the respective fields.
-   1. If you selected `Temporary access keys`, enter your `Session Token` in the additional field that appears.
+   - If you selected `Temporary access keys`, enter your `Session Token` in the additional field that appears.
    
 4. Confirm your details and click the `LOGIN` button to authenticate.
 
-   ![](images/authentication/aws_iam/aws-iam-authentication.png)
+    ![](images/authentication/aws_iam/aws-iam-authentication.png)
 
 > **Note**: To make databases available for users who log in via AWS IAM, the administrator must first add the desired
 > databases. This is done by navigating to **Connections -> Cloud Connections** and including them in the Database

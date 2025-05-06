@@ -1,5 +1,5 @@
 <!-- META products: [EE] -->
-**Note**: This deployment method is available in the [Enterprise](CloudBeaver-EE-Overview) edition only.
+> **Note**: This deployment method is available in the [Enterprise](CloudBeaver-Enterprise) edition only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -27,7 +27,7 @@ setting up CloudBeaver Enterprise on Ubuntu, macOS, and Windows.
 > For advanced configurations, such as system requirements, ssl configuration, or podman requirements, refer to
 > the [Advanced settings guide](https://github.com/dbeaver/cloudbeaver-deploy).
 
-> **Note:** CloudBeaver Enterprise's Docker Compose setup includes a pre-configured web service.
+> **Note**: CloudBeaver Enterprise's Docker Compose setup includes a pre-configured web service.
 
 #### Deploying with host networking
 
@@ -58,7 +58,7 @@ interface), use `docker-compose-host.yml`.
 
 3. Set up the `.env` file as described [here](#environment-file-configuration).
 
-   > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
+    > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
 
 4. Start the cluster:
    ```bash
@@ -67,8 +67,8 @@ interface), use `docker-compose-host.yml`.
 
 5. Access CloudBeaver Enterprise at `http://<server-ip>`.
 
-> **Tip:** Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
-> setup. For more details, see [Domain Manager](Domain-Manager).
+    > **Tip**: Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
+    > setup. For more details, see [Domain Manager](Domain-Manager).
 
 ### Installation on macOS
 
@@ -97,30 +97,30 @@ interface), use `docker-compose-host.yml`.
 
 1. Clone the deployment repository:
 
-   ```bash
-   git clone https://github.com/dbeaver/cloudbeaver-deploy
-   ```
+    ```bash
+    git clone https://github.com/dbeaver/cloudbeaver-deploy
+    ```
 
 2. Navigate to the CloudBeaver deploy directory:
 
-   ```bash
-   cd cloudbeaver-deploy
-   ```
+    ```bash
+    cd cloudbeaver-deploy
+    ```
 
 3. Set up the `.env` file as described [here](#environment-file-configuration).
 
-   > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
+    > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
 
 4. Start the cluster:
 
-   ```bash
-   docker-compose up -d
-   ```
+    ```bash
+    docker-compose up -d
+    ```
 
 5. Access CloudBeaver Enterprise at `http://<server-ip>`.
 
-> **Tip:** Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
-> setup. For more details, see [Domain Manager](Domain-Manager).
+    > **Tip**: Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
+    > setup. For more details, see [Domain Manager](Domain-Manager).
 
 ### Installation on Windows
 
@@ -129,44 +129,44 @@ interface), use `docker-compose-host.yml`.
 - Install Docker Desktop for Windows from [Docker website](https://docs.docker.com/desktop/install/windows-install/).
 - Install Git if it’s not already installed:
 
-  ```powershell
-  winget install --id Git.Git -e --source winget
-  ```
+    ```powershell
+    winget install --id Git.Git -e --source winget
+    ```
 - Verify the installations:
-  ```powershell
-  docker --version
-  docker-compose --version
-  git --version
-  ```
+    ```powershell
+    docker --version
+    docker-compose --version
+    git --version
+    ```
 
 #### Configuring and starting CloudBeaver Enterprise
 
 1. Clone the deployment repository:
 
-   ```powershell
-   git clone https://github.com/dbeaver/cloudbeaver-deploy
-   ```
+     ```powershell
+     git clone https://github.com/dbeaver/cloudbeaver-deploy
+     ```
 
 2. Navigate to the deployment directory:
 
-   ```powershell
-   cd cloudbeaver-deploy
-   ```
+    ```powershell
+    cd cloudbeaver-deploy
+    ```
 
 3. Set up the `.env` file as described [here](#environment-file-configuration).
 
-   > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
+    > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
 
 4. Start the cluster:
 
-   ```powershell
-   docker-compose up -d
-   ```
+    ```powershell
+    docker-compose up -d
+    ```
 
 5. Access CloudBeaver Enterprise at `http://<server-ip>`.
 
-> **Tip:** Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
-> setup. For more details, see [Domain Manager](Domain-Manager).
+    > **Tip**: Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
+    > setup. For more details, see [Domain Manager](Domain-Manager).
 
 ### Update CloudBeaver Enterprise
 
@@ -178,13 +178,14 @@ The `.env` file provides configuration settings for CloudBeaver Enterprise. Belo
 
 ### Docker Compose Variables
 
-| Variable                  | Description                                                                                                                                                             | Default value       |
-|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
-| `IMAGE_SOURCE`            | Defines the primary source of the Docker image.                                                                                                                         | `dbeaver`           |
-| `PODMAN_IMAGE_SOURCE`     | Sets the Podman image source.                                                                                                                                           | `docker.io/dbeaver` |
-| `COMPOSE_PROJECT_NAME`    | Defines the project name for Docker Compose.                                                                                                                            | `dbeaver`           |
-| `CLOUDBEAVER_VERSION_TAG` | Specifies the CloudBeaver version to use. See [Docker tags](CloudBeaver-release-cycles#docker-tags).                                                                 | `24.3.0`            |
-| `REPLICA_COUNT_EE`        | Specifies the number of replicas for Enterprise Edition. See [Docker Service Scale Documentation](https://docs.docker.com/engine/reference/commandline/service_scale/). | `1`                 |
+| Variable                  | Description                                                                                                                                                                   | Default value       |
+|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
+| `IMAGE_SOURCE`            | Defines the primary source of the Docker image.                                                                                                                               | `dbeaver`           |
+| `PODMAN_IMAGE_SOURCE`     | Sets the Podman image source.                                                                                                                                                 | `docker.io/dbeaver` |
+| `COMPOSE_PROJECT_NAME`    | Defines the project name for Docker Compose.                                                                                                                                  | `dbeaver`           |
+| `CLOUDBEAVER_VERSION_TAG` | Specifies the CloudBeaver version to use. See [Docker tags](CloudBeaver-release-cycles#docker-tags).                                                                       | `24.3.0`            |
+| `REPLICA_COUNT_EE`        | Specifies the number of replicas for Enterprise Edition. See [Docker Service Scale Documentation](https://docs.docker.com/engine/reference/commandline/service_scale/).       | `1`                 |
+| `PROXY_TYPE`              | Specifies the proxy server to use. Supported values: `nginx`, `haproxy`. For more details on configuring proxy server, see the [Proxy configuration](Proxy-Configuration). | `haproxy`           |
 
 ### CloudBeaver Configuration Variables
 
@@ -203,5 +204,3 @@ The `.env` file provides configuration settings for CloudBeaver Enterprise. Belo
 | `CLOUDBEAVER_QM_DB_SCHEMA`                               | Defines the schema used in the QM database.                                      | `qm`                                                                                     |
 | `CLOUDBEAVER_DMSVC_URL`                                  | Sets the URL of the Domain Manager service.                                      |                                                                                          |
 | `CLOUDBEAVER_RESTRICT_EXTERNAL_SERVICES_INVOCATION`      | Blocks outbound calls to the License Manager.                                    | `true`                                                                                   |
-
-> For more details on Server configuration, see [Server configuration](Server-configuration).

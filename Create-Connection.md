@@ -27,7 +27,7 @@ To establish a new connection, follow these steps:
     - Click the `+` button in the top menu.
     - Select **New Connection** from the dropdown options.
 
-   ![](images/connection_management/initiate-new-connection.png)
+    ![](images/connection_management/initiate-new-connection.png)
 
 2. Select the appropriate driver from the available options.
 
@@ -38,7 +38,7 @@ To establish a new connection, follow these steps:
 3. Enter all necessary details in the form fields provided. For detailed steps on filling out these fields, refer to
    the [section below](#configuring-connection-settings).
 
-   ![](images/connection_management/enter-details.png)
+    ![](images/connection_management/enter-details.png)
 
 4. Test the connection (optional):
     - Click the **Test** button to ensure the connection parameters are correct.
@@ -50,7 +50,7 @@ To establish a new connection, follow these steps:
     - To edit the connection details, click the context button next to the connection name and choose
      **Edit Connection**.
 
-   ![](images/connection_management/access-and-modify-connection.png)
+    ![](images/connection_management/access-and-modify-connection.png)
 
 #### Use the pre-configured connections
 
@@ -108,7 +108,7 @@ This table describes how credential options vary based on the project type:
 | **Keep alive (in seconds)** | Sets the interval in seconds for sending signals to keep the connection active. Set to `0` to disable.                                               |
 | **Auto commit**             | Automatically commits changes during a transaction if enabled. For more information, see [Auto and Manual commit](Auto-and-Manual-commit-modes)   |
 
-> **Note:** The number and type of connection properties are very dependent on the driver.
+> **Note**: The number and type of connection properties are very dependent on the driver.
 
 #### Additional settings
 
@@ -141,7 +141,7 @@ In the Community, Enterprise and AWS Editions, you can manage access permissions
 3. Complete the necessary fields based on the selected type of credentials.
 4. Go to **Access** tab, click **Edit**, check the box next to their names and click the **Add** button.
 
-   ![](images/connection_management/manage-access.png)
+    ![](images/connection_management/manage-access.png)
 
 To manage access permissions for a database, ensure the **Enable private connections** setting is configured correctly
 in the **Server configuration** settings:
@@ -150,7 +150,7 @@ in the **Server configuration** settings:
   Project settings to access the **Access** tab.
 - If **Enable private connections** is turned off, the **Access** tab is available by default.
 
-> **Note:** For Private projects, credentials saved during connection creating or database login are stored permanently
+> **Note**: For Private projects, credentials saved during connection creating or database login are stored permanently
 > for the current user. For Shared projects, credentials saved while creating a connection are available to all users
 > with access, but if saved during login, they are retained only for the current session.
 

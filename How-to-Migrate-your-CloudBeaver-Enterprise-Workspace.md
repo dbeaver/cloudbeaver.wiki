@@ -37,7 +37,7 @@ docker run --name cloudbeaver-ee --rm -ti -p 8978:8978 -v /var/cloudbeaver/works
 You will need to copy all files from the workspace. Make sure to transfer all files to the new location where you wish
 to migrate your CloudBeaver workspace.
 
-> **Tip:** For more details, see [Workspace location](Workspace-Location).  
+> **Tip**: For more details, see [Workspace location](Workspace-Location).  
 
 #### Step 3: Start the CloudBeaver EE server
 

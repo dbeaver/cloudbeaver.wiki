@@ -1,5 +1,5 @@
 <!-- META products: [EE] -->
-**Note**: This deployment method is available in the [Enterprise](CloudBeaver-EE-Overview) edition only.
+> **Note**: This deployment method is available in the [Enterprise](CloudBeaver-Enterprise) edition only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -27,14 +27,14 @@ Before you begin, make sure you have:
 - A **Google Cloud account** for accessing GCP services.
 - **Compute Engine** set up in your project. 
 
-> If you don’t have a GCP account, sign up on the [Google Cloud signup page](https://cloud.google.com/free).
+    > If you don’t have a GCP account, sign up on the [Google Cloud signup page](https://cloud.google.com/free).
 
 #### Permissions
 
 To deploy CloudBeaver in Google Cloud, you need certain permissions to create and manage resources
 like virtual machines, disks, and networks. Ensure you have the necessary permissions for your project.
 
-> **Tip:** For a full list of permissions and more information on how to manage them, see the
+> **Tip**: For a full list of permissions and more information on how to manage them, see the
 > official [Google Cloud Permissions documentation](https://cloud.google.com/iam/docs/permissions-reference).If you
 > don’t have the required permissions, contact your system administrator.
 
@@ -51,7 +51,7 @@ like virtual machines, disks, and networks. Ensure you have the necessary permis
     - Select **Virtual disk (VMDK, VHD)**, and in the **Virtual disk file** field, enter this URI:
       `cloudbeaver-ee-server/`. Click **BROWSE** and choose your version.
 
-> **Tip:** Replace `%version%` with the desired version number, such as `24-2-0`.
+    > **Tip**: Replace `%version%` with the desired version number, such as `24-2-0`.
 
 3. Click **Create**. The process may take up to 15 minutes.
 
@@ -100,17 +100,17 @@ gcloud beta compute instances create cloudbeaver-ee-server \
 You can customize the command as needed. For more details on using the Google Cloud CLI, see
 the [official documentation](https://cloud.google.com/sdk/gcloud/reference/beta/compute/instances/create).
 
-> **Tip:** Replace the `--image` URL with a different [version](#cloudbeaver-public-image-uris) if needed.
+> **Tip**: Replace the `--image` URL with a different [version](#cloudbeaver-public-image-uris) if needed.
 
 #### Start with CloudBeaver server setup
 
 1. After the instance is created, retrieve its external IP (needed for accessing the CloudBeaver server):
 
-```bash
-gcloud compute instances list --filter="name:cloudbeaver-ee-server" --format="get(networkInterfaces[0].accessConfigs[0].natIP)"
-```
+    ```bash
+    gcloud compute instances list --filter="name:cloudbeaver-ee-server" --format="get(networkInterfaces[0].accessConfigs[0].natIP)"
+    ```
 
-This command will return the `external-ip`, which you’ll need to begin the initial setup.
+    This command will return the `external-ip`, which you’ll need to begin the initial setup.
 
 2. Use the `external-ip` to start configuring and accessing the CloudBeaver interface.
 
@@ -118,13 +118,13 @@ This command will return the `external-ip`, which you’ll need to begin the ini
 
 4. You’ll be redirected to CloudBeaver’s initial configuration wizard to complete the setup.
 
-> **Tip:** For guidance on locating your instance's public IP address,
-> see [GCP: Viewing IP Addresses](https://cloud.google.com/compute/docs/instances/view-ip-address).
+    > **Tip**: For guidance on locating your instance's public IP address,
+    > see [GCP: Viewing IP Addresses](https://cloud.google.com/compute/docs/instances/view-ip-address).
 
 ### CloudBeaver public image URIs
 
 - `https://www.googleapis.com/compute/v1/projects/dbeaver-public/global/images/cloudbeaver-ee-ubuntu-%version%`
 - `https://www.googleapis.com/compute/v1/projects/dbeaver-public/global/images/cloudbeaver-ee-rhel-%version%`
 
-> **Tip:** Replace `%version%` with the desired version number, such as `24-2-0`. For more information on tags,
+> **Tip**: Replace `%version%` with the desired version number, such as `24-2-0`. For more information on tags,
 > see [CloudBeaver release cycles](CloudBeaver-release-cycles#docker-tags).

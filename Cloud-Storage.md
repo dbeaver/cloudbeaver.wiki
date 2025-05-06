@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -13,6 +13,8 @@
 **Cloud Storage** lets you manage files and work with `.sql` scripts in [Amazon S3](https://aws.amazon.com/s3/)
 and [Google Cloud Storage](https://cloud.google.com/storage/).
 
+![](images/cloud-storage/Cloud-storage.png)
+
 ### Configuration
 
 
@@ -24,8 +26,7 @@ and [Google Cloud Storage](https://cloud.google.com/storage/).
     * [Cloud (AWS)](AWS-Settings)
     * [Cloud (GCP)](Google-authentication)
 
-> **Tip**: Use preconfigured authentication, like [AWS OpenID](AWS-OpenID-Authentication), to simplify access. For
-> more details, see [Authentication methods](Authentication-methods).
+> **Tip**: Use preconfigured authentication, like [AWS OpenID](AWS-OpenID-Authentication), to simplify access.
 > In the CloudBeaver AWS Edition, you can use default instance credentials. For more details,
 > see [AWS Settings](AWS-Settings#aws-settings-for-default-instance-credentials).
 
@@ -33,8 +34,6 @@ and [Google Cloud Storage](https://cloud.google.com/storage/).
 
 After configuring your cloud provider, you can work with the data files. Navigate to **Tools -> Cloud Storage** to
 access it.
-
-![](images/cloud-storage/Cloud-storage.png)
 
 In the **Cloud Storage** you can manage files like in a regular file system. Right-click a file or folder to open the
 context menu and access options such as:

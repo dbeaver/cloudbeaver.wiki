@@ -57,7 +57,7 @@ To update existing translations, follow these steps:
 
 4. Commit your changes to your branch and push them back to your repository.
 
-> **Tip:** You can utilize the GitHub web interface to find the correct localization files by using the **Go to file**
+> **Tip**: You can utilize the GitHub web interface to find the correct localization files by using the **Go to file**
 > feature and searching for `en.` to display all relevant localization files.
 
 #### Special formatting considerations
@@ -73,7 +73,7 @@ To update existing translations, follow these steps:
 After pushing your changes to your fork, navigate back to your GitHub repository. Click on **Compare & pull request**
 to initiate the process. 
 
-> **Note:** Make sure to select the original (parent) repository's `devel` branch as the base branch, and your fork’s
+> **Note**: Make sure to select the original (parent) repository's `devel` branch as the base branch, and your fork’s
 > branch where you made changes as the compare branch. Follow the prompts to create a pull request to merge your changes
 > from your fork into the parent repository.
 

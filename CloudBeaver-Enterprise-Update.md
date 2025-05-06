@@ -12,14 +12,14 @@
 
 Keep your CloudBeaver Enterprise server up to date to access the latest features, improvements, and security patches.
 
-> **Warning:** Always [backup your workspace](CloudBeaver-Workspace-Backup) before updating. Downgrades are not
-> supported.
-
-> **Tip:** For detailed instructions, see
+> **Tip**: For detailed instructions, see
 > the [Docker CLI Documentation](https://docs.docker.com/reference/cli/docker/)
 > and [Docker Compose Documentation](https://docs.docker.com/reference/cli/docker/compose/).
 
 ### Update steps
+
+> **Warning:** Always [backup your workspace](CloudBeaver-Workspace-Backup) before updating. Downgrades are not
+> supported.
 
 #### Update Docker Compose
 

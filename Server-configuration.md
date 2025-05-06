@@ -24,7 +24,7 @@ This article provides a guide to configuring CloudBeaver, using the main server 
 (`cloudbeaver.conf`) and additional runtime settings. It explains how to set up various server parameters, including
 database connections, authentication settings, and resource quotas.
 
-> **Note:** Some configuration values support variables that can be set using command line arguments, optional settings
+> **Note**: Some configuration values support variables that can be set using command line arguments, optional settings
 > when running Docker Desktop, or defined within
 > the [Docker Compose file](https://docs.docker.com/compose/how-tos/environment-variables/best-practices/).
 
@@ -41,10 +41,10 @@ You can also set configuration options in another file: `/opt/cloudbeaver/worksp
 This is handy if you're using a shared Docker volume for the workspace. This file works the same as `cloudbeaver.conf`
 but takes priority, meaning its settings will override those in `cloudbeaver.conf`.
 
-> **Tip:** If you're using Docker, the `.cloudbeaver.runtime.conf` file can be especially useful for customizing
+> **Tip**: If you're using Docker, the `.cloudbeaver.runtime.conf` file can be especially useful for customizing
 > configurations across different containers easily.
 
-> **Note:** All paths can be absolute or relative to the server start directory (or current directory).
+> **Note**: All paths can be absolute or relative to the server start directory (or current directory).
 
 **Example configuration:**
 
@@ -292,7 +292,7 @@ the [Query manager database configuration documentation](Query-manager-database-
 ### Automatic server configuration
 
 When you start the CloudBeaver server for the first time, an administrator interface guides you through the server
-setup. However, in some cases—like when running in a Kubernetes environment—you might need to configure the server
+setup. However, in some cases-like when running in a Kubernetes environment-you might need to configure the server
 automatically.
 
 To set up the server automatically, specify the following parameters:

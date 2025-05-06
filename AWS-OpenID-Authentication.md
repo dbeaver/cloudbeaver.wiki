@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -81,9 +81,9 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
 
 1. With the AWS OpenID configuration now established, proceed to the login screen.
 
-2. Select the Federated authentication method, labeled with the **Configuration name** you specified.
+2. Select the Federated authentication method, labeled with the **Configuration name** you specified. 
 
-   ![](images/authentication/aws_openid/aws-openid-federated-method-authentication.png)
+    ![](images/authentication/aws_openid/aws-openid-federated-method-authentication.png)
 
 3. Clicking on this authentication method will redirect you to the **Sign in with Google** page.
 

@@ -93,21 +93,21 @@ To restore the PostgreSQL database:
 
 1. Copy the database dump file back to the PostgreSQL container:
 
-   ```bash
-   docker cp ./postgres_backup.sql $(docker-compose ps -q postgres):/postgres_backup.sql
-   ```
+    ```bash
+    docker cp ./postgres_backup.sql $(docker-compose ps -q postgres):/postgres_backup.sql
+    ```
 
 2. Restore the database inside the PostgreSQL container:
 
-   ```bash
-   docker-compose exec postgres psql -U postgres -f /postgres_backup.sql
-   ```
+    ```bash
+    docker-compose exec postgres psql -U postgres -f /postgres_backup.sql
+    ```
 
 3. Optionally, delete the dump file from the PostgreSQL container to free up space:
 
-   ```bash
-   docker-compose exec postgres rm /postgres_backup.sql
-   ```
+    ```bash
+    docker-compose exec postgres rm /postgres_backup.sql
+    ```
 
 #### Restore the workspace
 
@@ -115,14 +115,14 @@ To restore the workspace data:
 
 1. Copy the workspace backup file back to the container:
 
-   ```bash
-   docker cp /path/to/backup/location/backup.tgz $(docker-compose ps -q <service_name>)":/opt/cloudbeaver/backup.tgz"
-   ```
+    ```bash
+    docker cp /path/to/backup/location/backup.tgz $(docker-compose ps -q <service_name>)":/opt/cloudbeaver/backup.tgz"
+    ```
 
-   - Replace `/path/to/backup/location/` with the desired local destination.
+    - Replace `/path/to/backup/location/` with the desired local destination.
 
 2. Extract the backup in the container:
 
-   ```bash
-   docker-compose exec <service_name> tar -xvf /var/backups/backup.tgz -C /opt/cloudbeaver/workspace/
-   ```
+    ```bash
+    docker-compose exec <service_name> tar -xvf /var/backups/backup.tgz -C /opt/cloudbeaver/workspace/
+    ```

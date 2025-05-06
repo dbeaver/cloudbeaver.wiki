@@ -22,36 +22,36 @@ legacy protocols (e.g., TLS 1.0), modifying cryptographic algorithms, or adjusti
 2. Modify the required security properties. For example, to enable `TLS 1.0` (which is disabled by default), remove
    `TLSv1` from `jdk.tls.disabledAlgorithms` value:
 
-   - Default setting (TLS 1.0 is disabled):
+    - Default setting (TLS 1.0 is disabled):
 
-   ```properties
-   jdk.tls.disabledAlgorithms=SSLv3, TLSv1, TLSv1.1, DTLSv1.0, RC4, DES, \
-   MD5withRSA, DH keySize < 1024, EC keySize < 224, 3DES_EDE_CBC, anon, NULL, \
-   ECDH
-   ```
+    ```properties
+    jdk.tls.disabledAlgorithms=SSLv3, TLSv1, TLSv1.1, DTLSv1.0, RC4, DES, \
+    MD5withRSA, DH keySize < 1024, EC keySize < 224, 3DES_EDE_CBC, anon, NULL, \
+    ECDH
+    ```
 
-   - Updated setting (TLS 1.0 is enabled):
+    - Updated setting (TLS 1.0 is enabled):
 
-   ```properties
-   jdk.tls.disabledAlgorithms=SSLv3, TLSv1.1, DTLSv1.0, RC4, DES, \
-   MD5withRSA, DH keySize < 1024, EC keySize < 224, 3DES_EDE_CBC, anon, NULL, \
-   ECDH
-   ```
+    ```properties
+    jdk.tls.disabledAlgorithms=SSLv3, TLSv1.1, DTLSv1.0, RC4, DES, \
+     MD5withRSA, DH keySize < 1024, EC keySize < 224, 3DES_EDE_CBC, anon, NULL, \
+    ECDH
+    ```
 
     You can modify other properties in the same way.
 
 3. Map the file in the container.
 
-   Ensure the custom file is accessible inside the container where Java runs. In a Dockerized environment, map
+    - Ensure the custom file is accessible inside the container where Java runs. In a Dockerized environment, map
    it to a known location.
    
-   Update your `docker-compose.yml` file with the following lines to place the file inside the `cloudbeaver` container:
+    - Update your `docker-compose.yml` file with the following lines to place the file inside the `cloudbeaver` container:
 
-   ```yaml
-   volumes:
-     - ./java_custom.secure.properties:/location//java.secure.properties
-   environment:
-     - JAVA_OPTS="-Djava.security.properties=/location/with/java.secure.properties"
-   ```
+    ```yaml
+    volumes:
+      - ./java_custom.secure.properties:/location//java.secure.properties
+    environment:
+      - JAVA_OPTS="-Djava.security.properties=/location/with/java.secure.properties"
+     ```
 
 4. Restart the CloudBeaver to apply the changes.

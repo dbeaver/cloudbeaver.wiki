@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -82,7 +82,7 @@ When working with a folder containing multiple XLSX files, CloudBeaver organizes
 | Subfolder files         | Schema named after the subfolder |
 | Files in deeper folders | Ignored                          |
 
-> **Note:** Each file becomes a schema, and each sheet in a file becomes a table in that schema.
+> **Note**: Each file becomes a schema, and each sheet in a file becomes a table in that schema.
 
 If your folder looks like this:
 
@@ -119,7 +119,7 @@ CloudBeaver will create:
   - `yearly.2023`  
   - `yearly.2024`
 
-> **Tip:** To focus on specific files, consider selecting individual files or folders when configuring the connection.
+> **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.
 
 #### Internal database
 

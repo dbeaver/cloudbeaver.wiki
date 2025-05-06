@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -21,7 +21,7 @@ The Query Manager in CloudBeaver is an administrative tool that allows only admi
 queries executed within the system. It provides comprehensive details on the execution statistics, such as duration,
 number of rows affected, and the outcome of each query.
 
-> **Tip:** For more information on how to adjust Query Manager settings through the configuration file,
+> **Tip**: For more information on how to adjust Query Manager settings through the configuration file,
 > see [Query Manager configuration](Query-manager-database-configuration).
 
 To access the **Query Manager**, navigate to **Settings -> Administration** and select the **Query Manager** tab.

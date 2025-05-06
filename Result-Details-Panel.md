@@ -11,7 +11,7 @@
 The Result details panel provides you with information about the execution of a `SELECT` query. To open the panel, click
 the **Result Details** button on the right-hand side of the **Data tab**. 
 
-> **Note:** This panel is specific to BigQuery and provides details that help in monitoring query costs.
+> **Note**: This panel is specific to BigQuery and provides details that help in monitoring query costs.
 
 ![](images/panels/result-details/result-details-panel.png)
 

@@ -18,8 +18,8 @@ This initial experience allows you to explore the software using pre-configured 
 Access the demo server at [https://demo.cloudbeaver.io](https://demo.cloudbeaver.io). The server comes pre-installed
 with the following databases:
 
+- MariaDB
 - MongoDB
-- MySQL
 - PostgreSQL
 - SQLite
 
@@ -34,7 +34,7 @@ features using one of these methods:
 - [Deploy in Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud)
 - [Deploy on Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure)
 
-> **Note:** An Enterprise license is required to deploy a custom server instance. For more details,
+> **Note**: An Enterprise license is required to deploy a custom server instance. For more details,
 > see [CloudBeaver licensing](License-Management).
 
 ### Security

@@ -36,7 +36,7 @@ CloudBeaver supports multiple output formats for data export:
 - **SQL**.
 - **TXT**.
 - **XML**.
-- **Parquet**. <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
+- **Parquet**. ![](images/commercial.png)
 - **XLSX**.
 - **HTML**.
 
@@ -46,32 +46,32 @@ To export data from CloudBeaver, follow these steps:
 
 1. Choose the table you wish to export. 
 
-   ![](images/export/choose-the-table-you-want-to-export.png)
+    ![](images/export/choose-the-table-you-want-to-export.png)
    
-   > You can initiate an export also from the Database Navigator, Data Editor after querying data, or directly
-   > from the ResultSet in the SQL Editor.
+    > You can initiate an export also from the Database Navigator, Data Editor after querying data, or directly
+    > from the ResultSet in the SQL Editor.
 
-2. Select your desired format from the available options.
+2. Select your desired format from the available options. 
 
-   ![](images/export/select-your-desired-format.png)
+    ![](images/export/select-your-desired-format.png)
 
 3. Set the necessary configuration options based on the format you have selected.  Each format may
-   have [specific configuration settings](#specific-configuration-settings) that can be adjusted to meet your needs.
+   have [specific configuration settings](#specific-configuration-settings) that can be adjusted to meet your needs. 
 
-   ![](images/export/set-the-necessary-configuration-options.png)
+    ![](images/export/set-the-necessary-configuration-options.png)
 
 4. Once you have set the necessary configuration options for your selected format, move to the "Output" tab to configure
    the additional settings.
 
-   ![](images/export/output-export-settings.png)
-
-   | Setting name | Description                                                              |
-   |--------------|--------------------------------------------------------------------------|
-   | Encoding     | Set the character encoding for the exported file.                        |
-   | Insert BOM   | Choose whether to include a Byte Order Mark in the file.                 |
-   | Compression  | Specifies if the export file should be compressed into a `.zip` archive. |
-
-   After configuring the settings, click on **Export** to initiate the export process.
+    ![](images/export/output-export-settings.png)
+   
+    | Setting name | Description                                                              |
+    |--------------|--------------------------------------------------------------------------|
+    | Encoding     | Set the character encoding for the exported file.                        |
+    | Insert BOM   | Choose whether to include a Byte Order Mark in the file.                 |
+    | Compression  | Specifies if the export file should be compressed into a `.zip` archive. |
+   
+    After configuring the settings, click on **Export** to initiate the export process.
 
 5. Once you click the **Export** button, a pop-up dialog titled "File is Ready to Download" will appear. You can cancel
    the process by clicking **Cancel** or proceed with the download by clicking **Download**. Selecting **Download** will

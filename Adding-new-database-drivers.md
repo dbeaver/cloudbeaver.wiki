@@ -28,6 +28,7 @@ Thus, you cannot add a driver which is not configured in some DBeaver plugins.
 
 Out of the box, DBeaver supports more than 50 different database drivers. Some of them are pre-configured in CloudBeaver Community Edition as well, and some are not.  
 Generally, adding a new driver in CloudBeaver Community Edition consists of two steps:
+
 1. Add driver in DBeaver
 2. Configure this driver in CloudBeaver Community Edition
 
@@ -111,13 +112,14 @@ These two lines configure the driver for these two different situations. If you 
 ### Testing and contributing (optional)
 
 After you add your new driver in plugin.xml, you must be able to connect to your database in DBeaver UI by choosing your new driver in the new connection wizard:
+
 - Build the DBeaver desktop app (run `mvn clean package` in the root folder).
 - Run the dbeaver executable in the product/standalone/target/products/.../dbeaver folder (path differs for different OSes).
 - Open the "New Connection" wizard. Configure your connection and click the "Test Connection" button.
 
 If everything is fine then you can create a Pull Request and contribute your changes in the main DBeaver repository. This part is optional, you can leave everything in your local version or your forked version of DBeaver. In this case, you will need to fix the CloudBeaver Community Edition build script (the default build script uses the main dbeaver repository as a platform source code).
 
-> **Tip:** For detailed guidelines, see [Contribution Guide](https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code).
+> **Tip**: For detailed guidelines, see [Contribution Guide](https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code).
 
 ## Adding drivers in CloudBeaver Community Edition
 

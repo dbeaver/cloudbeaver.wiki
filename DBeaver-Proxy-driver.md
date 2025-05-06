@@ -1,5 +1,5 @@
 <!-- META products: [EE, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -65,10 +65,12 @@ Where:
 
 ##### Properties  
 
-**API token authentication:**  
+**API token authentication:**:
+
 - `dbeaver.token`: The Proxy Driver requires an [Access token](Generate-API-access-token) for authentication.
 
-**User/password authentication:**  
+**User/password authentication:**:
+
 - `dbeaver.user`: Specifies the username for authentication.  
 - `dbeaver.password`: Specifies the password for authentication.  
 

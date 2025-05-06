@@ -12,13 +12,12 @@
 This document provides guidelines for configuring the Query Manager database in CloudBeaver.
 
 > For more information on Query Manager, see [Query Manager](Query-Manager).
-
 > For more details on configuration, see the [CloudBeaver server configuration](Server-configuration).
 
 ### Example configuration
 
 The Query Manager database configuration is located under the `qm` section of
-the [main server configuration file](Server-configuration#main-server-configuration).
+the main server configuration file.
 
 ```JSONC
 qm: {

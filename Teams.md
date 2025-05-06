@@ -36,7 +36,7 @@ To create a new team, follow these steps:
 | **Team Name**                    | The name of the team.                                       |                                                                                              |
 | **Description**                  | A brief description of the team and its purpose.            |                                                                                              |
 | **Permissions**                  | Specifies the level of access the team has.                 | **Admin Full Access** checkbox provides complete access to CloudBeaver configuration.        |
-| **Parameters** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> | Additional parameters based on the authentication provider. | Read more about [Integration with Identity Providers](#integration-with-identity-providers). |
+| **Parameters** ![](images/commercial.png) | Additional parameters based on the authentication provider. | Read more about [Integration with Identity Providers](#integration-with-identity-providers). |
 
 > **Note**: The **Parameters** section is available in [Enterprise](CloudBeaver-Enterprise)
 > and [AWS](AWS-Overview) editions only and becomes accessible when configuring
@@ -51,7 +51,7 @@ CloudBeaver includes two predefined Team types:
 | `admin` | Members of this Team have full administrative privileges within CloudBeaver.                                                       |
 | `user`  | This Team is for regular users. Administrators assign access to databases (in **Team Edition**, access to projects) to this team.  |
 
-> **Tip:** Administrators can configure the predefined types in the Server Settings. For more information,
+> **Tip**: Administrators can configure the predefined types in the Server Settings. For more information,
 > see [Initial data configuration](Initial-data-configuration).
 
 <!-- PRO versions: [EE, AWS, TE] start -->

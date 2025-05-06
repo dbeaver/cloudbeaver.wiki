@@ -24,11 +24,9 @@ save them as files, and reuse them later.
 To start working with the SQL Editor, you have two options:
 
 1. **Create a new SQL script**:
-   - click **Open SQL Editor** button in the top toolbar. 
+      - click **Open SQL Editor** button in the top toolbar. 
 
-
-> For more information about toolbar, see [Toolbar in CloudBeaver](CloudBeaver-overview#toolbar).
-
+    > For more information about toolbar, see [Toolbar in CloudBeaver](CloudBeaver-overview#toolbar).
 
 2. **Open recent SQL script**:
     - Select **Tools -> Show scripts** from the top toolbar.
@@ -66,7 +64,7 @@ The Toolbar in the SQL Editor is equipped with various buttons:
 | **Execute SQL script**               | ![](images/sql_editor/toolbar_buttons/execute-sql-script.png)               | Executes all SQL statements in the script panel.                      |                                                       |
 | **Explain execution plan**           | ![](images/sql_editor/toolbar_buttons/explain-execution-plan.png)           | Provides a detailed explanation of the SQL execution plan.            | [Query Execution Plan](Query-Execution-Plan)       |
 | **Show server output**               | ![](images/sql_editor/toolbar_buttons/show-server-output.png)               | Displays the server-side output, specific to the database being used. | [Server Output](Server-Output)                     |
-| **AI prompt** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>      | ![](images/sql_editor/toolbar_buttons/ai-promt.png)                         | Generates SQL code based on natural language prompts.                 | [AI Smart Assistance](AI-Smart-Assistance)         |
+| **AI prompt** ![](images/commercial.png)      | ![](images/sql_editor/toolbar_buttons/ai-promt.png)                         | Generates SQL code based on natural language prompts.                 | [AI Smart Assistance](AI-Smart-Assistance)         |
 | **Save as script**                   | ![](images/sql_editor/toolbar_buttons/save-as-script.png)                   | Saves the current SQL script to a file.                               | [Saving Scripts](Resource-Manager#saving-a-script) |
 | **Format SQL script**                | ![](images/sql_editor/toolbar_buttons/format-sql-script.png)                | Formats the SQL script.                                               | [Formatting Guide](SQL-Formatting)                 |
 | **Download SQL script**              | ![](images/sql_editor/toolbar_buttons/download-sql-script.png)              | Downloads the SQL script to the local machine.                        |                                                       |
@@ -113,21 +111,20 @@ or **Settings -> Administration -> Global Preferences**.
 | **Use long object names (schema/catalog)** | Includes schema or catalog details in table names for clarity.    |
 
 ### Active database
-
 You can change the connection linked to the current SQL editor or switch the active database/schema from
 the [main toolbar](CloudBeaver-overview#toolbar), without losing your SQL query.
 
 - To change the connection, click **Active datasource**, then select the required connection from the connections tree.
 
-  ![](images/sql_editor/Active-Connection-change.png)
+    ![](images/sql_editor/Active-Connection-change.png)
 
 - To change the active database or schema, click **Active catalog/schema**, then select the required schema from the
   dropdown list.
 
-  ![](images/sql_editor/Active-Schema-Change.png)
+    ![](images/sql_editor/Active-Schema-Change.png)
 
 > **Tip**: To quickly link the SQL editor to the connection currently in focus in
-> the [Database Navigator](Database-Navigator) (any object in the connection—table, folder, etc.), click **Link with
+> the [Database Navigator](Database-Navigator) (any object in the connection-table, folder, etc.), click **Link with
 > editor** ![](images/navigator_toolbar/link-with-editor-button.png) or press <kbd>CTRL + SHIFT + ,</kbd> 
 > (<kbd>CMD + SHIFT + ,</kbd> for macOS).
 

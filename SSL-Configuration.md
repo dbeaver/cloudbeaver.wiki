@@ -21,26 +21,26 @@ CloudBeaver supports the ability to establish connections using Secure Socket La
 3. Enable the checkbox **Enable SSL**
 4. Configure the required settings:
 
-| Parameter                                    | Description                                            |
-|----------------------------------------------|--------------------------------------------------------|
-| **CA Certificate**                           | Path to the Certificate Authority (CA) certificate.    |
-| **Client Certificate**                       | Path to the client's public key certificate.           |
-| **Client Private Key**                       | Path to the client's private key.                      |
-| **SSL Mode**                                 | Desired security level for SSL.                        |
-| **SSL Factory**                              | Provide SSLSocketFactory factory class name.           |
-| **Cipher Suites (optional)**                 | Specify a comma-separated cipher suites list to use.   |
-| **Skip host name validation**                | Whether to bypass hostname validation.                 |
-| **Use self signed certificate (non-secure)** | Acceptance of self-signed certificates.                |
-| **Force TLS 1.2**                            | Enforce using TLS version 1.2.                         |
-| **Verify server certificate**                | Ensures the server certificate is valid.               |
-| **Allow public key retrieval**               | Allows the retrieval of the server's public key.       |
-
-> **Note**: The availability of these parameters can vary depending on the database.
+    | Parameter                                    | Description                                            |
+    |----------------------------------------------|--------------------------------------------------------|
+    | **CA Certificate**                           | Path to the Certificate Authority (CA) certificate.    |
+    | **Client Certificate**                       | Path to the client's public key certificate.           |
+    | **Client Private Key**                       | Path to the client's private key.                      |
+    | **SSL Mode**                                 | Desired security level for SSL.                        |
+    | **SSL Factory**                              | Provide SSLSocketFactory factory class name.           |
+    | **Cipher Suites (optional)**                 | Specify a comma-separated cipher suites list to use.   |
+    | **Skip host name validation**                | Whether to bypass hostname validation.                 |
+    | **Use self signed certificate (non-secure)** | Acceptance of self-signed certificates.                |
+    | **Force TLS 1.2**                            | Enforce using TLS version 1.2.                         |
+    | **Verify server certificate**                | Ensures the server certificate is valid.               |
+    | **Allow public key retrieval**               | Allows the retrieval of the server's public key.       |
+    
+    > **Note**: The availability of these parameters can vary depending on the database.
 
 5. If all other necessary connection settings are configured, complete the setup by clicking **Finish**, or test the
    configuration by clicking **Test Connection** to ensure that SSL is functioning correctly.
 
-> **Tip:** To avoid entering credentials every time, enable the **Save credentials for the current user** option.
+> **Tip**: To avoid entering credentials every time, enable the **Save credentials for the current user** option.
 > Depending on the connection type, the checkbox name may vary. For more details,
 > see [Credential saving options](Create-Connection#credential-saving-options).
 
@@ -51,7 +51,7 @@ This approach allows access to additional or driver-specific SSL options that ma
 
 1. Select the **Driver properties** tab within the **Connection settings**.
 
-   ![](images/network/ssl/ssl-driver-properties-configuration.png)
+    ![](images/network/ssl/ssl-driver-properties-configuration.png)
 
 2. Look for properties prefixed with `ssl`, such as `sslResponseTimeout`, `sslfactoryarg`, `sslhostnameverifier`, etc.
    Configure the necessary properties according to your database and server requirements.
@@ -82,6 +82,5 @@ docker compose restart
 Read more about [CloudBeaver deployment](CloudBeaver-Deployment).
 
 
-For more details on configuration, see [Server configuration](Server-configuration#main-server-configuration).
 
 > **Note**: Only certificates are imported, not private keys.

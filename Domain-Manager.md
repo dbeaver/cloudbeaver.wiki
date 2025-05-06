@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -41,22 +41,22 @@ In addition to the domain, you receive an SSL certificate, automatically renewed
 To automatically generate a domain for your web server within the local network using a Let's Encrypt certificate,
 follow these steps:
 
-1) Navigate to the **Domain Manager** tab during the initial server configuration.
+1. Navigate to the **Domain Manager** tab during the initial server configuration.
 
-2) Click the **Generate Automatically** button.
+2. Click the **Generate Automatically** button.
 
-3) Fill in the necessary fields as detailed in the [table](#configuration-fields) below.
+3. Fill in the necessary fields as detailed in the [table](#configuration-fields) below.
 
-4) Submit your settings and wait for the domain registration to complete. 
+4. Submit your settings and wait for the domain registration to complete. 
 
-5) Once the domain is active, you will be redirected to your server at the newly constructed domain,
+5. Once the domain is active, you will be redirected to your server at the newly constructed domain,
    `<deployment_subdomain>.<organization_subdomain>.databases.team`.
 
 > **Note**: Domain registration and certificate generation can take time. DNS updates might take more than a minute.
 
 ![](images/domain_manager/domain-manager-initial-configuration.png)
 
-> **Tip:** For more information on deployment,
+> **Tip**: For more information on deployment,
 > see [CloudBeaver Enterprise deployment repository](https://github.com/dbeaver/cloudbeaver-deploy/).
 
 ##### Configuration fields
@@ -72,26 +72,26 @@ follow these steps:
 
 If you prefer to set up the domain manually, using a custom SSL certificate, follow these steps:
 
-1) Navigate to the **Domain Manager** tab during the initial server configuration.
+1. Navigate to the **Domain Manager** tab during the initial server configuration.
 
-2) Click the **Set Up Manually** button.
+2. Click the **Set Up Manually** button.
 
-   ![](images/domain_manager/domain-manager-custom-ssl.png)
+    ![](images/domain_manager/domain-manager-custom-ssl.png)
 
-3) Fill in the necessary fields:
+3. Fill in the necessary fields.
 
-   | Field                            | Description                                                       |
-   |----------------------------------|-------------------------------------------------------------------|
-   | **Domain Name**                  | Enter your custom domain name.                                    |
-   | **Certificate**                  | Upload the SSL certificate file.                                  |
-   | **Private Key**                  | Upload the private key file associated with your SSL certificate. |
-   | **Certificate Chain** (optional) | Upload the SSL certificate chain if applicable.                   |
+  | Field                            | Description                                                       |
+  |----------------------------------|-------------------------------------------------------------------|
+  | **Domain Name**                  | Enter your custom domain name.                                    |
+  | **Certificate**                  | Upload the SSL certificate file.                                  |
+  | **Private Key**                  | Upload the private key file associated with your SSL certificate. |
+  | **Certificate Chain** (optional) | Upload the SSL certificate chain if applicable.                   |
 
-4) Ensure that the necessary DNS records are set to redirect traffic to your server.
+4. Ensure that the necessary DNS records are set to redirect traffic to your server.
 
-5) Click the **Add Certificate** button to finalize the configuration.
+5. Click the **Add Certificate** button to finalize the configuration.
 
-> **Tip:** Provided certificates will be stored in the appropriate directory (e.g., `/etc/nginx/ssl/live/` on your
+> **Tip**: Provided certificates will be stored in the appropriate directory (e.g., `/etc/nginx/ssl/live/` on your
 > server).
 
 ### Adjusting domain settings in admin panel
@@ -99,11 +99,12 @@ If you prefer to set up the domain manually, using a custom SSL certificate, fol
 Once the application is operational, you can modify the domain settings.
 
 To modify your domain settings, follow these steps:
-1) Log in as an administrator.
 
-2) Navigate to **Settings -> Administration -> Domain Manager**.
+1. Log in as an administrator.
 
-3) Select either the automatic or manual configuration method. 
+2. Navigate to **Settings -> Administration -> Domain Manager**.
+
+3. Select either the automatic or manual configuration method. 
 
 > Detailed steps for each method can be found in the sections:
 > - [Automatic domain generation](#automatic-domain-generation)
@@ -113,11 +114,11 @@ To modify your domain settings, follow these steps:
 
 To delete a domain, follow these steps:
 
-1) Log in as an administrator.
+1. Log in as an administrator.
 
-2) Navigate to **Settings -> Administration -> Domain Manager**.
+2. Navigate to **Settings -> Administration -> Domain Manager**.
 
-3) Select the **Delete** option.
+3. Select the **Delete** option.
 
 > **Notes**:
 > 
@@ -131,11 +132,11 @@ To delete a domain, follow these steps:
 
 To make changes to a domain:
 
-1) Log in as an administrator.
+1. Log in as an administrator.
 
-2) Navigate to **Settings -> Administration -> Domain Manager**.
+2. Navigate to **Settings -> Administration -> Domain Manager**.
 
-3) Update the necessary fields. If your domain uses a custom certificate, click the **Update Certificate** button to
+3. Update the necessary fields. If your domain uses a custom certificate, click the **Update Certificate** button to
    make changes to your SSL certificate.
 
 For existing domains, whether set up automatically or manually, you can switch between the automatic and manual setup
@@ -146,14 +147,14 @@ types by clicking the **Change Type** button.
 If your domain was configured using the automatic domain generation, consider the following additional steps and
 restrictions:
 
-1) Modify the fields under the Deployment or Organization subdomains, respecting the limits on changes.
+1. Modify the fields under the Deployment or Organization subdomains, respecting the limits on changes.
 
-   > **Note**: You can change the Deployment Subdomain up to three times per calendar month.
+    > **Note**: You can change the Deployment Subdomain up to three times per calendar month.
 
-   ![](images/domain_manager/domain-manager-setup.png)
+    ![](images/domain_manager/domain-manager-setup.png)
 
-2) Submit your settings and wait for the domain registration to complete. There may be a waiting period.
+2. Submit your settings and wait for the domain registration to complete. There may be a waiting period.
 
-3) Once the domain is active, you will be redirected to your server at the newly constructed domain,
+3. Once the domain is active, you will be redirected to your server at the newly constructed domain,
    e.g., `<deployment_subdomain>.<organization_subdomain>.databases.team`. If the organizational domain has been
    deleted, you will be redirected to your Server's Address.

@@ -30,7 +30,7 @@ To open the Metadata editor for an object, in the [Database Navigator](Database-
 |---------------------------------------------------------|----------------------------------------------------------------------------------------------|
 | [**Properties**](Properties-Editor)                  | Available for all objects, shows the properties of the database object and its sub-entities. |
 | [**Data**](Data-editor)                              | Appears for tables and views, represents the Data Editor.                                    |
-| [**ER Diagram**](Entity-Diagrams) <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>  | Appears for tables and schemas, displays ERD (Entity-Relationship Diagrams).                 |
+| [**ER Diagram**](Entity-Diagrams) ![](images/commercial.png)  | Appears for tables and schemas, displays ERD (Entity-Relationship Diagrams).                 |
 
 ### Content area
 

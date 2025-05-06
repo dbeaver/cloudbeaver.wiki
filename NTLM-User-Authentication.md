@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -37,7 +37,6 @@ over the network directly. For detailed setup and configuration of NTLM, refer t
 
     ![](images/authentication/ntlm/ntlm-identity-provider.png)
 
-
    | Field                  | Description                                                                   |
    |------------------------|-------------------------------------------------------------------------------|
    | **Provider**           | Select `NTLM` from the dropdown menu.                                         |
@@ -58,6 +57,6 @@ over the network directly. For detailed setup and configuration of NTLM, refer t
 
 2. Select the **NTLM** authentication method, labeled with the **Configuration name** you specified.
 
-   ![](images/authentication/ntlm/ntlm-authentication.png)
+    ![](images/authentication/ntlm/ntlm-authentication.png)
 
 3. Fill in your **User name** and **User password** to log in.

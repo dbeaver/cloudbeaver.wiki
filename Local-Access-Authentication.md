@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -43,8 +43,8 @@ in with their credentials after logging out. In such a situation, you need to:
 
 3. Add `"local"` to the list.
 
-   ```json
-   "enabledAuthProviders": ["local"],
-   ```
+    ```json
+    "enabledAuthProviders": ["local"],
+    ```
 
 4. Restart the server to apply the changes.

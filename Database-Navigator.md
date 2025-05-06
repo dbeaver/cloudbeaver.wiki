@@ -28,7 +28,7 @@ The Database Navigator displays a hierarchical tree that includes the following 
 - **Database connections**
     - **Database objects** (varying by database type, such as Tables, Views, Indexes, etc.)
 
-> **Tip:** You can store Database connections in folders. For more information,
+> **Tip**: You can store Database connections in folders. For more information,
 > see [Database Navigator folders](DB-Navigator-folders).
 
 ### Context menu
@@ -67,6 +67,5 @@ these items depends on the specific database and object types.
 
 Administrators can customize the Database Navigator settings in the `app.defaultNavigatorSettings` section of the
 configuration file. These settings control the visibility and organization of database objects within the navigator.
-
 > For more information on how to adjust Database Navigator settings through the configuration file, see
 > the [Server configuration](Server-configuration#navigator-settings).

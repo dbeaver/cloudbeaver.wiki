@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -70,7 +70,7 @@ advisable to consult the [official Amazon Cognito documentation](https://docs.aw
 
 2. Select the Federated authentication method, labeled with the **Configuration name** you specified.
 
-   ![](images/authentication/cognito_openid/cognito-openid-federated-method-authentication.png)
+    ![](images/authentication/cognito_openid/cognito-openid-federated-method-authentication.png)
 
 3. Clicking on this authentication method will redirect you to the **Sign in with Google** page.
 

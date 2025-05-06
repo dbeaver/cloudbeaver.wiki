@@ -18,7 +18,7 @@ If you’ve forgotten the admin password for CloudBeaver, follow these steps to 
 1. Access the **workspace directory** used by the Docker container.
 2. Look for the file named `.cloudbeaver.runtime.conf` in the `.data` subdirectory.
 
-> **Tip:** For more information on locating the workspace directory, see [Workspace location](Workspace-Location).
+> **Tip**: For more information on locating the workspace directory, see [Workspace location](Workspace-Location).
 
 ### Edit the configuration file
 
@@ -38,7 +38,7 @@ docker stop <container-name>
 docker start <container-name>
 ```
 
-> **Tip:** For general Docker commands, see the [Docker CLI reference](https://docs.docker.com/reference/cli/docker/).  
+> **Tip**: For general Docker commands, see the [Docker CLI reference](https://docs.docker.com/reference/cli/docker/).  
 
 <!-- PRO versions: [EE] start -->
 If you’re using Docker Compose, use its commands to stop and start the container.
@@ -49,7 +49,7 @@ docker-compose stop
 docker-compose start
 ```
 
-> **Tip:** For more details on Docker Compose commands, see
+> **Tip**: For more details on Docker Compose commands, see
 > the [Docker Compose CLI reference](https://docs.docker.com/compose/reference/).
 <!-- PRO versions: [EE] end -->
 
@@ -58,6 +58,6 @@ docker-compose start
 1. Access the CloudBeaver setup wizard in your browser at `http://<your-server-ip>:8978`.
 2. The initial server setup wizard will open, allowing you to configure the admin password along with other settings. 
 
-   > **Note:** Your license, configured connections, and other settings will remain unchanged.
+   > **Note**: Your license, configured connections, and other settings will remain unchanged.
 
 3. Once complete, the admin password is reset and your server will be ready for use.

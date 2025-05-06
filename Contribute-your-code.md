@@ -122,7 +122,7 @@ Every file you add or modify must include the following copyright header at the 
  */
 ```
 
-> **Tip:** Ensure the copyright header is present and up to date for each file in your pull request.
+> **Tip**: Ensure the copyright header is present and up to date for each file in your pull request.
 
 ### Contribution rewards
 

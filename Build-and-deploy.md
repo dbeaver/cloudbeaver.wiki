@@ -14,12 +14,13 @@
 
 CloudBeaver is a web server which provides a rich web interface.  
 It consists of two parts:
+
 - Server back-end. It is written in Java and reuses "platform" libraries of <a href="https://github.com/dbeaver/dbeaver">DBeaver</a>.
 - Front-end part. It is written in TypeScript and JavaScript.
 
 This build process is relatively complicated (and also consists of two parts).
 
-> **Tip:** For a practical demonstration of CloudBeaver Enterprise Edition's capabilities, please refer to our demo
+> **Tip**: For a practical demonstration of CloudBeaver Enterprise Edition's capabilities, please refer to our demo
 > server. For more information, see [Demo Server](Demo-Server).
 
 ### Prerequisites
@@ -75,7 +76,7 @@ cd cloudbeaver
 ./run-server.sh
 ```
 By default, the server listens to port `8978` (you can change it in conf/cloudbeaver.conf). So just navigate to http://localhost:8978.
-You can configure [Nginx](CloudBeaver-and-Nginx), Apache or any other web server in front of it.
+You can configure [Nginx](Proxy-Configuration), Apache or any other web server in front of it.
 
 *Note: you must be in the server root directory to run it.*  
 If you need to run it from some other directory, then you can set the environment variable `CLOUDBEAVER_HOME` to the server root directory.

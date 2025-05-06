@@ -15,7 +15,7 @@ The easiest way to check your driver version:
 1. In [Database Navigator](Database-Navigator), right-click your connection.
 2. Click **Edit Connection**.
 3. In the window that opens, click **Test**.
-4. In the summary pop-up, check the **Client version** — that’s your driver.
+4. In the summary pop-up, check the **Client version**-that’s your driver.
 
 ### How to update driver version
 
@@ -27,10 +27,10 @@ To update a driver version:
 4. Click **Add file** and upload the new version. You need to download the JAR file manually. Sources vary depending on
    the driver:
 
-   - **Official vendor site** — some drivers are only available on the database vendor’s site.
-   - **GitHub releases** — many open-source drivers publish binaries in the **Releases** section.
-   - **Maven Central** — some drivers are available at [search.maven.org](https://search.maven.org).
-   - **Other public repositories** — some projects host drivers on project-specific sites or custom registries.
+    - **Official vendor site**-some drivers are only available on the database vendor’s site.
+    - **GitHub releases**-many open-source drivers publish binaries in the **Releases** section.
+    - **Maven Central**-some drivers are available at [search.maven.org](https://search.maven.org).
+    - **Other public repositories**-some projects host drivers on project-specific sites or custom registries.
 
 5. Delete the old file, then click **Save**.
 > **Note**: In the Community edition, you can update drivers only on the server.  
@@ -43,14 +43,14 @@ To check logs for errors or connection issues:
 - In the UI: go to **Tools → [Log Viewer](Log-Viewer)**.
 - On the server: use Docker logs.
 
-Example:
-```sh
-docker compose ps  # find service name
-docker compose logs <service_name> >> logs.txt
-```
+    Example:
+    ```sh
+    docker compose ps  # find service name
+    docker compose logs <service_name> >> logs.txt
+    ```
 
-> **Tip**: If the server won’t start after an update, run `docker compose ps -a` to list all containers (even stopped
-> ones).
+    > **Tip**: If the server won’t start after an update, run `docker compose ps -a` to list all containers (even stopped
+    > ones).
 
 ### How to get logs in AWS
 
@@ -60,10 +60,11 @@ If you deployed CloudBeaver on AWS, you can access logs through the AWS Console:
 2. Click **Connect**.
 3. Use **Session Manager** or **SSH**.
 4. Run:
-   ```sh
-   docker compose ps  # find service name
-   docker compose logs <container_id> >> logs.txt
-   ```
 
-   > **Tip**: When you run `docker logs >> logs.txt`, the file is saved inside the instance, in the directory where the
-   command was run.
+    ```sh
+    docker compose ps  # find service name
+    docker compose logs <container_id> >> logs.txt
+    ```
+
+    > **Tip**: When you run `docker logs >> logs.txt`, the file is saved inside the instance, in the directory where the
+    command was run.

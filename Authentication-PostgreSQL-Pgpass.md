@@ -27,8 +27,7 @@ configure it in CloudBeaver.
    ```
    Save this line in the `.pgpass` file and ensure the file permissions are set to be readable only by the user.
 
-   > For more information on `.pgpass`,
-   see [PostgreSQL documentation](https://www.postgresql.org/docs/current/libpq-pgpass.html).
+    > For more information on `.pgpass`, see [PostgreSQL documentation](https://www.postgresql.org/docs/current/libpq-pgpass.html).
 
 2. Open a terminal and run the following command to list Docker containers:
    ```
@@ -48,7 +47,7 @@ configure it in CloudBeaver.
       docker cp .pgpass "<container-id>":/opt/cloudbeaver/.pgpass
       docker exec "<container-id>" chmod 600 /opt/cloudbeaver/.pgpass
       ```
-   > **Note:** Ensure the `.pgpass` file is placed in the correct directory based on your CloudBeaver version.
+    > **Note**: Ensure the `.pgpass` file is placed in the correct directory based on your CloudBeaver version.
 #### Create connection
 
 After transferring the `.pgpass` file to the container, follow these steps to finalize the configuration:

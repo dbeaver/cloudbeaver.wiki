@@ -1,5 +1,5 @@
 <!-- META products: [EE] -->
-**Note**: This deployment method is available in the [Enterprise](CloudBeaver-EE-Overview) edition only.
+> **Note**: This deployment method is available in the [Enterprise](CloudBeaver-Enterprise) edition only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -18,7 +18,7 @@ This guide explains how to deploy CloudBeaver Enterprise on Microsoft Azure usin
 
 Before you begin, ensure you have a **Microsoft Azure account** for accessing Azure services.
 
-> **Tip:** If you don’t have an Azure account, sign up on
+> **Tip**: If you don’t have an Azure account, sign up on
 > the [Azure signup page](https://azure.microsoft.com/en-us/free/).
 
 ### Deployment

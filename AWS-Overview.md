@@ -27,30 +27,33 @@ The CloudBeaver AWS Edition provides a powerful set of features tailored for dat
 ecosystem. These features focus on seamless integration with AWS services, scalability, security, and collaboration.
 
 - **AWS Services**
-  - **Cloud Explorer**: A tool for managing and connecting cloud-hosted databases. [Learn more](Cloud-Explorer).
-  - **Amazon S3 support**: Manage cloud storage directly from CloudBeaver by integrating with Amazon
-    S3. [Learn more](Cloud-Storage).
+    - **Cloud Explorer**: A tool for managing and connecting cloud-hosted databases. [Learn more](Cloud-Explorer).
+    - **Amazon S3 support**: Manage cloud storage directly from CloudBeaver by integrating with Amazon
+      S3. [Learn more](Cloud-Storage).
 
 - **Secure access**
-  - **Access management**: CloudBeaver AWS integrates IAM, SAML, OpenID, and various security identity providers to
-    provide secure access. [Learn more](Authentication-methods).
-  - **User management**: Centralize access control with admin tools. Import users directly from identity providers like
-    Google, Okta, and Azure. [Learn more](Administration-Users-Provisioning).
+    - **Access management**: CloudBeaver AWS integrates IAM, SAML, OpenID, and various security identity providers to
+      provide secure access. [Learn more](Authentication-methods).
+    - **User management**: Centralize access control with admin tools. Import users directly from identity providers
+      like
+      Google, Okta, and Azure. [Learn more](Administration-Users-Provisioning).
 
 - **Collaboration**
-  - **Multi-user collaboration**: Collaborate in real-time with multiple users, setting custom teams and permissions to
-    maintain data security.
-  - **Query history**: Track and review past queries. [Learn more](Query-History).
+    - **Multi-user collaboration**: Collaborate in real-time with multiple users, setting custom teams and permissions
+      to
+      maintain data security.
+    - **Query history**: Track and review past queries. [Learn more](Query-History).
 
 - **Data management and SQL development**
-  - **Data filters and views**: Utilize flexible filters and interactive views for efficient data
-    handling. [Learn more](Data-editor).
-  - **SQL development tools**: Enhance SQL development with autocomplete, syntax highlighting, and script execution
-    capabilities. [Learn more](SQL-Editor).
+    - **Data filters and views**: Utilize flexible filters and interactive views for efficient data
+      handling. [Learn more](Data-editor).
+    - **SQL development tools**: Enhance SQL development with autocomplete, syntax highlighting, and script execution
+      capabilities. [Learn more](SQL-Editor).
 
 - **Data import/export**
-  - **Data export**: Export data to a variety of formats, including CSV, Excel, and more. [Learn more](Data-export).
-  - **Data import**: Import data from files directly into your database. [Learn more](Data-import).
+    - **Data export**: Export data to a variety of formats, including CSV, Excel, and
+      more. [Learn more](Data-export).
+    - **Data import**: Import data from files directly into your database. [Learn more](Data-import).
 
 - **Data Visualization**
     - **Entity relationship diagrams**: Visualize database schemas through entity-relationship
@@ -122,7 +125,7 @@ is necessary for verifying your subscription.
 You can locate your **Agreement ID** by going to **AWS Marketplace > Manage Subscriptions** and selecting **CloudBeaver
 AWS**. This ID is essential for the CloudBeaver support team to handle your request properly.
 
-> **Tip:** If you need assistance on how to access the **Manage Subscriptions** section, refer
+> **Tip**: If you need assistance on how to access the **Manage Subscriptions** section, refer
 > to [the official AWS documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/marketplace-manage-subscriptions.html).
 
 Once you have your Agreement ID, log into your account on the [DBeaver website](https://dbeaver.com/), navigate to 

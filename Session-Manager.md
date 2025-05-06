@@ -30,9 +30,9 @@ The **Session Manager** in CloudBeaver allows you to view and search for active 
 
 To open the **Session Manager**:
 
-1) In the [**Database Navigator**](Database-Navigator), navigate to your desired database.
+1. In the [**Database Navigator**](Database-Navigator), navigate to your desired database.
 
-2) Right-click and select **Session Manager**.
+2. Right-click and select **Session Manager**.
 
 ![](images/session_manager/session-manager.png)
 

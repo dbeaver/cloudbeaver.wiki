@@ -50,7 +50,7 @@ To add a function, follow these steps:
 
 2. In the **Grouping Configuration** window, locate the **Functions** area and enter the function into the row.
 
-> **Note**: `COUNT` is the only function that allows the use of `*` instead of specifying a column name.
+    > **Note**: `COUNT` is the only function that allows the use of `*` instead of specifying a column name.
 
 3. To complete the process, click **Apply**.
 
@@ -114,7 +114,7 @@ results and display only those rows where the `COUNT` is greater than `1`.
 
 ### Charts
 
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 You can create and manage various charts directly within the **Grouping Panel**. For more information, refer to
 the [Managing Charts](Managing-Charts#creating-charts-in-the-grouping-panel) article.

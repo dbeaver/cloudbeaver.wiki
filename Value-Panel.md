@@ -16,6 +16,7 @@ At the top of the **Value** Panel, you can find several tabs. The tabs depend on
 
 
 There are 3 available tabs for BLOB type of data:
+
 * Text
 * HEX
 * Base64

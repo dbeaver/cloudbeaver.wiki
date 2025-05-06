@@ -16,13 +16,12 @@
 
 This document provides guidelines for configuring core product settings in CloudBeaver. These settings control
 localization, themes, logging, the SQL editor, and more.
-
-> For more details on server configuration, see the CloudBeaver [server configuration](Server-configuration).
+> For more details on configuration, see the [CloudBeaver server configuration](Server-configuration).
 
 ### Example configuration
 
 The Product settings configuration is located under the `productSettings` section of
-the [main server configuration file](Server-configuration#main-server-configuration).
+the main server configuration file.
 
 ```JSONC
 productSettings: {

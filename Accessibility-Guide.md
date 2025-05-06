@@ -28,7 +28,7 @@ You can customize the appearance of CloudBeaver by adjusting the theme settings.
 theme with your system settings or choose from a light or dark theme based on your preference. For more information,
 see [Local preferences](Local-Preferences).
 
-> **Tip:** Consider using browser extensions for high contrast themes for even more customization options.
+> **Tip**: Consider using browser extensions for high contrast themes for even more customization options.
 
 ### Shortcuts
 
@@ -43,7 +43,7 @@ The platform adheres to web accessibility guidelines and supports major screen r
 To navigate with a screen reader, use the <kbd>Tab</kbd> key to move the focus forward between elements. Use <kbd>
 Shift + Tab</kbd> to move the focus backward.
 
-> **Note:** CloudBeaver is tested primarily with screen readers like VoiceOver and JAWS.
+> **Note**: CloudBeaver is tested primarily with screen readers like VoiceOver and JAWS.
 
 #### Structure and navigation
 

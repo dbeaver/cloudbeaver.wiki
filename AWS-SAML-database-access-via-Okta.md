@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -15,11 +15,11 @@ the configuration steps.
 
 ### Prerequisites
 
-- **AWS IAM Configuration**: An active configuration of AWS IAM is necessary. This includes a properly set up AWS
+* **AWS IAM Configuration**: An active configuration of AWS IAM is necessary. This includes a properly set up AWS
   account with IAM Connect enabled. Additionally, ensure the account has the required permissions to create and
   manage identity providers and roles.
-- **Okta setup**: Access an Okta account with the necessary permissions to configure applications.
-- **CloudBeaver administrative access**: Ensure administrative privileges in CloudBeaver.
+* **Okta setup**: Access an Okta account with the necessary permissions to configure applications.
+* **CloudBeaver administrative access**: Ensure administrative privileges in CloudBeaver.
 
 For this type of authentication, proxy access keys and secret keys are not required. This means there is no need to
 generate static keys in AWS.
@@ -30,20 +30,19 @@ generate static keys in AWS.
 
 2. **Enable AWS services and AWS SAML provider**:
 
-   - Navigate to **Settings -> Administration -> Server Configuration** and select the checkboxes for both **Cloud (AWS)**
-     and **AWS SAML**.
+     * Navigate to **Settings -> Administration -> Server Configuration** and select the checkboxes for both **Cloud (AWS)** and **AWS SAML**.
 
-   ![](images/authentication/aws_saml/Enable-Services.png)
+    ![](images/authentication/aws_saml/Enable-Services.png)
 
 3. **Create a blank Identity Provider**:
 
-   - Go to **Settings -> Administration -> Identity Providers**.
-   - Click on the **+ Add** button to create a draft of a new identity provider.
-   - Initially, fill in only the necessary fields to generate the **Sign-in**/**Sign-out** URLs, **ACS** and **Entity ID**
-     links. The remaining fields will be completed later.
-   - After filling in the fields, click on the **Create** button to complete the blank identity provider configuration.
+     * Go to **Settings -> Administration -> Identity Providers**.
+     * Click on the **+ Add** button to create a draft of a new identity provider.
+     * Initially, fill in only the necessary fields to generate the **Sign-in**/**Sign-out** URLs, **ACS** and **Entity ID**
+       links. The remaining fields will be completed later.
+     * After filling in the fields, click on the **Create** button to complete the blank identity provider configuration.
 
-   > For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#configure-aws-partitions-and-regions).
+     > For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#configure-aws-partitions-and-regions).
 
 4. **Copy links**:
     1. Enter the newly created identity provider.
@@ -52,23 +51,23 @@ generate static keys in AWS.
         ![](images/authentication/aws_saml/Copy-links.png)
 
 5. **Create SAML 2.0 application in Okta**:
-    1. Initiate the process by creating SAML 2.0 application in Okta. For detailed steps, consult
+    * Initiate the process by creating SAML 2.0 application in Okta. For detailed steps, consult
        the official [Okta documentation on application creation](https://help.okta.com/en-us/content/topics/apps/apps_app_integration_wizard_saml.htm).
 
-       ![](images/authentication/aws_saml/Create-SAML-Application-in-Okta.png)
+    ![](images/authentication/aws_saml/Create-SAML-Application-in-Okta.png)
 
-    2. Under **Single Sign-on URL**, paste the copied from CloudBeaver application **Sign in** link.
-    3. Locate the **Audience URI (SP Entity ID)** and paste the **Entity ID** link.
-    4. In the same section, locate the **Show Advanced Settings** button and click to open additional settings.
+    * Under **Single Sign-on URL**, paste the copied from CloudBeaver application **Sign in** link.
+    * Locate the **Audience URI (SP Entity ID)** and paste the **Entity ID** link.
+    * In the same section, locate the **Show Advanced Settings** button and click to open additional settings.
         - Find **Other Requestable SSO URIs** and click the **Add Another +** button. Paste the **ACS** link and enter
           `0`
           in the **Index** field.
         - Insert `http://www.okta.com/${org.externalKey}` into the **SAML User ID** field. This is your provider ID
           value,
           which is automatically populated.
-    5. Click **Next** and then **Finish** to finalize these configurations.
+    * Click **Next** and then **Finish** to finalize these configurations.
 
-        ![](images/authentication/aws_saml/SAML-configuration-in-Okta.png)
+    ![](images/authentication/aws_saml/SAML-configuration-in-Okta.png)
 
 6. **Configure SAML settings in CloudBeaver**:
     1. Access **Settings -> Administration -> Identity Providers** in CloudBeaver.
@@ -98,12 +97,12 @@ generate static keys in AWS.
         ![](images/authentication/aws_saml/Configure-SAML-settings-in-CloudBeaver.png)
 
 7. **Add users to application in Okta**:
-   - In your newly created Okta application, assign people or groups. For detail steps, consult the
+   * In your newly created Okta application, assign people or groups. For detail steps, consult the
      official [Okta documentation on assign applications to users](https://help.okta.com/en-us/content/topics/users-groups-profiles/usgp-assign-apps.htm).
 
 8. **Add Identity Provider in AWS IAM**:
 
-   - Add a SAML identity provider in AWS IAM. This allows AWS to authenticate users managed by Okta. For comprehensive
+   * Add a SAML identity provider in AWS IAM. This allows AWS to authenticate users managed by Okta. For comprehensive
      instructions, refer to the
      official [AWS documentation on identity providers](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_create_saml.html).
 
@@ -118,7 +117,7 @@ generate static keys in AWS.
 
 9. **Configure a role for SAML 2.0 federation**:
 
-   - The next step involves configuring an AWS role for SAML. This role will be used to grant permissions based on the
+   * The next step involves configuring an AWS role for SAML. This role will be used to grant permissions based on the
      authenticated identity from Okta. For a detailed walkthrough, visit the
      official [AWS documentation on creating roles for SAML 2.0 federation](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-idp_saml.html).
 

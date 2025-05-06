@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -31,6 +31,9 @@ The following table describes each field in the **Query History**:
 | **Schema**     | Indicates the database schema used for the query.                                                 |
 | **Catalog**    | Represents the database catalog being accessed during the query.                                  |
 
+> **Tip**: You can access the internal database with all queries from **Query History**. For more details,
+> see [How to access query history database](How-to-access-query-history-database).
+
 ### Capabilities
 
 The Query History offers several features to enhance usability:
@@ -50,5 +53,5 @@ The Query History offers several features to enhance usability:
 - **Auto Refresh**: The Query History can automatically update the query list. You can disable this
   feature by toggling the **Auto-Refresh** button ![](images/query_manager/auto-refresh-button.png) in the toolbar.
 
-> **Tip:** The **Query History** has similar settings to the Query Manager. For a comprehensive guide on the
+> **Tip**: The **Query History** has similar settings to the Query Manager. For a comprehensive guide on the
 > functionality, see [Query Manager options](Query-Manager#query-manager-options).

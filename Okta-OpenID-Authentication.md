@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -58,18 +58,18 @@ Connect, refer to the [official Okta documentation](https://help.okta.com/en-us/
 4. Click on the **Create** button.
 
 5. **Copy Redirect and Sign out Links**:
-   1. Enter the newly created identity provider.
-   2. Copy the **Redirect** link and the **Sign out** link.
+      1. Enter the newly created identity provider.
+      2. Copy the **Redirect** link and the **Sign out** link.
 
-   ![](images/authentication/okta_openid/okta-openid-identity-provider-links.png)
+    ![](images/authentication/okta_openid/okta-openid-identity-provider-links.png)
 
 6. **Update Redirect URIs in Okta**:
-   1. In your Okta application, navigate to **General -> Login**.
-   2. Under **Sign-in redirect URIs**, paste the copied **Redirect** link.
-   3. In the same section, locate **Sign-out redirect URIs** and paste the **Sign out** link there.
-   4. Click **Save** in Okta to finalize these configurations.
+      1. In your Okta application, navigate to **General -> Login**.
+      2. Under **Sign-in redirect URIs**, paste the copied **Redirect** link.
+      3. In the same section, locate **Sign-out redirect URIs** and paste the **Sign out** link there.
+      4. Click **Save** in Okta to finalize these configurations.
 
-   ![](images/authentication/aws_okta/okta-links-page.png)
+    ![](images/authentication/aws_okta/okta-links-page.png)
 
 #### Step 3: Logging in
 
@@ -77,7 +77,7 @@ Connect, refer to the [official Okta documentation](https://help.okta.com/en-us/
 
 2. Select the Federated authentication method, labeled with the **Configuration name** you specified.
 
-   ![](images/authentication/okta_openid/okta-openid-federated-method-authentication.png)
+    ![](images/authentication/okta_openid/okta-openid-federated-method-authentication.png)
 
 3. Clicking on this authentication method will redirect you to the Okta page.
 

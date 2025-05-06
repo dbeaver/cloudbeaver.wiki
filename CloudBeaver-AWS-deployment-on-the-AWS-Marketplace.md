@@ -1,5 +1,5 @@
 <!-- META products: [AWS] -->
-**Note**: This deployment method is available in the [AWS](AWS-Overview) edition only.
+> **Note**: This deployment method is available in the [AWS](AWS-Overview) edition only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)

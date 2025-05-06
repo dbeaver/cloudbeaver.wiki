@@ -9,7 +9,6 @@
 - [Authentication settings](#authentication-settings)
 - [Security](#security)
 - [Disabled drivers](#disabled-drivers)
-  - [Insecure drivers](#insecure-drivers)
 <!-- END doctoc -->
 
 
@@ -23,13 +22,14 @@ To access the Server Configuration, navigate as administrator to **Settings -> A
 ![](images/server-configuration.png)
 
 The sections within the Server Configuration include:
+
 - **Server Information:** Specifies essential server details.
 - **Configuration:** Manages general configurations.
 - **Authentication Settings:** Controls the methods for authentication.
 - **Security:** Manages the storage of credentials.
 - **Disabled drivers**: Allows to disable specific drivers on the server.
 
-> **Note:** The availability and specific options of the settings in the Server Configuration panel may vary between
+> **Note**: The availability and specific options of the settings in the Server Configuration panel may vary between
 > different versions of CloudBeaver.
 
 ### Server information
@@ -69,8 +69,7 @@ The sections within the Server Configuration include:
 
 The Authentication Settings section allows enabling various authentication methods that
 can later be configured in the **Identity Provider** tab.
-
-> **Tip:** For more information, see [Authentication methods](Authentication-methods).
+> **Tip**: For more information, see [Authentication methods](Authentication-methods).
 
 ### Security
 
@@ -86,17 +85,5 @@ The Disabled Drivers section allows administrators to control the availability o
 - **Search for the driver**: Enter the name of a specific driver in the search field to quickly locate it.
 - **Disabling a driver**: Select the desired driver from the search results to disable it.
 - **Enabling a driver**: To re-enable a disabled driver, click on the `X` next to its name in the list.
-
-> **Tip:** For more information on how to manage these settings through the configuration file,
+> **Tip**: For more information on how to manage these settings through the configuration file,
 > see [Server configuration](Server-configuration#application-parameters).
-
-#### Insecure drivers
-
-Certain database drivers are disabled by default due to security risks. This primarily affects **embedded databases**,
-which have direct access to the local file system. If enabled, these drivers may allow users to read local files with
-the same permissions as the system user running the application. As a result, this could lead to **unauthorized access
-to sensitive data** and **potential security vulnerabilities**.
-
-If an administrator enables one of these drivers, a **warning notification** will appear to highlight the associated
-security risks. Before enabling such drivers, it is strongly recommended to assess whether they are necessary and
-implement appropriate security controls to mitigate potential threats.  

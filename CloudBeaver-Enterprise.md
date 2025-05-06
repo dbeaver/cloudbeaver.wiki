@@ -24,7 +24,7 @@ and seamless support for AWS, Microsoft Azure, and GCP.
 The Enterprise Edition provides powerful tools designed for professional database management, security, and integration:
 
 - **Easy server setup**  
-    - **One-command deploy**: Quickly install using a single Docker command. [Learn more](CloudBeaver-EE-Deployment)  
+    - **One-command deploy**: Quickly install using a single Docker command. [Learn more](CloudBeaver-Deployment)  
     - **Domain configuration**: Set up a custom domain and SSL certificate. [Learn more](Domain-Manager)  
 
 - **Multiple database support**

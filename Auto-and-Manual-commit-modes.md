@@ -54,7 +54,7 @@ In the **Transaction log** window, you can interact with the following fields:
 #### Limitations of Rollback capabilities
 
 In database management, not all commands support rollback operations. It is crucial to understand that Data Definition
-Language (DDL) commands—such as `CREATE`, `DROP`, or `ALTER` cannot be reversed with transactions for some databases.
+Language (DDL) commands-such as `CREATE`, `DROP`, or `ALTER` cannot be reversed with transactions for some databases.
 This means that once these commands are executed, they cannot be reversed even in manual commit mode.
 
 > **Important**: Always check the transaction support for the specific database you are working with to avoid

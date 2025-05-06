@@ -58,5 +58,5 @@ administrator-defined and user-customized connections.
 
 4. Once all the connection settings are configured, click the **Create** button to establish the new connection.
 
-> **Note**: If the administrator has enabled the **Enable private connections** option, anonymous access cannot be
-> configured for that specific database.
+    > **Note**: If the administrator has enabled the **Enable private connections** option, anonymous access cannot be
+    > configured for that specific database.

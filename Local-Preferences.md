@@ -50,7 +50,7 @@ Upon accessing the preference page, you will encounter the following settings fo
 |              | - **Light**                                |            | `light`         |
 |              | - **Dark**                                 |            | `dark`          |
 
-> **Tip:** Variables are part of **Product settings parameters**. For more details,
+> **Tip**: Variables are part of **Product settings parameters**. For more details,
 > see [Product settings parameters](Product-configuration-parameters).
 
 #### Data viewer

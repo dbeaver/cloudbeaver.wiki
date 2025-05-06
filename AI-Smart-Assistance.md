@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -18,7 +18,7 @@ CloudBeaver offers the ability to construct SQL queries using natural language w
 - **Google Gemini** ([Gemini](https://gemini.google.com/))
 - **Ollama** ([Ollama](https://ollama.com/))
 
-CloudBeaver is not affiliated with OpenAI, Microsoft Azure, Google, or Ollama. Integration with AI assistance is achieved through the public APIs. To use AI assistance, register with the respective service provider and [get a secret key](AI-Assistance-settings).
+> CloudBeaver is not affiliated with OpenAI, Microsoft Azure, Google, or Ollama. Integration with AI assistance is achieved through the public APIs. To use AI assistance, register with the respective service provider and [get a secret key](AI-Assistance-settings).
 
 #### Ai assistant setup
 
@@ -34,9 +34,9 @@ To activate the AI features in CloudBeaver, configure the API token:
 
 ### AI assistant features
 
-- [**AI smart completion**](AI-smart-completion). <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> Type plain-language queries, and AI converts them into SQL.
+- [**AI smart completion**](AI-smart-completion). ![](images/commercial.png) Type plain-language queries, and AI converts them into SQL.
 
-- [**AI command**](AI-command). <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/> Use AI command directly in the SQL Editor. Type commands like
+- [**AI command**](AI-command). ![](images/commercial.png) Use AI command directly in the SQL Editor. Type commands like
   `@ai show films in which Grace Mostel starred`, and AI wll generate the SQL for you.
 
 > **Best practices for prompt formulation**:

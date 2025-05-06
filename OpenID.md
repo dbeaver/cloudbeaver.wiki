@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -65,8 +65,8 @@ the [official site](https://openid.net/developers/how-connect-works/).
 4. Click on the **Create** button.
 
 5. **Copy Redirect and Sign out Links**:
-   1. Enter the newly created identity provider.
-   2. Copy the **Redirect** link and the **Sign out** link.
+      1. Enter the newly created identity provider.
+      2. Copy the **Redirect** link and the **Sign out** link.
 
 6. **Update Redirect URIs in your service**.
 
@@ -76,7 +76,7 @@ the [official site](https://openid.net/developers/how-connect-works/).
 
 2. Select the Federated authentication method, labeled with the **Configuration name** you specified.
 
-   ![](images/authentication/openid/openid-federated-method-authentication.png)
+    ![](images/authentication/openid/openid-federated-method-authentication.png)
 
 3. Clicking on this authentication method will redirect you to your OpenID provider's sign-in page.
 

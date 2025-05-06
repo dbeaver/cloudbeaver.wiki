@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -98,7 +98,7 @@ CloudBeaver will create:
 - `Default` schema: `employees`, `sales`
 - `Reports` schema: `monthly`, `yearly`
 
-> **Tip:** To focus on specific files, consider selecting individual files or folders when configuring the connection.
+> **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.
 
 #### Internal database
 

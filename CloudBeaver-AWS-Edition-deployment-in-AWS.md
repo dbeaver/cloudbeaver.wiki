@@ -1,5 +1,5 @@
 <!-- META products: [AWS] -->
-**Note**: This deployment method is available in the [AWS](AWS-Overview) edition only.
+> **Note**: This deployment method is available in the [AWS](AWS-Overview) edition only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -29,7 +29,7 @@ the [AWS signup page](https://aws.amazon.com/resources/create-account/?p=ft&z=su
 4. In the **Search bar**, type `cloudbeaver-aws` and hit <kbd>Enter</kbd>.
 5. You’ll see a list of available AMIs. Select the version of CloudBeaver you’d like to deploy. 
    
-   > **Tip:** Choose the most up-to-date version to get the latest features.
+   > **Tip**: Choose the most up-to-date version to get the latest features.
 
 ### Launch your instance
 
@@ -76,6 +76,6 @@ After the initial setup, you can configure the domain.
 1. To automatically generate a domain, navigate to **Settings -> Administration -> [AWS Settings](AWS-Settings)** and enter
    your [Agreement ID](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/marketplace-manage-subscriptions.html).
 
-   > If you're setting up the domain manually, the Agreement ID is not required.
+    > If you're setting up the domain manually, the Agreement ID is not required.
 
 2. Navigate to the **Domain Manager** tab and follow the [instructions](Domain-Manager) to set up your domain.

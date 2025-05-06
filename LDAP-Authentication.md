@@ -59,12 +59,12 @@ and policy settings.
    | **User Filter**               | (Optional) Specify criteria for searching specific entries (users, groups, attributes). The filter must always be written in parentheses. Logical operators are supported. Bind User DN and Bind User Password must be configured for this field to work.                                   | `ldap-filter`: "()"                                            |
    | **User login parameter**      | (Optional) Enter the LDAP attribute to be used as the user login. The attribute must be unique. This parameter enables users to log in with the specified LDAP attribute `sAMAccountName`. Bind User DN and Bind User Password must be configured for this field to work.                   | `ldap-login`: ""                                               |
 
-   > **Tip**: You can specify organizational units within the Base Distinguished Name to streamline access, such
-   > as `ou=unit1,dc=example,dc=com`. These can be set during the Identity Provider setup or during login in CloudBeaver.
-   > For automatic mapping of **Teams** to LDAP groups, fill in the [**LDAP Group name**](Teams#configuration-steps)
-   > field. Use the `cn` attribute containing one of the following: `memberOf`, `member`, `uniqueMember`, or
-   > `gidNumber`. For example, if you specify `cn=groupName` in **LDAP Group name**, only users whose `member` attribute
-   > is listed in `cn=groupName` will be mapped.
+    > **Tip**: You can specify organizational units within the Base Distinguished Name to streamline access, such
+    > as `ou=unit1,dc=example,dc=com`. These can be set during the Identity Provider setup or during login in CloudBeaver.
+    > For automatic mapping of **Teams** to LDAP groups, fill in the **LDAP Group name**
+    > field. Use the `cn` attribute containing one of the following: `memberOf`, `member`, `uniqueMember`, or
+    > `gidNumber`. For example, if you specify `cn=groupName` in **LDAP Group name**, only users whose `member` attribute
+    > is listed in `cn=groupName` will be mapped.
 
 4. Click on the **Create** button.
 
@@ -74,19 +74,19 @@ and policy settings.
 
 2. Select the **LDAP** authentication method.
 
-   ![](images/authentication/ldap/ldap-authentication.png)
+    ![](images/authentication/ldap/ldap-authentication.png)
 
 3. In the **User login** field, enter the Distinguished Name (DN) of the user who is logging in. This specifies the exact
    entry within the LDAP directory associated with your user account.
 
-   > **Tip:** If the **User login parameter** was configured during the setup, you can alternatively enter the value of
-   the specified login attribute instead of the full **User DN**.
+    > **Tip**: If the **User login parameter** was configured during the setup, you can alternatively enter the value of
+    the specified login attribute instead of the full **User DN**.
    
 4. Enter your **User password** in the corresponding field to authenticate.
 
-   > **Note:** If the **Base Distinguished Name** was specified during the setup of your LDAP configuration, it will be
-   automatically appended to the **User DN** if not explicitly included. This can simplify the login process, especially
-   when managing multiple users.
+    > **Note**: If the **Base Distinguished Name** was specified during the setup of your LDAP configuration, it will be
+    automatically appended to the **User DN** if not explicitly included. This can simplify the login process, especially
+    when managing multiple users.
 
 5. After entering the required information, click **Login** to access the application.
 
@@ -129,7 +129,7 @@ Instead, settings must be configured directly within the workspace configuration
        ]
    ```
    
-   > **Important**: Ensure that the `provider` is set to `ldap`.
+    > **Important**: Ensure that the `provider` is set to `ldap`.
 
 5. After editing the configuration file, restart CloudBeaver for the changes to take effect.
 

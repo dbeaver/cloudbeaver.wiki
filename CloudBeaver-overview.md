@@ -15,12 +15,13 @@ The CloudBeaver window contains a **Toolbar** and a workspace with one or more *
 
 ![](images/cloudbeaver-window-overview.png)
 
-> **Tip:** For a practical demonstration of CloudBeaver's capabilities, please refer to our demo server. For more
+> **Tip**: For a practical demonstration of CloudBeaver's capabilities, please refer to our demo server. For more
 > information, see [Demo Server](Demo-Server).
 
 #### Toolbar
 
 The **Toolbar** may contain the following menus and buttons:
+
 - The **Connection** menu contains buttons for [creating new connections](Create-Connection), finding local databases,
   and opening [Cloud Explorer](Cloud-Explorer).
 - The **SQL Editor** button is for opening the [SQL Editor](SQL-Editor).

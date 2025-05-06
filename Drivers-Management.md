@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -90,11 +90,11 @@ download them.
 1. Open the required driver in **Administration -> Driver Management**.
 2. Update the necessary fields. For more details, see [Driver parameters](#driver-parameters).
 
-   > **Warning:** Changing the driver class will delete the existing driver.  
+    > **Warning:** Changing the driver class will delete the existing driver.  
 
 3. Go to the **Libraries** tab to manage driver files:
-   - Remove old files.
-   - Upload new ones.
+    - Remove old files.
+    - Upload new ones.
 
 4. Click **Save**.
 
@@ -107,7 +107,7 @@ To reset a driver to its original settings:
 1. Open the required driver in **Administration -> Driver Management**.  
 2. Click **Reset to default**.  
 
-> **Note:** This option is only available for built-in drivers. Custom drivers cannot be restored to default.
+> **Note**: This option is only available for built-in drivers. Custom drivers cannot be restored to default.
 
 #### Delete an existing driver
 
@@ -119,7 +119,7 @@ To reset a driver to its original settings:
 3. Check the checkbox next to the driver's name.
 4. Click the **Delete** button to remove the driver.
 
-> **Tip:** Instead of deleting a driver, you can disable it in the **Server Configuration** tab. For more details,
+> **Tip**: Instead of deleting a driver, you can disable it in the **Server Configuration** tab. For more details,
 > see [Server configuration administration](Server-configuration-administration#disabled-drivers).
 
 #### Filtering drivers
@@ -150,15 +150,15 @@ To access filter options, click the filter button:
 
 ### Adding a new driver through server configuration
 
-This section provides detailed instructions on how to add a new database driver through server configuration. 
+This section provides detailed instructions on how to add a new database driver through server configuration.
 
-> **Note:** These operations require server access and should be performed by users with appropriate permissions.
-
-> **Tip:** To add a custom driver to the CloudBeaver Docker image, you must build from the source. Modify the source
+> **Tip**: To add a custom driver to the CloudBeaver Docker image, you must build from the source. Modify the source
 > code to include your driver, rebuild the project, and then create a new Docker image using the Docker packager. Changes
 > cannot be made directly in the Docker container.
 
 #### Driver dependencies
+
+> **Note**: These operations require server access and should be performed by users with appropriate permissions.
 
 Driver dependencies are managed within the server configuration. To add a new driver:
 

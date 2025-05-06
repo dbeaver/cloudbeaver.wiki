@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -38,7 +38,7 @@ Make sure you have:
 
     ![](images/authentication/entra/entra-enable.png)
 
-> **Tip:** For more information on Server Configuration,
+> **Tip**: For more information on Server Configuration,
 > see [Server configuration administration](Server-configuration-administration#services-integration)
 
 #### Azure Active Directory configuration
@@ -68,7 +68,7 @@ to configure optional claims.
 
 ![](images/authentication/entra/aad-token-configuration.png)
 
-> **Tip:** Adding these fields ensures a more personalized user experience by displaying the full name in the
+> **Tip**: Adding these fields ensures a more personalized user experience by displaying the full name in the
 > application.
 
 #### Add an Identity Provider
@@ -81,37 +81,36 @@ to configure optional claims.
 
     ![](images/authentication/entra/entra-identity-provider-creation.png)
 
-| Field                                            | Description                                                                                                                                          |
-|--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Provider**                                     | Select the `Microsoft Entra ID` from the dropdown menu.                                                                                              |
-| **Configuration name**                           | Enter a descriptive name for this configuration.                                                                                                     |
-| **Description**                                  | (Optional) Provide a brief description of the Microsoft Entra identity provider configuration.                                                       |
-| **Icon URL**                                     | (Optional) Enter the URL of an icon to represent this provider in the UI.                                                                            |
-| **Disabled**                                     | (Optional) Leave unchecked to enable this identity provider.                                                                                         |
-| **Domain / Tenant ID**                           | Enter the Microsoft Entra tenant ID. You can find it in the [Azure portal](https://learn.microsoft.com/en-us/entra/fundamentals/how-to-find-tenant). |
-| **Application (client) ID**                      | Enter the application (client) ID of the registered application in Microsoft Entra.                                                                  |
-| **Secret Key**                                   | Enter the client secret generated for the application in Microsoft Entra.                                                                            |
-| **Provide access to databases from Azure Cloud** | (Optional) Enforces multi-factor authentication (MFA) if it is enabled in Microsoft Entra ID settings.                                               |
-| **Database authentication provider**             | (Optional) Indicates that this configuration can be used as a method for database authorization.                                                     |
-| **Read ME-ID group information**                 | (Optional) If enabled, retrieves Active Directory group information from Microsoft Entra ID.                                                         |
-| **Read user info**                               | (Optional) Retrieves user profile data using the `userinfo` endpoint URL.                                                                             |
-| **Custom scopes**                                | (Optional) The custom scopes. Use with `;` delimiter.                                                                                                 |
+   | Field                                            | Description                                                                                                                                          |
+   |--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+   | **Provider**                                     | Select the `Microsoft Entra ID` from the dropdown menu.                                                                                              |
+   | **Configuration name**                           | Enter a descriptive name for this configuration.                                                                                                     |
+   | **Description**                                  | (Optional) Provide a brief description of the Microsoft Entra identity provider configuration.                                                       |
+   | **Icon URL**                                     | (Optional) Enter the URL of an icon to represent this provider in the UI.                                                                            |
+   | **Disabled**                                     | (Optional) Leave unchecked to enable this identity provider.                                                                                         |
+   | **Domain / Tenant ID**                           | Enter the Microsoft Entra tenant ID. You can find it in the [Azure portal](https://learn.microsoft.com/en-us/entra/fundamentals/how-to-find-tenant). |
+   | **Application (client) ID**                      | Enter the application (client) ID of the registered application in Microsoft Entra.                                                                  |
+   | **Secret Key**                                   | Enter the client secret generated for the application in Microsoft Entra.                                                                            |
+   | **Provide access to databases from Azure Cloud** | (Optional) Enforces multi-factor authentication (MFA) if it is enabled in Microsoft Entra ID settings.                                               |
+   | **Database authentication provider**             | (Optional) Indicates that this configuration can be used as a method for database authorization.                                                     |
+   | **Read ME-ID group information**                 | (Optional) If enabled, retrieves Active Directory group information from Microsoft Entra ID.                                                         |
+    | **Read user info**                               | (Optional) Retrieves user profile data using the `userinfo` endpoint URL.                                                                             |
+    | **Custom scopes**                                | (Optional) The custom scopes. Use with `;` delimiter.                                                                                                 |
 
-> **Tip:** Ensure you have configured the application with the required permissions in Microsoft Entra to retrieve user
-> information and group details. For additional details, see
-> the [Microsoft Entra ID documentation](https://learn.microsoft.com/azure/active-directory).
-
-![](images/authentication/entra/entra-application-page-tenant-id.png)
+   > **Tip**: Ensure you have configured the application with the required permissions in Microsoft Entra to retrieve user
+   > information and group details. For additional details, see
+   > the [Microsoft Entra ID documentation](https://learn.microsoft.com/azure/active-directory).
+   
+   ![](images/authentication/entra/entra-application-page-tenant-id.png)
 
 4. Click on the **Create** button.
 
 5. **Copy Redirect link**:
-   1. Enter the newly created identity provider.
-   2. Copy the **Redirect** link.
-   3. Add a Redirect link to the application in Microsoft Entra (select **Web** as
-      platform) - [official Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app?tabs=certificate#add-a-redirect-uri)
+      - Enter the newly created identity provider.
+      - Copy the **Redirect** link.
+      - Add a Redirect link to the application in Microsoft Entra (select **Web** as platform) - [official Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app?tabs=certificate#add-a-redirect-uri)
 
-![](images/authentication/entra/entra-redirect-link.png)
+   ![](images/authentication/entra/entra-redirect-link.png)
 
 #### Login
 

@@ -48,6 +48,6 @@ display these connections.
 }
 ```
 
-> **Tip:** This file follows the same format as
+> **Tip**: This file follows the same format as
 > the [DBeaver](https://dbeaver.com/docs/dbeaver/Configuration-files-in-DBeaver/#other-configuration-files) datasources
 > configuration file. You can create this configuration in DBeaver and then copy it to your CloudBeaver server. 

@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -32,7 +32,7 @@ the configuration steps.
    server, refer to
    the [Okta documentation on custom authorization servers](https://developer.okta.com/docs/guides/customize-authz-server/main/).
 
-   ![](images/authentication/snowflake-okta/Authorization-server-in-okta.png)
+    ![](images/authentication/snowflake-okta/Authorization-server-in-okta.png)
 
 2. **Create a security integration in Snowflake**:
 
@@ -46,54 +46,54 @@ the configuration steps.
    2. In the **Worksheet**, execute an SQL command to create the security integration. The command should include the following
      parameters:
 
-```sql
-create security integration external_oauth_okta_2
-    type = external_oauth
-    enabled = true
-    external_oauth_type = okta
-    external_oauth_issuer = '<ISSUER_URL_FROM_OKTA>'
-    external_oauth_jws_keys_url = '<JWS_KEYS_URL_FROM_OKTA>'
-    external_oauth_audience_list = ('<AUDIENCE_ARRAY_FROM_OKTA>');
-    external_oauth_token_user_mapping_claim = 'sub'
-    external_oauth_snowflake_user_mapping_attribute = 'EMAIL_ADDRESS' or 'LOGIN_NAME'
-```
+    ```sql
+    create security integration external_oauth_okta_2
+        type = external_oauth
+        enabled = true
+        external_oauth_type = okta
+        external_oauth_issuer = '<ISSUER_URL_FROM_OKTA>'
+        external_oauth_jws_keys_url = '<JWS_KEYS_URL_FROM_OKTA>'
+        external_oauth_audience_list = ('<AUDIENCE_ARRAY_FROM_OKTA>');
+        external_oauth_token_user_mapping_claim = 'sub'
+        external_oauth_snowflake_user_mapping_attribute = 'EMAIL_ADDRESS' or 'LOGIN_NAME'
+    ```
 
-| SQL Parameter                   | Description                                                         | Source location                                                                           |
-|---------------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| `<EXTERNAL_OAUTH_ISSUER>`       | The unique identifier for the authorization server in Okta.         | Okta: **Security -> API -> Authorization Servers -> Settings** (Issuer)                   |
-| `<AUDIENCE_ARRAY_FROM_OKTA>`    | Specifies the audience for which the token is intended to be used.  | Okta: **Security -> API -> Authorization Servers -> Settings** (Audience)                 |
-| `<JWS_KEYS_URL_FROM_OKTA>`      | JSON Web Key Set (JWKS) for token validation.                       | Okta: **Security -> API -> Authorization Servers -> Settings -> Metadata URI** (jwks_uri) |
-| `EMAIL_ADDRESS` or `LOGIN_NAME` | Attribute used for mapping the user in Snowflake to the Okta token. | Snowflake: **Account -> Users -> Select User -> Edit** (`User Name` or `Email`)           |
-
-> For more in-depth information on creating a security integration within Snowflake, consult
-> the [Snowflake documentation](https://docs.snowflake.com/en/user-guide/oauth-okta#create-a-security-integration-for-okta).
+    | SQL Parameter                   | Description                                                         | Source location                                                                           |
+    |---------------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+    | `<EXTERNAL_OAUTH_ISSUER>`       | The unique identifier for the authorization server in Okta.         | Okta: **Security -> API -> Authorization Servers -> Settings** (Issuer)                   |
+    | `<AUDIENCE_ARRAY_FROM_OKTA>`    | Specifies the audience for which the token is intended to be used.  | Okta: **Security -> API -> Authorization Servers -> Settings** (Audience)                 |
+    | `<JWS_KEYS_URL_FROM_OKTA>`      | JSON Web Key Set (JWKS) for token validation.                       | Okta: **Security -> API -> Authorization Servers -> Settings -> Metadata URI** (jwks_uri) |
+    | `EMAIL_ADDRESS` or `LOGIN_NAME` | Attribute used for mapping the user in Snowflake to the Okta token. | Snowflake: **Account -> Users -> Select User -> Edit** (`User Name` or `Email`)           |
+    
+    > For more in-depth information on creating a security integration within Snowflake, consult
+    > the [Snowflake documentation](https://docs.snowflake.com/en/user-guide/oauth-okta#create-a-security-integration-for-okta).
 
 3. **Allow dynamic roles**:
 
    Once the security integration is established, you need to enable dynamic role assignment. This step allows users
    authenticated through Okta to be granted different roles based on their authentication context.
 
-   ![](images/authentication/snowflake-okta/dynamic-roles.png)
+    ![](images/authentication/snowflake-okta/dynamic-roles.png)
 
    1. Execute the following SQL query to set up dynamic roles.
 
    2. Replace `<SNOWFLAKE_ROLE_1>`, `<SNOWFLAKE_ROLE_2>`, etc., with the actual role names from Snowflake, enclosed in
       single quotes and separated by commas, forming an array.
 
-```sql
-alter security integration external_oauth_okta_2 SET
-    external_oauth_any_role_mode = 'ENABLE'
-    external_oauth_allowed_roles_list = ('<SNOWFLAKE_ROLE_1>', '<SNOWFLAKE_ROLE_2')
+    ```sql
+    alter security integration external_oauth_okta_2 SET
+        external_oauth_any_role_mode = 'ENABLE'
+        external_oauth_allowed_roles_list = ('<SNOWFLAKE_ROLE_1>', '<SNOWFLAKE_ROLE_2')
+        
+    grant USE_ANY_ROLE on integration external_oauth_okta_2 to <SNOWFLAKE ROLE_1>
+    ```
     
-grant USE_ANY_ROLE on integration external_oauth_okta_2 to <SNOWFLAKE ROLE_1>
-```
-
-To determine the appropriate roles, navigate to **Admin -> Users and Roles** in the Snowflake web interface.
-
-> **Tip**: In addition to predefined roles, you can grant a universal role assignment capability within Snowflake. Use
-> the following command to allow all authenticated users to assume any
-> role: `grant USE_ANY_ROLE on integration external_oauth_okta_2 to <SNOWFLAKE ROLE_1>`;. Use this setting with caution,
-> as it gives broad permissions to all users.
+    To determine the appropriate roles, navigate to **Admin -> Users and Roles** in the Snowflake web interface.
+    
+    > **Tip**: In addition to predefined roles, you can grant a universal role assignment capability within Snowflake. Use
+    > the following command to allow all authenticated users to assume any
+    > role: `grant USE_ANY_ROLE on integration external_oauth_okta_2 to <SNOWFLAKE ROLE_1>`;. Use this setting with caution,
+    > as it gives broad permissions to all users.
 
 4. **Create API access Scopes in Okta**:
 
@@ -120,8 +120,8 @@ To determine the appropriate roles, navigate to **Admin -> Users and Roles** in 
    | `ACCOUNTADMIN`                                                                             | `session:role:ACCOUNTADMIN` |
    | Granted by `grant USE_ANY_ROLE on integration external_oauth_okta_2 to <SNOWFLAKE ROLE_1>` | `session:role-any`          |
 
-> For detailed instructions on setting up API access scopes in Okta, consult
-> the [Okta documentation on API scopes](https://help.okta.com/en-us/content/topics/security/api-config-scopes.htm).
+    > For detailed instructions on setting up API access scopes in Okta, consult
+    > the [Okta documentation on API scopes](https://help.okta.com/en-us/content/topics/security/api-config-scopes.htm).
 
 5. **Create an Application in Okta**:
 
@@ -144,28 +144,28 @@ To determine the appropriate roles, navigate to **Admin -> Users and Roles** in 
    ![](images/authentication/snowflake-okta/openid-Identity-provider-configuration.png)
 
    Below is the table with fields to be completed for configuring the identity provider:
-
-| Field                      | Description                                                                                        |
-|----------------------------|----------------------------------------------------------------------------------------------------|
-| **Provider**               | Select **OpenID** from the dropdown menu.                                                          |
-| **ID**                     | Enter a custom name for the identity provider.                                                     |
-| **Configuration name**     | Specify the configuration name.                                                                    |
-| **Description** (optional) | Provide a brief description of the identity provider.                                              |
-| **Icon URL** (optional)    | Enter the URL of an icon to represent this identity provider in CloudBeaver.                       |
-| **Client ID**              | Use the Client ID from the Okta application.                                                       |
-| **Client Secret**          | Use the Client Secret from the Okta application.                                                   |
-| **IDP auth endpoint URL**  | The URL for authorization from Okta, labeled as `authorization_endpoint` in the Okta Metadata URI. |
-| **IDP token endpoint URL** | The URL for token exchange from Okta, labeled as `token_endpoint` in the Okta Metadata URI.        |
-| **Custom scopes**          | The scopes you set up in Okta to control access, formatted like `session:role:PUBLIC`.             |
-
-> **Tip**: The Metadata URI is found in the Okta web interface. You can locate it by navigating to **Security -> API ->
-Authorization Servers -> Settings -> Metadata URI**.
+    
+    | Field                      | Description                                                                                        |
+    |----------------------------|----------------------------------------------------------------------------------------------------|
+    | **Provider**               | Select **OpenID** from the dropdown menu.                                                          |
+    | **ID**                     | Enter a custom name for the identity provider.                                                     |
+    | **Configuration name**     | Specify the configuration name.                                                                    |
+    | **Description** (optional) | Provide a brief description of the identity provider.                                              |
+    | **Icon URL** (optional)    | Enter the URL of an icon to represent this identity provider in CloudBeaver.                       |
+    | **Client ID**              | Use the Client ID from the Okta application.                                                       |
+    | **Client Secret**          | Use the Client Secret from the Okta application.                                                   |
+    | **IDP auth endpoint URL**  | The URL for authorization from Okta, labeled as `authorization_endpoint` in the Okta Metadata URI. |
+    | **IDP token endpoint URL** | The URL for token exchange from Okta, labeled as `token_endpoint` in the Okta Metadata URI.        |
+    | **Custom scopes**          | The scopes you set up in Okta to control access, formatted like `session:role:PUBLIC`.             |
+    
+    > **Tip**: The Metadata URI is found in the Okta web interface. You can locate it by navigating to **Security -> API ->
+    Authorization Servers -> Settings -> Metadata URI**.
 
 9. **Copy Redirect and Sign out Links**:
    1. Enter the newly created identity provider.
    2. Copy the **Redirect** link and the **Sign out** link.
 
-   ![](images/authentication/snowflake-okta/redirect-and-sign-out-links.png)
+    ![](images/authentication/snowflake-okta/redirect-and-sign-out-links.png)
 
 10. **Update Redirect URIs in Okta**:
     1. In your Okta application, navigate to **General -> Login**.

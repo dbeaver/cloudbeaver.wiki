@@ -12,6 +12,7 @@
 
 ### Overview
 By default, CloudBeaver stores all its files (configurations, scripts, etc.) in the`/opt/cloudbeaver/` on the host machine.
+
 | Folder      | Description                                                                     |
 |-------------|---------------------------------------------------------------------------------|
 | `workspace` | Workspace files for CloudBeaver.                                           |
@@ -87,6 +88,6 @@ CLOUDBEAVER_WORKSPACE_LOCATION=s3:///dbeaver-downloads/test_workspace
    - To use an S3 workspace, you **must** configure an external database such as **PostgreSQL, MySQL, or another
      supported DB**.
    - Make sure the database is properly defined in `docker-compose.yml` and
-     `CLOUDBEAVER_DB_*` [environment variables](Server-configuration#database-configuration).
+     `CLOUDBEAVER_DB_*` environment variables.
 > For more information on CloudBeaver's database, see [Server Database](Server-Database).
 <!-- PRO versions: [EE, AWS, TE] end -->

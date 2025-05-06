@@ -12,7 +12,7 @@
 CloudBeaver offers a powerful web API through the GraphQL protocol, enabling advanced server interactions and data
 manipulation.
 
-> **Note:** The API explorer (GraphQL console) is only available when the server is running in **Development mode**. 
+> **Note**: The API explorer (GraphQL console) is only available when the server is running in **Development mode**. 
 > Ensure that `develMode` is set to `true` in your configuration to enable access.
 
 ### Accessing the GraphQL console
@@ -26,7 +26,6 @@ http://localhost:${serverPort}/${serviceURI}/gql/console
 
 Replace `${serverPort}` and `${serviceURI}` with the actual server port and service URI values set in your
 configuration.
-
 > For information on configuring these variables, see the [Server configuration](Server-configuration) guide.
 
 <!-- PRO versions: [EE, TE] start -->

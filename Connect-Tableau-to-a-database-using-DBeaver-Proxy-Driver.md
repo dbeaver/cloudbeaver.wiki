@@ -1,5 +1,5 @@
 <!-- META products: [EE, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Prerequisites](#prerequisites)
@@ -23,7 +23,7 @@ Before you start, ensure you have:
 1. In Tableau’s main menu, go to **To a Server -> More**.
 2. In the window that opens, select **Other Databases (JDBC)**.
 
-   ![](images/drivers_management/tableau-connection.png)
+    ![](images/drivers_management/tableau-connection.png)
 
 3. Enter the [JDBC URL](DBeaver-Proxy-driver#jdbc-url), choose the database **dialect**, and enter your database **username and password**.
    **Example JDBC URL:**  
@@ -36,7 +36,7 @@ Before you start, ensure you have:
    ```
 5. Place the `.properties` file and all Proxy Driver `.jar` files in the `Tableau/Drivers` folder.
 
-   > **Note**: For more details on using JDBC drivers in Tableau,
-   see [Tableau JDBC documentation](https://help.tableau.com/current/pro/desktop/en-us/examples_otherdatabases_jdbc.htm).
+    > **Note**: For more details on using JDBC drivers in Tableau,
+    see [Tableau JDBC documentation](https://help.tableau.com/current/pro/desktop/en-us/examples_otherdatabases_jdbc.htm).
 
 6. Click **Sign In** to establish the connection.

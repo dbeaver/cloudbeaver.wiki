@@ -14,6 +14,7 @@
 ## Overview
 
 ### Initial Server Configuration
+
 Upon launching the application for the first time, it necessitates an initial setup process. This setup primarily involves configuring specific aspects of the application to ensure optimal functionality.
 
 The initial configuration is a vital step to ensure that the application functions correctly and according to your preferences.
@@ -23,13 +24,15 @@ The base application settings require specific essential configurations on initi
 ![Server configuration](images/initial-config-server-configuration.png)
 
 ### Entering administration page
+
 After the initial server configuration, you can log in as an administrator:
+
 * If the authentication is enabled: **Settings (top right corner, the cog icon) -> login**
 * Another option is to enter the `/#/admin` page
  
   ![Login form](images/login-form.png)
-
 If you see the error "Unsupported authentication provider: local" then you need to enable local authentication in the server configuration and restart the server: [Server Configuration Documentation](Server-configuration):
+
 ```json
 "enabledAuthProviders": [
   "local"
@@ -37,6 +40,7 @@ If you see the error "Unsupported authentication provider: local" then you need 
 ```
 
 After successful authentication with the administrator account, you can enter the **Administration** page:
+
 * via menu: **Settings (top right corner, the cog icon) -> Administration**
 * Directly go to `/#/admin` page
 

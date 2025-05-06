@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -33,7 +33,6 @@ the wizard.
 
 You can open files directly from your [Cloud Storage](Cloud-Storage). Open **Cloud Storage**, find the file you need,
 and double-click it to create a connection. The connection will appear in the **File databases** folder in [Database Navigator](Database-Navigator).
-
 > You'll need to be logged in using the [Identity Provider](Authentication-methods) associated with your Cloud
 > Storage.
 
@@ -98,7 +97,7 @@ CloudBeaver will create:
 - `Default` schema: `employees`, `sales`
 - `Reports` schema: `monthly`, `yearly`
 
-> **Tip:** To focus on specific files, consider selecting individual files or folders when configuring the connection.
+> **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.
 
 #### Internal database
 

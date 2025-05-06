@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -13,7 +13,7 @@
 The CloudBeaver allows you to generate API tokens for automating tasks and interacting with
 the [GraphQL API](Server-API-explorer).
 
-> **Note:** Tokens are available only for administrators. Each administrator must create their own tokens.
+> **Note**: Tokens are available only for administrators. Each administrator must create their own tokens.
 
 ### How to generate API token
 
@@ -25,7 +25,7 @@ the [GraphQL API](Server-API-explorer).
 
 3. Click **+ Add**.
 
-> **Note:** Users can create up to 5 tokens.
+> **Note**: Users can create up to 5 tokens.
 
 4. Choose **Name** and **Expiration** period. You can choose from options like 1 day, 1 week, 1 moth, 1 year, or no
    expiration (not recommended for security reasons).
@@ -42,7 +42,7 @@ the [GraphQL API](Server-API-explorer).
 
 3. Confirm the deletion in the confirmation dialog.
 
-> **Note:** Deleting a token doesn’t immediately end an active session. Users must log in again for the deletion to take
+> **Note**: Deleting a token doesn’t immediately end an active session. Users must log in again for the deletion to take
 > effect.
 
 ### Using the API token with GraphQL

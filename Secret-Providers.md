@@ -1,5 +1,5 @@
 <!-- META products: [EE, AWS, TE] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview), [AWS](AWS-Overview), [Team](Getting-started-with-Team-Edition) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -46,15 +46,15 @@ After enabling secret management, a **Secret Management** tab appears. You can n
 
 1. Fill in the required fields.
 
-   ![](images/network/configuring-secret-provider.png)
+    ![](images/network/configuring-secret-provider.png)
 
-   | Field                  | Description                                                                                                                                 |
-   |------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-   | **ID**                 | Enter a unique identifier for the configuration.                                                                                            |
-   | **Configuration name** | Enter a descriptive name for this configuration.                                                                                            |
-   | **Description**        | Provide a brief description of this secret provider configuration.                                                                          |
-   | **CloudId**            | AWS configuration settings. For more details on configuring AWS Cloud in CloudBeaver, see [AWS Cloud Explorer](AWS-Cloud-explorer). |
-   | **Region**             | AWS region where secrets are stored.                                                                                                        |
+   | Field                  | Description                                                                                                                             |
+   |------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+   | **ID**                 | Enter a unique identifier for the configuration.                                                                                        |
+   | **Configuration name** | Enter a descriptive name for this configuration.                                                                                        |
+   | **Description**        | Provide a brief description of this secret provider configuration.                                                                      |
+   | **CloudId**            | AWS configuration settings. For more details on configuring AWS Cloud in CloudBeaver, see [AWS Cloud Explorer](Cloud-Explorer). |
+   | **Region**             | AWS region where secrets are stored.                                                                                                    |
 
 2. Click **Create** to save the configuration.
 
@@ -62,7 +62,7 @@ After enabling secret management, a **Secret Management** tab appears. You can n
 
 1. Fill in the required fields.
 
-   ![](images/network/configuring-vault-secret-provider.png)
+    ![](images/network/configuring-vault-secret-provider.png)
 
    | Field                   | Description                                                                                   |
    |-------------------------|-----------------------------------------------------------------------------------------------|
@@ -111,7 +111,7 @@ JWT authentication requires an external **Single Sign-On (SSO) provider** (e.g.,
 because Vault does not generate JWTs internally. It works with any **OpenID Connect (OIDC) provider**. 
 
 > **Note**: You must be logged into CloudBeaver with the same authentication provider that Vault is configured with. For
-> instance, if Vault is set up with Okta, you must log in through Okta—logging in through a different provider, like
+> instance, if Vault is set up with Okta, you must log in through Okta-logging in through a different provider, like
 > Google, will not work.
 
 1. **Enable the JWT authentication method in Vault**.

@@ -26,18 +26,18 @@ To create a folder in the Database Navigator, follow these steps:
 
 1. Press the **New folder** button on the top Navigator toolbar.
 
-   ![](images/navigator_folders/new_folder_button.png)
+    ![](images/navigator_folders/new_folder_button.png)
 
 2. Enter a folder name in the popup dialog box and press the **Create** button.
 
-   ![](images/navigator_folders/new_folder_name.png)
+    > **Note**: Folder names may not contain the following symbols `?`, `U`, `[`, `^`, `/`, `:`, `'`, `"`, `\`, `<`,
+    > `>`, `|`, `?`, `]`, `+`,`*` and cannot start with a `.`. Each folder name must be unique within the project.
+    > If a user attempts to use unsupported characters or a non-unique name, an error message will prompt a name change.
 
-   > **Note:** Folder names may not contain the following symbols `?`, `U`, `[`, `^`, `/`, `:`, `'`, `"`, `\`, `<`,
-   > `>`, `|`, `?`, `]`, `+`,`*` and cannot start with a `.`. Each folder name must be unique within the project.
-   > If a user attempts to use unsupported characters or a non-unique name, an error message will prompt a name change.
-
-   > **Tip:** If the option to enable private connections is activated in the [settings](Server-configuration-administration),
-   > you can select whether folders are shared or private during creation.
+    ![](images/navigator_folders/new_folder_name.png)
+   
+    > **Tip**: If the option to enable private connections is activated in the [settings](Server-configuration-administration),
+    > you can select whether folders are shared or private during creation.
 
 #### Adding connections to folders
 

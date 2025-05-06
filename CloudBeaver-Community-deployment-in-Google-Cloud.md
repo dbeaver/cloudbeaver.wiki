@@ -34,7 +34,7 @@ Before you begin, make sure you have:
 To deploy CloudBeaver Community Edition in Google Cloud, you need certain permissions to create and manage resources
 like virtual machines, disks, and networks. Ensure you have the necessary permissions for your project.
 
-> **Tip:** For a full list of permissions and more information on how to manage them, see the
+> **Tip**: For a full list of permissions and more information on how to manage them, see the
 > official [Google Cloud Permissions documentation](https://cloud.google.com/iam/docs/permissions-reference).If you
 > don’t have the required permissions, contact your system administrator.
 
@@ -51,7 +51,7 @@ like virtual machines, disks, and networks. Ensure you have the necessary permis
    - Select **Virtual disk (VMDK, VHD)** as the source and enter the following URI: `cloudbeaver-ce-server/` in the
      **Virtual disk file** field. Click **BROWSE** to select your version.
 
-    > **Tip:** Replace `%version%` with the desired version number, such as `24-2-0`.
+    > **Tip**: Replace `%version%` with the desired version number, such as `24-2-0`.
 
 3. Click **Create**. The image import process can take up to 15 minutes.
 
@@ -99,7 +99,7 @@ gcloud beta compute instances create cloudbeaver-ce-server \
 You can customize the command as needed. For more details on using the Google Cloud CLI, see
 the [official documentation](https://cloud.google.com/sdk/gcloud/reference/beta/compute/instances/create).
 
-> **Tip:** Replace the `--image` URL with a different [version](#cloudbeaver-public-image-uris) if needed.
+> **Tip**: Replace the `--image` URL with a different [version](#cloudbeaver-public-image-uris) if needed.
 
 #### Start with CloudBeaver server setup
 
@@ -117,7 +117,7 @@ the [official documentation](https://cloud.google.com/sdk/gcloud/reference/beta/
 
 4. You’ll be redirected to CloudBeaver’s initial configuration wizard to complete the setup.
 
-> **Tip:** For guidance on locating your instance's public IP address,
+> **Tip**: For guidance on locating your instance's public IP address,
 > see [GCP: Viewing IP Addresses](https://cloud.google.com/compute/docs/instances).
 
 ### CloudBeaver public image URIs
@@ -125,5 +125,5 @@ the [official documentation](https://cloud.google.com/sdk/gcloud/reference/beta/
 - `https://www.googleapis.com/compute/v1/projects/dbeaver-public/global/images/cloudbeaver-ce-ubuntu-%version%`
 - `https://www.googleapis.com/compute/v1/projects/dbeaver-public/global/images/cloudbeaver-ce-rhel-%version%`
 
-> **Tip:** Replace `%version%` with the desired version number, such as `24-2-0`. For more information on tags,
+> **Tip**: Replace `%version%` with the desired version number, such as `24-2-0`. For more information on tags,
 > see [CloudBeaver release cycles](CloudBeaver-release-cycles#docker-tags).

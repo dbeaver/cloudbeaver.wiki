@@ -24,8 +24,7 @@ There are two types of users:
 
 - **Local users**: Created by the Administrator.
 - **AWS and Federated users**: These users are managed externally through AWS or federated identity providers and are
-  authorized to access the system via Single Sign-On (SSO). <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>
-
+  authorized to access the system via Single Sign-On (SSO). ![](images/commercial.png)
 > For more information on Identity providers, see [Authentication methods](Authentication-methods).
 
 #### Local users
@@ -36,7 +35,7 @@ To create a new local user, follow these steps:
 2. Click on the **+ Create** button.
 3. Fill in the necessary details in the provided fields.
 
-   ![](images/administration/access_management/create_user_dialog.png)
+    ![](images/administration/access_management/create_user_dialog.png)
 
    | Field Name                                       | Description                                      | Additional Info                                                                                                                                                                            |
    |--------------------------------------------------|--------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -47,13 +46,13 @@ To create a new local user, follow these steps:
    | **User Team**                                    | (Optional) Assign the user to one or more teams. | A team defines the permissions a user has within the system. For more information on teams, see [Teams](Teams).  |
    | **First Name**                                   | (Optional) Provide the user's first name.        |                                                                                                                                                                                            |
    | **Last Name**                                    | (Optional) Provide the user's last name.         |                                                                                                                                                                                            |
-   | **AWS Role ARN** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>               | (Optional) Enter the AWS Role ARN.               | For more information about AWS roles, see [AWS Settings](AWS-Settings).                                                                                                                 |
-   | **Microsoft Entra ID User ID** <img src="images/commercial.png" style="width:12px; height:12px; vertical-align:top; margin-top:4px;" title="This feature is available only in PRO products."/>  | (Optional) Enter the Microsoft Entra ID.         | For more information, see [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication).                                                                                      |
+   | **AWS Role ARN** ![](images/commercial.png)               | (Optional) Enter the AWS Role ARN.               | For more information about AWS roles, see [AWS Settings](AWS-Settings).                                                                                                                 |
+   | **Microsoft Entra ID User ID** ![](images/commercial.png)  | (Optional) Enter the Microsoft Entra ID.         | For more information, see [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication).                                                                                      |
 
-4. To complete the process, click on the **Create** button.
+To complete the process, click on the **Create** button.
 
-   Once created, the user can be authenticated using local authentication methods. The user's permissions will be
-   determined by their assigned profile.
+Once created, the user can be authenticated using local authentication methods. The user's permissions will be
+determined by their assigned profile.
 
 <!-- PRO versions: [CE, EE] start -->
 
@@ -78,7 +77,7 @@ To allow a local user to authenticate through AWS/Federated auth methods, the lo
 user's email address, which will connect via SSO (Single Sign-On). This alignment is necessary for the federated
 authentication process to succeed.
 
-> **Note:** This step is crucial during user creation as the username cannot be changed later.
+> **Note**: This step is crucial during user creation as the username cannot be changed later.
 
 <!-- PRO versions: [EE, AWS, TE] start -->
 
@@ -88,9 +87,8 @@ When a user logs in using AWS or Federated authentication for the first time, Cl
 automatically creates a user profile assigned to the default team. Administrators can later change this team assignment
 as necessary.
 
-> **Note:** Administrators cannot create AWS or Federated users directly in the application. CloudBeaver
-> only works with existing AWS and Federated users. For more information on Identity providers,
-> see [Authentication methods](Authentication-methods).
+> **Note**: Administrators cannot create AWS or Federated users directly in the application. CloudBeaver
+> only works with existing AWS and Federated users. 
 
 <!-- PRO versions: [EE, AWS, TE] end -->
 #### Managing users in CloudBeaver AWS Edition
@@ -113,10 +111,11 @@ In the **Auth Methods** tab, administrators can see and remove the authenticatio
 ![](images/administration/access_management/user-authentication-methods.png)
 
 You can remove an existing authentication method:
+
 1. Select the desired method from the dropdown menu.
 2. Click the **DELETE** button.
 
-> **Tip:** If you need to restore local authentication for the user, navigate to the **Info** tab and assign a new
+> **Tip**: If you need to restore local authentication for the user, navigate to the **Info** tab and assign a new
 > password to the user. This action will re-enable local authentication.
 
 #### Deleting a user
@@ -129,5 +128,5 @@ attempt to delete a user, a confirmation dialog will appear to ensure that this 
    
    ![](images/administration/access_management/delete-user-dialog.png)
 
-   > **Tip:** If you prefer to keep the user but prevent their access, consider using the **Disable** option in the
+   > **Tip**: If you prefer to keep the user but prevent their access, consider using the **Disable** option in the
    dialog. Alternatively, you can disable a user by selecting the checkbox in the **Info** section of the user profile.

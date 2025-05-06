@@ -1,5 +1,5 @@
 <!-- META products: [CE, EE, AWS] -->
-**Note**: This feature is available in [Enterprise](CloudBeaver-EE-Overview) and [AWS](AWS-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
