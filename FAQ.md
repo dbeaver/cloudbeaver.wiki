@@ -63,7 +63,7 @@ If you deployed CloudBeaver on AWS, you can access logs through the AWS Console:
 
     ```sh
     docker compose ps  # find service name
-    docker compose logs <container_id> >> logs.txt
+    docker logs <container_name> > container.log 2>&1
     ```
 
     > **Tip**: When you run `docker logs >> logs.txt`, the file is saved inside the instance, in the directory where the
