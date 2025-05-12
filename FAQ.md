@@ -46,7 +46,7 @@ To check logs for errors or connection issues:
     Example:
     ```sh
     docker compose ps  # find service name
-    docker compose logs <service_name> >> logs.txt
+    docker logs <container_name> > container.log 2>&1
     ```
 
     > **Tip**: If the server won’t start after an update, run `docker compose ps -a` to list all containers (even stopped

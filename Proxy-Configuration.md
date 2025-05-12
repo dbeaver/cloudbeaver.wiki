@@ -1,4 +1,4 @@
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -12,6 +12,7 @@
 ### Overview
 
 CloudBeaver includes a built-in reverse proxy for secure access and load balancing. You can choose between **HAProxy** and **Nginx**.
+
 > CloudBeaver AWS uses the default pre-configured proxy setup as the Enterprise Edition.
 > Community Edition users need to configure the proxy manually. [Read more](#nginx-configuration-in-cloudbeaver-community).
 
@@ -27,6 +28,7 @@ PROXY_TYPE=haproxy  # Options: nginx, haproxy
 
 If you previously used Nginx and want to switch to HAProxy, you can do it without losing configuration or SSL
 certificates - shared Docker volumes handle it.
+
 > For details on environment configuration,
 > see [CloudBeaver Enterprise deployment from Docker Compose](CloudBeaver-Enterprise-deployment-from-docker-compose#environment-file-configuration)
 
@@ -52,6 +54,7 @@ environment:
 ```
 
 > **Note**: This isn’t needed for HAProxy - it resolves service names via Docker DNS.
+
 ### Nginx configuration in CloudBeaver Community
 
 In the Community Edition, you can configure Nginx manually to set up a web server in front of CloudBeaver.
@@ -59,9 +62,7 @@ In the Community Edition, you can configure Nginx manually to set up a web serve
 If you prefer, you can configure HTTPS directly for the Jetty server. For details,
 see [Jetty configuration](Configuring-HTTPS-for-Jetty-server).
 
-1. **Install Nginx on your server**.
-
-    > Refer to the [official Nginx documentation](https://nginx.org/en/docs/install.html).
+1. **Install Nginx on your server**. Refer to the [official Nginx documentation](https://nginx.org/en/docs/install.html).
 
 2. **Add a proxy configuration**:
 

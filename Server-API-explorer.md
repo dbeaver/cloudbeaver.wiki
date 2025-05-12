@@ -21,11 +21,12 @@ The GraphQL console is an interface that allows you to test and interact with th
 to the following URL:
 
 ```
-http://localhost:${serverPort}/${serviceURI}/gql/console
+https://${serverAddress}/api/gql/console
 ```
 
-Replace `${serverPort}` and `${serviceURI}` with the actual server port and service URI values set in your
-configuration.
+Replace `${serverAddress}` with the actual server host name (e.g. `localhost`).  
+You can also explore public API on our public [demo server](https://demo.cloudbeaver.io/api/gql/console)
+
 > For information on configuring these variables, see the [Server configuration](Server-configuration) guide.
 
 <!-- PRO versions: [EE, TE] start -->
