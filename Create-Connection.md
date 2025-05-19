@@ -4,7 +4,6 @@
 - [Creating a new database connection](#creating-a-new-database-connection)
   - [Use the new connection wizard](#use-the-new-connection-wizard)
   - [Use the pre-configured connections](#use-the-pre-configured-connections)
-  - [Use the template connections](#use-the-template-connections)
   - [Use the Cloud Explorer](#use-the-cloud-explorer)
 - [Configuring connection settings](#configuring-connection-settings)
   - [Credential saving options](#credential-saving-options)
@@ -56,11 +55,6 @@ To establish a new connection, follow these steps:
 
 Access these connections through `${WORKSPACE}/GlobalConfiguration/.dbeaver/data-sources.json`. They are always visible
 in the [Database Navigator](Database-Navigator) and are not editable, as they are managed by administrators.
-
-#### Use the template connections
-
-To use and adjust template connections, refer to the guide available
-in [Connection templates management](Connection-Templates-Management) article.
 
 <!-- PRO versions: [EE, AWS, TE] start -->
 

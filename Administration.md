@@ -4,7 +4,6 @@
 - [Overview](#overview)
   - [Initial Server Configuration](#initial-server-configuration)
   - [Entering administration page](#entering-administration-page)
-  - [Connection Templates](#connection-templates)
   - [Access Management](#access-management)
   - [Server configuration](#server-configuration)
   - [Local preferences](#local-preferences)
@@ -43,9 +42,6 @@ After successful authentication with the administrator account, you can enter th
 
 * via menu: **Settings (top right corner, the cog icon) -> Administration**
 * Directly go to `/#/admin` page
-
-### Connection Templates
-On the administration page, select the **Connection Templates** tab. On the **Connection Templates** tab, you can create or delete templates. You can read more about it [here](Connection-Templates-Management).
 
 ### Access Management
 On the administration page, select the **Users and Teams** tab. On the **Users** tab, you can create, delete, and edit users. You can read more about it [here](Users).

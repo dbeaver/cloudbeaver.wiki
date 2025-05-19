@@ -10,3 +10,5 @@ You need to follow the next steps to setup the dev environment for developing in
 6. Specify the workspace folder in Eclipse debug profile to `opt/cbce`
 7. Run debugging in Eclipse. After debug was successfully run, you can stop it and close eclipse
 8. Now you can open `cloudbeaver` in VS Code and use debugging
+
+> For more details on frontend setup and running the development server, see [Build and Deploy](Build-and-deploy)

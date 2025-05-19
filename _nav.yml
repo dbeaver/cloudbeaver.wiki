@@ -31,9 +31,10 @@ nav:
           - Microsoft Entra ID authentication: Microsoft-Entra-ID-authentication.md
           - Google authentication: Google-authentication.md
       - Access Management:
-        - Users: Users.md
+        - Users:
+          - User management: Users.md
+          - Users provisioning: Administration-Users-Provisioning.md
         - Teams: Teams.md
-        - Users Provisioning: Administration-Users-Provisioning.md
       - Query Manager: Query-Manager.md
       - Query History:
         - Query History: Query-History.md
@@ -54,7 +55,6 @@ nav:
           - PostgreSQL Pgpass: Authentication-PostgreSQL-Pgpass.md
           - Salesforce: Authentication-Salesforce.md
       - User credentials storage: User-credentials-storage.md
-      - Connection Templates Management: Connection-Templates-Management.md
   - Databases support:
       - Supported databases: Supported-databases.md
       - File drivers:

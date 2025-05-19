@@ -39,25 +39,27 @@ and policy settings.
 2. Click on the **+ Add** button.
 
 3. Fill in the following fields:
-
     ![](images/authentication/ldap/ldap-identity-provider.png)
 
-   | Field                         | Description                                                                                                                                                                                                                                                                                 | Parameters used to configure LDAP in the CloudBeaver Community |
-   |-------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|
-   | **Provider**                  | Select `LDAP` from the dropdown menu.                                                                                                                                                                                                                                                       |                                                                |
-   | **ID**                        | Enter a unique identifier for the configuration.                                                                                                                                                                                                                                            |                                                                |
-   | **Configuration name**        | Enter a descriptive name for this configuration.                                                                                                                                                                                                                                            |                                                                |
-   | **Description**               | (Optional) Provide a brief description of this identity provider configuration.                                                                                                                                                                                                             |                                                                |
-   | **Icon URL**                  | (Optional) Enter the URL of an icon to represent this provider.                                                                                                                                                                                                                             |                                                                |
-   | **Disabled**                  | (Optional) Leave unchecked to enable this identity provider.                                                                                                                                                                                                                                |                                                                |
-   | **Host**                      | Enter the server hostname or IP address where LDAP authentication is handled.                                                                                                                                                                                                               | `ldap-host`: ""                                                |
-   | **Port**                      | Specify the port number used for LDAP communication.                                                                                                                                                                                                                                        | `ldap-port`: ""                                                |
-   | **User identifier attribute** | Enter the attribute used to uniquely identify LDAP users. Default value in PRO versions is `cn`.                                                                                                                                                                                            | `ldap-identifier-attr`: ""                                     |
-   | **Base Distinguished Name**   | (Optional) Enter the Base Distinguished Name (DN) for LDAP queries. It should be in the format appropriate for your LDAP directory, such as `dc=example,dc=com`. If not explicitly specified, this value will be automatically appended to the end of the **User DN** during authorization. | `ldap-dn`: ""                                                  |
-   | **Bind User DN**              | (Optional) Enter the Distinguished Name (DN) of the user who has permissions to search for entries (e.g., users) in the directory. This user will be used to verify access to the application with the specified filter.                                                                    | `ldap-bind-user`: ""                                           |
-   | **Bind User Password**        | (Optional) Enter the password associated with the Bind User DN account.                                                                                                                                                                                                                     | `ldap-bind-user-pwd`: ""                                       |
-   | **User Filter**               | (Optional) Specify criteria for searching specific entries (users, groups, attributes). The filter must always be written in parentheses. Logical operators are supported. Bind User DN and Bind User Password must be configured for this field to work.                                   | `ldap-filter`: "()"                                            |
-   | **User login parameter**      | (Optional) Enter the LDAP attribute to be used as the user login. The attribute must be unique. This parameter enables users to log in with the specified LDAP attribute `sAMAccountName`. Bind User DN and Bind User Password must be configured for this field to work.                   | `ldap-login`: ""                                               |
+    | Field                                  | Description                                                                                                                                                                                                                                                                                 | Parameters used to configure LDAP in the CloudBeaver Community |
+    |----------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|
+    | **Provider**                           | Select `LDAP` from the dropdown menu.                                                                                                                                                                                                                                                       |                                                                |
+    | **ID**                                 | Enter a unique identifier for the configuration.                                                                                                                                                                                                                                            |                                                                |
+    | **Configuration name**                 | Enter a descriptive name for this configuration.                                                                                                                                                                                                                                            |                                                                |
+    | **Description**                        | (Optional) Provide a brief description of this identity provider configuration.                                                                                                                                                                                                             |                                                                |
+    | **Icon URL**                           | (Optional) Enter the URL of an icon to represent this provider.                                                                                                                                                                                                                             |                                                                |
+    | **Disabled**                           | (Optional) Leave unchecked to enable this identity provider.                                                                                                                                                                                                                                |                                                                |
+    | **Host**                               | Enter the server hostname or IP address where LDAP authentication is handled.                                                                                                                                                                                                               | `ldap-host`: ""                                                |
+    | **Port**                               | Specify the port number used for LDAP communication.                                                                                                                                                                                                                                        | `ldap-port`: ""                                                |
+    | **User identifier attribute**          | Enter the attribute used to uniquely identify LDAP users. Default value in PRO versions is `cn`.                                                                                                                                                                                            | `ldap-identifier-attr`: ""                                     |
+    | **Base Distinguished Name**            | (Optional) Enter the Base Distinguished Name (DN) for LDAP queries. It should be in the format appropriate for your LDAP directory, such as `dc=example,dc=com`. If not explicitly specified, this value will be automatically appended to the end of the **User DN** during authorization. | `ldap-dn`: ""                                                  |
+    | **Bind User DN**                       | (Optional) Enter the Distinguished Name (DN) of the user who has permissions to search for entries (e.g., users) in the directory. This user will be used to verify access to the application with the specified filter.                                                                    | `ldap-bind-user`: ""                                           |
+    | **Bind User Password**                 | (Optional) Enter the password associated with the Bind User DN account.                                                                                                                                                                                                                     | `ldap-bind-user-pwd`: ""                                       |
+    | **User Filter**                        | (Optional) Specify criteria for searching specific entries (users, groups, attributes). The filter must always be written in parentheses. Logical operators are supported. Bind User DN and Bind User Password must be configured for this field to work.                                   | `ldap-filter`: "()"                                            |
+    | **User login parameter**               | (Optional) Enter the LDAP attribute to be used as the user login. The attribute must be unique. This parameter enables users to log in with the specified LDAP attribute `sAMAccountName`. Bind User DN and Bind User Password must be configured for this field to work.                   | `ldap-login`: ""                                               | 
+    | **First name field** ![](images/commercial.png) | (Optional) Enter the name of the LDAP attribute used for the user's first name (e.g., `fn`). This attribute will be automatically detected during user provisioning.                                                                                                                        |                                                                |
+    | **Last name field** ![](images/commercial.png)  | (Optional) Enter the name of the LDAP attribute used for the user's last name (e.g., `ln`). This attribute will be automatically detected during user provisioning.                                                                                                                         |                                                                |
+4. Click on the **Create** button.
 
     > **Tip**: You can specify organizational units within the Base Distinguished Name to streamline access, such
     > as `ou=unit1,dc=example,dc=com`. These can be set during the Identity Provider setup or during login in CloudBeaver.
@@ -65,8 +67,6 @@ and policy settings.
     > field. Use the `cn` attribute containing one of the following: `memberOf`, `member`, `uniqueMember`, or
     > `gidNumber`. For example, if you specify `cn=groupName` in **LDAP Group name**, only users whose `member` attribute
     > is listed in `cn=groupName` will be mapped.
-
-4. Click on the **Create** button.
 
 #### Step 3: Logging in
 
@@ -106,30 +106,30 @@ Instead, settings must be configured directly within the workspace configuration
 4. Insert the following configuration snippet into your configuration file under the `app.authConfigurations` section.
    Adjust the parameters according to your LDAP server details.
 
-   ```json
-   "authConfigurations": [
-         {
-           "id": "ldap",
-           "provider": "ldap",
-           "displayName": "LDAP",
-           "disabled": false,
-           "iconURL": "",
-           "description": "",
-           "parameters": {
-             "ldap-host": "ldap.example.com",
-             "ldap-port": "1389",
-             "ldap-login": "AttributeName"
-             "ldap-dn": "ou=users,dc=company,dc=com",
-             "ldap-identifier-attr": "cn",
-             "ldap-bind-user": "cn=serviceAccount1,ou=serviceAccounts,dc=company,dc=com",
-             "ldap-bind-user-pwd": "serviceAccount1password",
-             "ldap-filter": "(givenName=*)"
-           }
-         }
-       ]
-   ```
+    ```json
+    "authConfigurations": [
+          {
+            "id": "ldap",
+            "provider": "ldap",
+            "displayName": "LDAP",
+            "disabled": false,
+            "iconURL": "",
+            "description": "",
+            "parameters": {
+              "ldap-host": "ldap.example.com",
+              "ldap-port": "1389",
+              "ldap-login": "AttributeName"
+              "ldap-dn": "ou=users,dc=company,dc=com",
+              "ldap-identifier-attr": "cn",
+              "ldap-bind-user": "cn=serviceAccount1,ou=serviceAccounts,dc=company,dc=com",
+              "ldap-bind-user-pwd": "serviceAccount1password",
+              "ldap-filter": "(givenName=*)"
+            }
+          }
+        ]
+    ```
    
-    > **Important**: Ensure that the `provider` is set to `ldap`.
+     > **Important**: Ensure that the `provider` is set to `ldap`.
 
 5. After editing the configuration file, restart CloudBeaver for the changes to take effect.
 

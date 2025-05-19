@@ -31,7 +31,6 @@ Out-of-the-box CloudBeaver offers:
 * ## Administration 
   * [Server configuration](Server-configuration-administration)
   * [Create Connection](Create-Connection)
-  * [Connection Templates Management](Connection-Templates-Management)
   * ### Access Management 
      * [Users](Users)
      * [Teams](Teams)

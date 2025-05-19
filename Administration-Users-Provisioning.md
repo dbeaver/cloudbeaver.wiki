@@ -2,28 +2,39 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Provisioning](#provisioning)
+- [Overview](#overview)
+- [Import users](#import-users)
 <!-- END doctoc -->
 
-Users can be provisioned from the third-party system. This is useful when you want to pre-configure access for users.
+### Overview
 
-**Supported providers:**
-1. Microsoft AzureAD
-2. Okta OpenID
-3. Google OpenID
+You can import users from a third-party system to preconfigure access.
 
-### Provisioning
-You can find the `+ Import` button on the Users management page in administration. (**only in Enterprise products**)
+This feature supports the following identity providers:
 
-![Users](images/administration/access_management/users.png)
+- **[Microsoft AzureAD](Microsoft-Entra-ID-authentication)**
+- **[Okta OpenID](Okta-OpenID-Authentication)**
+- **[Google](Google-authentication)**
+- **[LDAP](LDAP-Authentication)**
 
-Click on this button will open users importing form.
+> **Tip**: Make sure at least one provider is configured before importing users.
 
-![Users](images/administration/access_management/users_importing.png)
+### Import users
 
-To import users, you need to select users provisioning provider and click `Get Users List`. So that you know, you need to configure at least one supported provider before.
+1. Go to **Settings -> Administration -> Users and Teams**
+2. Click **+ Import**. This opens the import form.
 
-You will be asked to log in with the selected provider (in case you haven't logged in before) to load users.
+    ![](images/administration/access_management/users.png)
 
-After loading users, You can select users to import and verify them in the table on the right side.
-To confirm importing, click on the `Import` button. Users will appear in the table.
+3. In the form, choose a provisioning provider.
+
+    ![](images/administration/access_management/users_importing.png)
+
+4. Click **Get Users List**. If not logged in, you'll be prompted to authenticate with the selected provider.
+
+5. After loading, select the users you want to import. The selected users will appear in the table on the right.
+
+
+6. Click **Import**. The users will be added to the system and shown in the list.
+
+     > For more details on user management, see [Users](Users).

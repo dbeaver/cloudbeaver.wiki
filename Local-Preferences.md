@@ -46,6 +46,7 @@ Upon accessing the preference page, you will encounter the following settings fo
 |              | - **Spanish**                              |            | `es`            |
 |              | - **Traditional Chinese**                  |            | `tw`            |
 |              | - **Ukrainian**                            |            | `uk`            |
+|              | - **Vietnamese**                           |            | `vi`            |
 | **Theme**    | Application color theme. Available themes: | No         |                 |
 |              | - **Light**                                |            | `light`         |
 |              | - **Dark**                                 |            | `dark`          |
