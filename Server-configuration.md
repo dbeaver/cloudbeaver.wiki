@@ -94,13 +94,18 @@ but takes priority, meaning its settings will override those in `cloudbeaver.con
             maxFailedLogin: "${CLOUDBEAVER_MAX_FAILED_LOGINS:10}",
             minimumLoginTimeout: "${CLOUDBEAVER_MINIMUM_LOGIN_TIMEOUT:1}",
             blockLoginPeriod: "${CLOUDBEAVER_BLOCK_PERIOD:300}",
+            connectionBruteForce: {
+                enabled: "${CLOUDBEAVER_CONNECTION_BF_PROTECTION_ENABLED:false}",
+                maxFailedConnectAttempts: "${CLOUDBEAVER_CONNECTION_BF_PROTECTION_MAX_ATTEMPTS:5}",
+                errorAttemptsPeriodInMinutes: "${CLOUDBEAVER_CONNECTION_BF_PROTECTION_ERROR_ATTEMPTS_PERIOD:1440}"
+            },
             passwordPolicy: {
                 minLength: "${CLOUDBEAVER_POLICY_MIN_LENGTH:8}",
                 requireMixedCase: "${CLOUDBEAVER_POLICY_REQUIRE_MIXED_CASE:true}",
                 minNumberCount: "${CLOUDBEAVER_POLICY_MIN_NUMBER_COUNT:1}",
                 minSymbolCount: "${CLOUDBEAVER_POLICY_MIN_SYMBOL_COUNT:0}"
             }
-        }
+        },
     },
     qm: {
         driver: "${CLOUDBEAVER_QM_DB_DRIVER:h2_embedded_v2}",

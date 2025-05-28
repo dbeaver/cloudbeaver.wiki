@@ -10,6 +10,7 @@
   - [Managing users in CloudBeaver AWS Edition](#managing-users-in-cloudbeaver-aws-edition)
 - [Editing user](#editing-user)
   - [Auth methods](#auth-methods)
+  - [Enabled and disabled users](#enabled-and-disabled-users)
   - [Deleting a user](#deleting-a-user)
 <!-- END doctoc -->
 
@@ -37,35 +38,30 @@ To create a new local user, follow these steps:
 
     ![](images/administration/access_management/create_user_dialog.png)
 
-   | Field Name                                       | Description                                      | Additional Info                                                                                                                                                                            |
-   |--------------------------------------------------|--------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-   | **Username**                                     | Enter the desired username for the account.      |                                                                                                                                                                                            |
-   | **User password**                                | Set a password for the account.                  | The user can change their password after initial setup.                                                                                                                                    |
-   | **Repeat password**                              | Re-enter the password for verification.          |                                                                                                                                                                                            |
-   | **User Status**                                  | Toggle to enable or disable the user.            | Default status is Enabled.                                                                                                                                                                 |
-   | **User Team**                                    | (Optional) Assign the user to one or more teams. | A team defines the permissions a user has within the system. For more information on teams, see [Teams](Teams).  |
-   | **First Name**                                   | (Optional) Provide the user's first name.        |                                                                                                                                                                                            |
-   | **Last Name**                                    | (Optional) Provide the user's last name.         |                                                                                                                                                                                            |
-   | **AWS Role ARN** ![](images/commercial.png)               | (Optional) Enter the AWS Role ARN.               | For more information about AWS roles, see [AWS Settings](AWS-Settings).                                                                                                                 |
-   | **Microsoft Entra ID User ID** ![](images/commercial.png)  | (Optional) Enter the Microsoft Entra ID.         | For more information, see [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication).                                                                                      |
+    | Field Name                                       | Description                                      | Additional Info                                                                                                                                                                            |
+    |--------------------------------------------------|--------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | **Username**                                     | Enter the desired username for the account.      |                                                                                                                                                                                            |
+    | **User password**                                | Set a password for the account.                  | The user can change their password after initial setup.                                                                                                                                    |
+    | **Repeat password**                              | Re-enter the password for verification.          |                                                                                                                                                                                            |
+    | **User Status**                                  | Toggle to enable or disable the user.            | Default status is Enabled.                                                                                                                                                                 |
+    | **User Team**                                    | (Optional) Assign the user to one or more teams. | A team defines the permissions a user has within the system. For more information on teams, see [Teams](Teams).  |
+    | **First Name**                                   | (Optional) Provide the user's first name.        |                                                                                                                                                                                            |
+    | **Last Name**                                    | (Optional) Provide the user's last name.         |                                                                                                                                                                                            |
+    | **AWS Role ARN** ![](images/commercial.png)               | (Optional) Enter the AWS Role ARN.               | For more information about AWS roles, see [AWS Settings](AWS-Settings).                                                                                                                 |
+    | **Microsoft Entra ID User ID** ![](images/commercial.png) | (Optional) Enter the Microsoft Entra ID.         | For more information, see [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication).                                                                                      |
 
-To complete the process, click on the **Create** button.
-
-Once created, the user can be authenticated using local authentication methods. The user's permissions will be
-determined by their assigned profile.
+4. To complete the process, click on the **Create** button. Once created, the user can be authenticated using local authentication methods. The user's permissions will be determined by their assigned profile.
 
 <!-- PRO versions: [CE, EE] start -->
 
 #### Connection access
 
 If necessary, you can provide the user with connection access. This setting can be found and adjusted within
-the **Connection Access** tab.
+the **Connection Access** tab. See the additional information on [Connection management](Create-Connection).
 
 ![](images/administration/access_management/user-connection-access.png)
 
-> See the additional information on [Connection management](Create-Connection).
-
-> Remember, user management is an important aspect of maintaining system security. Always ensure that users are granted
+> **Important**: User management is an important aspect of maintaining system security. Always ensure that users are granted
 > only the access and permissions necessary for their tasks.
 
 <!-- PRO versions: [CE, EE] end -->
@@ -118,6 +114,14 @@ You can remove an existing authentication method:
 > **Tip**: If you need to restore local authentication for the user, navigate to the **Info** tab and assign a new
 > password to the user. This action will re-enable local authentication.
 
+#### Enabled and disabled users
+
+Admins can temporarily disable a user to block access without deleting the account.
+To re-enable a user, select the **Enabled** checkbox in the user profile.
+
+Disabled users are hidden by default. To view them, set **User status** to **DISABLED** or **ALL** in the filter above
+the user list.
+
 #### Deleting a user
 
 If you need to permanently remove a user from the system, you can do so through the **Delete** user option. When you
@@ -126,7 +130,7 @@ attempt to delete a user, a confirmation dialog will appear to ensure that this 
 1. To delete a user, select the **Delete** option.
 2. Follow the prompts in the dialog to confirm the deletion.
    
-   ![](images/administration/access_management/delete-user-dialog.png)
+    ![](images/administration/access_management/delete-user-dialog.png)
 
-   > **Tip**: If you prefer to keep the user but prevent their access, consider using the **Disable** option in the
-   dialog. Alternatively, you can disable a user by selecting the checkbox in the **Info** section of the user profile.
+    > **Tip**: If you prefer to keep the user but prevent their access, consider using the **Disable** option in the
+    dialog. Alternatively, you can disable a user by selecting the checkbox in the **Info** section of the user profile.
