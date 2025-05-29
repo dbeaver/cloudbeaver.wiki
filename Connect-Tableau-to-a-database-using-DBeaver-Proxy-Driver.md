@@ -1,3 +1,4 @@
+<!-- frontmatter client=Web -->
 <!-- META products: [EE, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
@@ -22,9 +23,6 @@ Before you start, ensure you have:
 
 1. In Tableau’s main menu, go to **To a Server -> More**.
 2. In the window that opens, select **Other Databases (JDBC)**.
-
-    ![](images/drivers_management/tableau-connection.png)
-
 3. Enter the [JDBC URL](DBeaver-Proxy-driver#jdbc-url), choose the database **dialect**, and enter your database **username and password**.
    **Example JDBC URL:**  
    ```

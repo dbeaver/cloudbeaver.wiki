@@ -1,8 +1,8 @@
+<!-- frontmatter client=Web -->
 <!-- META products: [EE, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Download](#download)
 - [Set up DBeaver Proxy Driver](#set-up-dbeaver-proxy-driver)
   - [Connecting to the database](#connecting-to-the-database)
@@ -11,8 +11,6 @@
     - [Driver class name](#driver-class-name)
 - [Limitations](#limitations)
 <!-- END doctoc -->
-
-### Overview
 
 DBeaver Proxy Driver is a JDBC driver that allows third-party applications to connect to databases configured
 in CloudBeaver. Instead of setting up multiple database drivers and handling complex authentication mechanisms, you

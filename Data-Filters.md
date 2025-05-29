@@ -1,3 +1,4 @@
+<!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS, TE] -->
 You can apply custom filters to table contents or query results. There are several ways in which you can filter data in a table.
 

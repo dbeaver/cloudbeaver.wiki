@@ -4,44 +4,6 @@ nav:
       - License Management: License-Management.md
       - Application overview: CloudBeaver-overview.md
       - Demo Server: Demo-Server.md
-  - CloudBeaver Configuration:
-      - First launch: Administration.md
-      - Local Preferences: Local-Preferences.md
-      - Database Object Editor: Database-Object-Editor.md
-      - Accessibility: Accessibility-Guide.md
-      - Application Authentication Methods:
-          - Authentication methods: Authentication-methods.md
-          - Local Access Authentication: Local-Access-Authentication.md
-          - Anonymous Access Configuration: Anonymous-Access-Configuration.md
-          - Reverse proxy header authentication: Reverse-proxy-header-authentication.md
-          - LDAP: LDAP-Authentication.md
-          - Single Sign On: Single-Sign-On.md
-          - SAML: SAML.md
-          - OpenID: OpenID.md
-          - AWS OpenID: AWS-OpenID-Authentication.md
-          - AWS SAML: AWS-SAML-database-access-via-Okta.md
-          - AWS IAM: AWS-IAM.md
-          - AWS OpenId via Okta: AWS-OpenID-database-access-via-Okta.md
-          - Snowflake SSO: Snowflake-OpenID-database-access-via-Okta.md
-          - Okta OpenID: Okta-OpenID-Authentication.md
-          - Cognito OpenID: Cognito-OpenID-Authentication.md
-          - JWT authentication: JWT-authentication.md
-          - Kerberos authentication: Kerberos-Authentication.md
-          - NTLM: NTLM-User-Authentication.md
-          - Microsoft Entra ID authentication: Microsoft-Entra-ID-authentication.md
-          - Google authentication: Google-authentication.md
-      - Access Management:
-        - Users:
-          - User management: Users.md
-          - Users provisioning: Administration-Users-Provisioning.md
-        - Teams: Teams.md
-      - Query Manager: Query-Manager.md
-      - Query History:
-        - Query History: Query-History.md
-        - How to access query history database: How-to-access-query-history-database.md
-      - Log Viewer: Log-Viewer.md
-      - Session Manager: Session-Manager.md
-      - Keyboard Shortcuts: Shortcuts.md
   - Configure connection:
       - Create Connection: Create-Connection.md
       - Network configuration settings:
@@ -107,30 +69,6 @@ nav:
   - Data transfer:
       - Data export: Data-export.md
       - Data import: Data-import.md
-  - DBeaver Proxy driver:
-      - DBeaver-Proxy-driver.md
-      - Connect Tableau to a database using DBeaver Proxy Driver: Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver.md
-  - Deployment:
-      - Deployment options: CloudBeaver-Deployment.md
-      - CloudBeaver Enterprise:
-          - Docker compose: CloudBeaver-Enterprise-deployment-from-docker-compose.md
-          - AWS AMI: CloudBeaver-Enterprise-deployment-in-AWS.md
-          - Google Cloud: CloudBeaver-Enterprise-deployment-in-Google-Cloud.md
-          - Microsoft Azure: CloudBeaver-Enterprise-deployment-in-Microsoft-Azure.md
-          - AWS ECS: https://github.com/dbeaver/cloudbeaver-deploy/tree/main/AWS/ecs-fargate
-          - Kubernetes: https://github.com/dbeaver/cloudbeaver-deploy/tree/main/k8s
-      - CloudBeaver AWS:
-          - AWS Marketplace: CloudBeaver-AWS-deployment-on-the-AWS-Marketplace.md
-          - AWS AMI: CloudBeaver-AWS-Edition-deployment-in-AWS.md
-      - Additional setup and management:
-          - Version update: CloudBeaver-Enterprise-Update.md
-          - Workspace backup: CloudBeaver-Workspace-Backup.md
-          - SSL certificate configuration: CloudBeaver-SSL-certificate-configuration.md
-          - How to change Java security properties: How-to-change-Java-security-properties.md
-          - How to connect CloudBeaver to a database on a separate machine in Azure: How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure.md
-          - Proxy configuration: Proxy-Configuration.md
-          - Configuring HTTPS for Jetty server: Configuring-HTTPS-for-Jetty-server.md
-          - Managing-cloud-deployed-services.md
   - Server Configuration:
         - Server configuration: Server-configuration.md
         - Server configuration administration: Server-configuration-administration.md
@@ -159,13 +97,80 @@ nav:
               - ERD: Product-settings-erd.md
               - Localization: CloudBeaver-localization.md
               - Password policy: Password-policy.md
-        - API:
-              - API explorer: Server-API-explorer.md
-              - Generate API token: Generate-API-access-token.md
   - About CloudBeaver:
       - Editions:
         - Enterprise edition: CloudBeaver-Enterprise.md
         - AWS edition: AWS-Overview.md
       - Release cycles: CloudBeaver-release-cycles.md
+      - Customer technical support: CloudBeaver-customer-technical-support-information.md
+  - General user guide:
+      - Database Object Editor: Database-Object-Editor.md
+      - Accessibility: Accessibility-Guide.md
+      - Keyboard Shortcuts: Shortcuts.md
+  - Administration:
+      - First launch: Administration.md
+      - Local Preferences: Local-Preferences.md
+      - Application Authentication Methods:
+          - Authentication methods: Authentication-methods.md
+          - Local Access Authentication: Local-Access-Authentication.md
+          - Anonymous Access Configuration: Anonymous-Access-Configuration.md
+          - Reverse proxy header authentication: Reverse-proxy-header-authentication.md
+          - LDAP: LDAP-Authentication.md
+          - Single Sign On: Single-Sign-On.md
+          - SAML: SAML.md
+          - OpenID: OpenID.md
+          - AWS OpenID: AWS-OpenID-Authentication.md
+          - AWS SAML: AWS-SAML-database-access-via-Okta.md
+          - AWS IAM: AWS-IAM.md
+          - AWS OpenId via Okta: AWS-OpenID-database-access-via-Okta.md
+          - Snowflake SSO: Snowflake-OpenID-database-access-via-Okta.md
+          - Okta OpenID: Okta-OpenID-Authentication.md
+          - Cognito OpenID: Cognito-OpenID-Authentication.md
+          - JWT authentication: JWT-authentication.md
+          - Kerberos authentication: Kerberos-Authentication.md
+          - NTLM: NTLM-User-Authentication.md
+          - Microsoft Entra ID authentication: Microsoft-Entra-ID-authentication.md
+          - Google authentication: Google-authentication.md
+      - Access Management:
+        - Users: Users.md
+        - Teams: Teams.md
+        - Users Provisioning: Administration-Users-Provisioning.md
+      - Query Manager: Query-Manager.md
+      - Query History:
+        - Query History: Query-History.md
+        - How to access query history database: How-to-access-query-history-database.md
+      - Log Viewer: Log-Viewer.md
+      - Session Manager: Session-Manager.md
+  - Deployment:
+      - Deployment options: CloudBeaver-Deployment.md
+      - CloudBeaver Enterprise:
+          - Docker compose: CloudBeaver-Enterprise-deployment-from-docker-compose.md
+          - AWS AMI: CloudBeaver-Enterprise-deployment-in-AWS.md
+          - Google Cloud: CloudBeaver-Enterprise-deployment-in-Google-Cloud.md
+          - Microsoft Azure: CloudBeaver-Enterprise-deployment-in-Microsoft-Azure.md
+          - AWS ECS: https://github.com/dbeaver/cloudbeaver-deploy/tree/main/AWS/ecs-fargate
+          - Kubernetes: https://github.com/dbeaver/cloudbeaver-deploy/tree/main/k8s
+      - CloudBeaver AWS:
+          - AWS Marketplace: CloudBeaver-AWS-deployment-on-the-AWS-Marketplace.md
+          - AWS AMI: CloudBeaver-AWS-Edition-deployment-in-AWS.md
+      - Additional setup and management:
+          - Version update: CloudBeaver-Enterprise-Update.md
+          - Workspace backup: CloudBeaver-Workspace-Backup.md
+          - SSL certificate configuration: CloudBeaver-SSL-certificate-configuration.md
+          - How to change Java security properties: How-to-change-Java-security-properties.md
+          - How to connect CloudBeaver to a database on a separate machine in Azure: How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure.md
+          - Proxy configuration: Proxy-Configuration.md
+          - Configuring HTTPS for Jetty server: Configuring-HTTPS-for-Jetty-server.md
+          - Managing-cloud-deployed-services.md
+  - API and Integration:
+      - Overview: API-and-integration.md
+      - GraphQL API:
+        - Overview: GraphQL-API-overview.md
+        - GraphQL API documentation: graphql-api-reference
+        - Generate API token: Generate-API-access-token.md
+        - GraphQL console: Server-API-explorer.md
+        - GraphQL examples: https://github.com/dbeaver/cloudbeaver-graphql-examples
+      - DBeaver Proxy driver:
+          - Overview: DBeaver-Proxy-driver.md
+          - Connect Tableau to a database using DBeaver Proxy Driver: Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver.md
   - FAQ: FAQ.md
-  - Customer technical support: CloudBeaver-customer-technical-support-information.md

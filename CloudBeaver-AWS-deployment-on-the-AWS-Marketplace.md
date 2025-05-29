@@ -1,3 +1,4 @@
+<!-- frontmatter client=Web -->
 <!-- META products: [AWS] -->
 > **Note**: This deployment method is available in the [AWS](AWS-Overview) edition only.
 <!-- START doctoc -->

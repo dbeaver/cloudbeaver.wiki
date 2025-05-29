@@ -1,8 +1,4 @@
----
-hide:
-  - toc
-  - feedback
----
+<!-- frontmatter client=Web hide="toc,feedback" description="View a user guide for CloudBeaver Enterprise setup, administration, features, and more. " keywords="cloudbeaver, dbeaver cloud" headline="DBeaver Documentation | CloudBeaver Enterprise" -->
 <!-- DOCTOC SKIP -->
 # Welcome to CloudBeaver Docs
 

@@ -1,3 +1,4 @@
+<!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS, TE] -->
 
 You can open the SQL Editor with an existing connection via an external link.

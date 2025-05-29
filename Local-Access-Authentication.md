@@ -1,3 +1,4 @@
+<!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->

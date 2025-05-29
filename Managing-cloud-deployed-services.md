@@ -1,3 +1,4 @@
+<!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS, TE] -->
 
 After launching your instance:

@@ -1,3 +1,4 @@
+<!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS] -->
 <!-- DOCTOC SKIP -->
 
@@ -28,92 +29,21 @@ Out-of-the-box CloudBeaver offers:
   * [Demo Server](Demo-Server)
   * [FAQ](FAQ)
 
-* ## Administration 
-  * [Server configuration](Server-configuration-administration)
-  * [Create Connection](Create-Connection)
-  * ### Access Management 
-     * [Users](Users)
-     * [Teams](Teams)
-     * [Users Provisioning](Administration-Users-Provisioning) ![](images/commercial.png)
-  * [CloudBeaver authentication methods](Authentication-methods)
-    * [Local Access Authentication](Local-Access-Authentication) ![](images/commercial.png)
-    * [Anonymous Access Configuration](Anonymous-Access-Configuration)
-    * [Reverse proxy header authentication](Reverse-proxy-header-authentication)
-    * [LDAP](LDAP-Authentication)
-    * [Single Sign On](Single-Sign-On) ![](images/commercial.png)
-    * [SAML](SAML) ![](images/commercial.png)
-    * [OpenID](OpenID) ![](images/commercial.png)
-    * [AWS OpenID](AWS-OpenID-Authentication) ![](images/commercial.png)
-    * [AWS SAML](AWS-SAML-database-access-via-Okta) ![](images/commercial.png)
-    * [AWS IAM](AWS-IAM) ![](images/commercial.png)
-    * [AWS OpenId via Okta](AWS-OpenID-database-access-via-Okta) ![](images/commercial.png)
-    * [Snowflake SSO](Snowflake-OpenID-database-access-via-Okta) ![](images/commercial.png)
-    * [Okta OpenID](Okta-OpenID-Authentication) ![](images/commercial.png)
-    * [Cognito OpenID](Cognito-OpenID-Authentication) ![](images/commercial.png)
-    * [JWT authentication](JWT-authentication) ![](images/commercial.png)
-    * [Kerberos authentication](Kerberos-Authentication) ![](images/commercial.png)
-    * [NTLM](NTLM-User-Authentication) ![](images/commercial.png)
-    * [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication) ![](images/commercial.png)
-    * [Google authentication](Google-authentication) ![](images/commercial.png)
+* ## Configure connection
+  * [Create connection](Create-Connection)
   * ### Network configuration settings 
     * [SSH configuration](SSH-Configuration)
     * [SSL configuration](SSL-Configuration)
   * ### Database authentication methods 
-    * [Database Native](Authentication-Database-Native) 
+    * [Database Native](Authentication-Database-Native)
     * [MongoDB](Authentication-MongoDB) ![](images/commercial.png)
     * [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) ![](images/commercial.png)
     * [Oracle wallet](Authentication-Oracle-Wallet) ![](images/commercial.png)
     * [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
     * [Salesforce](Authentication-Salesforce) ![](images/commercial.png)
   * [User credentials storage](User-credentials-storage)
-  * ### Cloud databases configuration 
-    * [Cloud Explorer](Cloud-Explorer) ![](images/commercial.png)
-    * [Cloud storage](Cloud-Storage) ![](images/commercial.png)
-    * [AWS Settings](AWS-Settings) ![](images/commercial.png)
-  * [Query Manager](Query-Manager) ![](images/commercial.png)
-  * [Drivers Management](Drivers-Management) ![](images/commercial.png)
-  * [Accessibility](Accessibility-Guide)
-  * [Keyboard shortcuts](Shortcuts)
-  * [Azure Permissions](Azure-Permissions) ![](images/commercial.png)
-* ## Features 
-   * [Database navigator](Database-Navigator)
-     * [Toolbar](DB-Navigator-toolbar)
-     * [Settings menu](DB-Navigator-Settings-menu)
-     * [Folders](DB-Navigator-folders)
-     * [Simple and Advanced View](Simple-and-Advanced-View)
-   * [Metadata editor](Database-Object-Editor)
-   * [Properties editor](Properties-Editor)
-   * [Data editor](Data-editor)
-     * [Data Filters](Data-Filters)
-     * [Data Ordering](Data-Ordering)
-     * [Value Panel](Value-Panel)
-     * [Grouping Panel](Grouping-Panel)
-     * [Result details Panel](Result-Details-Panel) ![](images/commercial.png)
-     * [Managing Charts](Managing-Charts) ![](images/commercial.png)
-     * [JSON and Document View](JSON-and-Document-View) ![](images/commercial.png)
-     * [Working with Spatial Geographic Information System (GIS) data](Working-with-spatial-GIS-data)
-   * [Data export](Data-export)
-   * [Data import](Data-import)
-   * [Entity Diagrams](Entity-Diagrams) ![](images/commercial.png)
-   * [SQL Editor](SQL-Editor)
-     * [SQL Formatting](SQL-Formatting)
-     * [Query Execution Plan](Query-Execution-Plan)
-     * [Visual Query Builder](Visual-Query-Builder) ![](images/commercial.png)
-   * [AI Assistance](AI-Smart-Assistance) ![](images/commercial.png)
-     * [AI Smart-completion](AI-smart-completion) ![](images/commercial.png)
-     * [AI Commands](AI-command) ![](images/commercial.png)
-     * [AI Assistance settings](AI-Assistance-settings) ![](images/commercial.png)
-   * [Client Side Commands](Client-Side-Scripting)
-   * [Auto and Manual commit modes](Auto-and-Manual-commit-modes)
-   * [Log Viewer](Log-Viewer)
-   * [Query History](Query-History) ![](images/commercial.png)
-     * [How to access query history database](How-to-access-query-history-database) ![](images/commercial.png)
-   * [Resource Manager](Resource-Manager)
-   * [Session Manager](Session-Manager) ![](images/commercial.png)
-   * [DBeaver Proxy driver](DBeaver-Proxy-driver) ![](images/commercial.png)
-     * [Connect Tableau to a database using DBeaver Proxy Driver](Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver) ![](images/commercial.png)
 
-* ## Databases 
+* ## Databases support
   * [Supported databases](Supported-databases)
   * ### File drivers 
     * [Multi Source](Database-driver-Files-MultiSource) ![](images/commercial.png)
@@ -122,64 +52,169 @@ Out-of-the-box CloudBeaver offers:
     * [Parquet](Database-driver-Parquet) ![](images/commercial.png)
     * [XLSX](Database-driver-XLSX) ![](images/commercial.png)
     * [XML](Database-driver-XML) ![](images/commercial.png)
+    * [File-based driver properties](File-based-driver-properties) ![](images/commercial.png)
+  * [Drivers management](Drivers-Management) ![](images/commercial.png)
+
+* ## Navigation
+  * [Database navigator](Database-Navigator)
+  * [Toolbar](DB-Navigator-toolbar)
+  * [Settings menu](DB-Navigator-Settings-menu)
+  * [Folders](DB-Navigator-folders)
+  * [Simple and advanced view](Simple-and-Advanced-View)
+
+* [Properties editor](Properties-Editor)
+
+* ## Data editor 
+  * [Data editor](Data-editor)
+  * [Data filters](Data-Filters)
+  * [Data ordering](Data-Ordering)
+  * ### Panels 
+    * [Value panel](Value-Panel)
+    * [Grouping panel](Grouping-Panel)
+    * [Result details panel](Result-Details-Panel) ![](images/commercial.png)
+  * [Managing charts](Managing-Charts) ![](images/commercial.png)
+  * [JSON and document view](JSON-and-Document-View) ![](images/commercial.png)
+  * [Working with spatial GIS data](Working-with-spatial-GIS-data)
+
+* ## SQL editor 
+  * [SQL editor](SQL-Editor)
+  * [SQL formatting](SQL-Formatting)
+  * [Query execution plan](Query-Execution-Plan)
+  * [Visual query builder](Visual-Query-Builder) ![](images/commercial.png)
+  * [Client-side commands](Client-Side-Scripting)
+  * [Auto and manual commit modes](Auto-and-Manual-commit-modes)
+  * [Resource manager](Resource-Manager)
+  * [Server output](Server-Output)
+
+* [Entity relation diagrams](Entity-Diagrams) ![](images/commercial.png)
+
+* ## Cloud services 
+  * [Cloud Explorer](Cloud-Explorer) ![](images/commercial.png)
+  * [Cloud Storage](Cloud-Storage) ![](images/commercial.png)
+  * [AWS Settings](AWS-Settings) ![](images/commercial.png)
+  * [Azure Permissions](Azure-Permissions) ![](images/commercial.png)
+
+* ## AI 
+  * [AI smart assistance](AI-Smart-Assistance) ![](images/commercial.png)
+  * [AI smart completion](AI-smart-completion) ![](images/commercial.png)
+  * [AI commands](AI-command) ![](images/commercial.png)
+  * [AI assistance settings](AI-Assistance-settings) ![](images/commercial.png)
+
+* ## Data transfer 
+  * [Data export](Data-export)
+  * [Data import](Data-import)
 
 * ## Server configuration 
-  * [Server configuration](Server-configuration)  
-     * [Configuring server datasource's](Configuring-server-datasources)  
-     * [Initial data configuration](Initial-data-configuration)  
-     * [Password policy](Password-policy)  
-     * [Secret Providers](Secret-Providers) ![](images/commercial.png)
-     * [Query manager database configuration](Query-manager-database-configuration)  
-     * [Server database](Server-Database)
+  * [Server configuration](Server-configuration)
+  * [Server configuration administration](Server-configuration-administration)
+  * [Server architecture](Server-Architecture)
+  * [Server database](Server-Database)
   * [Domain manager](Domain-Manager) ![](images/commercial.png)
-  * [Product configuration parameters](Product-configuration-parameters)
-     * [Authentication](Product-settings-authentication)
-     * [Localization](CloudBeaver-localization)
-     * [Database Navigator](Product-settings-navigation-tree)
-     * [Data Editor](Product-settings-data-spreadsheet)
-     * [Data Export](Product-settings-data-export)
-     * [ERD](Product-settings-erd)
-     * [Connections](Product-settings-connections)
-  * [Log customization](Log-customization)
+  * [Initial data configuration](Initial-data-configuration)
   * [Command line parameters](Command-line-parameters)
-  * [Local Preferences](Local-Preferences)
-  * ### API 
-    * [Server API explorer](Server-API-explorer)
-    * [API token generation](Generate-API-access-token) ![](images/commercial.png)
+  * [Log customization](Log-customization)
+  * [Admin password recovery](Admin-Password-Recovery)
+  * [Pre-configured permissions for connections](Pre-configured-permissions-for-connections)
+  * ### Workspace 
+    * [Workspace location](Workspace-Location)
+    * [Workspace migration guide](How-to-Migrate-your-CloudBeaver-Enterprise-Workspace) ![](images/commercial.png)
+  * ### Datasource configuration 
+    * [Configuring server datasources](Configuring-server-datasources)
+    * [Query manager database](Query-manager-database-configuration)
+    * [Secret providers](Secret-Providers) ![](images/commercial.png)
+  * ### Product configuration parameters 
+    * [Overview](Product-configuration-parameters)
+    * [Authentication](Product-settings-authentication)
+    * [Connections](Product-settings-connections)
+    * [Database navigator](Product-settings-navigation-tree)
+    * [Data editor](Product-settings-data-spreadsheet)
+    * [Data export](Product-settings-data-export)
+    * [ERD](Product-settings-erd)
+    * [Localization](CloudBeaver-localization)
+    * [Password policy](Password-policy)
 
-* ## CloudBeaver editions 
-  * [AWS edition](AWS-Overview) ![](images/commercial.png)
-  * [Enterprise edition](CloudBeaver-Enterprise) ![](images/commercial.png)
+* ## About CloudBeaver 
+  * ### Editions 
+    * [Enterprise edition](CloudBeaver-Enterprise) ![](images/commercial.png)
+    * [AWS edition](AWS-Overview) ![](images/commercial.png)
+  * [Release cycles](CloudBeaver-release-cycles)
+  * [Customer technical support](CloudBeaver-customer-technical-support-information)
+  * [FAQ](FAQ)
+
+* ## General user guide 
+  * [Database object editor](Database-Object-Editor)
+  * [Accessibility](Accessibility-Guide)
+  * [Keyboard shortcuts](Shortcuts)
+
+* ## Administration 
+  * [First launch](Administration)
+  * [Local preferences](Local-Preferences)
+  * ### Application authentication methods 
+    * [Authentication methods](Authentication-methods)
+    * [Local access authentication](Local-Access-Authentication) ![](images/commercial.png)
+    * [Anonymous access configuration](Anonymous-Access-Configuration)
+    * [Reverse proxy header authentication](Reverse-proxy-header-authentication)
+    * [LDAP](LDAP-Authentication)
+    * [Single Sign On](Single-Sign-On) ![](images/commercial.png)
+    * [SAML](SAML) ![](images/commercial.png)
+    * [OpenID](OpenID) ![](images/commercial.png)
+    * [AWS OpenID](AWS-OpenID-Authentication) ![](images/commercial.png)
+    * [AWS SAML](AWS-SAML-database-access-via-Okta) ![](images/commercial.png)
+    * [AWS IAM](AWS-IAM) ![](images/commercial.png)
+    * [AWS OpenID via Okta](AWS-OpenID-database-access-via-Okta) ![](images/commercial.png)
+    * [Snowflake SSO](Snowflake-OpenID-database-access-via-Okta) ![](images/commercial.png)
+    * [Okta OpenID](Okta-OpenID-Authentication) ![](images/commercial.png)
+    * [Cognito OpenID](Cognito-OpenID-Authentication) ![](images/commercial.png)
+    * [JWT authentication](JWT-authentication) ![](images/commercial.png)
+    * [Kerberos authentication](Kerberos-Authentication) ![](images/commercial.png)
+    * [NTLM](NTLM-User-Authentication) ![](images/commercial.png)
+    * [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication) ![](images/commercial.png)
+    * [Google authentication](Google-authentication) ![](images/commercial.png)
+  * ### Access management 
+    * [Users](Users)
+    * [Teams](Teams)
+    * [Users provisioning](Administration-Users-Provisioning) ![](images/commercial.png)
+  * [Query manager](Query-Manager) ![](images/commercial.png)
+  * ### Query history 
+    * [Query history](Query-History) ![](images/commercial.png)
+    * [How to access query history database](How-to-access-query-history-database) ![](images/commercial.png)
+  * [Log viewer](Log-Viewer)
+  * [Session manager](Session-Manager) ![](images/commercial.png)
 
 * ## Deployment 
-  * [Deployment options](CloudBeaver-Deployment) 
-    * CloudBeaver Enterprise
-      * [Docker compose](CloudBeaver-Enterprise-deployment-from-docker-compose) ![](images/commercial.png)
-      * [AWS AMI](CloudBeaver-Enterprise-deployment-in-AWS) ![](images/commercial.png)
-      * [Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud) ![](images/commercial.png)
-      * [Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure) ![](images/commercial.png)
-      * [AWS ECS](https://github.com/dbeaver/cloudbeaver-deploy/tree/main/AWS/ecs-fargate)
-      * [Kubernetes](https://github.com/dbeaver/cloudbeaver-deploy/tree/main/k8s)
-    * CloudBeaver AWS
-      * [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) ![](images/commercial.png)
-      * [AWS AMI](CloudBeaver-AWS-Edition-deployment-in-AWS) ![](images/commercial.png)
-    * CloudBeaver Community <!--CMD:SKIP-->
-      * [Docker image](CloudBeaver-Community-deployment-from-docker-image)  <!--CMD:SKIP-->
-      * [AWS Marketplace](CloudBeaver-Community-deployment-on-the-AWS-Marketplace)  <!--CMD:SKIP-->
-      * [Google Cloud](CloudBeaver-Community-deployment-in-Google-Cloud)  <!--CMD:SKIP-->
-      * [Microsoft Azure](CloudBeaver-Community-deployment-in-Microsoft-Azure)  <!--CMD:SKIP-->
-    * Additional setup and management
-      * [Version update](CloudBeaver-Enterprise-Update) ![](images/commercial.png)
-      * [Workspace backup](CloudBeaver-Workspace-Backup)
-      * [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration)
-      * [How to change Java security properties](How-to-change-Java-security-properties)
-      * [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)
-      * [Proxy configuration](Proxy-Configuration)
-      * [Configuring HTTPS for Jetty server](Configuring-HTTPS-for-Jetty-server)
+  * [Deployment options](CloudBeaver-Deployment)
+  * ### CloudBeaver Enterprise 
+    * [Docker compose](CloudBeaver-Enterprise-deployment-from-docker-compose) ![](images/commercial.png)
+    * [AWS AMI](CloudBeaver-Enterprise-deployment-in-AWS) ![](images/commercial.png)
+    * [Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud) ![](images/commercial.png)
+    * [Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure) ![](images/commercial.png)
+    * [AWS ECS](https://github.com/dbeaver/cloudbeaver-deploy/tree/main/AWS/ecs-fargate)
+    * [Kubernetes](https://github.com/dbeaver/cloudbeaver-deploy/tree/main/k8s)
+  * ### CloudBeaver AWS 
+    * [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) ![](images/commercial.png)
+    * [AWS AMI](CloudBeaver-AWS-Edition-deployment-in-AWS) ![](images/commercial.png)
+  * ### Additional setup and management 
+    * [Version update](CloudBeaver-Enterprise-Update) ![](images/commercial.png)
+    * [Workspace backup](CloudBeaver-Workspace-Backup)
+    * [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration)
+    * [How to change Java security properties](How-to-change-Java-security-properties)
+    * [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)
+    * [Proxy configuration](Proxy-Configuration)
+    * [Configuring HTTPS for Jetty server](Configuring-HTTPS-for-Jetty-server)
+    * [Managing cloud-deployed services](Managing-cloud-deployed-services)
+
+* ## API and integration 
+  * [Overview](API-and-integration)
+  * ### API 
+    * [API explorer](Server-API-explorer)
+    * [Generate API token](Generate-API-access-token) ![](images/commercial.png)
+  * ### DBeaver Proxy driver 
+    * [DBeaver Proxy driver](DBeaver-Proxy-driver) ![](images/commercial.png)
+    * [Connect Tableau to a database using DBeaver Proxy Driver](Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver) ![](images/commercial.png)
 
 * ## Development <!--CMD:SKIP-->
   * [Build and deploy from sources](Build-and-deploy) <!--CMD:SKIP-->
-  * Frontend <!--CMD:SKIP-->
+  * ### Frontend <!--CMD:SKIP-->
     * [Frontend technical overview](Frontend-technical-overview) <!--CMD:SKIP-->
     * [Frontend development guidelines](Frontend-development-guidelines) <!--CMD:SKIP-->
     * [Styling components](CloudBeaver-Styling-components) <!--CMD:SKIP-->

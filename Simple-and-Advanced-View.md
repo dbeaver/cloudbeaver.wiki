@@ -1,3 +1,4 @@
+<!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS, TE] -->
 
 Simple and Advanced Connection view defines what [the Database navigator](Database-Navigator) and the Metadata Editor structures will look like:

@@ -1,3 +1,4 @@
+<!-- frontmatter client=Web -->
 <!-- META products: [EE] -->
 > **Note**: This deployment method is available in the [Enterprise](CloudBeaver-Enterprise) edition only.
 <!-- START doctoc -->

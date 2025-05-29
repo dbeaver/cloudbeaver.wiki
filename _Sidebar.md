@@ -1,3 +1,4 @@
+<!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS] -->
 <!-- DOCTOC SKIP -->
 
@@ -87,7 +88,6 @@
      - [How to access query history database](How-to-access-query-history-database) ![](images/commercial.png)
    - [Resource Manager](Resource-Manager)
    - [Session Manager](Session-Manager) ![](images/commercial.png)
-   - [DBeaver Proxy driver](DBeaver-Proxy-driver) ![](images/commercial.png)
 
 - [Supported databases](Supported-databases)
   - File drivers
@@ -111,9 +111,7 @@
 - [Command line parameters](Command-line-parameters)
 - [Log customization](Log-customization)
 - [Local Preferences](Local-Preferences)
-- API
-  - [Server API explorer](Server-API-explorer)
-  - [API token generation](Generate-API-access-token) ![](images/commercial.png)
+- [API and Integration](API-and-integration)
 
 #### CloudBeaver editions
   - [AWS edition](AWS-Overview) ![](images/commercial.png)

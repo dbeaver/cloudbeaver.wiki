@@ -1,3 +1,4 @@
+<!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS] -->
 
 You need to follow the next steps to setup the dev environment for developing in VS Code.
