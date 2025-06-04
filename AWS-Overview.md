@@ -102,20 +102,18 @@ instance. This will open the initial CloudBeaver configuration wizard, which gui
 
 #### CloudBeaver AWS updates
 
-CloudBeaver AWS runs inside a Docker container on your EC2 instance. To update it manually, connect to your EC2 instance
+CloudBeaver AWS runs as a Docker Compose cluster on your EC2 instance. To update it manually, connect to your EC2 instance
 via SSH or the instance console, and pull the desired Docker image.
 
-To update CloudBeaver AWS:
-
-1. Access your EC2 instance via SSH.
-2. Once connected, stop the running CloudBeaver container, pull the latest Docker image, remove the old container, and
-   start the updated version.
+> **Important**: CloudBeaver AWS uses Docker Compose to manage containers and volumes. Use Docker Compose for all update
+> operations.
 
 > Refer to the following documentation for additional guidance:
+> 
 > - [CloudBeaver AWS images and tags on Docker Hub](https://hub.docker.com/r/dbeaver/cloudbeaver-aws/tags)
 > - [AWS EC2: Connecting via SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-to-linux-instance.html)
 > - [AWS key pairs](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html)
-> - [Docker documentation](https://docs.docker.com/get-started/)
+> - [Docker compose documentation](https://docs.docker.com/compose/)
 
 ### Support
 

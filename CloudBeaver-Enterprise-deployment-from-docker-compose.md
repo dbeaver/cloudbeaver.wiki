@@ -127,18 +127,10 @@ interface), use `docker-compose-host.yml`.
 
 #### Required tools setup
 
-- Install Docker Desktop for Windows from [Docker website](https://docs.docker.com/desktop/install/windows-install/).
-- Install Git if it’s not already installed:
+- Install Docker Desktop.
+- Install Git.
 
-    ```powershell
-    winget install --id Git.Git -e --source winget
-    ```
-- Verify the installations:
-    ```powershell
-    docker --version
-    docker-compose --version
-    git --version
-    ```
+> **Tip**: Supported on Windows 10 and 11. Docker Desktop doesn’t work on Windows Server.
 
 #### Configuring and starting CloudBeaver Enterprise
 
