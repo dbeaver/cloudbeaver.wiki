@@ -48,7 +48,7 @@ the [GraphQL API](Server-API-explorer).
 
 ### Using the API token with GraphQL
 
-Authenticate with the [GraphQL API console](Server-API-explorer#accessing-the-graphql-console) using your token by
+Authenticate with the [GraphQL API console](Server-API-explorer) using your token by
 including it in the query.
 
 - **Example query**:

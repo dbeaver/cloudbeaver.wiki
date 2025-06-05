@@ -8,14 +8,16 @@
   - [Data viewer](#data-viewer)
   - [SQL Editor](#sql-editor)
   - [Tools](#tools)
-  - [Logger](#logger)
   - [Diagram](#diagram)
-  - [Query Manager](#query-manager)
+  - [Administration](#administration)
+    - [Query Manager](#query-manager)
+    - [Logger](#logger)
+  - [Navigation tree](#navigation-tree)
 <!-- END doctoc -->
 
 ### Overview
 
-CloudBeaver provides extensive customization and management capabilities through its Preferences settings, allowing both
+CloudBeaver provides extensive customization and management capabilities through its **Settings** page, allowing both
 administrators and regular users to tailor the application according to their needs. To access these settings:
 
 - **Administrators**: Navigate to **Settings -> Administration -> Global Preferences**.
@@ -71,6 +73,7 @@ Upon accessing the preference page, you will encounter the following settings fo
 
 | Setting                   | Description                                                                          | Admin only |
 |---------------------------|--------------------------------------------------------------------------------------|------------|
+| **Autosave script files** | Automatically save the script files.                                                 | No         |
 | **Import limit (KB)**     | Sets the maximum file size that can be imported (in `KB`).                           | No         |
 | **Insert table aliases**  | Automatically inserts table aliases in the FROM clause of a SQL query. <br/>Options: | No         |
 |                           | - **Disable**: Do not insert any aliases automatically.                              |            |
@@ -87,12 +90,6 @@ Upon accessing the preference page, you will encounter the following settings fo
 | **Disable log viewer** | Disables the ability to view logs for all users. | Yes        |
 | **Disable Tools**      | Removes Tools menu from the top menu bar.        | Yes        |
 
-#### Logger
-
-| Setting                     | Description                                                                             | Admin only | Additional articles                                                                                                            |
-|-----------------------------|-----------------------------------------------------------------------------------------|------------|--------------------------------------------------------------------------------------------------------------------------------|
-| **Enable detailed logging** | Enables detailed logging of GraphQL queries in the server log, including all variables. | Yes        | - [Log customization](Log-customization) </br> - [Log viewer configuration](Product-configuration-parameters#log-viewer) |
-
 <!-- PRO versions: [EE, AWS, TE] start -->
 #### Diagram
 
@@ -102,12 +99,28 @@ Upon accessing the preference page, you will encounter the following settings fo
 
 > Read more about [ERD viewer](Entity-Diagrams)
 
-#### Query Manager
+#### Administration
 
-| Setting                       | Description                                                                                 | Admin only |
-|-------------------------------|---------------------------------------------------------------------------------------------|------------|
-| **Automatic history cleanup** | Automatically deletes old query history once a day. If turned off, history is kept forever. | Yes        |
-| **Days to store history**     | Number of days to keep query history. Older records are deleted daily.                      | Yes        |
+##### Query Manager
+
+| Setting                                   | Description                                                                                                                                                                                                                                                                                                                   | Admin only |
+|-------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
+| **Automatic history cleanup**             | Automatically deletes old query history once a day. If turned off, history is kept forever. Cleanup removes entire log files based on their last modification date, not individual records. A new log file is created on each server restart. Only complete files are deleted - partial cleanup inside files isn’t supported. | Yes        |
+| **Days to store history**                 | Number of days to keep query history. Files older than the set number of days (based on last modification date) are deleted daily.                                                                                                                                                                                            | Yes        |
+| **Number of days to retain record files** | Deletes record files once per day if they were last modified earlier than the specified number of days.                                                                                                                                                                                                                       | Yes        |
+| **Save records to a file**                | Saves query manager records to a file in the metadata folder (`/opt/workspace/.metadata`). Customize the path using a `.env` variable. [Read more](CloudBeaver-Enterprise-deployment-from-docker-compose#environment-file-configuration) about environment file configuration.  | Yes        |
 
 > Read more about [Query Manager](Query-Manager).
 <!-- PRO versions: [EE, AWS, TE] end -->
+
+##### Logger
+
+| Setting                     | Description                                                                             | Admin only | Additional articles                                                                                                            |
+|-----------------------------|-----------------------------------------------------------------------------------------|------------|--------------------------------------------------------------------------------------------------------------------------------|
+| **Enable detailed logging** | Enables detailed logging of GraphQL queries in the server log, including all variables. | Yes        | - [Log customization](Log-customization) </br> - [Log viewer configuration](Product-configuration-parameters#log-viewer) |
+
+#### Navigation tree
+
+| Setting                      | Description                                                                                                             | Admin only |
+|------------------------------|-------------------------------------------------------------------------------------------------------------------------|------------|
+| **Amount of nodes to load**  | Loads this number of child items in the database navigator, scripts, and datasets. Default is `100`, maximum is `1000`. | No         |
