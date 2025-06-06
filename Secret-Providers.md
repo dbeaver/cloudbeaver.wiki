@@ -109,27 +109,34 @@ Use a JSON Web Token (JWT) for authentication.
 ##### Configuring JWT authentication
 
 JWT authentication requires an external **Single Sign-On (SSO) provider** (e.g., [Okta](Okta-OpenID-Authentication))  
-because Vault does not generate JWTs internally. It works with any **OpenID Connect (OIDC) provider**. 
+because Vault does not generate JWTs internally. It works with any **OpenID Connect (OIDC) provider** that issues JWT tokens. 
+
+This configuration happens on the Vault side and includes setting up authentication methods, validation rules, and role
+mappings.
 
 > **Note**: You must be logged into CloudBeaver with the same authentication provider that Vault is configured with. For
 > instance, if Vault is set up with Okta, you must log in through Okta-logging in through a different provider, like
 > Google, will not work.
 
 1. **Enable the JWT authentication method in Vault**.
-   - Enable JWT authentication.
-   - Configure JWT validation settings, such as issuer and audience.
+
+    - Enable JWT authentication.
+    - Configure JWT validation settings, such as issuer and audience.
 
 2. **Create a role in Vault**.
-   - Vault does not assign roles automatically.
-   - Use the [API](https://developer.hashicorp.com/vault/api-docs/auth/jwt#create-update-role) to create a role.
-   - Define policies and specify claims for user identification.
 
-   1. **Configure role assignment in the SSO provider**.
+    - Vault does not assign roles automatically.
+    - Use the [API](https://developer.hashicorp.com/vault/api-docs/auth/jwt#create-update-role) to create a role.
+    - Define policies and specify claims for user identification.
+
+    a. **Configure role assignment in the SSO provider**.
+   
       - Ensure your SSO provider includes user roles in the JWT.
       
       > Use the SSO provider’s documentation to configure role claims.
 
-   2. **Match the Vault Role Claim with a JWT claim**.
+    b. **Match the Vault Role Claim with a JWT claim**.
+   
       - The **Vault Role Claim** field should match the custom claim in the JWT token.
       - If it does not match, authentication will fail.
 
