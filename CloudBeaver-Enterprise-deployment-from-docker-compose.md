@@ -178,7 +178,7 @@ The `.env` file provides configuration settings for CloudBeaver Enterprise. Belo
 | `COMPOSE_PROJECT_NAME`    | Defines the project name for Docker Compose.                                                                                                                                  | `dbeaver`           |
 | `CLOUDBEAVER_VERSION_TAG` | Specifies the CloudBeaver version to use. See [Docker tags](CloudBeaver-release-cycles#docker-tags).                                                                       | `24.3.0`            |
 | `REPLICA_COUNT_EE`        | Specifies the number of replicas for Enterprise Edition. See [Docker Service Scale Documentation](https://docs.docker.com/engine/reference/commandline/service_scale/).       | `1`                 |
-| `PROXY_TYPE`              | Specifies the proxy server to use. Supported values: `nginx`, `haproxy`. For more details on configuring proxy server, see the [Proxy configuration](Proxy-Configuration). | `haproxy`           |
+| `PROXY_TYPE`              | Specifies the proxy server to use. Supported values: `nginx`, `haproxy`. For more details on configuring proxy server, see the [Proxy configuration](Proxy-Configuration). | `nginx`           |
 
 ### CloudBeaver Configuration Variables
 

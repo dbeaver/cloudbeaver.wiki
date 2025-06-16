@@ -24,7 +24,7 @@ Starting in version `25.1`, CloudBeaver supports two proxy types: **Nginx** and 
 your `.env` file:
 
 ```
-PROXY_TYPE=haproxy  # Options: nginx, haproxy
+PROXY_TYPE=nginx  # Options: nginx, haproxy
 ```
 
 If you previously used Nginx and want to switch to HAProxy, you can do it without losing configuration or SSL
@@ -69,7 +69,7 @@ see [Jetty configuration](Configuring-HTTPS-for-Jetty-server).
 
     1. Open the main Nginx configuration file in a text editor.
     2. In your Nginx configuration file inside the `http` section, add the following:
-               
+
     ```nginx
           server {
              listen 80;
