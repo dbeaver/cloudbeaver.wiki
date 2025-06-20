@@ -26,7 +26,7 @@ nav:
           - Parquet: Database-driver-Parquet.md
           - XLSX: Database-driver-XLSX.md
           - XML: Database-driver-XML.md
-          - File-based-driver-properties.md
+          - File based driver properties: File-based-driver-properties.md
       - Drivers Management: Drivers-Management.md
   - Navigation:
       - Database Navigator: Database-Navigator.md
@@ -47,7 +47,7 @@ nav:
       - JSON and Document View: JSON-and-Document-View.md
       - Working with Spatial Geographic Information System (GIS) data: Working-with-spatial-GIS-data.md
   - SQL Editor:
-      - SQL-Editor.md
+      - SQL Editor: SQL-Editor.md
       - SQL Formatting: SQL-Formatting.md
       - Query Execution Plan: Query-Execution-Plan.md
       - Visual Query Builder: Visual-Query-Builder.md
@@ -161,7 +161,7 @@ nav:
           - How to connect CloudBeaver to a database on a separate machine in Azure: How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure.md
           - Proxy configuration: Proxy-Configuration.md
           - Configuring HTTPS for Jetty server: Configuring-HTTPS-for-Jetty-server.md
-          - Managing-cloud-deployed-services.md
+          - Managing cloud deployed services: Managing-cloud-deployed-services.md
   - API and Integration:
       - Overview: API-and-integration.md
       - GraphQL API:

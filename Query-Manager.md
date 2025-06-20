@@ -45,6 +45,7 @@ The following table describes each field in the Query Manager:
 | **Context**    | Provides additional information about the environment or session in which the query was executed. |
 | **Schema**     | Indicates the database schema used for the query.                                                 |
 | **Catalog**    | Represents the database catalog being accessed during the query.                                  |
+
 The Query Manager offers several features to enhance usability:
 
 - **Search Functionality**: Use the **Search** function to locate specific queries by entering SQL text in
