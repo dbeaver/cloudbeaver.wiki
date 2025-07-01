@@ -25,7 +25,7 @@ Out-of-the-box CloudBeaver offers:
 
 * ## Getting started 
   * [Application overview](CloudBeaver-overview)
-  * [License Management](License-Management) ![](images/commercial.png)
+  * [License Management](License-Management)
   * [Demo Server](Demo-Server)
   * [FAQ](FAQ)
 

@@ -16,8 +16,8 @@
   - [Configuring and starting CloudBeaver Enterprise](#configuring-and-starting-cloudbeaver-enterprise)
 - [Update CloudBeaver Enterprise](#update-cloudbeaver-enterprise)
 - [Environment file configuration](#environment-file-configuration)
-- [Docker Compose Variables](#docker-compose-variables)
-- [CloudBeaver Configuration Variables](#cloudbeaver-configuration-variables)
+- [Docker Compose variables](#docker-compose-variables)
+- [CloudBeaver configuration variables](#cloudbeaver-configuration-variables)
 <!-- END doctoc -->
 
 ### Overview
@@ -169,7 +169,7 @@ For detailed update instructions, see [Update version](CloudBeaver-Enterprise-Up
 
 The `.env` file provides configuration settings for CloudBeaver Enterprise. Below are key variables:
 
-### Docker Compose Variables
+### Docker Compose variables
 
 | Variable                  | Description                                                                                                                                                                   | Default value       |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
@@ -180,7 +180,7 @@ The `.env` file provides configuration settings for CloudBeaver Enterprise. Belo
 | `REPLICA_COUNT_EE`        | Specifies the number of replicas for Enterprise Edition. See [Docker Service Scale Documentation](https://docs.docker.com/engine/reference/commandline/service_scale/).       | `1`                 |
 | `PROXY_TYPE`              | Specifies the proxy server to use. Supported values: `nginx`, `haproxy`. For more details on configuring proxy server, see the [Proxy configuration](Proxy-Configuration). | `nginx`           |
 
-### CloudBeaver Configuration Variables
+### CloudBeaver configuration variables
 
 | Variable                                            | Description                                                                                                                                                                                                                                                         | Default value                                                                            |
 |-----------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
@@ -198,5 +198,6 @@ The `.env` file provides configuration settings for CloudBeaver Enterprise. Belo
 | `CLOUDBEAVER_DMSVC_URL`                             | Sets the URL of the Domain Manager service.                                                                                                                                                                                                                         |                                                                                          |
 | `CLOUDBEAVER_RESTRICT_EXTERNAL_SERVICES_INVOCATION` | Blocks outbound calls to the License Manager.                                                                                                                                                                                                                       | `true`                                                                                   |
 | `CLOUDBEAVER_QM_SAVE_TO_FILE_FOLDER`                | Sets the folder where Query Manager saves query records as files. To use a custom folder, set this variable and create the folder manually. Make sure that `Save records to a file` is enabled in the [Query Manager](Local-Preferences#query-manager) settings. | `/opt/workspace/.metadata`                                                               |
+| `DBEAVER_LICENSE_CUSTOM_PATH`                       | Sets the full path to the license file. This allows installing a license without using the UI. For more details, see [License management](License-Management#install-license-using-environment-variable).                                                        |                                                                                          |
 
 > For more details on Server configuration, see [Server configuration](Server-configuration).

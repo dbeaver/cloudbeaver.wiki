@@ -2,20 +2,17 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Initial Server Configuration](#initial-server-configuration)
-  - [Entering administration page](#entering-administration-page)
-  - [Access Management](#access-management)
-  - [Server configuration](#server-configuration)
-  - [Local preferences](#local-preferences)
+- [Initial server configuration](#initial-server-configuration)
+- [Entering administration page](#entering-administration-page)
+- [Access Management](#access-management)
+- [Server configuration](#server-configuration)
+- [Local preferences](#local-preferences)
 <!-- END doctoc -->
 
 
-## Overview
-
-### Initial Server Configuration
-
 Upon launching the application for the first time, it necessitates an initial setup process. This setup primarily involves configuring specific aspects of the application to ensure optimal functionality.
+
+### Initial server configuration
 
 The initial configuration is a vital step to ensure that the application functions correctly and according to your preferences.
 

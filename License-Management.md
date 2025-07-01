@@ -1,36 +1,81 @@
-<!-- frontmatter client=Web -->
-<!-- META products: [EE, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
+<!-- frontmatter client=Web search.boost=3-->
+<!-- META products: [CE, EE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [CloudBeaver Licenses](#cloudbeaver-licenses)
 - [License installation](#license-installation)
-- [License upgrade](#license-upgrade)
+  - [Install license during initial server configuration](#install-license-during-initial-server-configuration)
+  - [Install license using environment variable](#install-license-using-environment-variable)
+- [License update](#license-update)
+  - [Renew license](#renew-license)
+  - [Change license](#change-license)
 <!-- END doctoc -->
 
-## CloudBeaver Licenses
+CloudBeaver uses a license to manage access and enforce usage limits. Each license includes validity period and product scope.
+CloudBeaver checks the license automatically and blocks access if it expires or becomes invalid.
 
 Following products need a license:
 
-- CloudBeaver EE
-- CloudBeaver AWS in a custom host
-## License installation
-  
-You need to get a license from your profile on https://dbeaver.com/cloudbeaver-enterprise/ web site.  
-You can use a commercial or trial license. All licenses work the same way.  
+* [CloudBeaver Enterprise](CloudBeaver-Enterprise)
+* [CloudBeaver AWS](AWS-Overview)
 
-You add your license when you first start CloudBeaver
-during [Server configuration](Server-configuration-administration). Also, it's possible to return to
-the [Administration panel](Administration) anytime and import the license. This can be done in two ways: by adding
-the license text or by uploading the license file. In the first case, please note that you need to copy-paste the full
-license text (not just the license ID). The license text starts with `–` and ends with `==` characters.
+> **Important**: Licensing for CloudBeaver AWS is managed entirely through the AWS Marketplace.
 
-![license](https://user-images.githubusercontent.com/49681450/231415076-a5f8ce8d-d13d-4dcf-8adc-5cf0511e27e5.png)
+### License installation
 
-Once you have the license text in the filed, click **Import**.  
+Get the license from your profile on the [DBeaver website](https://dbeaver.com/signin/).
 
-## License upgrade
+#### Install license during initial server configuration
 
-License has an expiration period. Typically it is 1 year.  
-If your machine has access to internet then license will be updated automatically after you you upgraded it on dbeaver.com.  
-Otherwise you will need to go to admin panel again and re-install the license.  
+The license is added during [initial server configuration](Server-configuration-administration).
+
+To install the license:
+
+1. Open the license dialog.
+2. Choose one of the import options:
+
+    - Copy and paste the full license text (not just the ID). It starts with `–` and ends with `==`.
+    - Use the file upload button to import the license from disk.
+
+3. Click **Import** to apply the license.
+
+![license](images/cloudbeaver-license-import.png)
+
+#### Install license using environment variable
+
+You can install the license without using the UI.
+
+> **Warning**: When you install the license using this method, it can't be changed from the UI. Any changes made in the
+> UI will be ignored and overwritten by the mounted file after restart.
+
+Set the `DBEAVER_LICENSE_CUSTOM_PATH` environment variable to the full path of the license file (including the file
+name). 
+For more information on setting environment variables, see [CloudBeaver configuration variables](CloudBeaver-Enterprise-deployment-from-docker-compose#cloudbeaver-configuration-variables).
+
+### License update
+
+Licenses expire after a set period. You may need to update yours if it has expired, or if you’ve received a new or
+upgraded license.
+
+Use one of the methods below depending on your situation:
+
+#### Renew license
+
+- If the server has internet access, the license updates automatically after you upgrade it
+  on [dbeaver.com](https://dbeaver.com).
+
+- If the server doesn’t have internet access, open the [Administration panel](Administration) and re-install the
+  updated license manually.
+
+- If the license is installed via [environment variable](#install-license-using-environment-variable), replace the
+  license file at the specified path. The new license will be applied automatically after the next server restart.
+
+#### Change license
+
+If your license was updated:
+
+1. Go to **Settings** -> **Administration** -> **Product Information**.
+2. Click **+ Add license**.
+3. Paste or upload your new license.
+
+The previous license stays in the system but becomes inactive if the new one has a later issue date.
+> Use the same steps to replace a trial license with an Enterprise license.
