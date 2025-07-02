@@ -137,7 +137,6 @@ but takes priority, meaning its settings will override those in `cloudbeaver.con
         systemVariablesResolvingEnabled: "${CLOUDBEAVER_SYSTEM_VARIABLES_RESOLVING_ENABLED:false}",
         defaultUserTeam: "${CLOUDBEAVER_APP_DEFAULT_USER_TEAM:user}",
         resourceQuotas: {
-            dataExportFileSizeLimit: "${CLOUDBEAVER_RESOURCE_QUOTA_DATA_EXPORT_FILE_SIZE_LIMIT:10000000}",
             resourceManagerFileSizeLimit: "${CLOUDBEAVER_RESOURCE_QUOTA_RESOURCE_MANAGER_FILE_SIZE_LIMIT:500000}",
             sqlMaxRunningQueries: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_MAX_RUNNING_QUERIES:100}",
             sqlResultSetRowsLimit: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_RESULT_SET_ROWS_LIMIT:100000}",
@@ -243,7 +242,6 @@ Configure the following resource quotas in the `app.resourceQuotas` section:
 
 | Name                           | Environment Variable                                             | Description                                                                                                            |
 |--------------------------------|------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
-| `dataExportFileSizeLimit`      | `${CLOUDBEAVER_RESOURCE_QUOTA_DATA_EXPORT_FILE_SIZE_LIMIT}`      | Maximum file size for data export operation (in bytes).                                                                |
 | `resourceManagerFileSizeLimit` | `${CLOUDBEAVER_RESOURCE_QUOTA_RESOURCE_MANAGER_FILE_SIZE_LIMIT}` | Maximum file size saved in the resource manager (in bytes).                                                            |
 | `sqlMaxRunningQueries`         | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_MAX_RUNNING_QUERIES}`          | Maximum number of simultaneous queries for a single user session, including data read queries (e.g., table data view). |
 | `sqlResultSetRowsLimit`        | `${CLOUDBEAVER_RESOURCE_QUOTA_SQL_RESULT_SET_ROWS_LIMIT}`        | Maximum number of rows to select from a table or query.                                                               |               
