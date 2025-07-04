@@ -137,6 +137,7 @@
       - [Custom Plugin](Custom-Plugin) <!--CMD:SKIP-->
     - [Package localization](Package-localization) <!--CMD:SKIP-->
     - [Resource Loading](Resource-Loading) <!--CMD:SKIP-->
+    - [Settings system](settings-system-overview) <!--CMD:SKIP-->
   - [Server architecture](Server-Architecture) <!--CMD:SKIP-->
   - [Adding new database drivers](Adding-new-database-drivers) <!--CMD:SKIP-->
   - [Code of Conduct](Code-of-Conduct) <!--CMD:SKIP-->
