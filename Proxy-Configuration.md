@@ -1,5 +1,5 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [CE, EE, AWS] -->
+<!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -12,10 +12,15 @@
 
 ### Overview
 
-CloudBeaver includes a built-in reverse proxy for secure access and load balancing. You can choose between **HAProxy** and **Nginx**.
+CloudBeaver includes a built-in reverse proxy for secure access and load balancing.
 
-> CloudBeaver AWS uses the default pre-configured proxy setup as the Enterprise Edition.
-> Community Edition users need to configure the proxy manually. [Read more](#nginx-configuration-in-cloudbeaver-community).
+> **This article explains how to set up a proxy in the CloudBeaver Compose setup.**
+> 
+> - CloudBeaver AWS uses the default pre-configured proxy setup as the Enterprise Edition.
+> - Community Edition users need to [configure the proxy manually](#nginx-configuration-in-cloudbeaver-community). 
+>  
+> For proxy configuration in other deployment types, see `README` in
+the [cloudbeaver-deploy](https://github.com/dbeaver/cloudbeaver-deploy) repository.
 
 ### Configure proxy server
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
@@ -35,7 +40,7 @@ certificates - shared Docker volumes handle it.
 
 #### Proxy ports
 
-When using Docker Compose with `network_mode: host`, set ports with:
+When using Docker Compose with `network_mode: host`, set ports in your `.env` file:
 
 ```
 LISTEN_PORT_HTTP=80
@@ -49,13 +54,12 @@ These control which ports the proxy listens to inside the container.
 If you use Nginx and set a custom `COMPOSE_PROJECT_NAME` in your `.env`, pass it explicitly in the container’s
 `environment` block:
 
-```yaml
+```
 environment:
   - COMPOSE_PROJECT_NAME=${COMPOSE_PROJECT_NAME}
 ```
 
 > **Note**: This isn’t needed for HAProxy - it resolves service names via Docker DNS.
-
 ### Nginx configuration in CloudBeaver Community
 
 In the Community Edition, you can configure Nginx manually to set up a web server in front of CloudBeaver.
@@ -70,7 +74,7 @@ see [Jetty configuration](Configuring-HTTPS-for-Jetty-server).
     1. Open the main Nginx configuration file in a text editor.
     2. In your Nginx configuration file inside the `http` section, add the following:
 
-    ```nginx
+    ```
           server {
              listen 80;
              server_name _;

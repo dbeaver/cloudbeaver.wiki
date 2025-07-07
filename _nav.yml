@@ -159,7 +159,7 @@ nav:
           - SSL certificate configuration: CloudBeaver-SSL-certificate-configuration.md
           - How to change Java security properties: How-to-change-Java-security-properties.md
           - How to connect CloudBeaver to a database on a separate machine in Azure: How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure.md
-          - Proxy configuration: Proxy-Configuration.md
+          - Reverse proxy setup: Proxy-Configuration.md
           - Configuring HTTPS for Jetty server: Configuring-HTTPS-for-Jetty-server.md
           - Managing cloud deployed services: Managing-cloud-deployed-services.md
   - API and Integration:
