@@ -35,23 +35,35 @@ CloudBeaver comes in two editions, each tailored to different users and workflow
 
 <div class="grid cards" markdown>
 
-  - **Overview**
+- **Overview**
 
     Get a high-level understanding of CloudBeaver's features and capabilities.
 
     [CloudBeaver overview](CloudBeaver-Enterprise)
 
+ - **Getting started**
+
+    Learn the basics to get started with CloudBeaver, including setup steps and key features.
+
+    [Quick start](Getting-started)
+
   - **Choose your hosting option**
 
-    Cloud, Docker, or self-hosted-find the best deployment option for your needs.
+    Cloud, Docker, or self-hosted - find the best deployment option for your needs.
 
     [Explore hosting options](CloudBeaver-Deployment)
 
-  - **Set up your server**
+  - **First steps**
 
-    Step-by-step instructions to set up CloudBeaver.
+    Start exploring databases and performing basic operations.
 
-    [Deployment guide](Server-configuration)
+    [First steps](Basic-operations)
+
+  - **Import your license**
+
+    Steps to activate your CloudBeaver license.
+
+    [Activate license](License-Management)
 
   - **Explore database support**
 
@@ -76,5 +88,18 @@ CloudBeaver comes in two editions, each tailored to different users and workflow
     View, filter, and edit table data.
 
     [Data Editor guide](Data-editor)
+
+- **Use AI**
+
+    Write and explain SQL with help from the built-in AI assistant.
+
+    [How to use AI](AI-Smart-Assistance)
+
+- **Transfer data**
+
+    Export, import, or copy data between databases and files.
+
+    [Data export](Data-export)
+    [Data import](Data-import)
 
 </div>

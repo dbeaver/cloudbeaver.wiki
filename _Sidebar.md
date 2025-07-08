@@ -6,8 +6,10 @@
 
 #### User Guide  
 - Getting started
-   - [Application overview](CloudBeaver-overview)
+   - [First steps](Getting-started) 
    - [License Management](License-Management)
+   - [Application overview](CloudBeaver-overview)
+   - [Basic operations](Basic-operations)
    - [Demo Server](Demo-Server)
    - [FAQ](FAQ)
 - Administration

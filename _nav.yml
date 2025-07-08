@@ -1,8 +1,10 @@
 nav:
   - Getting started:
       - Welcome: index.md
-      - License Management: License-Management.md
+      - First steps: Getting-started.md
+      - License management: License-Management.md
       - Application overview: CloudBeaver-overview.md
+      - Basic operations: Basic-operations.md
       - Demo Server: Demo-Server.md
   - Configure connection:
       - Create Connection: Create-Connection.md
