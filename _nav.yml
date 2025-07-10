@@ -88,7 +88,7 @@ nav:
         - Datasource configuration:
               - Configuring server datasources: Configuring-server-datasources.md
               - Query manager database: Query-manager-database-configuration.md
-              - Secret providers: Secret-Providers.md
+              - Secret Management: Secret-Providers.md
         - Product configuration parameters:
               - Overview: Product-configuration-parameters.md
               - Authentication: Product-settings-authentication.md
@@ -97,7 +97,6 @@ nav:
               - Data editor: Product-settings-data-spreadsheet.md
               - Data export: Product-settings-data-export.md
               - ERD: Product-settings-erd.md
-              - Localization: CloudBeaver-localization.md
               - Password policy: Password-policy.md
   - About CloudBeaver:
       - Editions:

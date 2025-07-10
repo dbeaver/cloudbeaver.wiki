@@ -132,7 +132,6 @@ Out-of-the-box CloudBeaver offers:
     * [Data editor](Product-settings-data-spreadsheet)
     * [Data export](Product-settings-data-export)
     * [ERD](Product-settings-erd)
-    * [Localization](CloudBeaver-localization)
     * [Password policy](Password-policy)
 
 * ## About CloudBeaver 

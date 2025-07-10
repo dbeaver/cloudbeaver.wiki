@@ -29,20 +29,22 @@ the steps to help you contribute your own localizations to the CloudBeaver inter
 CloudBeaver allows you to add support for new languages by registering additional localization files. Follow the steps
 below to add new language:
 
-1. Navigate to the desired package where you want to add the new language. Localization files are typically located in
+1. *If you don't have your language in the settings selector do this step*. Extend the languages list with an XML configuration on the backend side. Go to the `server/bundles/io.cloudbeaver.server/plugin.xml` file. Find another language example via prop `point="org.jkiss.dbeaver.language"`, and following the pattern, create an extension but for the language you want to add.
+
+2. In the frontend side of the app, navigate to the desired package where you want to add the new language. Localization files are typically located in
    the `locales` folder under `[package-name]/src/locales`.
 
    Duplicate the existing `en.ts` file and rename it to `[locale-code].ts` (e.g., `it.ts` for Italian).
 
-2. Open the newly created file and translate the tokens to the desired language. Each token is structured
+3. Open the newly created file and translate the tokens to the desired language. Each token is structured
    as `['token-name', 'token-value']`. Modify the `'token-value'` to reflect your translation.
 
-3. To register the new language in CloudBeaver, find the `LocalizationService.ts` (or similarly named service) in the
+4. To register the new language in CloudBeaver, find the `LocalizationService.ts` (or similarly named service) in the
    same package.
 
    Add a switch case for the `[locale-code]` following the format of the existing languages.
 
-4. Commit your changes to your branch and push them back to your repository.
+5. Commit your changes to your branch and push them back to your repository.
 
 #### Making changes
 

@@ -18,7 +18,7 @@
 
 ### Overview 
 
-CloudBeaver supports secret providers from [**AWS Secrets Manager**](https://aws.amazon.com/secrets-manager/) and [**HashiCorp Vault**](https://www.hashicorp.com/products/vault). Secrets can store any connection-related data, such as the host, port, and database name. 
+CloudBeaver supports secret providers from [**AWS Secrets Manager**](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-net-applications-security/configure-asm.html) and [**HashiCorp Vault**](https://developer.hashicorp.com/vault/docs). Secrets can store any connection-related data, such as the host, port, and database name. 
 
 Before configuring a secret provider in CloudBeaver, ensure that:
 
@@ -49,13 +49,13 @@ After enabling secret management, a **Secret Management** tab appears. You can n
 
     ![](images/network/configuring-secret-provider.png)
 
-   | Field                  | Description                                                                                                                             |
-   |------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-   | **ID**                 | Enter a unique identifier for the configuration.                                                                                        |
-   | **Configuration name** | Enter a descriptive name for this configuration.                                                                                        |
-   | **Description**        | Provide a brief description of this secret provider configuration.                                                                      |
-   | **CloudId**            | AWS configuration settings. For more details on configuring AWS Cloud in CloudBeaver, see [AWS Cloud Explorer](Cloud-Explorer). |
-   | **Region**             | AWS region where secrets are stored.                                                                                                    |
+    | Field                  | Description                                                                                                                             |
+    |------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+    | **ID**                 | Enter a unique identifier for the configuration.                                                                                        |
+    | **Configuration name** | Enter a descriptive name for this configuration.                                                                                        |
+    | **Description**        | Provide a brief description of this secret provider configuration.                                                                      |
+    | **CloudId**            | AWS configuration settings. For more details on configuring AWS Cloud in CloudBeaver, see [AWS Cloud Explorer](Cloud-Explorer). |
+    | **Region**             | AWS region where secrets are stored.                                                                                                    |
 
 2. Click **Create** to save the configuration.
 
@@ -65,15 +65,15 @@ After enabling secret management, a **Secret Management** tab appears. You can n
 
     ![](images/network/configuring-vault-secret-provider.png)
 
-   | Field                   | Description                                                                                   |
-   |-------------------------|-----------------------------------------------------------------------------------------------|
-   | **ID**                  | Enter a unique identifier for the configuration.                                              |
-   | **Configuration name**  | Enter a descriptive name for this configuration.                                              |
-   | **Description**         | Provide a brief description of this secret provider.                                          |
-   | **Authentication Type** | Select an [authentication type](#authentication-types) (`TOKEN`, `JWT`, `USERNAME_PASSWORD`). |
+    | Field                   | Description                                                                                   |
+    |-------------------------|-----------------------------------------------------------------------------------------------|
+    | **ID**                  | Enter a unique identifier for the configuration.                                              |
+    | **Configuration name**  | Enter a descriptive name for this configuration.                                              |
+    | **Description**         | Provide a brief description of this secret provider.                                          |
+    | **Authentication Type** | Select an [authentication type](#authentication-types) (`TOKEN`, `JWT`, `USERNAME_PASSWORD`). |
 
-   > **Note**: When using `USERNAME_PASSWORD` or `TOKEN` authentication, all users will have the same level of access to
-   > all secrets. If you need access control with different permissions for users, use `JWT` authentication.
+    > **Note**: When using `USERNAME_PASSWORD` or `TOKEN` authentication, all users will have the same level of access to
+    > all secrets. If you need access control with different permissions for users, use `JWT` authentication.
 
 2. Click **Create** to save the configuration.
 
