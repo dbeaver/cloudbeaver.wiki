@@ -15,11 +15,14 @@
 CloudBeaver offers the ability to construct SQL queries using natural language with **AI smart completion** and **AI Chat**. This capability is powered by integrations with the following AI services:  
 
 - **OpenAI** ([GPT language model](https://platform.openai.com/docs/models/))
+- **GitHub Copilot** ([Copilot](https://github.com/features/copilot))
 - **Azure OpenAI** ([Azure OpenAI Service](https://azure.microsoft.com/en-us/products/ai-services/openai-service))
 - **Google Gemini** ([Gemini](https://gemini.google.com/))
 - **Ollama** ([Ollama](https://ollama.com/))
 
-> CloudBeaver is not affiliated with OpenAI, Microsoft Azure, Google, or Ollama. Integration with AI assistance is achieved through the public APIs. To use AI assistance, register with the respective service provider and [get a secret key](AI-Assistance-settings).
+CloudBeaver is not affiliated with OpenAI, Microsoft Azure, Google, Ollama or GitHub Copilot. Integration with AI assistance is achieved through the public APIs. To use AI assistance, register with the respective service provider and [get a secret key](AI-Assistance-settings).
+
+> **Important**: Some paid AI provider plans don’t allow access for use in third-party applications. Make sure your subscription includes this capability before connecting.
 
 #### Ai assistant setup
 

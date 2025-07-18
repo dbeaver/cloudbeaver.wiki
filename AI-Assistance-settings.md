@@ -7,6 +7,7 @@
     - [Azure AI](#azure-ai)
     - [Google Gemini](#google-gemini)
     - [Ollama](#ollama)
+  - [GitHub Copilot](#github-copilot)
   - [Preferences](#preferences)
 - [Disabling AI features](#disabling-ai-features)
 <!-- END doctoc -->
@@ -14,7 +15,7 @@
 To use the AI assistance in CloudBeaver, you’ll need to complete a few setup steps. This article explains how to add
 your service credentials, and adjust specific settings for your AI service.
 
-Switch from **OpenAI** to **Azure OpenAI**, **Gemini** and **Ollama** by using the **Engine** dropdown menu. To get
+Switch from **OpenAI** to **Azure OpenAI**, **Gemini**, **Ollama** or **GitHub Copilot** by using the **Engine** dropdown menu. To get
 started, follow this guide to add your service keys and configure settings specific to the AI service you’re using:
 
 ##### OpenAI
@@ -23,16 +24,6 @@ started, follow this guide to add your service keys and configure settings speci
 2. Navigate to the [API Keys section](https://platform.openai.com/account/api-keys) and generate a new secret key.
 3. Insert this key into CloudBeaver's **Engine Settings**.
 4. Choose the model.
-
-    CloudBeaver currently supports:
-
-    - **gpt-3.5-turbo** (recommended for SQL).
-    - **gpt-3.5-turbo-instruct**.
-    - **gpt-4**.
-    - **gpt-4-turbo**.
-    - **gpt-4o**.
-    - **gpt-4o-mini**.
-
 5. Save changes.
 
 > **Note**: OpenAI services are available in specific countries. Consult the [supported countries](https://platform.openai.com/docs/supported-countries) list to verify availability in your location.
@@ -64,6 +55,15 @@ installed to proceed.
 1. Specify the host address of your Ollama server in the **Hostname** field, ensuring it follows the format `http://host:port`.
 2. Insert the **Model**, **Context Size**, and **Temperature** you need for your integration.
 3. Save changes.
+
+#### GitHub Copilot
+
+1. Sign in to your [GitHub account](https://github.com/)
+2. Go to the [GitHub Copilot page](https://github.com/features/copilot) and activate a free trial or subscription
+3. Get your Copilot access token
+4. Paste the token into CloudBeaver's Engine Settings
+5. Choose the model
+6. Save changes
 
 #### Preferences
 

@@ -1,24 +1,39 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS, TE] -->
-You can order data in columns in one of the following ways:
+<!-- START doctoc -->
+#### Table of contents
+- [Order data using the column header](#order-data-using-the-column-header)
+- [Reset data ordering](#reset-data-ordering)
+<!-- END doctoc -->
 
-- Click the ordering icon ![Ordering Icon](images/Order-unknown.png) in the header of the column.
 
-    ![Ordering states](images/Order-states.png)
+You can order data in a column by clicking the header or using the context menu.
 
-    The icon has three states:  
-      * Clicking once establishes an ascending order ![Ascending Order](images/Order-ascending.png).
-      * Clicking a second time changes the order to descending ![Descending Order](images/Order-descending.png).
-      * Clicking a third time removes the ordering from the column ![Ordering Icon](images/Order-unknown.png).
+### Order data using the column header
 
-    > To order data by multiple columns, go column by column, holding the <kbd>ctrl</kbd> (windows) or <kbd>cmd</kbd> (
-    mac) button, setting the order with the Ordering icon, starting from the column by which you want to order the data
-    first.
+Click the ordering icon (![](images/Order-unknown.png)) in a column header.
 
-- Open the context menu, click **Sorting**. Choose from the ordering states we have mentioned before.
-When we choose an ordering state from the context menu, there is no need to hold the <kbd>ctrl</kbd> or <kbd>cmd</kbd> button to order data by multiple columns. 
+![](images/Order-states.png)
 
-   ![Ordering states](images/Context-order-states.png)
+> **Tip**: The icon appears when you hover over the header and becomes visible permanently after sorting is applied.
 
-To reset the column data ordering to its initial state, open the Cell context menu and click **Sorting -> Disable**. 
-If you want to reset all data ordering, open the Cell context menu, then click **Sorting -> Disable all**. You can also click the Ordering icon in the header of the any column to reset all data ordering.
+Each click changes the sort state:
+
+| State      | Icon                                |
+|------------|-------------------------------------|
+| Ascending  | ![](images/Order-ascending.png)     |
+| Descending | ![](images/Order-descending.png)    |
+| None       | ![](images/Order-unknown.png)       |
+
+> **Tip**: To order by multiple columns, hold <kbd>Ctrl</kbd> (Windows) or <kbd>Cmd</kbd> (Mac) and click columns in the
+> order you want to apply sorting.
+
+### Reset data ordering
+
+To reset data ordering:
+
+- click the ordering icon (![](images/Order-unknown.png)) until all sorting is removed
+- open the cell context menu (three-bar icon), then select **Sorting -> Disabled**
+- if multiple sortings are applied, select **Sorting -> Disable all** in the cell context menu.
+
+> **Tip**: To clear all filters and sorting at once, open the cell context menu and select **Reset filters/sorting**

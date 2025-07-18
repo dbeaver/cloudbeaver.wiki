@@ -18,6 +18,10 @@ CloudBeaver includes support for Kerberos authentication, enabling secure connec
 
 - **AlloyDB for PostgreSQL**
 - **CockroachDB**
+- **Db2 for LUW**
+
+    > **Note**: Kerberos authentication is only supported with [version 11.x of the Db2 driver](https://www.ibm.com/docs/en/db2/11.1.0).
+  
 - **Fujitsu Enterprise Postgres**
 - **Greenplum**
 - **SAP HANA**

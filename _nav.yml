@@ -8,7 +8,7 @@ nav:
       - Demo Server: Demo-Server.md
   - Configure connection:
       - Create Connection: Create-Connection.md
-      - Network configuration settings:
+      - Connection network options:
         - SSH configuration: SSH-Configuration.md
         - SSL configuration: SSL-Configuration.md
       - Database authentication methods:
@@ -108,6 +108,7 @@ nav:
       - Database Object Editor: Database-Object-Editor.md
       - Accessibility: Accessibility-Guide.md
       - Keyboard Shortcuts: Shortcuts.md
+      - Search: Search-and-Replace.md
   - Administration:
       - First launch: Administration.md
       - Local Preferences: Local-Preferences.md
