@@ -12,6 +12,7 @@
   - [Folder structure](#folder-structure)
   - [Internal database](#internal-database)
   - [Additional features](#additional-features)
+- [Supported compression formats](#supported-compression-formats)
 <!-- END doctoc -->
 
 ### Overview
@@ -119,3 +120,16 @@ CloudBeaver provides additional features compatible with **Parquet** driver, but
 |                    | [Charts](Managing-Charts)                    |
 
 > For more details on driver properties, see [File-based driver properties](File-based-driver-properties).
+
+### Supported compression formats
+
+CloudBeaver supports the following compression formats for Parquet files:
+
+| Format             | Supported out of the box | Notes                                                                                                                 |
+|--------------------|--------------------------|-----------------------------------------------------------------------------------------------------------------------|
+| Zstandard (`zstd`) | Yes                      | Works without additional setup                                                                                        |
+| Snappy             | No                       | Add the [`snappy-java`](https://mvnrepository.com/artifact/org.xerial.snappy/snappy-java) `JAR` to the driver library |
+| `LZ4_RAW`          | No                       | Add the [`aircompressor`](https://mvnrepository.com/artifact/io.airlift/aircompressor) `JAR` to the driver library    |
+
+> For details on adding a `JAR` files to the driver library,
+> see [Driver Manager](Drivers-Management#edit-an-existing-driver).

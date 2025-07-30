@@ -5,7 +5,10 @@
 - [How to check driver version](#how-to-check-driver-version)
 - [How to update driver version](#how-to-update-driver-version)
 - [How to get logs](#how-to-get-logs)
-- [How to get logs in AWS](#how-to-get-logs-in-aws)
+  - [In the UI](#in-the-ui)
+  - [In Docker](#in-docker)
+  - [In Kubernetes](#in-kubernetes)
+  - [In CloudBeaver AWS](#in-cloudbeaver-aws)
 <!-- END doctoc -->
 
 
@@ -39,21 +42,34 @@ To update a driver version:
 
 ### How to get logs
 
-To check logs for errors or connection issues:
+To check logs for errors or connection issues, use one of the methods below.
 
-- In the UI: go to **Tools → [Log Viewer](Log-Viewer)**.
-- On the server: use Docker logs.
+#### In the UI
 
-    Example:
-    ```sh
-    docker compose ps  # find service name
-    docker logs <container_name> > container.log 2>&1
-    ```
+Go to **Tools → [Log Viewer](Log-Viewer)**
 
-    > **Tip**: If the server won’t start after an update, run `docker compose ps -a` to list all containers (even stopped
-    > ones).
+#### In Docker
 
-### How to get logs in AWS
+```sh
+docker compose ps  # find service name
+docker logs <container_name> > container.log 2>&1
+```
+
+> **Tip**: If the server won’t start after an update, run `docker compose ps -a` to list all containers, including stopped ones.
+
+#### In Kubernetes
+
+```sh
+kubectl get pods  # list all pods
+kubectl logs <pod_name> > pod.log 2>&1
+```
+
+> **Tip**: 
+>
+> - Add `-n <namespace>` if your pods run in a custom namespace
+> - Use `kubectl logs <pod_name> -c <container_name>` if the pod has multiple containers
+
+#### In CloudBeaver AWS
 
 If you deployed CloudBeaver on AWS, you can access logs through the AWS Console:
 

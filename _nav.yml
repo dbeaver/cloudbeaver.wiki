@@ -71,33 +71,6 @@ nav:
   - Data transfer:
       - Data export: Data-export.md
       - Data import: Data-import.md
-  - Server Configuration:
-        - Server configuration: Server-configuration.md
-        - Server configuration administration: Server-configuration-administration.md
-        - Server architecture: Server-Architecture.md
-        - Server database: Server-Database.md
-        - Domain manager: Domain-Manager.md
-        - Initial data configuration: Initial-data-configuration.md
-        - Command line parameters: Command-line-parameters.md
-        - Log customization: Log-customization.md
-        - Admin password recovery: Admin-Password-Recovery.md
-        - Pre-configured permissions for connections: Pre-configured-permissions-for-connections.md
-        - Workspace:
-              - Workspace location: Workspace-Location.md
-              - Workspace migration guide: How-to-Migrate-your-CloudBeaver-Enterprise-Workspace.md
-        - Datasource configuration:
-              - Configuring server datasources: Configuring-server-datasources.md
-              - Query manager database: Query-manager-database-configuration.md
-              - Secret Management: Secret-Providers.md
-        - Product configuration parameters:
-              - Overview: Product-configuration-parameters.md
-              - Authentication: Product-settings-authentication.md
-              - Connections: Product-settings-connections.md
-              - Database navigator: Product-settings-navigation-tree.md
-              - Data editor: Product-settings-data-spreadsheet.md
-              - Data export: Product-settings-data-export.md
-              - ERD: Product-settings-erd.md
-              - Password policy: Password-policy.md
   - About CloudBeaver:
       - Editions:
         - Enterprise edition: CloudBeaver-Enterprise.md
@@ -110,39 +83,69 @@ nav:
       - Keyboard Shortcuts: Shortcuts.md
       - Search: Search-and-Replace.md
   - Administration:
+      - Server configuration:
+          - Server configuration: Server-configuration.md
+          - Web server configuration: Server-configuration-administration.md
+          - Server architecture: Server-Architecture.md
+          - Server database: Server-Database.md
+          - Domain manager: Domain-Manager.md
+          - Reverse proxy setup: Proxy-Configuration.md
+          - Product configuration parameters:
+              - Product configuration parameters: Product-configuration-parameters.md
+              - Authentication settings: Product-settings-authentication.md
+              - Navigation tree settings: Product-settings-navigation-tree.md
+              - Data spreadsheet settings: Product-settings-data-spreadsheet.md
+              - Data export settings: Product-settings-data-export.md
+              - ERD settings: Product-settings-erd.md
+              - Connection settings: Product-settings-connections.md
+              - Query manager database configuration: Query-manager-database-configuration.md
+          - Pre-configured permissions for connections: Pre-configured-permissions-for-connections.md
+          - How to change Java security properties: How-to-change-Java-security-properties.md
       - First launch: Administration.md
-      - Local Preferences: Local-Preferences.md
-      - Application Authentication Methods:
+      - Accessibility guide: Accessibility-Guide.md
+      - Local preferences: Local-Preferences.md
+      - Access Management:
+          - Initial data configuration: Initial-data-configuration.md
+          - Users: Users.md
+          - Provisioning users: Administration-Users-Provisioning.md
+          - Password policy: Password-policy.md
+          - Teams: Teams.md
+          - User credentials storage: User-credentials-storage.md
+          - Admin password recovery: Admin-Password-Recovery.md
+      - Authentication methods:
           - Authentication methods: Authentication-methods.md
-          - Local Access Authentication: Local-Access-Authentication.md
-          - Anonymous Access Configuration: Anonymous-Access-Configuration.md
+          - Anonymous access: Anonymous-Access-Configuration.md
+          - Local access authentication: Local-Access-Authentication.md
           - Reverse proxy header authentication: Reverse-proxy-header-authentication.md
-          - LDAP: LDAP-Authentication.md
-          - Single Sign On: Single-Sign-On.md
-          - SAML: SAML.md
-          - OpenID: OpenID.md
-          - AWS OpenID: AWS-OpenID-Authentication.md
-          - AWS SAML: AWS-SAML-database-access-via-Okta.md
-          - AWS IAM: AWS-IAM.md
-          - AWS OpenId via Okta: AWS-OpenID-database-access-via-Okta.md
-          - Snowflake SSO: Snowflake-OpenID-database-access-via-Okta.md
-          - Okta OpenID: Okta-OpenID-Authentication.md
-          - Cognito OpenID: Cognito-OpenID-Authentication.md
+          - LDAP authentication: LDAP-Authentication.md
+          - Single sign-on (SSO): Single-Sign-On.md
+          - SAML authentication: SAML.md
+          - OpenID authentication: OpenID.md
+          - AWS OpenID authentication: AWS-OpenID-Authentication.md
+          - AWS SAML database access via Okta: AWS-SAML-database-access-via-Okta.md
+          - AWS IAM authentication: AWS-IAM.md
+          - AWS OpenID database access via Okta: AWS-OpenID-database-access-via-Okta.md
+          - Snowflake OpenID database access via Okta: Snowflake-OpenID-database-access-via-Okta.md
+          - Okta OpenID authentication: Okta-OpenID-Authentication.md
+          - Cognito OpenID authentication: Cognito-OpenID-Authentication.md
           - JWT authentication: JWT-authentication.md
           - Kerberos authentication: Kerberos-Authentication.md
-          - NTLM: NTLM-User-Authentication.md
+          - NTLM user authentication: NTLM-User-Authentication.md
           - Microsoft Entra ID authentication: Microsoft-Entra-ID-authentication.md
           - Google authentication: Google-authentication.md
-      - Access Management:
-        - Users: Users.md
-        - Teams: Teams.md
-        - Users Provisioning: Administration-Users-Provisioning.md
-      - Query Manager: Query-Manager.md
+      - Logs:
+          - Log viewer: Log-Viewer.md
+          - Log customization: Log-customization.md
+      - Query manager: Query-Manager.md
       - Query History:
-        - Query History: Query-History.md
-        - How to access query history database: How-to-access-query-history-database.md
-      - Log Viewer: Log-Viewer.md
-      - Session Manager: Session-Manager.md
+          - Query history: Query-History.md
+          - How to access query history database: How-to-access-query-history-database.md
+      - Workspace location: Workspace-Location.md
+      - Workspace migration guide: How-to-Migrate-your-CloudBeaver-Enterprise-Workspace.md
+      - Configuring server datasources: Configuring-server-datasources.md
+      - Command line parameters: Command-line-parameters.md
+      - Session manager: Session-Manager.md
+      - Secret Management: Secret-Providers.md
   - Deployment:
       - Deployment options: CloudBeaver-Deployment.md
       - CloudBeaver Enterprise:

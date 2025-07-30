@@ -86,7 +86,7 @@ download them.
 6. Click **Save**.
 7. [Create a connection](Create-Connection).
 
-#### Edit an existing driver  
+#### Edit an existing driver
 
 1. Open the required driver in **Administration -> Driver Management**.
 2. Update the necessary fields. For more details, see [Driver parameters](#driver-parameters).
@@ -101,7 +101,7 @@ download them.
 
 ![](images/drivers_management/driver-editing.png)
 
-##### Restore default driver settings  
+##### Restore default driver settings
 
 To reset a driver to its original settings:  
 
