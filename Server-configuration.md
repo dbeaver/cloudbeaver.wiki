@@ -181,7 +181,7 @@ Configure main server settings directly in the file or using environment variabl
 | `productConfiguration`     | Not available                             | Path to product (web interface) configuration file (`JSON`).                                                                                         |
 | `sslConfigurationPath`     | `CLOUDBEAVER_SSL_CONF_PATH`               | Path to the SSL configuration file for HTTPS connections.                                                                                            |
 | `develMode`                | `CLOUDBEAVER_DEVEL_MODE`                  | When set to true, extra debug information is printed in logs, and the GraphQL console is enabled on the server.                                      |
-| `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD` | Maximum idle time after which the user's session will be closed.                                                                                     |
+| `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD` | Maximum idle time after which the user's session will be closed (in milliseconds).                                                                   |
 
 ##### Product settings
 

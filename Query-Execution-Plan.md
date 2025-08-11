@@ -1,12 +1,14 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS, TE] -->
-<!-- START doctoc -->
-#### Table of contents
-- [Execution Plan](#execution-plan)
-<!-- END doctoc -->
 
-## Execution Plan
+If your database driver supports it, you can view the execution plan for a query:
 
-If a database driver supports the visualization of the execution plan, you can see the execution plan of the query by pressing <kbd>Ctrl+Shift+E</kbd> or clicking the **Explain execution plan** button ![Execution Plan Button](images/Execution-plan-button.png) on the main toolbar. The execution plan command generates a query execution tree as one of the result tabs and is convenient in estimating if the query/script is quick/optimal enough.<br/>You can click the rows of the execution plan to see their details (statistics) in the panel to the right of the plan.
+- Press <kbd>Shift+Ctrl+E</kbd> (<kbd>Shift+CMD+E</kbd> on macOS)
+- Or click **Explain execution plan** (![Execution Plan Button](images/Execution-plan-button.png)) on the main toolbar
 
-![Execution Plan](images/Execution-plan.png)
+The execution plan opens in a new result tab as a query execution tree. It helps you estimate whether the query or
+script is efficient.
+
+> **Tip**: Click any row in the plan to view detailed statistics in the panel on the right.
+
+![](images/Execution-plan.png)

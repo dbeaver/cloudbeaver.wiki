@@ -51,6 +51,7 @@ nav:
   - SQL Editor:
       - SQL Editor: SQL-Editor.md
       - SQL Formatting: SQL-Formatting.md
+      - SQL assist and auto complete: SQL-Assist-and-Auto-Complete.md
       - Query Execution Plan: Query-Execution-Plan.md
       - Visual Query Builder: Visual-Query-Builder.md
       - Client Side Commands: Client-Side-Scripting.md

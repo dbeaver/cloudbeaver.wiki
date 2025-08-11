@@ -7,12 +7,17 @@
   - [Script panel](#script-panel)
   - [Results Panel](#results-panel)
   - [Toolbar](#toolbar)
-- [Statement Execution](#statement-execution)
-- [Script Execution](#script-execution)
-- [Resource manager](#resource-manager)
-- [Auto and Manual commit](#auto-and-manual-commit)
+  - [Active database](#active-database)
+- [Query execution](#query-execution)
+  - [Statement execution](#statement-execution)
+  - [Script execution](#script-execution)
+  - [Execution plan](#execution-plan)
+- [SQL Editor features](#sql-editor-features)
+  - [SQL assist and auto-complete](#sql-assist-and-auto-complete)
+  - [Display multiple tab rows](#display-multiple-tab-rows)
+  - [Resource manager](#resource-manager)
+  - [Auto and Manual commit](#auto-and-manual-commit)
 - [SQL Editor preferences](#sql-editor-preferences)
-- [Active database](#active-database)
 - [Shortcuts](#shortcuts)
 <!-- END doctoc -->
 
@@ -71,28 +76,77 @@ The Toolbar in the SQL Editor is equipped with various buttons:
 | **Download SQL script**              | ![](images/sql_editor/toolbar_buttons/download-sql-script.png)              | Downloads the SQL script to the local machine.                        |                                                       |
 | **Upload SQL script**                | ![](images/sql_editor/toolbar_buttons/upload-sql-script.png)                | Uploads a SQL script from your local machine to the SQL Editor.       |                                                       |
 
-### Statement Execution
+#### Active database
+You can change the connection linked to the current SQL editor or switch the active database/schema from
+the [main toolbar](CloudBeaver-overview#toolbar), without losing your SQL query.
+
+- To change the connection, click **Active datasource**, then select the required connection from the connections tree.
+
+    ![](images/sql_editor/Active-Connection-change.png)
+
+- To change the active database or schema, click **Active catalog/schema**, then select the required schema from the
+  dropdown list.
+
+    ![](images/sql_editor/Active-Schema-Change.png)
+
+> **Tip**: To quickly link the SQL editor to the connection currently in focus in
+> the [Database Navigator](Database-Navigator) (any object in the connection-table, folder, etc.), click **Link with
+> editor** ![](images/navigator_toolbar/link-with-editor-button.png) or press <kbd>CTRL + SHIFT + ,</kbd> 
+> (<kbd>CMD + SHIFT + ,</kbd> for macOS).
+
+### Query execution
+
+#### Statement execution
 
 Place the cursor on the line with the statement or select part of the script to execute the statement. Click on the
-**Execute SQL statement** icon in the left toolbar or use the <kbd>Ctrl+Enter</kbd> shortcut. The result of the statement execution will be
+**Execute SQL statement** button (![](images/sql_editor/toolbar_buttons/execute-sql-statement.png)) in the left toolbar or use the [shortcut](#shortcuts). The result of the statement execution will be
 shown under the script editor area. Results will be grouped (`Result - 1 <1>`, `Result - 1 <2>`) if statement execution
 is finished with more than one result.
 
 ![](images/sql_editor/sql-editor-script-results.png)
 
-### Script Execution
+> **Tip**: To view results in a separate tab, click **Execute SQL statement in a new tab**
+> (![](images/sql_editor/toolbar_buttons/execute-sql-statement-in-new-tab.png)) instead. This opens the result in a new tab below the editor.
 
-Click on the **Execute SQL script** icon in the left toolbar or use the <kbd>Alt+X</kbd> shortcut to execute the script. The summary
-result will be shown in the **Statistics** tab, and results will be shown in separate **Result** tabs.
+#### Script execution
+
+Click on the **Execute SQL script** button (![](images/sql_editor/toolbar_buttons/execute-sql-script.png)) in the
+left toolbar or use the [shortcut](#shortcuts) to execute the script. The summary result will be shown in the
+**Statistics** tab, and results will be shown in separate **Result** tabs.
 
 ![](images/sql_editor/sql-editor-script-executing.png)
 
-### Resource manager
+#### Execution plan
 
-To manage SQL scripts on the server, use the Resource Manager. For a more detailed guide on using this feature,
-see [Resource Manager](Resource-Manager).
+Click **Explain execution plan** button (![](images/Execution-plan-button.png)) or use the [shortcut](#shortcuts) to
+view the query plan if supported by the driver.
 
-### Auto and Manual commit
+> See [Query execution plan](Query-Execution-Plan) for details.
+
+### SQL Editor features
+
+#### SQL assist and auto-complete
+
+SQL Assist suggests SQL keywords, object names, and code snippets as you type.
+
+> Read more in [SQL Assist and auto-complete](SQL-Assist-and-Auto-Complete).
+
+#### Display multiple tab rows
+
+When many tabs are open, show them in multiple rows instead of scrolling:
+
+1. Go to **Profile -> Preferences -> Interface**
+2. Turn on the **Multiple rows for tabs** checkbox
+
+    ![](images/sql_editor/multiple-tab-rows.png)
+
+> **Tip**: Use this to avoid horizontal scrolling when many tabs are open.
+
+#### Resource manager
+
+To manage SQL scripts on the server file system, use the [Resource Manager](Resource-Manager).
+
+#### Auto and Manual commit
 
 By default, all database connections in the SQL Editor operate in **Auto-commit** mode.
 
@@ -110,24 +164,6 @@ or **Settings -> Administration -> Global Preferences**.
 |                                            | **my_table mt**: Inserts the alias `mt` for the table `my_table`. |
 |                                            | **my_table AS mt**: Inserts `AS mt` explicitly as the alias.      |
 | **Use long object names (schema/catalog)** | Includes schema or catalog details in table names for clarity.    |
-
-### Active database
-You can change the connection linked to the current SQL editor or switch the active database/schema from
-the [main toolbar](CloudBeaver-overview#toolbar), without losing your SQL query.
-
-- To change the connection, click **Active datasource**, then select the required connection from the connections tree.
-
-    ![](images/sql_editor/Active-Connection-change.png)
-
-- To change the active database or schema, click **Active catalog/schema**, then select the required schema from the
-  dropdown list.
-
-    ![](images/sql_editor/Active-Schema-Change.png)
-
-> **Tip**: To quickly link the SQL editor to the connection currently in focus in
-> the [Database Navigator](Database-Navigator) (any object in the connection-table, folder, etc.), click **Link with
-> editor** ![](images/navigator_toolbar/link-with-editor-button.png) or press <kbd>CTRL + SHIFT + ,</kbd> 
-> (<kbd>CMD + SHIFT + ,</kbd> for macOS).
 
 ### Shortcuts
 

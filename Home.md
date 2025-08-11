@@ -81,6 +81,7 @@ Out-of-the-box CloudBeaver offers:
 * ## SQL editor 
   * [SQL editor](SQL-Editor)
   * [SQL formatting](SQL-Formatting)
+  * [SQL assist and auto complete](SQL-Assist-and-Auto-Complete)
   * [Query execution plan](Query-Execution-Plan)
   * [Visual query builder](Visual-Query-Builder) ![](images/commercial.png)
   * [Client-side commands](Client-Side-Scripting)

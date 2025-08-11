@@ -2,16 +2,14 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Filter field](#filter-field)
 - [Left sidebar](#left-sidebar)
 - [Right sidebar](#right-sidebar)
 - [Bottom toolbar](#bottom-toolbar)
 - [Cell context menu](#cell-context-menu)
+- [Column description](#column-description)
 <!-- END doctoc -->
 
-
-### Overview
 
 The Data editor appears:
 
@@ -82,6 +80,7 @@ The bottom toolbar provides the following buttons:
 > **Note**: Some of these buttons may be disabled if you are using a read-only connection, connecting to a read-only
 > database, viewing the result of a complex query (such as a join on multiple tables), or working with a table that
 > doesn't have a primary or unique key.
+
 ### Cell context menu
 
 Every cell in the table has a context menu. Click the cell's context menu icon to open it. The menu includes the
@@ -95,3 +94,11 @@ following options:
 | **Show in value panel** | Displays the selected cell's content in the value panel.                                     |
 | **Download**            | Available for XML and JSON cell data types. Downloads the cell content as a file.            |
 | **Download and Upload** | Available for BLOB cell data types. Allows downloading and uploading cell content.           |
+
+### Column description
+
+By default, CloudBeaver shows column descriptions (comments or metadata) in the data grid. If defined in the
+database, the description appears below each column name in the table header.
+
+> **Tip**: To hide descriptions, turn off **Show columns description**
+> in [Preferences](Local-Preferences#data-viewer).

@@ -4,6 +4,9 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
+- [Required network access](#required-network-access)
+  - [Required domains](#required-domains)
+  - [Check access from the command line](#check-access-from-the-command-line)
   - [Deploying with host networking](#deploying-with-host-networking)
 - [Installation on Ubuntu](#installation-on-ubuntu)
   - [Required tools setup](#required-tools-setup)
@@ -29,6 +32,89 @@ setting up CloudBeaver Enterprise on Ubuntu, macOS, and Windows.
 > the [Advanced settings guide](https://github.com/dbeaver/cloudbeaver-deploy).
 
 > **Note**: CloudBeaver Enterprise's Docker Compose setup includes a pre-configured web service.
+
+### Required network access
+
+To ensure that CloudBeaver can be deployed and updated successfully, make sure the server has outbound access to
+specific websites. These domains are required for downloading Docker images, validating licenses, updating components,
+and resolving database drivers.
+
+#### Required domains
+
+Add the following domains to your firewall or proxy allowlist:
+
+> **Warning**: If access to any of these sites is restricted, you may see errors when updating, downloading components,
+> or validating the license.
+
+| **Domain**                     | **Purpose**                                                                                                                          |
+|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| `hub.docker.com`               | Pull Docker images from Docker Hub                                                                                                   |
+| Docker image mirrors           | Content delivery domains used for image layers. See the [full allowlist](https://docs.docker.com/desktop/setup/allow-list/).         |
+| `dbeaver.com`                  | License validation                                                                                                                   |
+| `databases.team`               | Let's Encrypt certificates for custom domains. Learn more on [Domain Manager](../cloudbeaver/Domain-Manager)                      |
+| Maven Central and repositories | Required to download some JDBC drivers we don’t bundle with the product (see [Maven Central](https://repo.maven.apache.org/maven2/)) |
+
+> **Important**: The `cloudbeaver` container **must** have outbound access to all required domains.
+
+
+#### Check access from the command line
+
+Before starting the containers, make sure your environment can access essential external services:
+
+```bash
+ping hub.docker.com
+curl -I https://dbeaver.com
+```
+
+If you already have CloudBeaver running, you can also verify network access from inside a container.
+
+If you're using **Docker**:
+
+```bash
+# List containers
+docker ps
+
+# Open a shell in the cloudbeaver container
+docker exec -it <cloudbeaver_container_id> bash
+
+# Test connectivity inside the container
+ping hub.docker.com
+curl -I https://dbeaver.com
+
+# Check HTTPS certificate retrieval (useful if using a Domain Manager.
+openssl s_client -connect <your-domain>:443 -servername <your-domain>
+```
+
+> **Tip**: If you're having trouble resolving hostnames inside containers,
+> review [Docker network settings](https://docs.docker.com/engine/network/#ip-address-and-hostname).
+> DNS issues can prevent access to required domains even if outbound connectivity is available.
+
+If you're using **Kubernetes**:
+
+```bash
+# List pods
+kubectl get pods
+
+# Open a shell in the cloudbeaver pod
+kubectl exec --stdin --tty <cloudbeaver_pod_name> -- /bin/bash
+
+# Test connectivity inside the pod
+ping hub.docker.com
+curl -I https://dbeaver.com
+
+# Check HTTPS certificate retrieval (useful if using a Domain Manager)
+openssl s_client -connect <your-domain>:443 -servername <your-domain>
+```
+
+If DNS resolution fails inside a pod, check your [Kubernetes DNS configuration](https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/).
+Misconfigured DNS can block access even when the network itself is available.
+
+> **Important**: Docker and Kubernetes environments require access to several domains for authentication, image pulls, and updates.
+> Make sure all required domains are accessible from inside your containers or pods.
+> You can test any domain from the [allowlist](https://docs.docker.com/desktop/setup/allow-list/) using: 
+> ```bash
+> curl -I https://<domain>
+> ```
 
 #### Deploying with host networking
 
@@ -79,20 +165,23 @@ interface), use `docker-compose-host.yml`.
   sure Docker Desktop is running before proceeding.
 - Install Docker Compose if it’s not bundled with Docker Desktop:
 
-  ```bash
-  brew install docker-compose
-  ```
+    ```bash
+    brew install docker-compose
+    ```
+  
 - Install Git if it’s not already installed:
 
-  ```bash
-  brew install git
-  ```
+    ```bash
+    brew install git
+    ```
+
 - Verify the installation:
-  ```bash
-  docker --version
-  docker-compose --version
-  git --version
-  ```
+
+    ```bash
+    docker --version
+    docker-compose --version
+    git --version
+    ```
 
 #### Configuring and starting CloudBeaver Enterprise
 

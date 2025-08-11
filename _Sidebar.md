@@ -81,6 +81,7 @@
    - [Entity Diagrams](Entity-Diagrams) ![](images/commercial.png)
    - [SQL Editor](SQL-Editor)
      - [SQL Formatting](SQL-Formatting)
+     - [SQL assist and auto complete](SQL-Assist-and-Auto-Complete)
      - [Query Execution Plan](Query-Execution-Plan)
      - [Visual Query Builder](Visual-Query-Builder) ![](images/commercial.png)
      - [AI Smart Assistance](AI-Smart-Assistance) ![](images/commercial.png)
