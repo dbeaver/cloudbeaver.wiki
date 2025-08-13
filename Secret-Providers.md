@@ -3,11 +3,12 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-- [Configuring a secret provider](#configuring-a-secret-provider)
+- [Configure secret provider](#configure-secret-provider)
+  - [Turn on secret management](#turn-on-secret-management)
   - [Add a secret provider](#add-a-secret-provider)
-- [AWS secret provider settings](#aws-secret-provider-settings)
-- [Vault secret provider settings](#vault-secret-provider-settings)
+    - [AWS secrets](#aws-secrets)
+    - [Vault secrets](#vault-secrets)
+    - [CyberArk](#cyberark)
 - [Authentication types](#authentication-types)
   - [Username/password authentication](#username/password-authentication)
   - [Token authentication](#token-authentication)
@@ -16,66 +17,93 @@
 - [Creating a connection](#creating-a-connection)
 <!-- END doctoc -->
 
-### Overview 
+CloudBeaver supports external secret managers to securely store and access credentials.
 
-CloudBeaver supports secret providers from [**AWS Secrets Manager**](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-net-applications-security/configure-asm.html) and [**HashiCorp Vault**](https://developer.hashicorp.com/vault/docs). Secrets can store any connection-related data, such as the host, port, and database name. 
-
-Before configuring a secret provider in CloudBeaver, ensure that:
-
-- **AWS Secrets Manager** or **HashiCorp Vault** is set up.
-- You have the necessary access permissions.
+| Secret manager                                                                                                                                 | Description                                                                                                |
+|------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| [**AWS Secrets Manager**](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-net-applications-security/configure-asm.html) | Managed service from AWS for storing and retrieving secrets securely. Requires IAM permissions.            |
+| [**HashiCorp Vault**](https://developer.hashicorp.com/vault/docs)                                                                              | Open-source tool for managing secrets and protecting sensitive data. Supports fine-grained access control. |
+| [**CyberArk**](https://www.cyberark.com/)                                                                                                      | Enterprise-grade security platform designed for managing privileged access and secrets.                    |
 
 > **Note**: If a secret is configured, it takes priority over other authentication settings.
 
-### Configuring a secret provider
+### Configure secret provider
 
-Before setting up a secret provider, you need to enable secret management:
+Before adding a secret provider in CloudBeaver, make sure:
 
-1. Go to **Settings -> Administration -> Server Configuration**.
-2. In the **Configuration** section, select **Enable Secret Management**.
-3. Click **Save**.
+- the provider is set up and accessible
+- you have the required permissions
+- secret management is enabled in the server configuration
 
-After enabling secret management, a **Secret Management** tab appears. You can now add a provider.
+#### Turn on secret management
+
+1. Go to **Settings -> Administration -> Server Configuration**
+2. In the **Configuration** section, enable **Secret Management**
+3. Click **Save**
+
+Once enabled, a new **Secret Management** tab appears in the interface.
 
 #### Add a secret provider
 
-1. Open **Secret Management** tab.
-2. Click **+ Add**.
-3. Select a provider from the dropdown menu.
+1. Open the **Secret Management** tab
+2. Click **+ Add**
+3. Choose a provider from the dropdown list
 
-### AWS secret provider settings
+##### AWS secrets
 
-1. Fill in the required fields.
+1. Fill in the required fields
 
     ![](images/network/configuring-secret-provider.png)
 
-    | Field                  | Description                                                                                                                             |
-    |------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-    | **ID**                 | Enter a unique identifier for the configuration.                                                                                        |
-    | **Configuration name** | Enter a descriptive name for this configuration.                                                                                        |
-    | **Description**        | Provide a brief description of this secret provider configuration.                                                                      |
-    | **CloudId**            | AWS configuration settings. For more details on configuring AWS Cloud in CloudBeaver, see [AWS Cloud Explorer](Cloud-Explorer). |
-    | **Region**             | AWS region where secrets are stored.                                                                                                    |
+    | Field                       | Description                                                                                                                             |
+    |-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+    | **ID**                      | Enter a unique identifier for the configuration.                                                                                        |
+    | **Configuration name**      | Enter a descriptive name for this configuration.                                                                                        |
+    | **Description** (Optional)  | Provide a brief description of this secret provider configuration.                                                                      |
+    | **CloudId**                 | AWS configuration settings. For more details on configuring AWS Cloud in CloudBeaver, see [AWS Cloud Explorer](Cloud-Explorer). |
+    | **Region**                  | AWS region where secrets are stored.                                                                                                    |
 
-2. Click **Create** to save the configuration.
+2. Click **Create** to save the configuration
 
-### Vault secret provider settings
+##### Vault secrets
 
-1. Fill in the required fields.
+1. Fill in the required fields
 
     ![](images/network/configuring-vault-secret-provider.png)
 
-    | Field                   | Description                                                                                   |
-    |-------------------------|-----------------------------------------------------------------------------------------------|
-    | **ID**                  | Enter a unique identifier for the configuration.                                              |
-    | **Configuration name**  | Enter a descriptive name for this configuration.                                              |
-    | **Description**         | Provide a brief description of this secret provider.                                          |
-    | **Authentication Type** | Select an [authentication type](#authentication-types) (`TOKEN`, `JWT`, `USERNAME_PASSWORD`). |
+    | Field                       | Description                                                                                   |
+    |-----------------------------|-----------------------------------------------------------------------------------------------|
+    | **ID**                      | Enter a unique identifier for the configuration.                                              |
+    | **Configuration name**      | Enter a descriptive name for this configuration.                                              |
+    | **Description** (Optional)  | Provide a brief description of this secret provider.                                          |
+    | **Authentication Type**     | Select an [authentication type](#authentication-types) (`TOKEN`, `JWT`, `USERNAME_PASSWORD`). |
 
     > **Note**: When using `USERNAME_PASSWORD` or `TOKEN` authentication, all users will have the same level of access to
     > all secrets. If you need access control with different permissions for users, use `JWT` authentication.
 
-2. Click **Create** to save the configuration.
+2. Click **Create** to save the configuration
+
+##### CyberArk
+
+1. Fill in the required fields
+
+    ![](images/network/configuring-cyberarc-provider.png)
+
+    | Field                                         | Description                                                                                                                                                                                    |
+    |-----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | **ID**                                        | Enter a unique identifier for the configuration.                                                                                                                                               |
+    | **Configuration name**                        | Unique identifier for the secret configuration in CloudBeaver.                                                                                                                            |
+    | **Description** (Optional)                    | Provide a brief description of this secret provider.                                                                                                                                           |
+    | **Server URL**                                | URL of the Conjur OSS server (e.g., `https://conjur.example.com`).                                                                                                                             |
+    | **Account**                                   | Conjur tenant or organization account name (e.g., `myorg`).                                                                                                                                    |
+    | **Login**                                     | Conjur user ID used for authentication.                                                                                                                                                        |
+    | **API Key**                                   | API key associated with the Conjur user for `authn` login.                                                                                                                                     |
+    | **Policy branch**                             | Path to the policy namespace where secrets are stored (e.g., `dev/app`).                                                                                                                       |
+    | **Trust CyberArk SSL Certificate** (Optional) | Trust the CyberArk server’s SSL certificate without manual import. Enable this if you're using a self-signed certificate or connecting to a server whose certificate isn't trusted by default. |
+
+     > For more details on authentication, policy structure, and SSL configuration, [CyberArk official documentation](https://docs.cyberark.com/portal/latest/en/docs.htm).
+
+2. Click **Create** to save the configuration
 
 ### Authentication types
 
@@ -118,27 +146,27 @@ mappings.
 > instance, if Vault is set up with Okta, you must log in through Okta-logging in through a different provider, like
 > Google, will not work.
 
-1. **Enable the JWT authentication method in Vault**.
+1. **Enable the JWT authentication method in Vault**
 
-    - Enable JWT authentication.
-    - Configure JWT validation settings, such as issuer and audience.
+    - enable JWT authentication
+    - configure JWT validation settings, such as issuer and audience
 
-2. **Create a role in Vault**.
+2. **Create a role in Vault**
 
-    - Vault does not assign roles automatically.
-    - Use the [API](https://developer.hashicorp.com/vault/api-docs/auth/jwt#create-update-role) to create a role.
-    - Define policies and specify claims for user identification.
+    - vault does not assign roles automatically
+    - use the [API](https://developer.hashicorp.com/vault/api-docs/auth/jwt#create-update-role) to create a role
+    - define policies and specify claims for user identification
 
-    a. **Configure role assignment in the SSO provider**.
+    a. **Configure role assignment in the SSO provider**
    
-      - Ensure your SSO provider includes user roles in the JWT.
+      - ensure your SSO provider includes user roles in the JWT.
       
       > Use the SSO provider’s documentation to configure role claims.
 
-    b. **Match the Vault Role Claim with a JWT claim**.
+    b. **Match the Vault Role Claim with a JWT claim**
    
-      - The **Vault Role Claim** field should match the custom claim in the JWT token.
-      - If it does not match, authentication will fail.
+      - the **Vault Role Claim** field should match the custom claim in the JWT token
+      - if it does not match, authentication will fail
 
 > See the [Vault documentation](https://developer.hashicorp.com/vault/docs/auth/jwt) for more details.
 
@@ -148,13 +176,16 @@ mappings.
 2. In the **Create Connection** wizard, go to the **Main** tab, choose a secret provider configuration and enter the
    secret name in the **Settings** field.
 
-   > The secret name must match the name stored in **AWS Secrets Manager** or **HashiCorp Vault**:
-   > 
-   > - For **Vault**, use the following format `secret/your_secret_name`.
-   > - For **AWS**, use `your_secret_name`.
+    > The secret name must match the name stored in your secret provider:
+    >
+    > -for **HashiCorp Vault**, use `secret/your_secret_name`
+    > - for **AWS Secrets Manager**, use `your_secret_name`
+    > - for **CyberArk**, use the full variable path, for example: `app/dev/db/password`. In Conjur, secret names
+        reflect the full variable ID defined in your policy. For more details,
+        see [Conjur documentation](https://docs.cyberark.com/portal/latest/en/docs.htm).
 
 3. If the secret doesn’t include all required details (such as the `host` or `port`), enter them manually in the
    connection settings.
-4. Click the **Test** button to verify your settings. If configured correctly, CloudBeaver will
-   establish a connection using the **Secret Provider**. 
-5. Click **Create** to save the connection.
+4. Click the **Test** button to verify your settings (if configured correctly, CloudBeaver will
+   establish a connection using the **Secret Provider**)
+5. Click **Create** to save the connection
