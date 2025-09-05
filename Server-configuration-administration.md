@@ -48,23 +48,26 @@ The sections within the Server Configuration include:
 | **Enable private connections** | Allows users to create private connections that are not visible to other users. | [Anonymous access configuration](Anonymous-Access-Configuration). |
 | **Navigator simple view**      | Shows only basic information in new connections within the navigation tree.     | [Simple and advanced view](Simple-and-Advanced-View).             |
 
-<!-- PRO versions: [EE, AWS, TE] start -->
+<!-- PRO versions: [EE, AWS] start -->
 #### Services integration
 
-| Setting name      | Description                                                          | Additional article                             |
-|-------------------|----------------------------------------------------------------------|------------------------------------------------|
-| **Cloud Storage** | Enables integration with cloud storage services.                     | [Cloud Storage](Cloud-Storage).             |
-| **AI**            | Allows integration with AI services.                                 | [AI smart assistance](AI-Smart-Assistance). |
-| **AWS**           | Enables the server to connect with AWS services.                     | [AWS Settings](AWS-Settings).               |
-| **Azure**         | Allows integration with Microsoft Azure services.                    | [Cloud Explorer](Cloud-Explorer).           |
-| **GCP**           | Enables integration with Google Cloud Platform services.             | [Cloud Explorer](Cloud-Explorer).           |
-<!-- PRO versions: [EE, AWS, TE] end -->
+| Setting name                   | Description                                                                                                                                                        | Additional article                                    |
+|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
+| **AI Integration**             | Enables AI-powered features throughout the application, including AI Chat, database object descriptions, intelligent SQL query optimization, and error correction. | [AI smart assistance](AI-Smart-Assistance)         |
+| **Allow drivers downloading**  | Enables downloading JDBC drivers from external sources (Maven, GitHub).                                                                                            |                                                       |
+| **Cloud (AWS)**                | Enables AWS cloud services.                                                                                                                                        | [AWS Settings](AWS-Settings)                       |
+| **Cloud (Azure)**              | Enables Microsoft Azure cloud services.                                                                                                                            | [Cloud Explorer](Cloud-Explorer)                   |
+| **Cloud (Google)**             | Enables Google Cloud services.                                                                                                                                     | [Cloud Explorer](Cloud-Explorer)                   |
+| **Cloud Storage**              | Enables cloud file systems (e.g. S3). Users can access files in cloud storages if they have appropriate permissions.                                               | [Cloud Storage](Cloud-Storage)                     |
+| **DBeaver Proxy Driver**       | Adds DBeaver Proxy Driver protocol support. It allows using JDBC proxy to connect to databases accessible to DBeaver server.                                       |                                                       |
+<!-- PRO versions: [EE, AWS] end -->
 
 #### Resource management
 
-| Setting name                | Description                                                                               | Additional article                       |
-|-----------------------------|-------------------------------------------------------------------------------------------|------------------------------------------|
-| **Enable Resource Manager** | Activates the Resource Manager, allowing users to store and manage scripts on the server. | [Resource manager](Resource-Manager). |
+| Setting name                            | Description                                                                               | Additional article                            |
+|-----------------------------------------|-------------------------------------------------------------------------------------------|-----------------------------------------------|
+| **Enable Resource Manager**             | Activates the Resource Manager, allowing users to store and manage scripts on the server. | [Resource manager](Resource-Manager).      |
+| **Secret Management** ![](images/commercial.png) | Enables Secret Management functionality.                                                  | [Secret Management](Secret-Providers)      |
 
 ### Authentication settings
 

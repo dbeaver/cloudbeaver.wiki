@@ -6,6 +6,10 @@
 - [Configure proxy server](#configure-proxy-server)
   - [Proxy ports](#proxy-ports)
   - [Extra step for Nginx](#extra-step-for-nginx)
+- [Force HTTPS mode](#force-https-mode)
+  - [Why enable force HTTPS](#why-enable-force-https)
+  - [Turn on force HTTPS](#turn-on-force-https)
+- [Multiple server URLs](#multiple-server-urls)
 - [Nginx configuration in CloudBeaver Community](#nginx-configuration-in-cloudbeaver-community)
 <!-- END doctoc -->
 
@@ -23,7 +27,7 @@ CloudBeaver includes a built-in reverse proxy for secure access and load balanci
 the [cloudbeaver-deploy](https://github.com/dbeaver/cloudbeaver-deploy) repository.
 
 ### Configure proxy server
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 Starting in version `25.1`, CloudBeaver supports two proxy types: **Nginx** and **HAProxy**. Set the proxy type in
 your `.env` file:
@@ -60,6 +64,49 @@ environment:
 ```
 
 > **Note**: This isn’t needed for HAProxy - it resolves service names via Docker DNS.
+
+### Force HTTPS mode
+
+Force HTTPS enforces secure connections across the entire application.
+When this option is enabled, the server automatically redirects all HTTP requests to HTTPS and sets cookies with the
+**Secure** flag, so they’re never sent over unencrypted channels.
+
+#### Why enable force HTTPS
+
+- **Protect sensitive data** - ensures that credentials, tokens, and query results are never transmitted in plain text
+- **Stay compliant** - many organizations, regulations, and audits require HTTPS-only communication
+- **Remove inconsistencies** - even if users try to connect via `http://`, they’re redirected to `https://`
+- **Harden authentication** - secure cookies prevent hijacking over unencrypted channels
+
+> **Tip**: Browsers like Chrome may auto-upgrade some HTTP connections, but this isn’t guaranteed for all users or
+> environments. Force HTTPS ensures the same security policy everywhere.
+
+#### Turn on force HTTPS
+
+1. You can enable Force HTTPS in one of the following ways:
+
+     - during initial setup, in the **Easy Config** wizard when starting the application
+     - later, in **Settings -> Administration -> Server configuration** 
+     - or, by setting the environment variable:
+
+       ```bash
+       CLOUDBEAVER_FORCE_HTTPS=true
+       ```
+       > For details, see [Server configuration](Server-configuration#server-parameters).
+
+2. Confirm that your proxy already has valid SSL certificates (see [SSL certificates](SSL-Configuration))
+
+Once enabled, all requests over port 80 will be redirected to 443, and session cookies will be marked secure.
+
+> **Warning**: If SSL isn’t configured in the proxy, enabling force HTTPS will make the application unreachable.
+
+### Multiple server URLs
+
+You can allow access from several domains instead of a single entry point. This improves SSO, migration, and
+high-availability scenarios.
+
+For details, see [Multiple server URLs](Multiple-Server-URLs).
+
 ### Nginx configuration in CloudBeaver Community
 
 In the Community Edition, you can configure Nginx manually to set up a web server in front of CloudBeaver.

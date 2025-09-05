@@ -1,5 +1,5 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -43,14 +43,15 @@ This is handy if you're using a shared Docker volume for the workspace. This fil
 but takes priority, meaning its settings will override those in `cloudbeaver.conf`.
 
 > **Tip**: If you're using Docker, the `.cloudbeaver.runtime.conf` file can be especially useful for customizing
-> configurations across different containers easily.
-
-> **Note**: All paths can be absolute or relative to the server start directory (or current directory).
+> configurations across different containers easily. All paths can be absolute or relative to the server start 
+> directory (or current directory).
 
 **Example configuration:**
 
 ```JSONC
 {
+    forceHttps: "${CLOUDBEAVER_FORCE_HTTPS:false}",
+    supportedHosts: [],
     server: {
         serverName: "CloudBeaver CE Server",
         serverURL: "http://localhost:8090",
@@ -98,7 +99,8 @@ but takes priority, meaning its settings will override those in `cloudbeaver.con
             connectionBruteForce: {
                 enabled: "${CLOUDBEAVER_CONNECTION_BF_PROTECTION_ENABLED:false}",
                 maxFailedConnectAttempts: "${CLOUDBEAVER_CONNECTION_BF_PROTECTION_MAX_ATTEMPTS:5}",
-                errorAttemptsPeriodInMinutes: "${CLOUDBEAVER_CONNECTION_BF_PROTECTION_ERROR_ATTEMPTS_PERIOD:1440}"
+                errorAttemptsPeriodInMinutes: "${CLOUDBEAVER_CONNECTION_BF_PROTECTION_ERROR_ATTEMPTS_PERIOD:1440}",
+                blockTimeInMinutes: "${CLOUDBEAVER_CONNECTION_BF_BLOCK_PERIOD:60}"
             },
             passwordPolicy: {
                 minLength: "${CLOUDBEAVER_POLICY_MIN_LENGTH:8}",
@@ -182,6 +184,7 @@ Configure main server settings directly in the file or using environment variabl
 | `sslConfigurationPath`     | `CLOUDBEAVER_SSL_CONF_PATH`               | Path to the SSL configuration file for HTTPS connections.                                                                                            |
 | `develMode`                | `CLOUDBEAVER_DEVEL_MODE`                  | When set to true, extra debug information is printed in logs, and the GraphQL console is enabled on the server.                                      |
 | `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD` | Maximum idle time after which the user's session will be closed (in milliseconds).                                                                   |
+| `forceHttps`               | `CLOUDBEAVER_FORCE_HTTPS`                 | Enforces secure connections. For details, see [Force HTTPS mode](Proxy-Configuration#force-https-mode).                                           |
 
 ##### Product settings
 
@@ -218,23 +221,23 @@ Configure the connection pool used by the CloudBeaver database in `server.databa
 
 In the section `app`:
 
-| Name                                          | Environment variable                                          | Description                                                                                                                                                            |
-|-----------------------------------------------|---------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `anonymousAccessEnabled`                      | `CLOUDBEAVER_APP_ANONYMOUS_ACCESS_ENABLED`                    | Allows anonymous access. Anonymous users are assigned to the `anonymousUserTeam`.                                                                                      |
-| `supportsCustomConnections`                   | `CLOUDBEAVER_APP_SUPPORTS_CUSTOM_CONNECTIONS`                 | Allows users to create custom connections to any databases. Otherwise, only the CloudBeaver administrator can create/edit connections.                                 |
-| `publicCredentialsSaveEnabled`                | `CLOUDBEAVER_APP_PUBLIC_CREDENTIALS_SAVE_ENABLED`             | Allows saving user database credentials in a local cache.                                                                                                              |
-| `adminCredentialsSaveEnabled`                 | `CLOUDBEAVER_APP_ADMIN_CREDENTIALS_SAVE_ENABLED`              | Allows saving global database credentials in a local cache.                                                                                                            |
-| `forwardProxy`                                | `CLOUDBEAVER_APP_FORWARD_PROXY`                               | Identifies the originating IP address and other headers of a client connecting through an HTTP proxy.                                                                  |
-| `redirectOnFederatedAuth`                     | Not available                                                 | If there's only one federation authentication configuration, login attempts automatically when the application opens.                                                  |
-| `resourceManagerEnabled`                      | `CLOUDBEAVER_APP_RESOURCE_MANAGER_ENABLED`                    | Enables or disables the resource manager functionality in the application.                                                                                             |
-| `showReadOnlyConnectionInfo`                  | `CLOUDBEAVER_APP_READ_ONLY_CONNECTION_INFO`                   | Shows connection information if the user has read-only permission for it.                                                                                              |
-| `grantConnectionsAccessToAnonymousTeam`       | `CLOUDBEAVER_APP_GRANT_CONNECTIONS_ACCESS_TO_ANONYMOUS_TEAM`  | Provides access to predefined shared connections for the anonymous team.                                                                                               |
-| `systemVariablesResolvingEnabled`             | `CLOUDBEAVER_SYSTEM_VARIABLES_RESOLVING_ENABLED`              | Enables using environment variables in the connection configuration.                                                                                                   |
-| `defaultUserTeam`                             | `CLOUDBEAVER_APP_DEFAULT_USER_TEAM`                           | The team assigned to the anonymous user, `user` by default.                                                                                                            |
-| `enabledAuthProviders`                        | Not available                                                 | List of allowed authorization providers. If absent, all providers are allowed. For more information on providers, see [Identity providers](Authentication-methods). |
-| `enabledDrivers`                              | Not available                                                 | List of allowed drivers. If the list is empty, all drivers are allowed. For more details on drivers, see [Driver management](Drivers-Management)                    |
-| `disabledDrivers`                             | Not available                                                 | List of prohibited drivers. If the list is empty, all drivers are allowed.                                                                                             |
-| `defaultNavigatorSettings`                    | Not available                                                 | Default database navigator settings. For more information, see [Navigator settings](#navigator-settings).                                                              |
+| Name                                    | Environment variable                                         | Description                                                                                                                                                            |
+|-----------------------------------------|--------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `anonymousAccessEnabled`                | `CLOUDBEAVER_APP_ANONYMOUS_ACCESS_ENABLED`                   | Allows anonymous access. Anonymous users are assigned to the `anonymousUserTeam`.                                                                                      |
+| `supportsCustomConnections`             | `CLOUDBEAVER_APP_SUPPORTS_CUSTOM_CONNECTIONS`                | Allows users to create custom connections to any databases. Otherwise, only the CloudBeaver administrator can create/edit connections.                            |
+| `publicCredentialsSaveEnabled`          | `CLOUDBEAVER_APP_PUBLIC_CREDENTIALS_SAVE_ENABLED`            | Allows saving user database credentials in a local cache.                                                                                                              |
+| `adminCredentialsSaveEnabled`           | `CLOUDBEAVER_APP_ADMIN_CREDENTIALS_SAVE_ENABLED`             | Allows saving global database credentials in a local cache.                                                                                                            |
+| `forwardProxy`                          | `CLOUDBEAVER_APP_FORWARD_PROXY`                              | Identifies the originating IP address and other headers of a client connecting through an HTTP proxy.                                                                  |
+| `redirectOnFederatedAuth`               | Not available                                                | If there's only one federation authentication configuration, login attempts automatically when the application opens.                                                  |
+| `resourceManagerEnabled`                | `CLOUDBEAVER_APP_RESOURCE_MANAGER_ENABLED`                   | Enables or disables the resource manager functionality in the application.                                                                                             |
+| `showReadOnlyConnectionInfo`            | `CLOUDBEAVER_APP_READ_ONLY_CONNECTION_INFO`                  | Shows connection information if the user has read-only permission for it.                                                                                              |
+| `grantConnectionsAccessToAnonymousTeam` | `CLOUDBEAVER_APP_GRANT_CONNECTIONS_ACCESS_TO_ANONYMOUS_TEAM` | Provides access to predefined shared connections for the anonymous team.                                                                                               |
+| `systemVariablesResolvingEnabled`       | `CLOUDBEAVER_SYSTEM_VARIABLES_RESOLVING_ENABLED`             | Enables using environment variables in the connection configuration.                                                                                                   |
+| `defaultUserTeam`                       | `CLOUDBEAVER_APP_DEFAULT_USER_TEAM`                          | The team assigned to the anonymous user, `user` by default.                                                                                                            |
+| `enabledAuthProviders`                  | Not available                                                | List of allowed authorization providers. If absent, all providers are allowed. For more information on providers, see [Identity providers](Authentication-methods). |
+| `enabledDrivers`                        | Not available                                                | List of allowed drivers. If the list is empty, all drivers are allowed. For more details on drivers, see [Driver management](Drivers-Management)                    |
+| `disabledDrivers`                       | Not available                                                | List of prohibited drivers. If the list is empty, all drivers are allowed.                                                                                             |
+| `defaultNavigatorSettings`              | Not available                                                | Default database navigator settings. For more information, see [Navigator settings](#navigator-settings).                                                              |
 
 #### Resource quotas
 

@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web description="Learn how to view your past executed queries in Query History with CloudBeaver. " keywords="dbeaver query history, query log" headline="DBeaver Documentation | CloudBeaver Query History" -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)

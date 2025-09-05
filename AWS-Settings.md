@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -20,7 +20,7 @@ This article guides you through the initial steps to configure AWS integration i
 
 ### Steps to configure AWS services
 
-<!-- PRO versions: [EE, TE] start -->
+<!-- PRO versions: [EE] start -->
 #### Access AWS configuration
 
 1. As an administrator, go to **Settings -> Administration -> Server Configuration -> Configuration**.
@@ -28,7 +28,7 @@ This article guides you through the initial steps to configure AWS integration i
 > **Tip**: For users of the AWS Edition, activating **Cloud (AWS)** is not required as it comes pre-enabled.
 
 ![](images/aws/aws-access-server-configuration.png)
-<!-- PRO versions: [EE, TE] end -->
+<!-- PRO versions: [EE] end -->
 #### Configure an Identity Provider
 
 Configuring an Identity Provider is essential for authenticating and authorizing user access to AWS resources.

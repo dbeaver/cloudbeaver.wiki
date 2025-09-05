@@ -18,7 +18,6 @@ nav:
           - Oracle wallet: Authentication-Oracle-Wallet.md
           - PostgreSQL Pgpass: Authentication-PostgreSQL-Pgpass.md
           - Salesforce: Authentication-Salesforce.md
-      - User credentials storage: User-credentials-storage.md
   - Databases support:
       - Supported databases: Supported-databases.md
       - File drivers:
@@ -66,8 +65,11 @@ nav:
         - Azure Permissions: Azure-Permissions.md
   - AI:
       - AI Smart assistance: AI-Smart-Assistance.md
-      - AI Smart completion: AI-smart-completion.md
+      - AI Chat: AI-chat.md
       - AI command: AI-command.md
+      - Explain query with AI: AI-query-explanation.md
+      - Describe object with AI: AI-smart-metadata-description.md
+      - Explain SQL errors: AI-error-explanation.md
       - AI Assistance settings: AI-Assistance-settings.md
   - Data transfer:
       - Data export: Data-export.md
@@ -80,6 +82,7 @@ nav:
       - Customer technical support: CloudBeaver-customer-technical-support-information.md
   - General user guide:
       - Database Object Editor: Database-Object-Editor.md
+      - Local preferences: Local-Preferences.md
       - Accessibility: Accessibility-Guide.md
       - Keyboard Shortcuts: Shortcuts.md
       - Search: Search-and-Replace.md
@@ -87,10 +90,10 @@ nav:
       - Server configuration:
           - Server configuration: Server-configuration.md
           - Web server configuration: Server-configuration-administration.md
+          - First launch guide: Administration.md
           - Server architecture: Server-Architecture.md
           - Server database: Server-Database.md
           - Domain manager: Domain-Manager.md
-          - Reverse proxy setup: Proxy-Configuration.md
           - Product configuration parameters:
               - Product configuration parameters: Product-configuration-parameters.md
               - Authentication settings: Product-settings-authentication.md
@@ -100,20 +103,9 @@ nav:
               - ERD settings: Product-settings-erd.md
               - Connection settings: Product-settings-connections.md
               - Query manager database configuration: Query-manager-database-configuration.md
-          - Pre-configured permissions for connections: Pre-configured-permissions-for-connections.md
-          - How to change Java security properties: How-to-change-Java-security-properties.md
-      - First launch: Administration.md
-      - Accessibility guide: Accessibility-Guide.md
-      - Local preferences: Local-Preferences.md
-      - Access Management:
-          - Initial data configuration: Initial-data-configuration.md
-          - Users: Users.md
-          - Provisioning users: Administration-Users-Provisioning.md
-          - Password policy: Password-policy.md
-          - Teams: Teams.md
-          - User credentials storage: User-credentials-storage.md
-          - Admin password recovery: Admin-Password-Recovery.md
-      - Authentication methods:
+      - Security and access configuration:
+        - Server security and access configuration: Security-in-CloudBeaver.md
+        - Authentication:
           - Authentication methods: Authentication-methods.md
           - Anonymous access: Anonymous-Access-Configuration.md
           - Local access authentication: Local-Access-Authentication.md
@@ -134,6 +126,18 @@ nav:
           - NTLM user authentication: NTLM-User-Authentication.md
           - Microsoft Entra ID authentication: Microsoft-Entra-ID-authentication.md
           - Google authentication: Google-authentication.md
+        - Access management:
+          - Users: Users.md
+          - Provisioning users: Administration-Users-Provisioning.md
+          - Password policy: Password-policy.md
+          - Teams: Teams.md
+          - User credentials storage: User-credentials-storage.md
+          - Admin password recovery: Admin-Password-Recovery.md
+          - Initial data configuration: Initial-data-configuration.md
+        - Proxy configuration: Proxy-Configuration.md
+        - Multiple Server URLs: Multiple-Server-URLs.md
+        - Secret management: Secret-Providers.md
+        - Pre-configured permissions for connections: Pre-configured-permissions-for-connections.md
       - Logs:
           - Log viewer: Log-Viewer.md
           - Log customization: Log-customization.md
@@ -146,7 +150,6 @@ nav:
       - Configuring server datasources: Configuring-server-datasources.md
       - Command line parameters: Command-line-parameters.md
       - Session manager: Session-Manager.md
-      - Secret Management: Secret-Providers.md
   - Deployment:
       - Deployment options: CloudBeaver-Deployment.md
       - CloudBeaver Enterprise:
@@ -165,7 +168,6 @@ nav:
           - SSL certificate configuration: CloudBeaver-SSL-certificate-configuration.md
           - How to change Java security properties: How-to-change-Java-security-properties.md
           - How to connect CloudBeaver to a database on a separate machine in Azure: How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure.md
-          - Reverse proxy setup: Proxy-Configuration.md
           - Configuring HTTPS for Jetty server: Configuring-HTTPS-for-Jetty-server.md
           - Managing cloud deployed services: Managing-cloud-deployed-services.md
   - API and Integration:
@@ -175,6 +177,7 @@ nav:
         - GraphQL API documentation: graphql-api-reference
         - Generate API token: Generate-API-access-token.md
         - GraphQL console: Server-API-explorer.md
+        - Run GraphQL requests from CLI: Run-GraphQL-requests-from-CLI.md
         - GraphQL examples: https://github.com/dbeaver/cloudbeaver-graphql-examples
       - DBeaver Proxy driver:
           - Overview: DBeaver-Proxy-driver.md

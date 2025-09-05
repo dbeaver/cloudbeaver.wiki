@@ -57,7 +57,7 @@ To establish a new connection, follow these steps:
 Access these connections through `${WORKSPACE}/GlobalConfiguration/.dbeaver/data-sources.json`. They are always visible
 in the [Database Navigator](Database-Navigator) and are not editable, as they are managed by administrators.
 
-<!-- PRO versions: [EE, AWS, TE] start -->
+<!-- PRO versions: [EE, AWS] start -->
 
 #### Use the Cloud Explorer
 
@@ -65,7 +65,7 @@ Cloud connections are set up through your cloud service provider and automatical
 based on configurations managed by the server administrator. For a comprehensive guide on configuring and managing cloud
 connections, please refer to the [Cloud Explorer](Cloud-Explorer) article.
 
-<!-- PRO versions: [EE, AWS, TE] end -->
+<!-- PRO versions: [EE, AWS] end -->
 
 ### Configuring connection settings
 
@@ -119,13 +119,11 @@ When setting up a new connection, you may need to configure additional options:
 > - **SSH Key**: Assign your SSH key to `connections.configuration.handlers.ssh_tunnel.properties.keyValue`.
 > - **SSH Username**: Store your SSH username under `connections.configuration.handlers.ssh_tunnel.user`.
 
-<!-- PRO versions: [EE, AWS, TE] start -->
+<!-- PRO versions: [EE, AWS] start -->
 #### Secure Storage with Secret Providers  
 
 CloudBeaver supports various cloud-based secret providers to retrieve database credentials securely. For detailed setup instructions, see [Secret Providers](Secret-Providers).
-<!-- PRO versions: [EE, AWS, TE] end -->
-
-<!-- PRO versions: [CE, EE, AWS] start -->
+<!-- PRO versions: [EE, AWS] end -->
 
 #### Manage access permissions
 
@@ -148,5 +146,3 @@ in the **Server configuration** settings:
 > **Note**: For Private projects, credentials saved during connection creating or database login are stored permanently
 > for the current user. For Shared projects, credentials saved while creating a connection are available to all users
 > with access, but if saved during login, they are retained only for the current session.
-
-<!-- PRO versions: [CE, EE, AWS] end -->

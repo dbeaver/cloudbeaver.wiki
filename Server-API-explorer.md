@@ -9,7 +9,10 @@ https://${serverAddress}/api/gql/console
 
 Replace `${serverAddress}` with the actual server host name.  
 
+> **Important**: GraphQL console is available only when the server is running in **Development mode**. Make sure `develMode` is set to `true` in your configuration to enable access.
+> For information on configuring these variables, see the [Server configuration](Server-configuration) guide.
+
 You can explore public GraphQL API console on our [demo server](https://demo.cloudbeaver.io/api/gql/console).
 
-> GraphQL console is available only when the server is running in **Development mode**. Make sure `develMode` is set to `true` in your configuration to enable access.
-> For information on configuring these variables, see the [Server configuration](Server-configuration) guide.
+> **Tip**: Run GraphQL requests without the browser using the built-in server CLI. It executes a single operation from a JSON
+> file - useful for automation, CI/CD, or headless use. Read more about [running GraphQL with the CLI](Run-GraphQL-requests-from-CLI).

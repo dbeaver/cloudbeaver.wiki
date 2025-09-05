@@ -5,6 +5,7 @@
 - [Authentication](#authentication)
 - [API documentation](#api-documentation)
 - [Console](#console)
+- [CLI](#cli)
 - [Examples](#examples)
 <!-- END doctoc -->
 
@@ -12,23 +13,30 @@
 CloudBeaver offers a powerful web API through the GraphQL protocol, enabling advanced server interactions and data
 manipulation.
 
-#### Authentication
+## Authentication
 
 GraphQL API uses tokens for authentication.
 
 > See [how to get and use a token](Generate-API-access-token).
 
-#### API documentation
+## API documentation
 
 For a full list of available queries, mutations, and types, see the [GraphQL API documentation](../graphql-api-reference).
 
-#### Console
+## Console
 
 The built-in GraphQL console lets you explore the schema, run queries, and test interactions directly in the browser.  
 
 > Read more about [GraphQL console](Server-API-explorer).
 
-#### Examples
+## CLI
+
+Use the built-in server CLI to run a single GraphQL operation from a file - perfect for automation, CI/CD, or headless
+environments.
+
+> Read more about [running GraphQL with the CLI](Run-GraphQL-requests-from-CLI).
+
+## Examples
 
 See usage examples in the [cloudbeaver-graphql-examples](https://github.com/dbeaver/cloudbeaver-graphql-examples)
 repository.

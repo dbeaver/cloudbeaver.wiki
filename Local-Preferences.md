@@ -97,7 +97,7 @@ Upon accessing the preference page, you will encounter the following settings fo
 | **Disable log viewer** | Disables the ability to view logs for all users. | Yes        |
 | **Disable Tools**      | Removes Tools menu from the top menu bar.        | Yes        |
 
-<!-- PRO versions: [EE, AWS, TE] start -->
+<!-- PRO versions: [EE, AWS] start -->
 #### Diagram
 
 | Setting                     | Description                                                                          | Admin only |
@@ -118,7 +118,7 @@ Upon accessing the preference page, you will encounter the following settings fo
 | **Save records to a file**                | Saves query manager records to a file in the metadata folder (`/opt/workspace/.metadata`). Customize the path using a `.env` variable. [Read more](CloudBeaver-Enterprise-deployment-from-docker-compose#environment-file-configuration) about environment file configuration.  | Yes        |
 
 > Read more about [Query Manager](Query-Manager).
-<!-- PRO versions: [EE, AWS, TE] end -->
+<!-- PRO versions: [EE, AWS] end -->
 
 ##### Logger
 

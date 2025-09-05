@@ -99,7 +99,11 @@ Out-of-the-box CloudBeaver offers:
 
 * ## AI 
   * [AI smart assistance](AI-Smart-Assistance) ![](images/commercial.png)
-  * [AI smart completion](AI-smart-completion) ![](images/commercial.png)
+  * [AI Chat](AI-chat) ![](images/commercial.png)
+  * [AI command](AI-command) ![](images/commercial.png)
+  * [Explain query with AI](AI-query-explanation) ![](images/commercial.png)
+  * [Describe object with AI](AI-smart-metadata-description) ![](images/commercial.png)
+  * [Explain SQL errors](AI-error-explanation) ![](images/commercial.png)
   * [AI commands](AI-command) ![](images/commercial.png)
   * [AI assistance settings](AI-Assistance-settings) ![](images/commercial.png)
 
@@ -210,6 +214,8 @@ Out-of-the-box CloudBeaver offers:
   * ### API 
     * [API explorer](Server-API-explorer)
     * [Generate API token](Generate-API-access-token) ![](images/commercial.png)
+    * [GraphQL console](Server-API-explorer)
+    * [Run GraphQL requests from CLI](Run-GraphQL-requests-from-CLI)
   * ### DBeaver Proxy driver 
     * [DBeaver Proxy driver](DBeaver-Proxy-driver) ![](images/commercial.png)
     * [Connect Tableau to a database using DBeaver Proxy Driver](Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver) ![](images/commercial.png)

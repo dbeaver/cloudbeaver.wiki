@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [OpenAI](#openai)
@@ -18,7 +18,7 @@ your service credentials, and adjust specific settings for your AI service.
 Switch from **OpenAI** to **Azure OpenAI**, **Gemini**, **Ollama** or **GitHub Copilot** by using the **Engine** dropdown menu. To get
 started, follow this guide to add your service keys and configure settings specific to the AI service you’re using:
 
-### OpenAI
+## OpenAI
 
 1. Sign up on the [OpenAI platform](https://openai.com/api/).
 2. Navigate to the [API Keys section](https://platform.openai.com/account/api-keys) and generate a new secret key.
@@ -28,7 +28,7 @@ started, follow this guide to add your service keys and configure settings speci
 
 > **Note**: OpenAI services are available in specific countries. Consult the [supported countries](https://platform.openai.com/docs/supported-countries) list to verify availability in your location.
 
-### Azure AI
+## Azure AI
 
 1. Sign up on the [Azure platform](https://azure.microsoft.com/en-us/free/).
 2. Navigate to the [Azure Portal](https://portal.azure.com/) and create a new AI service under the AI + Machine Learning section.
@@ -36,7 +36,7 @@ started, follow this guide to add your service keys and configure settings speci
 4. Insert these credentials into CloudBeaver's **Engine Settings**.
 5. Save changes.
 
-### Google Gemini
+## Google Gemini
 
 1. Sign up on the [Google Cloud Platform](https://cloud.google.com/).
 2. Navigate to the [Google Cloud Console](https://console.cloud.google.com/) and create a new project.
@@ -47,7 +47,7 @@ started, follow this guide to add your service keys and configure settings speci
 
 > **Note**: Google Gemini services are subject to regional availability. Check the list of [available regions](https://ai.google.dev/available_regions) to ensure access in your area.
 
-### Ollama
+## Ollama
 
 Ensure that Ollama is already installed and running on a server. You will need the host address where Ollama is
 installed to proceed.
@@ -56,7 +56,7 @@ installed to proceed.
 2. Insert the **Model**, **Context Size**, and **Temperature** you need for your integration.
 3. Save changes.
 
-### GitHub Copilot
+## GitHub Copilot
 
 1. Sign in to your [GitHub account](https://github.com/)
 2. Go to the [GitHub Copilot page](https://github.com/features/copilot) and activate a free trial or subscription
@@ -65,7 +65,7 @@ installed to proceed.
 5. Choose the model
 6. Save changes
 
-### Preferences
+## Preferences
 
 For configuring specific settings, navigate to **Settings -> Administration -> AI Settings -> Engine settings**.
 
@@ -74,17 +74,17 @@ For configuring specific settings, navigate to **Settings -> Administration -> A
 | **API token**                      | Input your secret key from the OpenAI platform.                                                                                                                                                            |
 | **Model**                          | Choose the AI model.                                                                                                                                                                                       |
 | **Temperature**                    | Control AI's creativity from `0.0` (more precise) to `0.9` (more diverse).</br> Note that higher temperature can lead to less predictable results.                                                         |
-| **Write GPT queries to debug log** | Logs your AI requests. For more details on logging, see [Log Viewer](Log-Viewer).                                                                                                                       |
+| **Write GPT queries to debug log** | Logs your AI requests. These entries go to the server log.                                                                                                                                                 |
 | **Endpoint**                       | Configure a custom endpoint URL for Azure OpenAPI interactions.                                                                                                                                            |
 | **API version**                    | Select the version of the API you wish to use.                                                                                                                                                             |
 | **Deployment**                     | Specify the deployment name chosen during model deployment.                                                                                                                                                |
-| **Context size**                   | Choose the context size between `2048` and `32768`. A larger number allows the AI to use more data for better answers but may slow down response time. Choose based on your balance of accuracy and speed. |
+| **Context window size**            | Choose the context size between `2048` and `32768`. A larger number allows the AI to use more data for better answers but may slow down response time. Choose based on your balance of accuracy and speed. |
 
 > **Note**: The availability of these settings may vary depending on the service you are using.
 
-### Disabling AI features
+## Disabling AI features
 
-To hide the **AI smart completion** icon in the **SQL Editor** and disable **AI commands** in the **SQL Editor**:
+To hide the **AI chat** icon in the **SQL Editor** and disable **AI commands** in the **SQL Editor**:
 
 1. Navigate to **Administration -> Server Configuration -> Services section**.
 2. Deselect **AI option**.

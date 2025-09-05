@@ -42,7 +42,10 @@ After successful authentication with the administrator account, you can enter th
 * Directly go to `/#/admin` page
 
 ### Access Management
-On the administration page, select the **Users and Teams** tab. On the **Users** tab, you can create, delete, and edit users. You can read more about it [here](Users).
+On the administration page, select the **Users and Teams** tab.
+
+- In the **Users** tab, you can create, delete, and edit users. For details, see [Users](Users).
+- In the **Teams** tab, you can manage team memberships and permissions. For details, see [Teams](Teams).
 
 ### Server configuration
 On the administration page, select the **Server configuration** tab. On the **Server configuration** tab, you can edit the base application settings. You can read more about it [here](Server-configuration-administration).

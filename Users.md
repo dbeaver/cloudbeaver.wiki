@@ -76,7 +76,7 @@ authentication process to succeed.
 
 > **Note**: This step is crucial during user creation as the username cannot be changed later.
 
-<!-- PRO versions: [EE, AWS, TE] start -->
+<!-- PRO versions: [EE, AWS] start -->
 
 #### AWS and Federated users
 
@@ -87,7 +87,7 @@ as necessary.
 > **Note**: Administrators cannot create AWS or Federated users directly in the application. CloudBeaver
 > only works with existing AWS and Federated users. 
 
-<!-- PRO versions: [EE, AWS, TE] end -->
+<!-- PRO versions: [EE, AWS] end -->
 #### Managing users in CloudBeaver AWS Edition
 
 CloudBeaver AWS Edition is designed to support only [AWS and Federated users](#aws-and-federated-users), excluding

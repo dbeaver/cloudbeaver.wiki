@@ -26,7 +26,7 @@ The **Toolbar** may contain the following menus and buttons:
 - The **Connection** menu contains buttons for [creating new connections](Create-Connection), finding local databases,
   and opening [Cloud Explorer](Cloud-Explorer).
 - The **SQL Editor** button is for opening the [SQL Editor](SQL-Editor).
-- The **Tools** menu provides options to open the Cloud Storage view, Scripts viewer, Query history,
+- The **Tools** menu provides options to open the [Cloud Storage](Cloud-Storage) view, [AI chat](AI-chat), Scripts viewer, Query history,
   and Log viewer and Datasets viewer.
 - The menu for switching between [**Auto and Manual commit mode**](Auto-and-Manual-commit-modes).
 - The **Database** menu allows for the management of database drivers and connections.

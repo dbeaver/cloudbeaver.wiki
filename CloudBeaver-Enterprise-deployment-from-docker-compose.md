@@ -19,8 +19,8 @@
   - [Configuring and starting CloudBeaver Enterprise](#configuring-and-starting-cloudbeaver-enterprise)
 - [Update CloudBeaver Enterprise](#update-cloudbeaver-enterprise)
 - [Environment file configuration](#environment-file-configuration)
-- [Docker Compose variables](#docker-compose-variables)
-- [CloudBeaver configuration variables](#cloudbeaver-configuration-variables)
+  - [Docker Compose variables](#docker-compose-variables)
+  - [CloudBeaver configuration variables](#cloudbeaver-configuration-variables)
 <!-- END doctoc -->
 
 ### Overview
@@ -51,7 +51,7 @@ Add the following domains to your firewall or proxy allowlist:
 | `hub.docker.com`               | Pull Docker images from Docker Hub                                                                                                   |
 | Docker image mirrors           | Content delivery domains used for image layers. See the [full allowlist](https://docs.docker.com/desktop/setup/allow-list/).         |
 | `dbeaver.com`                  | License validation                                                                                                                   |
-| `databases.team`               | Let's Encrypt certificates for custom domains. Learn more on [Domain Manager](../cloudbeaver/Domain-Manager)                      |
+| `databases.team`               | Let's Encrypt certificates for custom domains. Learn more on [Domain Manager](Domain-Manager)                                     |
 | Maven Central and repositories | Required to download some JDBC drivers we don’t bundle with the product (see [Maven Central](https://repo.maven.apache.org/maven2/)) |
 
 > **Important**: The `cloudbeaver` container **must** have outbound access to all required domains.
@@ -235,17 +235,22 @@ interface), use `docker-compose-host.yml`.
     cd cloudbeaver-deploy
     ```
 
-3. Set up the `.env` file as described [here](#environment-file-configuration).
+3. Copy the example file to create your `.env` file:  
+  
+    ```bash  
+    cp .env.example .env    ```  
+
+4. Set up the `.env` file as described [here](#environment-file-configuration).
 
     > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
 
-4. Start the cluster:
+5. Start the cluster:
 
     ```powershell
     docker-compose up -d
     ```
 
-5. Access CloudBeaver Enterprise at `http://<server-ip>`.
+6. Access CloudBeaver Enterprise at `http://<server-ip>`.
 
     > **Tip**: Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
     > setup. For more details, see [Domain Manager](Domain-Manager).
@@ -258,7 +263,7 @@ For detailed update instructions, see [Update version](CloudBeaver-Enterprise-Up
 
 The `.env` file provides configuration settings for CloudBeaver Enterprise. Below are key variables:
 
-### Docker Compose variables
+#### Docker Compose variables
 
 | Variable                  | Description                                                                                                                                                                   | Default value       |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
@@ -269,24 +274,28 @@ The `.env` file provides configuration settings for CloudBeaver Enterprise. Belo
 | `REPLICA_COUNT_EE`        | Specifies the number of replicas for Enterprise Edition. See [Docker Service Scale Documentation](https://docs.docker.com/engine/reference/commandline/service_scale/).       | `1`                 |
 | `PROXY_TYPE`              | Specifies the proxy server to use. Supported values: `nginx`, `haproxy`. For more details on configuring proxy server, see the [Proxy configuration](Proxy-Configuration). | `nginx`           |
 
-### CloudBeaver configuration variables
+#### CloudBeaver configuration variables
 
-| Variable                                            | Description                                                                                                                                                                                                                                                         | Default value                                                                            |
-|-----------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
-| `CLOUDBEAVER_WEB_SERVER_PORT`                       | Configures the web server port for CloudBeaver.                                                                                                                                                                                                                     | `8978`                                                                                   |
-| `CLOUDBEAVER_DB_DRIVER`                             | Sets the database driver. See [Server database](Server-Database) for details.                                                                                                                                                                                    | `postgres-jdbc`                                                                          |
-| `CLOUDBEAVER_DB_URL`                                | Provides the database connection URL.                                                                                                                                                                                                                               | `jdbc:postgresql://postgres:5432/cloudbeaver`                                            |
-| `CLOUDBEAVER_DB_USER`                               | Sets the username for database authentication.                                                                                                                                                                                                                      | `postgres`                                                                               |
-| `CLOUDBEAVER_DB_PASSWORD`                           | Sets the password for database authentication.                                                                                                                                                                                                                      | You **must** change the default password in the `.env` file before starting the cluster. |
-| `CLOUDBEAVER_DB_SCHEMA`                             | Defines the schema used in the CloudBeaver database.                                                                                                                                                                                                                | `cb`                                                                                     |
-| `CLOUDBEAVER_QM_DB_DRIVER`                          | Specifies the database driver for the Query Management (QM) system.                                                                                                                                                                                                 | `${CLOUDBEAVER_DB_DRIVER}`                                                               |
-| `CLOUDBEAVER_QM_DB_URL`                             | Defines the connection URL for the QM database.                                                                                                                                                                                                                     | `${CLOUDBEAVER_DB_URL}`                                                                  |
-| `CLOUDBEAVER_QM_DB_USER`                            | Sets the username for connecting to the QM database.                                                                                                                                                                                                                | `${CLOUDBEAVER_DB_USER}`                                                                 |
-| `CLOUDBEAVER_QM_DB_PASSWORD`                        | Sets the password for authenticating the QM database connection.                                                                                                                                                                                                    | `${CLOUDBEAVER_DB_PASSWORD}`                                                             |
-| `CLOUDBEAVER_QM_DB_SCHEMA`                          | Defines the schema used in the QM database.                                                                                                                                                                                                                         | `qm`                                                                                     |
-| `CLOUDBEAVER_DMSVC_URL`                             | Sets the URL of the Domain Manager service.                                                                                                                                                                                                                         |                                                                                          |
-| `CLOUDBEAVER_RESTRICT_EXTERNAL_SERVICES_INVOCATION` | Blocks outbound calls to the License Manager.                                                                                                                                                                                                                       | `true`                                                                                   |
-| `CLOUDBEAVER_QM_SAVE_TO_FILE_FOLDER`                | Sets the folder where Query Manager saves query records as files. To use a custom folder, set this variable and create the folder manually. Make sure that `Save records to a file` is enabled in the [Query Manager](Local-Preferences#query-manager) settings. | `/opt/workspace/.metadata`                                                               |
-| `DBEAVER_LICENSE_CUSTOM_PATH`                       | Sets the full path to the license file. This allows installing a license without using the UI. For more details, see [License management](License-Management#install-license-using-environment-variable).                                                        |                                                                                          |
+| Variable                                                     | Description                                                                                                                                                                                                                                                         | Default value                                                                            |
+|--------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| `CLOUDBEAVER_WEB_SERVER_PORT`                                | Configures the web server port for CloudBeaver.                                                                                                                                                                                                                     | `8978`                                                                                   |
+| `CLOUDBEAVER_DB_DRIVER`                                      | Sets the database driver. See [Server database](Server-Database) for details.                                                                                                                                                                                    | `postgres-jdbc`                                                                          |
+| `CLOUDBEAVER_DB_URL`                                         | Provides the database connection URL.                                                                                                                                                                                                                               | `jdbc:postgresql://postgres:5432/cloudbeaver`                                            |
+| `CLOUDBEAVER_DB_USER`                                        | Sets the username for database authentication.                                                                                                                                                                                                                      | `postgres`                                                                               |
+| `CLOUDBEAVER_DB_PASSWORD`                                    | Sets the password for database authentication.                                                                                                                                                                                                                      | You **must** change the default password in the `.env` file before starting the cluster. |
+| `CLOUDBEAVER_DB_SCHEMA`                                      | Defines the schema used in the CloudBeaver database.                                                                                                                                                                                                                | `cb`                                                                                     |
+| `CLOUDBEAVER_QM_DB_DRIVER`                                   | Specifies the database driver for the Query Management (QM) system.                                                                                                                                                                                                 | `${CLOUDBEAVER_DB_DRIVER}`                                                               |
+| `CLOUDBEAVER_QM_DB_URL`                                      | Defines the connection URL for the QM database.                                                                                                                                                                                                                     | `${CLOUDBEAVER_DB_URL}`                                                                  |
+| `CLOUDBEAVER_QM_DB_USER`                                     | Sets the username for connecting to the QM database.                                                                                                                                                                                                                | `${CLOUDBEAVER_DB_USER}`                                                                 |
+| `CLOUDBEAVER_QM_DB_PASSWORD`                                 | Sets the password for authenticating the QM database connection.                                                                                                                                                                                                    | `${CLOUDBEAVER_DB_PASSWORD}`                                                             |
+| `CLOUDBEAVER_QM_DB_SCHEMA`                                   | Defines the schema used in the QM database.                                                                                                                                                                                                                         | `qm`                                                                                     |
+| `CLOUDBEAVER_DMSVC_URL`                                      | Sets the URL of the Domain Manager service.                                                                                                                                                                                                                         |                                                                                          |
+| `CLOUDBEAVER_RESTRICT_EXTERNAL_SERVICES_INVOCATION`          | Blocks outbound calls to the License Manager.                                                                                                                                                                                                                       | `true`                                                                                   |
+| `CLOUDBEAVER_QM_SAVE_TO_FILE_FOLDER`                         | Sets the folder where Query Manager saves query records as files. To use a custom folder, set this variable and create the folder manually. Make sure that `Save records to a file` is enabled in the [Query Manager](Local-Preferences#query-manager) settings. | `/opt/workspace/.metadata`                                                               |
+| `DBEAVER_LICENSE_CUSTOM_PATH`                                | Sets the full path to the license file. This allows installing a license without using the UI. For more details, see [License management](License-Management#install-license-using-environment-variable).                                                        |                                                                                          |
+| `CLOUDBEAVER_CONNECTION_BF_PROTECTION_ENABLED`               | Enables brute force protection for database connection attempts.                                                                                                                                                                                                    | `false`                                                                                  |
+| `CLOUDBEAVER_CONNECTION_BF_PROTECTION_MAX_ATTEMPTS`          | Number of failed database connection attempts allowed before the connection is temporarily blocked. Applies to non-admin users only. After reaching the limit, the connection is blocked for a timeout period before it can be retried.                             | `5`                                                                                      |
+| `CLOUDBEAVER_CONNECTION_BF_PROTECTION_ERROR_ATTEMPTS_PERIOD` | Time window (in minutes) for checking failed connection attempts.                                                                                                                                                                                                   | `1440`                                                                                   |
+| `CLOUDBEAVER_CONNECTION_BF_BLOCK_PERIOD`                     | Block duration (in minutes) after exceeding the allowed number of failed connection attempts.                                                                                                                                                                       | `60`                                                                                     |
 
 > For more details on Server configuration, see [Server configuration](Server-configuration).

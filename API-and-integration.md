@@ -7,11 +7,11 @@
 <!-- END doctoc -->
 
 
-### Integration options
+## Integration options
 
 CloudBeaver supports several ways to integrate with external tools and automate workflows.
 
-#### GraphQL API
+### GraphQL API
 
 Use GraphQL to interact with the server using flexible queries and mutations.
 Supports operations like user and session management, SQL execution, and more.
@@ -19,7 +19,7 @@ Supports operations like user and session management, SQL execution, and more.
 Learn more about [GraphQL API](GraphQL-API-overview)
 
 
-#### JDBC driver
+### JDBC driver
 
 Use the DBeaver Proxy Driver to let third-party tools connect to databases managed in CloudBeaver.
 

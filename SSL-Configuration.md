@@ -99,5 +99,7 @@ So you need to create a volumen and mount it with the `/opt/cloudbeaver/conf/cus
 Read more about [CloudBeaver deployment](CloudBeaver-Deployment).
 
 
-
-> **Note**: Only certificates are imported, not private keys.
+> **Important**: 
+> 
+> - Only certificates are imported, not private keys.
+> - The `custom-certs` directory must not contain any extra files or subfolders.

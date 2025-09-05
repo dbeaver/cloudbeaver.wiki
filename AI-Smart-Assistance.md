@@ -1,18 +1,20 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Ai assistant setup](#ai-assistant-setup)
+- [Ai assistant setup](#ai-assistant-setup)
 - [AI assistant features](#ai-assistant-features)
+  - [Create and edit queries](#create-and-edit-queries)
+  - [Understand and troubleshoot queries](#understand-and-troubleshoot-queries)
+  - [Get insights about database objects](#get-insights-about-database-objects)
   - [Data privacy](#data-privacy)
 - [Disable AI assistance](#disable-ai-assistance)
 <!-- END doctoc -->
 
-### Overview
-
-CloudBeaver offers the ability to construct SQL queries using natural language with **AI smart completion** and **AI Chat**. This capability is powered by integrations with the following AI services:  
+CloudBeaver provides **AI Chat** for working with databases in natural language. You can ask questions,
+create and edit queries, troubleshoot errors, or explore database objects. This capability is powered by integrations
+with the following AI services:
 
 - **OpenAI** ([GPT language model](https://platform.openai.com/docs/models/))
 - **GitHub Copilot** ([Copilot](https://github.com/features/copilot))
@@ -20,11 +22,14 @@ CloudBeaver offers the ability to construct SQL queries using natural language w
 - **Google Gemini** ([Gemini](https://gemini.google.com/))
 - **Ollama** ([Ollama](https://ollama.com/))
 
-CloudBeaver is not affiliated with OpenAI, Microsoft Azure, Google, Ollama or GitHub Copilot. Integration with AI assistance is achieved through the public APIs. To use AI assistance, register with the respective service provider and [get a secret key](AI-Assistance-settings).
+CloudBeaver is not affiliated with OpenAI, Microsoft Azure, Google, Ollama or GitHub Copilot. Integration with AI
+assistance is achieved through the public APIs. To use AI assistance, register with the respective service provider and
+[get a secret key](AI-Assistance-settings).
 
-> **Important**: Some paid AI provider plans don’t allow access for use in third-party applications. Make sure your subscription includes this capability before connecting.
+> **Important**: Some paid AI provider plans don’t allow access for use in third-party applications. Make sure your
+> subscription includes this capability before connecting.
 
-#### Ai assistant setup
+## Ai assistant setup
 
 To activate the AI features in CloudBeaver, configure the API token:
 
@@ -36,12 +41,23 @@ To activate the AI features in CloudBeaver, configure the API token:
 
 ![](images/ai/ai-settings-administration.png)
 
-### AI assistant features
+## AI assistant features
 
-- [**AI smart completion**](AI-smart-completion). ![](images/commercial.png) Type plain-language queries, and AI converts them into SQL.
+### Create and edit queries
 
-- [**AI command**](AI-command). ![](images/commercial.png) Use AI command directly in the SQL Editor. Type commands like
-  `@ai show films in which Grace Mostel starred`, and AI wll generate the SQL for you.
+- [**AI Chat**](AI-chat). Chat naturally with AI to ask questions and get queries.
+- [**AI command**](AI-command). Use AI command directly in the SQL Editor. Type commands like
+  `@ai show films in which Grace Mostel starred`, and AI will generate the SQL for you.
+
+### Understand and troubleshoot queries
+
+- [**AI query explanation**](AI-query-explanation). Run AI to explain what a query does in plain language.
+- [**AI error explanation**](AI-error-explanation). Click **Fix with AI** to see what went wrong and how to fix a failed query.
+
+### Get insights about database objects
+
+- [**Describe object with AI**](AI-smart-metadata-description). Let AI describe the purpose of a table, view,
+  or other object.
 
 > **Best practices for prompt formulation**:
 > 
@@ -50,7 +66,7 @@ To activate the AI features in CloudBeaver, configure the API token:
 > - **Iterative refinement**: Start with a general request and refine iteratively. As you provide more specific details, the AI's output will become more relevant.
 > - **Explicit details**: If you know certain tables or columns that should be part of the query, include them in your request for better accuracy.
 
-#### Data privacy
+### Data privacy
 
 We prioritize data safety and user privacy. In this section, we outline how data is managed and the measures taken to
 protect user privacy when using the AI features.
@@ -68,6 +84,6 @@ transmitted to third-party AI services. This step is crucial for accurately tran
 - **Google Gemini privacy**: When using Google Gemini, it is important to understand the specific
   data [privacy measures](https://www.gemini.com/legal/privacy-policy).
 
-### Disable AI assistance  
+## Disable AI assistance  
 
 Learn more about [disabling AI assistance](AI-Assistance-settings#disabling-ai-features).

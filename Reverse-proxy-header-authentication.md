@@ -62,7 +62,7 @@ To configure reverse proxy authentication, follow these steps:
 ```
 > **Important**: Ensure you include the mandatory fields **id**, **provider**, and **displayName**. The `provider` name
 > must be set to `reverseProxy`.
-<!-- PRO versions: [EE, AWS, TE] start -->
+<!-- PRO versions: [EE, AWS] start -->
 
 #### Reverse proxy identity provider configuration
 
@@ -77,7 +77,7 @@ interface (GUI), follow these steps:
 6. Click on **Save** to apply the changes.
 
 ![reverse proxy provider creation](images/authentication/reverse_proxy/reverse-proxy-identity-provider-creation.png)
-<!-- PRO versions: [EE, AWS, TE] end -->
+<!-- PRO versions: [EE, AWS] end -->
 
 #### Configuring default HTTP header fields
 

@@ -2,22 +2,22 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Team creation](#team-creation)
   - [Predefined Team types](#predefined-team-types)
-- [Integration with Identity Providers](#integration-with-identity-providers)
-  - [Configuration steps](#configuration-steps)
-  - [Automatic membership management](#automatic-membership-management)
-  - [Updating Team memberships](#updating-team-memberships)
 - [User management](#user-management)
 - [Connection management](#connection-management)
+- [Auto mapping of users from identity providers](#auto-mapping-of-users-from-identity-providers)
+  - [Configuration steps](#configuration-steps)
+  - [Updating Team memberships](#updating-team-memberships)
+  - [Troubleshooting mismatches](#troubleshooting-mismatches)
 <!-- END doctoc -->
 
 
-### Overview
-
 The CloudBeaver provides a team management feature, allowing administrators to create and manage teams. This feature is
 integral for organizing users into groups and controlling their access to various databases.
+
+Teams can also be linked to external identity providers, enabling automatic user assignment based on group information
+received during login.
 
 ![](images/team_creation/team-creation-overview.png)
 
@@ -31,17 +31,15 @@ To create a new team, follow these steps:
 
 ![](images/team_creation/team-creation.png)
 
-| Field Name                       | Description                                                 | Additional Info                                                                              |
-|----------------------------------|-------------------------------------------------------------|----------------------------------------------------------------------------------------------|
-| **Team ID**                      | A unique identifier for the team.                           |                                                                                              |
-| **Team Name**                    | The name of the team.                                       |                                                                                              |
-| **Description**                  | A brief description of the team and its purpose.            |                                                                                              |
-| **Permissions**                  | Specifies the level of access the team has.                 | **Admin Full Access** checkbox provides complete access to CloudBeaver configuration.        |
-| **Parameters** ![](images/commercial.png) | Additional parameters based on the authentication provider. | Read more about [Integration with Identity Providers](#integration-with-identity-providers). |
+| Field Name                       | Description                                           | Additional Info                                                                           |
+|----------------------------------|-------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| **Team ID**                      | A unique identifier for the team.                     |                                                                                           |
+| **Team Name**                    | The name of the team.                                 |                                                                                           |
+| **Description**                  | A brief description of the team and its purpose.      |                                                                                           |
+| **Permissions**                  | Access level for team members                         | **Admin Full Access** grants full access to CloudBeaver settings                          |
+| **Parameters** ![](images/commercial.png) | For group mapping and other metadata, e.g. AWS roles  | See [Integration with identity providers](#auto-mapping-of-users-from-identity-providers) |
 
-> **Note**: The **Parameters** section is available in [Enterprise](CloudBeaver-Enterprise)
-> and [AWS](AWS-Overview) editions only and becomes accessible when configuring
-> certain [authentication providers](Authentication-methods).
+> **Note**: The **Parameters** section is available only after you configure at least one [identity provider](Authentication-methods).
 
 #### Predefined Team types
 
@@ -54,44 +52,6 @@ CloudBeaver includes two predefined Team types:
 
 > **Tip**: Administrators can configure the predefined types in the Server Settings. For more information,
 > see [Initial data configuration](Initial-data-configuration).
-
-<!-- PRO versions: [EE, AWS, TE] start -->
-
-### Integration with Identity Providers
-
-You have the ability to integrate Teams with various identity providers. This integration allows for the utilization of
-roles and groups defined by your identity provider to manage Team memberships automatically.
-
-#### Configuration steps
-
-1. When creating or editing a Team, navigate to the **Parameters** section.
-2. Here, depending on your identity provider, you can associate the Team with a specific identity attribute:
-
-| Provider               | Attribute                     | Related articles                                                                                          |
-|------------------------|-------------------------------|-----------------------------------------------------------------------------------------------------------|
-| **AWS**                | `AWS Role ARN`                | [AWS OpenID](AWS-OpenID-Authentication), [AWS OpenID via Okta](AWS-OpenID-database-access-via-Okta) |
-| **SAML**               | `SAML Group ID`               | [SAML configuration](SAML)                                                                             |
-| **Microsoft Entra ID** | `Microsoft Entra ID Group ID` | [Microsoft Entra ID](Microsoft-Entra-ID-authentication)                                                |
-| **Okta OpenID**        | `OKTA Group ID`               | [Okta OpenID](Okta-OpenID-Authentication)                                                              |
-| **LDAP**               | `LDAP Group name`             | [LDAP](LDAP-Authentication)                                                                            |
-
-#### Automatic membership management
-
-Once the integration is set up, whenever a user authenticated by the configured identity provider logs into CloudBeaver,
-the application will check for matching identity attributes. If there is a match with any of the defined parameters
-within CloudBeaver's Teams, the user will be automatically assigned to the appropriate Team.
-
-<!-- PRO versions: [EE, AWS, TE] end -->
-
-#### Updating Team memberships
-
-For the changes to take effect, especially in cases where group memberships are updated:
-
-- Users may need to log off and log back in through the Single Sign-On (SSO).
-- Alternatively, users can wait for the session to timeout.
-
-These actions ensure that the updated claims from the identity provider are received by CloudBeaver, thereby
-refreshing the Team memberships.
 
 ### User management
 
@@ -112,3 +72,76 @@ In the Connections tab, you can manage which connections are available to the Te
 - To remove connections from the Team, select the connection and click **Delete**.
 
 ![](images/team_creation/add-connections-to-the-team.png)
+
+<!-- PRO versions: [EE, AWS] start -->
+
+### Auto mapping of users from identity providers
+
+You can link Teams to external identity providers. This allows CloudBeaver to assign users to Teams automatically based
+on group or role information provided at login.
+
+Team membership is managed entirely by your identity provider. There’s no need to manually assign users - CloudBeaver
+reads group claims from the authentication token and maps users to Teams based on matching parameters.
+
+#### Configuration steps
+
+1. In the Identity Providers settings, specify the attribute or value used to identify user groups or roles.
+
+    > **Important**: CloudBeaver reads this exact attribute during login. If it’s missing or misconfigured, Team
+    > assignment won’t work.
+
+     ![](images/team_creation/value-used-to-identify-user-groups.png)
+
+2. In the Team's **Parameters** settings, enter the exact group ID you expect from the provider. Use your provider's
+   tools to inspect the token and find the actual group IDs being sent. Some providers return non-human-readable IDs (
+   e.g., UUIDs).
+
+    ![](images/team_creation/group-parameter.png)
+
+    | Provider parameter     | Expected value                  | Example value                                        | Related articles                                                                               |
+    |------------------------|---------------------------------|------------------------------------------------------|------------------------------------------------------------------------------------------------|
+    | **Microsoft Entra ID** | UUID of group                   | `73ab4df0-b4b4-4449-a2cd-1874923871049278`           | [Microsoft Entra ID](Microsoft-Entra-ID-authentication)                                     |
+    | **AWS Role ARN**       | ARN of assumed role             | `arn:aws:iam::123456789012:role/DBRole`              | [AWS OpenID](AWS-OpenID-Authentication), [via Okta](AWS-OpenID-database-access-via-Okta) |
+    | **SAML Group ID**      | External group name or ID       | `Admins` or `b274cd83-331a-4e4e-9b8f-92f123456789`   | [SAML configuration](SAML)                                                                  |
+    | **Okta Group ID**      | Group name or internal ID       | `00g63lwgl1qHdgDfZ0x7`                               | [Okta OpenID](Okta-OpenID-Authentication)                                                   |
+    | **LDAP Group name**    | Group common name               | `cn=Developers`                                      | [LDAP](LDAP-Authentication)                                                                 |
+    | **OpenID Group ID**    | Group name or internal group ID | `dev-team` or `8e4b9ff4-11f3-4f17-902e-e9e5c1c2043a` | [OpenID configuration](OpenID)                                                              |
+
+3. When a user logs in through the identity provider (e.g., Okta, Entra ID), CloudBeaver receives an authentication
+   token. This token includes user details, such as group or role claims. If any value in the configured attribute (like
+   `groups`) matches a Team **Parameter**, the user is automatically added to that Team and inherits its permissions.
+
+    > **Important**:
+    > 
+    > - Attribute name (e.g., `groups`) must be configured in the identity provider settings
+    > - The value in the Team must match the token value exactly
+    > - Group IDs may not be human-readable - use display names with caution
+    > - Any string format is accepted
+    > - Some providers (e.g., Azure) may limit the number of groups sent in the token
+
+<!-- PRO versions: [EE, AWS] end -->
+
+#### Updating Team memberships
+
+For the changes to take effect, especially in cases where group memberships are updated:
+
+- Users may need to log off and log back in through the Single Sign-On (SSO).
+- Alternatively, users can wait for the session to timeout.
+
+These actions ensure that the updated claims from the identity provider are received by CloudBeaver, thereby
+refreshing the Team memberships.
+
+#### Troubleshooting mismatches
+
+If users aren't assigned to a Team after login, check the following:
+
+- **Incorrect group ID**: The value in Team parameters must exactly match the one sent in the token. Display names
+  usually won’t work—use raw IDs (e.g., UUID, ARN).
+- **Wrong attribute name**: Make sure the identity provider is configured to include the correct attribute (e.g.,
+  `groups`, `roles`) in the token.
+- **Missing group claim**: Some providers don’t send group claims by default. You may need to explicitly add them in the
+  provider settings.
+- **Group limit**: Azure AD and some other providers may limit the number of groups included in the token (e.g., 150).
+  Users beyond the limit won’t be mapped.
+- **Session not refreshed**: Changes in group membership take effect only after the user logs out and logs in again (or
+  after session timeout).

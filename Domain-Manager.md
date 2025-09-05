@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Overview](#overview)
@@ -33,7 +33,7 @@ format `<deployment_subdomain>.<organization_subdomain>.databases.team`.
 The `<organization_subdomain>` is initially generated from your company's name as specified in the license, but it can
 be customized if needed. Also, you can choose any name for the `<deployment_subdomain>`.
 
-> For example, if your organization name is `example-corp` and you choose `production` as your deployment subdomain,
+> **Example**: If your organization name is `example-corp` and you choose `production` as your deployment subdomain,
 > your domain would
 > be `production.example-corp.databases.team`. [Learn more about domain configuration fields](#configuration-fields).
 
@@ -69,6 +69,9 @@ follow these steps:
 | **Server Address**                  | Provide the IP address where your server is hosted.                                                                                            | 
 | **Delete**                          | Delete the domain.                                                                                                                             |
 
+> **Tip**: Once your domain is active, you can safely [enable Force HTTPS](Proxy-Configuration#force-https-mode).
+> Domain Manager issues and renews Let's Encrypt certificates automatically, so you don’t need extra setup.
+
 #### Manual domain configuration
 
 If you prefer to set up the domain manually, using a custom SSL certificate, follow these steps:
@@ -81,12 +84,14 @@ If you prefer to set up the domain manually, using a custom SSL certificate, fol
 
 3. Fill in the necessary fields.
 
-  | Field                            | Description                                                       |
-  |----------------------------------|-------------------------------------------------------------------|
-  | **Domain Name**                  | Enter your custom domain name.                                    |
-  | **Certificate**                  | Upload the SSL certificate file.                                  |
-  | **Private Key**                  | Upload the private key file associated with your SSL certificate. |
-  | **Certificate Chain** (optional) | Upload the SSL certificate chain if applicable.                   |
+   | Field                            | Description                                                       |
+   |----------------------------------|-------------------------------------------------------------------|
+   | **Domain Name**                  | Enter your custom domain name.                                    |
+   | **Certificate**                  | Upload the SSL certificate file.                                  |
+   | **Private Key**                  | Upload the private key file associated with your SSL certificate. |
+   | **Certificate Chain** (optional) | Upload the SSL certificate chain if applicable.                   |
+
+     > **Tip**: After uploading a valid certificate and key, enable [Force HTTPS](Proxy-Configuration#force-https-mode) to ensure all connections are encrypted.
 
 4. Ensure that the necessary DNS records are set to redirect traffic to your server.
 
