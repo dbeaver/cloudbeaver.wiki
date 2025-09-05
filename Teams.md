@@ -6,6 +6,7 @@
   - [Predefined Team types](#predefined-team-types)
 - [User management](#user-management)
 - [Connection management](#connection-management)
+- [Permission management](#permission-management)
 - [Auto mapping of users from identity providers](#auto-mapping-of-users-from-identity-providers)
   - [Configuration steps](#configuration-steps)
   - [Updating Team memberships](#updating-team-memberships)
@@ -21,7 +22,7 @@ received during login.
 
 ![](images/team_creation/team-creation-overview.png)
 
-### Team creation
+## Team creation
 
 To create a new team, follow these steps:
 
@@ -41,7 +42,7 @@ To create a new team, follow these steps:
 
 > **Note**: The **Parameters** section is available only after you configure at least one [identity provider](Authentication-methods).
 
-#### Predefined Team types
+### Predefined Team types
 
 CloudBeaver includes two predefined Team types:
 
@@ -53,7 +54,7 @@ CloudBeaver includes two predefined Team types:
 > **Tip**: Administrators can configure the predefined types in the Server Settings. For more information,
 > see [Initial data configuration](Initial-data-configuration).
 
-### User management
+## User management
 
 In the **Users** tab, you can manage Team memberships:
 
@@ -64,7 +65,7 @@ In the **Users** tab, you can manage Team memberships:
 
 > **Tip**: One user can be a member of a multiple Teams.
 
-### Connection management
+## Connection management
 
 In the Connections tab, you can manage which connections are available to the Team:
 
@@ -75,7 +76,30 @@ In the Connections tab, you can manage which connections are available to the Te
 
 <!-- PRO versions: [EE, AWS] start -->
 
-### Auto mapping of users from identity providers
+## Permission management
+
+In the Permissions tab, administrators can control what actions Team members are allowed to perform in the
+**Data Editor** and **SQL Editor**:
+
+| Permission               | Description                                       | Related articles              |
+|--------------------------|---------------------------------------------------|-------------------------------|
+| **Data copy**            | Allows users to copy data from the Data Editor    | [Data Editor](Data-editor) |
+| **Data edit**            | Allows users to edit data in the Data Editor      | [Data Editor](Data-editor) |
+| **Data export**          | Allows users to export data from the Data Editor  | [Data export](Data-export) |
+| **Data import**          | Allows users to import data using the Data Editor | [Data import](Data-import) |
+| **SQL script execution** | Allows users to execute custom SQL scripts        | [SQL Editor](SQL-Editor)   |
+
+![](images/team_creation/add-permissions-to-the-team.png)
+
+Team permissions have priority over global defaults. Each team can have its own set of permissions, managed
+independently.
+
+When you change the global defaults, these updates are applied automatically to all teams that are still using the
+defaults. Teams with custom permissions set by an administrator are not affected.
+
+> **Tip**: You can always reset Team permissions to global defaults by clicking **Restore to global defaults**.
+
+## Auto mapping of users from identity providers
 
 You can link Teams to external identity providers. This allows CloudBeaver to assign users to Teams automatically based
 on group or role information provided at login.
@@ -83,7 +107,7 @@ on group or role information provided at login.
 Team membership is managed entirely by your identity provider. There’s no need to manually assign users - CloudBeaver
 reads group claims from the authentication token and maps users to Teams based on matching parameters.
 
-#### Configuration steps
+### Configuration steps
 
 1. In the Identity Providers settings, specify the attribute or value used to identify user groups or roles.
 
@@ -121,7 +145,7 @@ reads group claims from the authentication token and maps users to Teams based o
 
 <!-- PRO versions: [EE, AWS] end -->
 
-#### Updating Team memberships
+### Updating Team memberships
 
 For the changes to take effect, especially in cases where group memberships are updated:
 
@@ -131,7 +155,7 @@ For the changes to take effect, especially in cases where group memberships are 
 These actions ensure that the updated claims from the identity provider are received by CloudBeaver, thereby
 refreshing the Team memberships.
 
-#### Troubleshooting mismatches
+### Troubleshooting mismatches
 
 If users aren't assigned to a Team after login, check the following:
 

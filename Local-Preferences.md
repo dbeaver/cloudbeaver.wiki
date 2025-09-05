@@ -6,6 +6,7 @@
 - [Preferences](#preferences)
   - [Interface](#interface)
   - [Data viewer](#data-viewer)
+    - [Global permissions for Data viewer](#global-permissions-for-data-viewer)
   - [SQL Editor](#sql-editor)
   - [Tools](#tools)
   - [Diagram](#diagram)
@@ -20,7 +21,7 @@
 CloudBeaver provides extensive customization and management capabilities through its **Settings** page, allowing both
 administrators and regular users to tailor the application according to their needs. To access these settings:
 
-- **Administrators**: Navigate to **Settings -> Administration -> Global Preferences**.
+- **Administrators**: Navigate to **Settings -> Administration -> Settings**.
 - **Users**: 
 
     - Go to **Settings -> Preferences**.
@@ -64,14 +65,24 @@ Upon accessing the preference page, you will encounter the following settings fo
 
 | Setting                        | Description                                                         | Admin only |
 |--------------------------------|---------------------------------------------------------------------|------------|
-| **Default fetch size**         | Default number of rows to fetch.                                    | No         |
 | **Show column description**    | Shows column description in the [Data Editor grid](Data-editor). | No         |
+| **Default fetch size**         | Default number of rows to fetch.                                    | No         |
+| **Maximum fetch size**         | Maximum number of rows to fetch.                                    | Yes        |
+
+##### Global permissions for Data viewer
+
+> **Note**: In Enterprise and AWS editions, these global permissions are managed under  
+> **Settings -> Administration -> Users and Teams -> Global Permissions**. To restrict specific actions for selected
+> Teams (for example, copy, edit, import, or export), see [Permission management](Teams#permission-management).
+
+| Setting                        | Description                                                         | Admin only |
+|--------------------------------|---------------------------------------------------------------------|------------|
 | **Disable Import**             | Disables importing of data in Data Viewer for non-admin users.      | Yes        |
 | **Disable Table presentation** | Disables the table view in Data Viewer.                             | Yes        |
 | **Disable Copy**               | Disables copying of data in Data Viewer.                            | Yes        |
 | **Disable Export**             | Disables exporting of data in Data Viewer for non-admin users.      | Yes        |
 | **Disable Edit**               | Disables editing of data in Data Viewer.                            | Yes        |
-| **Maximum fetch size**         | Maximum number of rows to fetch.                                    | Yes        |
+
 
 #### SQL Editor
 
