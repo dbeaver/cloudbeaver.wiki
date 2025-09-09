@@ -54,8 +54,9 @@ The **Cloud Explorer** allows you to connect with and manage various databases:
 | **Microsoft Entra ID (Azure)** | Microsoft SQL Server       | 
 |                                | PostgreSQL                 |
 |                                | MySQL                      |
-|                                | CosmosDB (MongoDB)         |
-|                                | CosmosDB (Cassandra)       |
+|                                | Azure CosmosDB (MongoDB)   |
+|                                | Azure CosmosDB (Cassandra) |
+|                                | Azure CosmosDB for NoSQL   |
 
 ### Cloud configuration
 

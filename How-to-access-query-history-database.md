@@ -3,18 +3,12 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Accessing the database](#accessing-the-database)
 <!-- END doctoc -->
 
-### Overview
+The system uses an internal database to store query history, API call logs, and other service data.
 
-All executed queries are stored in an internal H2 database.
-
-H2 doesn’t support multiple active connections to the same embedded database. To avoid conflicts with the running
-system, make a copy of the internal database and connect to that copy:
-
-### Accessing the database
+## Accessing the database
 
 1. Create the target folder inside the container.
 
@@ -29,7 +23,7 @@ system, make a copy of the internal database and connect to that copy:
     ```
 
 
-3. [Connect](Create-Connection) to the `H2 Embedded V.2` driver:
+3. [Connect](Create-Connection) to the [internal server database](Server-Database) used in your deployment (for example, `H2 Embedded V.2`):
 
     - Set the path to `${workspace}/sample/qmdb/qmdb`.
 
@@ -41,6 +35,11 @@ system, make a copy of the internal database and connect to that copy:
     > The `H2 Embedded V.2` driver might be disabled by default. To enable it,
     see [Server configuration and administration](Server-configuration-administration#disabled-drivers).
 
-4. Open the `QM_QUERY` table to view the Query History.
+4. Explore the internal tables to view stored data:
 
-    ![](images/query_manager/query_history/query-history-data-editor.png)
+   | Table             | Description                                                                                            |
+   |-------------------|--------------------------------------------------------------------------------------------------------|
+   | `qm_query`        | Contains query history                                                                                 |
+   | `qm_api_call_log` | Contains API call logs. For configuration details, see [Logger settings](Local-Preferences#logger). |
+
+     ![](images/query_manager/query_history/query-history-data-editor.png)

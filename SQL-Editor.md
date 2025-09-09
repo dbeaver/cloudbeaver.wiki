@@ -155,7 +155,7 @@ By default, all database connections in the SQL Editor operate in **Auto-commit*
 ### SQL Editor preferences
 
 To configure the SQL Editor, navigate to **Settings -> Preferences**
-or **Settings -> Administration -> Global Preferences**. 
+or **Settings -> Administration -> Settings**. 
 
 | Setting                                    | Description                                                       |
 |--------------------------------------------|-------------------------------------------------------------------|

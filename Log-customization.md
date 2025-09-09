@@ -2,21 +2,19 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Default logging configuration](#default-logging-configuration)
 - [Customize logging level and pattern](#customize-logging-level-and-pattern)
   - [Logging level](#logging-level)
 - [Logging pattern](#logging-pattern)
-- [Enable detailed logs](#enable-detailed-logs)
+- [Customize logging in Preferences](#customize-logging-in-preferences)
 <!-- END doctoc -->
 
-### Overview
 
 CloudBeaver uses `logback.xml` to configure server logging. This file controls log level and log message pattern.
 
 > For details on viewing logs directly in the CloudBeaver, see [Log Viewer](Log-Viewer).
 
-### Default logging configuration
+## Default logging configuration
 
 CloudBeaver's default `logback.xml`:
 
@@ -45,7 +43,7 @@ CloudBeaver's default `logback.xml`:
 </configuration>
 ```
 
-### Customize logging level and pattern
+## Customize logging level and pattern
 
 Customize CloudBeaver logging by creating a custom `logback.xml` file:
 
@@ -55,7 +53,7 @@ Customize CloudBeaver logging by creating a custom `logback.xml` file:
 
 > For mounting details, see [Docker volumes documentation](https://docs.docker.com/storage/volumes/).
 
-#### Logging level
+### Logging level
 
 Set the logging level in the `<root>` element's `level` attribute:
 
@@ -75,7 +73,7 @@ Example:
 
 > To enable detailed logging of GraphQL queries, turn it on in [Global preferences](Local-Preferences#logger).
 
-### Logging pattern
+## Logging pattern
 
 Define custom log message pattern in the `<Pattern>` element.
 
@@ -88,21 +86,13 @@ Example (time only):
 </Pattern>
 ```
 
-### Enable detailed logs
+## Customize logging in Preferences
 
-To enable detailed logging:
+In addition to editing `logback.xml`, you can configure logging directly in the CloudBeaver preferences. These
+options let you:
 
-1. As administrator, go to **Settings -> Administration -> [Global preferences](Local-Preferences#logger)**.
-2. Go to **Server configuration** > **Logger**.
-3. Turn on **Enable detailed logging**.
-4. Save your changes.
+- save all API requests in the Query Manager database
+- choose how many days to keep logs
+- log GraphQL requests to console
 
-Detailed logs include:
-
-- Session ID and User ID.
-- [User](Users) creation, modification, and logout.
-- [Resource Manager](Resource-Manager) activity.
-- [S3/cloud storage](Cloud-Storage) actions.
-- All GraphQL and administration [API](Server-API-explorer) parameters.
-
-> Passwords, private keys, credentials, and tokens are never logged.
+For details, see [Preferences - Logger settings](Local-Preferences#logger).

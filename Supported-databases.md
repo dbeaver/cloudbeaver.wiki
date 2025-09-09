@@ -125,10 +125,11 @@ databases for broader compatibility:
 - Apache Phoenix
 - Apache Spark
 - Athena
+- Azure CosmosDB (Cassandra)
+- Azure CosmosDB (MongoDB)
+- Azure CosmosDB for NoSQL
 - Cassandra
 - Cloudera Impala
-- CosmosDB (Cassandra)
-- CosmosDB (MongoDB)
 - CouchDB
 - Couchbase
 - Couchbase 5+

@@ -180,10 +180,10 @@ Out-of-the-box CloudBeaver offers:
     * [Users](Users)
     * [Teams](Teams)
     * [Users provisioning](Administration-Users-Provisioning) ![](images/commercial.png)
-  * [Query manager](Query-Manager) ![](images/commercial.png)
-  * ### Query history 
+  * ### Query manager 
+    * [Query manager](Query-Manager) ![](images/commercial.png)
     * [Query history](Query-History) ![](images/commercial.png)
-    * [How to access query history database](How-to-access-query-history-database) ![](images/commercial.png)
+    * [How to access query manager database](How-to-access-query-history-database) ![](images/commercial.png)
   * [Log viewer](Log-Viewer)
   * [Session manager](Session-Manager) ![](images/commercial.png)
 

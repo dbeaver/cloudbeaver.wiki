@@ -75,7 +75,7 @@ the configuration steps.
     | **Custom scopes**             | The custom scopes. Use with `;` delimiter.                                        |
     | **Role ARN**                  | Enter the ARN for the WebIdentity role from AWS.                                  |
     | **Name of an AWS role claim** | Name of the AWS role claim that contains the name of the AWS role.                |
-    
+
     > **Important**: The **Role ARN** added during this step acts as the default role. It's not advisable to use an
     > administrator role at this step. It is recommended to use a role with minimum privileges during provider setup.
     > </br></br> After the provider is configured, you will see an **AWS Role ARN** field for each user, where

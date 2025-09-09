@@ -5,15 +5,16 @@
 - [Overview](#overview)
 - [Server information](#server-information)
 - [Configuration](#configuration)
-  - [Services integration](#services-integration)
+  - [Services](#services)
   - [Resource management](#resource-management)
 - [Authentication settings](#authentication-settings)
 - [Security](#security)
+  - [Bind session to IP](#bind-session-to-ip)
 - [Disabled drivers](#disabled-drivers)
 <!-- END doctoc -->
 
 
-### Overview
+## Overview
 
 The Server Configuration panel in CloudBeaver enables administrators to manage server settings important for the server.
 The panel is structured into distinct sections, each dedicated to specific aspects of server management.
@@ -33,7 +34,7 @@ The sections within the Server Configuration include:
 > **Note**: The availability and specific options of the settings in the Server Configuration panel may vary between
 > different versions of CloudBeaver.
 
-### Server information
+## Server information
 
 | Setting name         | Description                                                                           |
 |----------------------|---------------------------------------------------------------------------------------|
@@ -41,7 +42,7 @@ The sections within the Server Configuration include:
 | **Server URL**       | The URL through which the server can be accessed.                                     |
 | **Session lifetime** | Specify the duration, in minutes, for which a session remains active before expiring. |
 
-### Configuration
+## Configuration
 
 | Setting name                   | Description                                                                     | Additional article                                                   |
 |--------------------------------|---------------------------------------------------------------------------------|----------------------------------------------------------------------|
@@ -49,7 +50,7 @@ The sections within the Server Configuration include:
 | **Navigator simple view**      | Shows only basic information in new connections within the navigation tree.     | [Simple and advanced view](Simple-and-Advanced-View).             |
 
 <!-- PRO versions: [EE, AWS] start -->
-#### Services integration
+### Services
 
 | Setting name                   | Description                                                                                                                                                        | Additional article                                    |
 |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
@@ -62,27 +63,48 @@ The sections within the Server Configuration include:
 | **DBeaver Proxy Driver**       | Adds DBeaver Proxy Driver protocol support. It allows using JDBC proxy to connect to databases accessible to DBeaver server.                                       |                                                       |
 <!-- PRO versions: [EE, AWS] end -->
 
-#### Resource management
+### Resource management
 
 | Setting name                            | Description                                                                               | Additional article                            |
 |-----------------------------------------|-------------------------------------------------------------------------------------------|-----------------------------------------------|
 | **Enable Resource Manager**             | Activates the Resource Manager, allowing users to store and manage scripts on the server. | [Resource manager](Resource-Manager).      |
 | **Secret Management** ![](images/commercial.png) | Enables Secret Management functionality.                                                  | [Secret Management](Secret-Providers)      |
 
-### Authentication settings
+## Authentication settings
 
 The Authentication Settings section allows enabling various authentication methods that
 can later be configured in the **Identity Provider** tab.
 > **Tip**: For more information, see [Authentication methods](Authentication-methods).
 
-### Security
+## Security
 
-| Setting name                | Description                                             |
-|-----------------------------|---------------------------------------------------------|
-| **Save credentials**        | Allows saving credentials for pre-configured databases. |
-| **Save users credentials**  | Allows saving credentials for non-admin users.          |
+| Setting name                | Description                                                                                        |
+|-----------------------------|----------------------------------------------------------------------------------------------------|
+| **Save credentials**        | Allows saving credentials for pre-configured databases.                                            |
+| **Save users credentials**  | Allows saving credentials for non-admin users.                                                     |
+| **Bind session to IP**      | Binds user sessions to client IP addresses. For details, see [section below](#bind-session-to-ip). |
 
-### Disabled drivers
+### Bind session to IP
+
+Binding sessions to IPs links each user session to their client’s IP address. This prevents a stolen session cookie from
+being reused from another network and makes account sharing harder.
+
+This setting links a user session to the client’s IP address. If binding is enabled, users may be logged out when their
+IP address changes (for example, behind `NAT` or when switching networks).
+
+> You can also configure this option with the `CLOUDBEAVER_BIND_SESSION_TO_IP` environment variable.
+> For more information, see [Environment variables configuration](CloudBeaver-Enterprise-deployment-from-docker-compose#environment-file-configuration).
+
+| Value                         | Environment variable | Description                                                                                         |
+|-------------------------------|----------------------|-----------------------------------------------------------------------------------------------------|
+| **Enable**                    | `true`               | Always bind sessions to IP addresses                                                                |
+| **Disable**                   | `false`              | Never bind                                                                                          |
+| **Enable for databases.team** | `dbeaverDomains`     | Used only for `*.databases.team` deployments (generated by the [Domain Manager](Domain-Manager)) |
+
+> **Note**: In Community Edition, this option can be configured only with the `CLOUDBEAVER_BIND_SESSION_TO_IP`
+> environment variable (default is `false`). It’s not available in the web client.
+
+## Disabled drivers
 
 The Disabled Drivers section allows administrators to control the availability of database drivers on the server.
 

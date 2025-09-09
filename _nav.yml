@@ -141,10 +141,10 @@ nav:
       - Logs:
           - Log viewer: Log-Viewer.md
           - Log customization: Log-customization.md
-      - Query manager: Query-Manager.md
-      - Query History:
+      - Query manager:
+          - Query manager: Query-Manager.md
           - Query history: Query-History.md
-          - How to access query history database: How-to-access-query-history-database.md
+          - Query manager database: How-to-access-query-history-database.md
       - Workspace location: Workspace-Location.md
       - Workspace migration guide: How-to-Migrate-your-CloudBeaver-Enterprise-Workspace.md
       - Configuring server datasources: Configuring-server-datasources.md

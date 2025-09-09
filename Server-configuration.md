@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Main server configuration](#main-server-configuration)
   - [Server parameters](#server-parameters)
     - [Product settings](#product-settings)
@@ -19,8 +18,6 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 This article provides a guide to configuring CloudBeaver, using the main server configuration file 
 (`cloudbeaver.conf`) and additional runtime settings. It explains how to set up various server parameters, including
 database connections, authentication settings, and resource quotas.
@@ -29,7 +26,7 @@ database connections, authentication settings, and resource quotas.
 > when running Docker Desktop, or defined within
 > the [Docker Compose file](https://docs.docker.com/compose/how-tos/environment-variables/best-practices/).
 
-### Main server configuration
+## Main server configuration
 
 The main configuration file is `cloudbeaver.conf`. By default, you'll find it in the `/opt/cloudbeaver/` folder.  
 If you want to use a different file, you can specify its location with the command line parameter
@@ -63,6 +60,7 @@ but takes priority, meaning its settings will override those in `cloudbeaver.con
         rootURI: "${CLOUDBEAVER_ROOT_URI:/}",
         serviceURI: "/api/",
         expireSessionAfterPeriod: "${CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD:1800000}",
+        bindSessionToIp: "${CLOUDBEAVER_BIND_SESSION_TO_IP:dbeaverDomains}",
         develMode: "${CLOUDBEAVER_DEVEL_MODE:true}",
         productSettings: {
             "core.localization.language": "${CLOUDBEAVER_CORE_LOCALIZATION:en}",
@@ -138,6 +136,7 @@ but takes priority, meaning its settings will override those in `cloudbeaver.con
         grantConnectionsAccessToAnonymousTeam: "${CLOUDBEAVER_APP_GRANT_CONNECTIONS_ACCESS_TO_ANONYMOUS_TEAM:false}",
         systemVariablesResolvingEnabled: "${CLOUDBEAVER_SYSTEM_VARIABLES_RESOLVING_ENABLED:false}",
         defaultUserTeam: "${CLOUDBEAVER_APP_DEFAULT_USER_TEAM:user}",
+        apiCallLoggingEnabled: "${CLOUDBEAVER_API_CALL_LOGGING_ENABLED:false}",
         resourceQuotas: {
             resourceManagerFileSizeLimit: "${CLOUDBEAVER_RESOURCE_QUOTA_RESOURCE_MANAGER_FILE_SIZE_LIMIT:500000}",
             sqlMaxRunningQueries: "${CLOUDBEAVER_RESOURCE_QUOTA_SQL_MAX_RUNNING_QUERIES:100}",
@@ -166,31 +165,32 @@ but takes priority, meaning its settings will override those in `cloudbeaver.con
 }
 ```
 
-#### Server parameters
+### Server parameters
 
 Configure main server settings directly in the file or using environment variables (when available). 
 
-| Name                       | Environment variable                      | Description                                                                                                                                          |
-|----------------------------|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `serverPort`               | `CLOUDBEAVER_SERVICE_PORT`                | Port CloudBeaver server listens on.                                                                                                             |
-| `serverHost`               | Not available                             | The network interface CloudBeaver server binds to as an IP address or a hostname. If `null` or `0.0.0.0`, it binds to all available interfaces. |
-| `serverURL`                | Not available                             | Server address (full URL). Used to generate links and for third-party services integration.                                                          |
-| `workspaceLocation`        | `CLOUDBEAVER_WORKSPACE_LOCATION`          | Root folder for projects.                                                                                                                            |
-| `contentRoot`              | Not available                             | Path to directory with static content.                                                                                                               |
-| `driversLocation`          | Not available                             | Optional path for driver `.jar` files.                                                                                                               |
-| `rootURI`                  | `CLOUDBEAVER_ROOT_URI`                    | Web application URI prefix. `/` by default.                                                                                                          |
-| `serviceURI`               | Not available                             | Services API URI prefix (relative to rootURI). `/api/` by default. For more information on Server API, see [API explorer](Server-API-explorer).   |
-| `productConfiguration`     | Not available                             | Path to product (web interface) configuration file (`JSON`).                                                                                         |
-| `sslConfigurationPath`     | `CLOUDBEAVER_SSL_CONF_PATH`               | Path to the SSL configuration file for HTTPS connections.                                                                                            |
-| `develMode`                | `CLOUDBEAVER_DEVEL_MODE`                  | When set to true, extra debug information is printed in logs, and the GraphQL console is enabled on the server.                                      |
-| `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD` | Maximum idle time after which the user's session will be closed (in milliseconds).                                                                   |
-| `forceHttps`               | `CLOUDBEAVER_FORCE_HTTPS`                 | Enforces secure connections. For details, see [Force HTTPS mode](Proxy-Configuration#force-https-mode).                                           |
+| Name                       | Environment variable                      | Description                                                                                                                                                                    |
+|----------------------------|-------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `serverPort`               | `CLOUDBEAVER_SERVICE_PORT`                | Port CloudBeaver server listens on.                                                                                                                                       |
+| `serverHost`               | Not available                             | The network interface CloudBeaver server binds to as an IP address or a hostname. If `null` or `0.0.0.0`, it binds to all available interfaces.                           |
+| `serverURL`                | Not available                             | Server address (full URL). Used to generate links and for third-party services integration.                                                                                    |
+| `workspaceLocation`        | `CLOUDBEAVER_WORKSPACE_LOCATION`          | Root folder for projects.                                                                                                                                                      |
+| `contentRoot`              | Not available                             | Path to directory with static content.                                                                                                                                         |
+| `driversLocation`          | Not available                             | Optional path for driver `.jar` files.                                                                                                                                         |
+| `rootURI`                  | `CLOUDBEAVER_ROOT_URI`                    | Web application URI prefix. `/` by default.                                                                                                                                    |
+| `serviceURI`               | Not available                             | Services API URI prefix (relative to rootURI). `/api/` by default. For more information on Server API, see [API explorer](Server-API-explorer).                             |
+| `productConfiguration`     | Not available                             | Path to product (web interface) configuration file (`JSON`).                                                                                                                   |
+| `sslConfigurationPath`     | `CLOUDBEAVER_SSL_CONF_PATH`               | Path to the SSL configuration file for HTTPS connections.                                                                                                                      |
+| `develMode`                | `CLOUDBEAVER_DEVEL_MODE`                  | When set to true, extra debug information is printed in logs, and the GraphQL console is enabled on the server.                                                                |
+| `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD` | Maximum idle time after which the user's session will be closed (in milliseconds).                                                                                             |
+| `forceHttps`               | `CLOUDBEAVER_FORCE_HTTPS`                 | Enforces secure connections. For details, see [Force HTTPS mode](Proxy-Configuration#force-https-mode).                                                                     |
+| `bindSessionToIp`          | `CLOUDBEAVER_BIND_SESSION_TO_IP`          | Bind user sessions to client IP addresses. For details, see [Bind session IDs to IP addresses](Server-configuration-administration#bind-session-to-ip).                     |
 
-##### Product settings
+#### Product settings
 
 For details on configuring `productSettings`, see the [Product settings parameters](Product-configuration-parameters).
 
-##### Database configuration
+#### Database configuration
 
 Configures the database for storing users, credentials, and permissions in `server.database`.
 
@@ -206,7 +206,7 @@ Configures the database for storing users, credentials, and permissions in `serv
 
 > For more information on CloudBeaver's database, see [Server Database](Server-Database)
 
-#### Database connection pool configuration
+### Database connection pool configuration
 
 Configure the connection pool used by the CloudBeaver database in `server.database.pool`:
 
@@ -217,7 +217,7 @@ Configure the connection pool used by the CloudBeaver database in `server.databa
 | `maxIdleConnections` | `CLOUDBEAVER_DB_MAX_IDLE_CONNECTIONS` | Maximum number of idle connections that should be kept in the pool.            |
 | `maxConnections`     | `CLOUDBEAVER_DB_MAX_CONNECTIONS`      | Maximum number of idle and active connections that should be kept in the pool. |
 
-#### Application parameters
+### Application parameters
 
 In the section `app`:
 
@@ -238,8 +238,9 @@ In the section `app`:
 | `enabledDrivers`                        | Not available                                                | List of allowed drivers. If the list is empty, all drivers are allowed. For more details on drivers, see [Driver management](Drivers-Management)                    |
 | `disabledDrivers`                       | Not available                                                | List of prohibited drivers. If the list is empty, all drivers are allowed.                                                                                             |
 | `defaultNavigatorSettings`              | Not available                                                | Default database navigator settings. For more information, see [Navigator settings](#navigator-settings).                                                              |
+| `apiCallLoggingEnabled`                 | `CLOUDBEAVER_API_CALL_LOGGING_ENABLED`                       | Enables writing API call logs into the internal QM database (`qm_api_call_log` table). For details, see [Logger settings](Local-Preferences#logger).                |
 
-#### Resource quotas
+### Resource quotas
 
 Configure the following resource quotas in the `app.resourceQuotas` section:
 
@@ -253,7 +254,7 @@ Configure the following resource quotas in the `app.resourceQuotas` section:
 
 > For more information on Resource Manager, see [our documentation](Resource-Manager).
 
-#### Navigator settings
+### Navigator settings
 
 Configure the following properties in the `app.defaultNavigatorSettings` section:
 
@@ -278,25 +279,25 @@ Configure the following properties in the `app.defaultNavigatorSettings` section
 
 > For more information on Database Navigator, see [our documentation](Database-Navigator).
 
-#### Initial data
+### Initial data
 
 For details on configuring initial data, see the [Initial data configuration guide](Initial-data-configuration).
 
-#### Password policy
+### Password policy
 
 To configure password policies, refer to the [Password policy guide](Password-policy).
 
-#### Datasource configuration
+### Datasource configuration
 
 For information on configuring server datasources, visit
 the [Datasource configuration guide](Configuring-server-datasources).
 
-#### Query manager database configuration
+### Query manager database configuration
 
 To learn about configuring the query manager database, see
 the [Query manager database configuration documentation](Query-manager-database-configuration).
 
-### Automatic server configuration
+## Automatic server configuration
 
 When you start the CloudBeaver server for the first time, an administrator interface guides you through the server
 setup. However, in some cases-like when running in a Kubernetes environment-you might need to configure the server

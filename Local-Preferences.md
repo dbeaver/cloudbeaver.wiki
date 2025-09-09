@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Preferences](#preferences)
   - [Interface](#interface)
   - [Data viewer](#data-viewer)
@@ -13,10 +12,10 @@
   - [Administration](#administration)
     - [Query Manager](#query-manager)
     - [Logger](#logger)
+      - [Accessing audit logs](#accessing-audit-logs)
   - [Navigation tree](#navigation-tree)
 <!-- END doctoc -->
 
-### Overview
 
 CloudBeaver provides extensive customization and management capabilities through its **Settings** page, allowing both
 administrators and regular users to tailor the application according to their needs. To access these settings:
@@ -27,11 +26,11 @@ administrators and regular users to tailor the application according to their ne
     - Go to **Settings -> Preferences**.
     - Alternatively, navigate to **Profile -> Preferences**
 
-### Preferences
+## Preferences
 
 Upon accessing the preference page, you will encounter the following settings for customization:
 
-#### Interface
+### Interface
 
 | Setting                    | Description                                                                               | Admin only | Variable values |
 |----------------------------|-------------------------------------------------------------------------------------------|------------|-----------------|
@@ -61,7 +60,7 @@ Upon accessing the preference page, you will encounter the following settings fo
 > **Tip**: Variables are part of **Product settings parameters**. For more details,
 > see [Product settings parameters](Product-configuration-parameters).
 
-#### Data viewer
+### Data viewer
 
 | Setting                        | Description                                                         | Admin only |
 |--------------------------------|---------------------------------------------------------------------|------------|
@@ -69,7 +68,7 @@ Upon accessing the preference page, you will encounter the following settings fo
 | **Default fetch size**         | Default number of rows to fetch.                                    | No         |
 | **Maximum fetch size**         | Maximum number of rows to fetch.                                    | Yes        |
 
-##### Global permissions for Data viewer
+#### Global permissions for Data viewer
 
 > **Note**: In Enterprise and AWS editions, these global permissions are managed under  
 > **Settings -> Administration -> Users and Teams -> Global Permissions**. To restrict specific actions for selected
@@ -84,7 +83,7 @@ Upon accessing the preference page, you will encounter the following settings fo
 | **Disable Edit**               | Disables editing of data in Data Viewer.                            | Yes        |
 
 
-#### SQL Editor
+### SQL Editor
 
 | Setting                   | Description                                                                                  | Admin only |
 |---------------------------|----------------------------------------------------------------------------------------------|------------|
@@ -101,7 +100,7 @@ Upon accessing the preference page, you will encounter the following settings fo
 
 > Read more about [SQL Editor](SQL-Editor).
 
-#### Tools
+### Tools
 
 | Setting                | Description                                      | Admin only |
 |------------------------|--------------------------------------------------|------------|
@@ -109,7 +108,7 @@ Upon accessing the preference page, you will encounter the following settings fo
 | **Disable Tools**      | Removes Tools menu from the top menu bar.        | Yes        |
 
 <!-- PRO versions: [EE, AWS] start -->
-#### Diagram
+### Diagram
 
 | Setting                     | Description                                                                          | Admin only |
 |-----------------------------|--------------------------------------------------------------------------------------|------------|
@@ -117,9 +116,9 @@ Upon accessing the preference page, you will encounter the following settings fo
 
 > Read more about [ERD viewer](Entity-Diagrams)
 
-#### Administration
+### Administration
 
-##### Query Manager
+#### Query Manager
 
 | Setting                                   | Description                                                                                                                                                                                                                                                                                                                   | Admin only |
 |-------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
@@ -131,13 +130,37 @@ Upon accessing the preference page, you will encounter the following settings fo
 > Read more about [Query Manager](Query-Manager).
 <!-- PRO versions: [EE, AWS] end -->
 
-##### Logger
+#### Logger
 
-| Setting                     | Description                                                                             | Admin only | Additional articles                                                                                                            |
-|-----------------------------|-----------------------------------------------------------------------------------------|------------|--------------------------------------------------------------------------------------------------------------------------------|
-| **Enable detailed logging** | Enables detailed logging of GraphQL queries in the server log, including all variables. | Yes        | - [Log customization](Log-customization) </br> - [Log viewer configuration](Product-configuration-parameters#log-viewer) |
+| Setting                                                      | Description                                                                                                                                                                                                                                                                                                                                                                                                                       | Admin only |
+|--------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
+| **Audit all API requests to the database** ![](images/commercial.png) | Stores API call logs in the [database](How-to-access-query-history-database)) (`qm_api_call_log` table, QM schema). <br><br>Audit logs include: <br>- session ID and User ID <br>- [user](Users) creation, modification, and logout <br>- [resource manager](Resource-Manager) activity <br>- [S3/cloud storage](Cloud-Storage) actions <br>- all GraphQL and administration [API](Server-API-explorer) parameters | Yes        |
+| **Audit log retention (days)** ![](images/commercial.png)             | Number of days to keep API call logs. Older logs are deleted automatically once per day. <br><br>If the field is empty, logs are stored indefinitely.                                                                                                                                                                                                                                                                             | Yes        |
+| **Log GraphQL requests to console**                          | Enables detailed logging of GraphQL queries in the server log, including all provided variables.                                                                                                                                                                                                                                                                                                                                  | Yes        |
 
-#### Navigation tree
+> Sensitive information such as passwords, private keys, credentials, and tokens is never logged.
+
+<!-- PRO versions: [EE, AWS] start -->
+
+##### Accessing audit logs
+
+You can access logs in two ways:
+
+- **Database** - stored in the `QM_API_CALL_LOG` table of the internal query manager database. For more details, see [How to access the query manager database](How-to-access-query-history-database).
+- **Browser** - open `http://<your-host>:<your-port>/api/apiCallLog?from=2025-06-26T20:00:00&to=2025-06-26T23:59:59`
+
+    > **Tip**: Always apply filters (`from`, `to`, etc.) to avoid overloading the server. You must be logged in as an
+    administrator to view logs in the browser.
+
+<!-- PRO versions: [EE, AWS] end -->
+
+See also:
+
+- [Log viewer](Log-Viewer)
+- [Log customization](Log-customization)
+- [Log viewer configuration](Product-configuration-parameters#log-viewer)(server-side settings)
+
+### Navigation tree
 
 | Setting                      | Description                                                                                                             | Admin only |
 |------------------------------|-------------------------------------------------------------------------------------------------------------------------|------------|

@@ -40,7 +40,7 @@ Make sure you have:
     ![](images/authentication/entra/entra-enable.png)
 
 > **Tip**: For more information on Server Configuration,
-> see [Server configuration administration](Server-configuration-administration#services-integration)
+> see [Server configuration administration](Server-configuration-administration#services)
 
 #### Azure Active Directory configuration
 
