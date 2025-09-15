@@ -2,14 +2,11 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration methods](#configuration-methods)
   - [Enabling private connections for anonymous users](#enabling-private-connections-for-anonymous-users)
   - [Administrator defined anonymous access](#administrator-defined-anonymous-access)
 <!-- END doctoc -->
 
-
-### Overview
 
 Anonymous Access Configuration in CloudBeaver enables users to interact with databases without authentication.
 There are two methods for setting up anonymous access:
@@ -26,9 +23,9 @@ administrator-defined and user-customized connections.
 > **Important**: If the **Allow anonymous access** checkbox is not selected, the functionality for anonymous access is
 > disabled, restricting the use of CloudBeaver to authenticated users only.
 
-### Configuration methods
+## Configuration methods
 
-#### Enabling private connections for anonymous users
+### Enabling private connections for anonymous users
 
 1. As an administrator, navigate to the **Settings -> Server configuration**.
 
@@ -42,7 +39,7 @@ administrator-defined and user-customized connections.
 > **Note**: Connections created by anonymous users are not permanent. These connections will be terminated following the
 > session expiration.
 
-#### Administrator defined anonymous access
+### Administrator defined anonymous access
 
 1. Start the process of creating a connection as an administrator. For detailed instructions, refer to
    the [Create Connection](Create-Connection) article.

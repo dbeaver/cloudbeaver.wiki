@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Steps to configure AWS services](#steps-to-configure-aws-services)
   - [Access AWS configuration](#access-aws-configuration)
   - [Configure an Identity Provider](#configure-an-identity-provider)
@@ -11,17 +10,15 @@
 - [Configure AWS partitions and regions](#configure-aws-partitions-and-regions)
 <!-- END doctoc -->
 
-### Overview
-
 This article guides you through the initial steps to configure AWS integration in CloudBeaver. 
 
 > Once AWS integration is configured, you can access [Cloud Explorer](Cloud-Explorer), and 
 > [Cloud Storage](Cloud-Storage).
 
-### Steps to configure AWS services
+## Steps to configure AWS services
 
 <!-- PRO versions: [EE] start -->
-#### Access AWS configuration
+### Access AWS configuration
 
 1. As an administrator, go to **Settings -> Administration -> Server Configuration -> Configuration**.
 2. Find the **Cloud (AWS)** checkbox and activate it.
@@ -29,7 +26,7 @@ This article guides you through the initial steps to configure AWS integration i
 
 ![](images/aws/aws-access-server-configuration.png)
 <!-- PRO versions: [EE] end -->
-#### Configure an Identity Provider
+### Configure an Identity Provider
 
 Configuring an Identity Provider is essential for authenticating and authorizing user access to AWS resources.
 > For a list of available Identity Providers and detailed configuration instructions,
@@ -38,7 +35,7 @@ Configuring an Identity Provider is essential for authenticating and authorizing
 ![](images/authentication/aws_openid/aws-openid-identity-provider.png)
 
 <!-- PRO versions: [AWS] start -->
-### AWS settings for default instance credentials
+## AWS settings for default instance credentials
 
 You can configure how AWS credentials are applied for authentication in Cloud Explorer, and Cloud Storage.
 
@@ -57,7 +54,7 @@ You can configure how AWS credentials are applied for authentication in Cloud Ex
 
 <!-- PRO versions: [AWS] end -->
 
-### Configure AWS partitions and regions
+## Configure AWS partitions and regions
 
 You can configure the AWS partitions and regions where your resources are located. This ensures the system connects to
 the correct environment based on your selection.

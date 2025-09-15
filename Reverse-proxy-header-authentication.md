@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration Steps](#configuration-steps)
   - [Enabling Reverse proxy authentication](#enabling-reverse-proxy-authentication)
   - [Reverse proxy identity provider configuration in Community Edition](#reverse-proxy-identity-provider-configuration-in-community-edition)
@@ -12,14 +11,12 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 CloudBeaver offers a feature for authorization and authentication using reverse proxy headers. This method allows to
 authenticate users via specific HTTP header fields.
 
-### Configuration Steps
+## Configuration Steps
 
-#### Enabling Reverse proxy authentication
+### Enabling Reverse proxy authentication
 
 1. As an administrator, navigate to the **Settings -> Server configuration**.
 
@@ -29,7 +26,7 @@ authenticate users via specific HTTP header fields.
 
 3. Save changes.
 
-#### Reverse proxy identity provider configuration in Community Edition
+### Reverse proxy identity provider configuration in Community Edition
 
 To configure reverse proxy authentication, follow these steps:
 
@@ -64,7 +61,7 @@ To configure reverse proxy authentication, follow these steps:
 > must be set to `reverseProxy`.
 <!-- PRO versions: [EE, AWS] start -->
 
-#### Reverse proxy identity provider configuration
+### Reverse proxy identity provider configuration
 
 To configure reverse proxy authentication in the CloudBeaver using the graphical user
 interface (GUI), follow these steps:
@@ -79,7 +76,7 @@ interface (GUI), follow these steps:
 ![reverse proxy provider creation](images/authentication/reverse_proxy/reverse-proxy-identity-provider-creation.png)
 <!-- PRO versions: [EE, AWS] end -->
 
-#### Configuring default HTTP header fields
+### Configuring default HTTP header fields
 
 Configure the standard HTTP header fields as follows:
 
@@ -92,7 +89,7 @@ Configure the standard HTTP header fields as follows:
 | `X-Full-name`  | user profile fullname                                                                       |
 | `X-Role`       | user roles, only for [DBeaver Team edition](https://github.com/dbeaver/team-edition-deploy) |
 
-#### Header example
+### Header example
 
 Consider a user named `newuser`, belonging to both `user` and `admin` teams. To access an application with reverse proxy
 header authentication enabled, the following HTTP headers should be set in the request to the CloudBeaver application:

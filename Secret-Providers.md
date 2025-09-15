@@ -27,7 +27,7 @@ CloudBeaver supports external secret managers to securely store and access crede
 
 > **Note**: If a secret is configured, it takes priority over other authentication settings.
 
-### Configure secret provider
+## Configure secret provider
 
 Before adding a secret provider in CloudBeaver, make sure:
 
@@ -35,7 +35,7 @@ Before adding a secret provider in CloudBeaver, make sure:
 - you have the required permissions
 - secret management is enabled in the server configuration
 
-#### Turn on secret management
+### Turn on secret management
 
 1. Go to **Settings -> Administration -> Server Configuration**
 2. In the **Configuration** section, enable **Secret Management**
@@ -43,13 +43,13 @@ Before adding a secret provider in CloudBeaver, make sure:
 
 Once enabled, a new **Secret Management** tab appears in the interface.
 
-#### Add a secret provider
+### Add a secret provider
 
 1. Open the **Secret Management** tab
 2. Click **+ Add**
 3. Choose a provider from the dropdown list
 
-##### AWS secrets
+#### AWS secrets
 
 1. Fill in the required fields
 
@@ -65,7 +65,7 @@ Once enabled, a new **Secret Management** tab appears in the interface.
 
 2. Click **Create** to save the configuration
 
-##### Vault secrets
+#### Vault secrets
 
 1. Fill in the required fields
 
@@ -83,7 +83,7 @@ Once enabled, a new **Secret Management** tab appears in the interface.
 
 2. Click **Create** to save the configuration
 
-##### CyberArk
+#### CyberArk
 
 1. Fill in the required fields
 
@@ -105,9 +105,9 @@ Once enabled, a new **Secret Management** tab appears in the interface.
 
 2. Click **Create** to save the configuration
 
-### Authentication types
+## Authentication types
 
-#### Username/password authentication
+### Username/password authentication
 
 Use a username and password to authenticate with the Vault server.
 
@@ -116,7 +116,7 @@ Use a username and password to authenticate with the Vault server.
 | **Username** | Username for authentication. |
 | **Password** | Password for authentication. |
 
-#### Token authentication
+### Token authentication
 
 Use an authentication token to access the Vault server.
 
@@ -124,7 +124,7 @@ Use an authentication token to access the Vault server.
 |-----------|------------------------------------------------------------|
 | **Token** | Authentication token required to access the Vault server.  |
 
-#### JWT authentication
+### JWT authentication
 
 Use a JSON Web Token (JWT) for authentication.
 
@@ -134,7 +134,7 @@ Use a JSON Web Token (JWT) for authentication.
 | **Vault JWT Provider ID**  | Identifier for the JWT provider created on the Vault side (`Auth Method` in Vault).                                                                |
 | **Vault Role Claim**       | The value of the role name in the JWT token where the custom role is stored. See the [configuration steps](#configuring-jwt-authentication) below. |
 
-##### Configuring JWT authentication
+#### Configuring JWT authentication
 
 JWT authentication requires an external **Single Sign-On (SSO) provider** (e.g., [Okta](Okta-OpenID-Authentication))  
 because Vault does not generate JWTs internally. It works with any **OpenID Connect (OIDC) provider** that issues JWT tokens. 
@@ -170,7 +170,7 @@ mappings.
 
 > See the [Vault documentation](https://developer.hashicorp.com/vault/docs/auth/jwt) for more details.
 
-### Creating a connection  
+## Creating a connection  
 
 1. Start [creating a connection](Create-Connection)
 2. In the **Create Connection** wizard, go to the **Main** tab, choose a secret provider configuration and enter the

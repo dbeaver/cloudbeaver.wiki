@@ -12,7 +12,7 @@
 This guide helps you quickly deploy CloudBeaver. You’ll launch the server, open the app in your browser, and
 prepare it for database connections.
 
-### Deploy CloudBeaver
+## Deploy CloudBeaver
 
 The easiest way to run CloudBeaver is with Docker Compose:
 
@@ -60,7 +60,7 @@ The easiest way to run CloudBeaver is with Docker Compose:
 
 > **Using the Community Edition?**: See the [CloudBeaver Community deployment instructions](https://github.com/dbeaver/cloudbeaver/wiki/CloudBeaver-Community-deployment-from-docker-image) in the GitHub wiki.
 
-### Create a new connection
+## Create a new connection
 
 1. Click the `+` button in the top menu and select **New Connection**.
 2. Choose a driver.
@@ -71,7 +71,7 @@ The easiest way to run CloudBeaver is with Docker Compose:
 4. Click **Test** to check the connection (optional).
 5. Click **Create**.
 
-### Resources for database operations
+## Resources for database operations
 
 - **[Interface overview](CloudBeaver-overview)** <br>Overview of CloudBeaver's web interface.
 
@@ -91,7 +91,7 @@ The easiest way to run CloudBeaver is with Docker Compose:
 
 - **[Use AI](AI-Smart-Assistance)** <br>AI features for database tasks.
 
-### Additional resources
+## Additional resources
 
 - **[DBeaver Blog](https://dbeaver.com/blog/)** <br>News and updates from the CloudBeaver team.
 

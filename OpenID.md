@@ -3,14 +3,11 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration steps](#configuration-steps)
   - [Enabling OpenID Authentication](#enabling-openid-authentication)
   - [Adding an Identity Provider](#adding-an-identity-provider)
   - [Logging in](#logging-in)
 <!-- END doctoc -->
-
-### Overview
 
 OpenID is an authentication protocol that allows users to authenticate by leveraging their existing
 identities from an OpenID provider. OpenID is designed for integration with third-party services, making all Identity
@@ -20,9 +17,9 @@ utilized through OpenID, the protocol is particularly beneficial for custom, spe
 For more comprehensive details on this authentication method, you can refer to
 the [official site](https://openid.net/developers/how-connect-works/).
 
-### Configuration steps
+## Configuration steps
 
-#### Enabling OpenID Authentication
+### Enabling OpenID Authentication
 
 1. As an administrator, go to **Settings -> Server Configuration**.
 
@@ -32,7 +29,7 @@ the [official site](https://openid.net/developers/how-connect-works/).
 
 3. Save the changes.
 
-#### Adding an Identity Provider
+### Adding an Identity Provider
 
 1. As an administrator, navigate to **Settings -> Identity Providers**.
 
@@ -71,7 +68,7 @@ the [official site](https://openid.net/developers/how-connect-works/).
 
 6. **Update Redirect URIs in your service**.
 
-#### Logging in
+### Logging in
 
 1. With the OpenID configuration now established, proceed to the login screen.
 

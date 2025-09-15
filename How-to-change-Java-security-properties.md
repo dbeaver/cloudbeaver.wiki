@@ -2,12 +2,9 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Steps to override Java security properties](#steps-to-override-java-security-properties)
 <!-- END doctoc -->
 
-
-### Overview
 
 Java security settings can be customized by overriding the default security properties. This is useful when enabling
 legacy protocols (e.g., TLS 1.0), modifying cryptographic algorithms, or adjusting security policies.
@@ -16,7 +13,7 @@ legacy protocols (e.g., TLS 1.0), modifying cryptographic algorithms, or adjusti
 > vulnerabilities. Only do this if required for compatibility with legacy systems, and consider upgrading your security
 > infrastructure instead.
 
-### Steps to override Java security properties
+## Steps to override Java security properties
 
 1. Create a new file, e.g., `java_custom.secure.properties`, to override default security settings.
 

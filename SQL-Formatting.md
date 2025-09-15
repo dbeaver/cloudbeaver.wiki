@@ -2,12 +2,9 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Formatting SQL scripts](#formatting-sql-scripts)
 - [Commenting SQL lines](#commenting-sql-lines)
 <!-- END doctoc -->
 
-
-### Formatting SQL scripts
 
 To format SQL text:
 
@@ -17,7 +14,7 @@ To format SQL text:
 
     ![](images/sql_editor/formatting/sql-formatting.png)
 
-### Commenting SQL lines
+## Commenting SQL lines
 
 To manage comments in SQL scripts:
 

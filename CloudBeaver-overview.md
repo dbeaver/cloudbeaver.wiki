@@ -2,15 +2,12 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Toolbar](#toolbar)
-  - [Views](#views)
-  - [Editors](#editors)
-    - [Managing Views and Editors](#managing-views-and-editors)
+- [Toolbar](#toolbar)
+- [Views](#views)
+- [Editors](#editors)
+- [Managing Views and Editors](#managing-views-and-editors)
 <!-- END doctoc -->
 
-
-### Overview
 
 The CloudBeaver window contains a **Toolbar** and a workspace with one or more **Views** and **Editors**:
 
@@ -19,7 +16,7 @@ The CloudBeaver window contains a **Toolbar** and a workspace with one or more *
 > **Tip**: For a practical demonstration of CloudBeaver's capabilities, please refer to our demo server. For more
 > information, see [Demo Server](Demo-Server).
 
-#### Toolbar
+## Toolbar
 
 The **Toolbar** may contain the following menus and buttons:
 
@@ -40,7 +37,7 @@ The **Toolbar** may contain the following menus and buttons:
 As an administrator, you can customize the menu bar. To do this, navigate to **Settings -> Administration ->
 Server Configuration** tab.
 
-#### Views
+## Views
 
 The **Views** in the workspace are designed to display data and provide navigation and may contain the following
 buttons:
@@ -56,7 +53,7 @@ from the list.
 
 > **Note**: The availability of these buttons depends on the version of CloudBeaver you are using.
 
-#### Editors
+## Editors
 
 The **Editors** within the workspace are interactive windows that allow you to directly work with data and SQL queries.
 
@@ -66,7 +63,7 @@ The **Editors** within the workspace are interactive windows that allow you to d
 To open these **Editors**, navigate through the Database Navigator to the desired database object or use **SQL Editor** 
 button in the **Toolbar**.
 
-##### Managing Views and Editors
+## Managing Views and Editors
 
 All **Editors** have the following menu buttons. To access them, click on the three dots under the 
 corresponding tab.

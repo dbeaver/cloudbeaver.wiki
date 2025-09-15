@@ -10,7 +10,7 @@
 To connect [Tableau](https://www.tableau.com/) to a database via the [DBeaver Proxy Driver](DBeaver-Proxy-driver),
 follow these steps:
 
-#### Prerequisites
+## Prerequisites
 
 Before you start, ensure you have:
 
@@ -19,7 +19,7 @@ Before you start, ensure you have:
 - DBeaver Proxy Driver enabled on your CloudBeaver server.
 - An API access token generated. See [Token generation](Generate-API-access-token) for details.
 
-#### Steps
+## Steps
 
 1. In Tableau’s main menu, go to **To a Server -> More**.
 2. In the window that opens, select **Other Databases (JDBC)**.

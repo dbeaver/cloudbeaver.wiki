@@ -2,16 +2,13 @@
 <!-- META products: [EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Required permissions](#required-permissions)
 <!-- END doctoc -->
 
 
-### Overview
-
 To use CloudBeaver with Azure, certain permissions are required for different actions. Below is a summary of the necessary permissions and their purposes.
 
-### Required permissions
+## Required permissions
 
 | Action                                          | Permission                                                                                           | Description                                                                                                               |
 |-------------------------------------------------|------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|

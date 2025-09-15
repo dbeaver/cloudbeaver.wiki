@@ -2,19 +2,16 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Available tools](#available-tools)
 <!-- END doctoc -->
 
-
-### Overview
 
 The Database Navigator's Settings menu lets you customize and improve your navigation. To open it, click
 **Settings** button in the upper-left corner of the [Database Navigator](Database-Navigator).
 
 ![navigator_settings_button](images/navigator_settings_menu/navigator_settings_button.png)
 
-### Available tools
+## Available tools
 
 The Settings menu includes the following options:
 

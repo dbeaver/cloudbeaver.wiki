@@ -23,12 +23,12 @@ It is useful for:
 
 > See the [Tableau connection example](Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver).
 
-### Download
+## Download
 
 The DBeaver Proxy Driver repository is available on [GitHub](https://github.com/dbeaver/jdbc-driver-upd). You can
 download the latest version on the [releases page](https://github.com/dbeaver/jdbc-driver-upd/releases).
 
-### Set up DBeaver Proxy Driver
+## Set up DBeaver Proxy Driver
 
 1. [Download](#download) the driver.
 2. Add the driver to your tool. You can configure the Proxy Driver in any JDBC-compatible tool by adding the `jar` files
@@ -37,11 +37,11 @@ download the latest version on the [releases page](https://github.com/dbeaver/jd
    Driver**.
 5. Generate an API access token. See [Token generation](Generate-API-access-token) for details.
 
-#### Connecting to the database
+### Connecting to the database
 
 To establish a connection, specify the following parameters:
 
-##### JDBC URL
+#### JDBC URL
 
 JDBC URLs for the DBeaver Proxy Driver follow this format:
 
@@ -61,7 +61,7 @@ Where:
 > To find the connection ID or name, right-click your database in [**Database Navigator**](Database-Navigator),
 > select **Open**, and view the **ID** and **Name** in the opened window.
 
-##### Properties  
+#### Properties  
 
 **API token authentication:**:
 
@@ -74,11 +74,11 @@ Where:
 
 > **Note**: Database-specific driver properties appear only after establishing a connection. 
 
-##### Driver class name
+#### Driver class name
 
 Use the following driver class name - `com.dbeaver.jdbc.upd.driver.UPDDriver`.
 
-### Limitations
+## Limitations
 
 Currently, the driver supports only basic queries and database operations. It does not yet support:  
 

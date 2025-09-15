@@ -2,10 +2,9 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Introduction](#introduction)
-  - [Prerequisites](#prerequisites)
-    - [Install prerequisites on Ubuntu](#install-prerequisites-on-ubuntu)
-    - [Install prerequisites on Windows](#install-prerequisites-on-windows)
+- [Prerequisites](#prerequisites)
+  - [Install prerequisites on Ubuntu](#install-prerequisites-on-ubuntu)
+  - [Install prerequisites on Windows](#install-prerequisites-on-windows)
 - [Build and deploy](#build-and-deploy)
 - [Running server](#running-server)
 - [Running Frontend in Dev mode](#running-frontend-in-dev-mode)
@@ -14,8 +13,6 @@
   - [Developing in VSCode](#developing-in-vscode)
 <!-- END doctoc -->
 
-
-### Introduction
 
 CloudBeaver is a web server which provides a rich web interface.  
 It consists of two parts:
@@ -28,7 +25,7 @@ This build process is relatively complicated (and also consists of two parts).
 > **Tip**: For a practical demonstration of CloudBeaver Enterprise Edition's capabilities, please refer to our demo
 > server. For more information, see [Demo Server](Demo-Server).
 
-#### Prerequisites
+## Prerequisites
 
 - [Java 21](https://adoptium.net/).
 - [Apache Maven (3.9.0+)](https://maven.apache.org/download.cgi).
@@ -39,7 +36,7 @@ This build process is relatively complicated (and also consists of two parts).
 > **Important:** CloudBeaver includes OpenJDK, which is an open-source version of Java. This means you do not need to
 > purchase a separate Java license to use CloudBeaver.
 
-##### Install prerequisites on Ubuntu
+### Install prerequisites on Ubuntu
 
 Add Node.js and Yarn repositories:
 
@@ -56,7 +53,7 @@ sudo apt update
 sudo apt install openjdk-21-jdk maven yarn nodejs npm
 ```
 
-##### Install prerequisites on Windows
+### Install prerequisites on Windows
 
 - Install [Java 21](https://adoptium.net/).
 - Download and extract [Maven](https://maven.apache.org/download.cgi), then add its `bin` folder to the system PATH.
@@ -65,7 +62,7 @@ sudo apt install openjdk-21-jdk maven yarn nodejs npm
 
 > **Tip**: You can check your installed versions with `java -version`, `mvn -v`, `node -v`, `npm -v`, and `yarn -v`.
 
-### Build and deploy
+## Build and deploy
 
 ```bash
 git clone https://github.com/dbeaver/cloudbeaver.git
@@ -75,7 +72,7 @@ cd cloudbeaver/deploy
 
 The final artifacts can be found in `deploy/cloudbeaver`.
 
-### Running server
+## Running server
 
 ```bash
 cd cloudbeaver
@@ -88,9 +85,9 @@ You can configure [Nginx](Proxy-Configuration#nginx-configuration-in-cloudbeaver
 You must be in the server root directory to run it. If you need to run it from some other directory, then you can set
 the environment variable `CLOUDBEAVER_HOME` to the server root directory.
 
-### Running Frontend in Dev mode
+## Running Frontend in Dev mode
 
-#### Prerequisites
+### Prerequisites
 
 - **Ensure you have the correct Node.js version**  
   We recommend using the latest LTS (Long-Term Support) version. Check the official Node.js website: [https://nodejs.org/](https://nodejs.org/)  
@@ -108,7 +105,7 @@ the environment variable `CLOUDBEAVER_HOME` to the server root directory.
 
 More about Corepack: [https://yarnpkg.com/corepack](https://yarnpkg.com/corepack)
 
-#### Installation Steps
+### Installation Steps
 
 1. **Build the Backend Server**.
 
@@ -183,7 +180,7 @@ More about Corepack: [https://yarnpkg.com/corepack](https://yarnpkg.com/corepack
      > You should see a message with URL of your running dev server like below
      > ➜ Local: [http://localhost:8080/](http://localhost:8080/)
 
-#### Developing in VSCode
+### Developing in VSCode
 
 VSCode offers dedicated tasks to streamline development with our project, making it the recommended environment for
 working on the CloudBeaver Frontend.

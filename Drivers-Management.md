@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Driver Manager](#driver-manager)
   - [Create a custom driver](#create-a-custom-driver)
     - [Upload binary files](#upload-binary-files)
@@ -21,8 +20,6 @@
     - [Configuration lines](#configuration-lines)
 <!-- END doctoc -->
 
-### Overview
-
 CloudBeaver includes a selection of built-in drivers, but not all are preloaded with `.jar` files. This keeps the installation lightweight while allowing you to manage drivers as needed.  
 
 You can:
@@ -32,18 +29,18 @@ You can:
 
 > **Important**: Only an administrator can perform these actions.
 
-### Driver Manager
+## Driver Manager
 
 To begin adding a new driver, navigate to **Administration -> Driver Management**.
 
-#### Create a custom driver
+### Create a custom driver
 
 1. Click **Add** to start adding a new driver.
 2. In the form, select a driver from the **Driver Type** dropdown menu.
 3. Fill in the necessary fields. For more details, see [Driver parameters](#driver-parameters).
 4. Click **Create** to save the driver.
 
-##### Upload binary files
+#### Upload binary files
 
 After creating the driver, upload binary files:
 
@@ -57,7 +54,7 @@ After creating the driver, upload binary files:
 
 ![](images/drivers_management/driver-libraries.png)
 
-##### Generic driver
+#### Generic driver
 
 The **Generic** driver allows you to connect to databases that do not have a predefined JDBC driver. It works with any
 database that supports JDBC, giving you control to manually load the required JDBC library.
@@ -66,14 +63,14 @@ This driver is useful for connecting to custom or uncommon databases. It ensures
 parameters, but you must ensure that the JDBC driver you provide is fully compatible with the database to avoid issues
 with connections or queries.
 
-##### URL template
+#### URL template
 
 JDBC drivers use URLs to connect to databases, similar to web URLs. These URLs typically follow the
 format `jdbc:vendor:host:port/database`. 
 
 > **Example**: PostgreSQL database might use `jdbc:postgresql:localhost:5432/postgres`.
 
-#### Download binary files
+### Download binary files
 
 If the required driver exists in the **Driver Management** list but its libraries haven’t been installed, you can
 download them.
@@ -86,7 +83,7 @@ download them.
 6. Click **Save**.
 7. [Create a connection](Create-Connection).
 
-#### Edit an existing driver
+### Edit an existing driver
 
 1. Open the required driver in **Administration -> Driver Management**.
 2. Update the necessary fields. For more details, see [Driver parameters](#driver-parameters).
@@ -101,7 +98,7 @@ download them.
 
 ![](images/drivers_management/driver-editing.png)
 
-##### Restore default driver settings
+#### Restore default driver settings
 
 To reset a driver to its original settings:  
 
@@ -110,7 +107,7 @@ To reset a driver to its original settings:
 
 > **Note**: This option is only available for built-in drivers. Custom drivers cannot be restored to default.
 
-#### Delete an existing driver
+### Delete an existing driver
 
 > **Note**: This action removes only the driver reference from the configuration file. To delete the driver file itself,
 > go to your [workspace](Workspace-Location) and remove it manually.
@@ -123,7 +120,7 @@ To reset a driver to its original settings:
 > **Tip**: Instead of deleting a driver, you can disable it in the **Server Configuration** tab. For more details,
 > see [Server configuration administration](Server-configuration-administration#disabled-drivers).
 
-#### Filtering drivers
+### Filtering drivers
 
 You can filter drivers using three options:
 
@@ -135,7 +132,7 @@ To access filter options, click the filter button:
 
 ![](images/drivers_management/drivers-filters.png)
 
-#### Driver parameters
+### Driver parameters
 
 | Parameter            | Description                                                                                                                                                                                                                                                                                  |
 |----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -149,7 +146,7 @@ To access filter options, click the filter button:
 
 <!-- PRO versions: [EE] start -->
 
-### Adding a new driver through server configuration
+## Adding a new driver through server configuration
 
 This section provides detailed instructions on how to add a new database driver through server configuration.
 
@@ -157,7 +154,7 @@ This section provides detailed instructions on how to add a new database driver 
 > code to include your driver, rebuild the project, and then create a new Docker image using the Docker packager. Changes
 > cannot be made directly in the Docker container.
 
-#### Driver dependencies
+### Driver dependencies
 
 > **Note**: These operations require server access and should be performed by users with appropriate permissions.
 
@@ -203,14 +200,14 @@ PostgreSQL driver configuration example:
 </project>
 ```
 
-#### Registering the new driver in the server
+### Registering the new driver in the server
 
 To make the new driver available within the CloudBeaver platform, perform the following steps:
 
 1. Open the file `server/bundles/io.cloudbeaver.resources.drivers.base/plugin.xml`.
 2. Copy an existing driver configuration and adjust it for the new driver.
 
-##### Configuration lines
+#### Configuration lines
 
 - **Resource Definition:**
   ```xml

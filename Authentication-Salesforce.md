@@ -1,20 +1,16 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
-
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Password authentication](#password-authentication)
 - [OAuth authentication](#oauth-authentication)
 <!-- END doctoc -->
 
-### Overview
-
 CloudBeaver is fully compatible with the Salesforce password and OAuth authentication methods, offering you a
 secure ways to access your Salesforce databases.
 
-### Password authentication
+## Password authentication
 
 Here are the steps to configure Salesforce authentication:
 
@@ -34,7 +30,7 @@ Here are the steps to configure Salesforce authentication:
 
     ![](images/auth_methods/Salesforce/salesforce-password-authentication.png)
 
-### OAuth authentication
+## OAuth authentication
 
 Follow these steps to configure Salesforce OAuth authentication:
 

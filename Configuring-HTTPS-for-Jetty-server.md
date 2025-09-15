@@ -2,19 +2,16 @@
 <!-- META products: [CE, EE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration steps](#configuration-steps)
 <!-- END doctoc -->
 
-
-### Overview
 
 This guide walks you through creating and configuring SSL certificates, setting up Jetty server configuration, and
 running your application with SSL enabled.
 
 > **Important**: You must replace `{...}` blocks with your own values.
 
-### Configuration steps
+## Configuration steps
 
 1. Open the terminal and navigate to the workspace directory
 

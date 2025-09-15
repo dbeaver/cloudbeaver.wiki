@@ -2,7 +2,6 @@
 <!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Prerequisites](#prerequisites)
 - [Deployment](#deployment)
   - [Select the CloudBeaver Community image](#select-the-cloudbeaver-community-image)
@@ -11,26 +10,24 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 This guide explains how to deploy CloudBeaver Community on Microsoft Azure using the Azure Portal.
 
-### Prerequisites
+## Prerequisites
 
 Before you begin, ensure you have a **Microsoft Azure account** for accessing Azure services.
 
 > **Tip**: If you don’t have an Azure account, sign up on
 > the [Azure signup page](https://azure.microsoft.com/en-us/free/).
 
-### Deployment
+## Deployment
 
-#### Select the CloudBeaver Community image
+### Select the CloudBeaver Community image
 
 1. Log in to the [Azure Portal](https://portal.azure.com/) and search for **Community images** in the search bar.
 2. In the search bar on the left side under **Community images**, enter `cloudbeaver-ce`. Select the image for your
    region from the list and click **Create VM**.
 
-#### Configure the virtual machine
+### Configure the virtual machine
 
 1. **Project details**:
    - **Subscription**: Choose your Azure subscription.
@@ -51,7 +48,7 @@ Before you begin, ensure you have a **Microsoft Azure account** for accessing Az
 
 6. Begin the initial setup of the CloudBeaver server in your browser.
 
-#### Initial setup
+### Initial setup
 
 1. In your browser, go to `http://<Instance_IP>/`, where `<Instance_IP>` is the public IP address of your instance.
 

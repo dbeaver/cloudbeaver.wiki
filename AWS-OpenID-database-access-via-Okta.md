@@ -3,18 +3,15 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Prerequisites](#prerequisites)
 - [Configuration steps](#configuration-steps)
 <!-- END doctoc -->
-
-### Overview
 
 CloudBeaver allows for database connections through AWS OpenID with Okta authentication. This guide details the process
 for establishing such connections. Please ensure you meet all the prerequisites outlined below before proceeding with
 the configuration steps.
 
-### Prerequisites
+## Prerequisites
 
 - **AWS OpenID Configuration**: An active configuration of AWS OpenID is necessary. This includes a properly set up AWS
   account with OpenID Connect enabled. Additionally, ensure the account has the required permissions to create and
@@ -22,7 +19,7 @@ the configuration steps.
 - **Okta setup**: Access an Okta account with the necessary permissions to configure applications.
 - **CloudBeaver administrative access**: Ensure administrative privileges in CloudBeaver.
 
-### Configuration steps
+## Configuration steps
 
 1. **Create an Application in Okta**:
     - Initiate the process by creating an application in Okta. For detailed steps, consult

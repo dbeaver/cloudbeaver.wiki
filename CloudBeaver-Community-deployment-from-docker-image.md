@@ -2,7 +2,6 @@
 <!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Deploying steps](#deploying-steps)
 - [Update Docker image](#update-docker-image)
 - [Offline deployment](#offline-deployment)
@@ -10,11 +9,9 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 CloudBeaver Community is available for deployment via a Docker image.
 
-### Deploying steps
+## Deploying steps
 
 Follow these steps to deploy CloudBeaver using Docker:
 
@@ -69,7 +66,7 @@ Follow these steps to deploy CloudBeaver using Docker:
     --add-host=host.docker.internal:<your_host_ip>
     ```
 
-### Update Docker image
+## Update Docker image
 
 > **Warning:** Always [backup your workspace](CloudBeaver-Workspace-Backup) before updating. Downgrades are not
 > supported.
@@ -90,7 +87,7 @@ To update using a standalone Docker image:
    docker run --name cloudbeaver -d --restart unless-stopped -p 8978:8978 -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver:latest
    ```
 
-### Offline deployment
+## Offline deployment
 
 If deploying on a server without internet access:
 
@@ -105,7 +102,7 @@ If deploying on a server without internet access:
    ```
 4. Run the container as described above.
 
-### Additional configuration for HTTPS
+## Additional configuration for HTTPS
 
 CloudBeaver uses the Jetty server for web application hosting. If you need to configure HTTPS for secure
 communication, refer to the [Jetty configuration guide](Configuring-HTTPS-for-Jetty-server) for detailed instructions.

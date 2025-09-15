@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Example configuration](#example-configuration)
 - [Configuration properties](#configuration-properties)
   - [Interface](#interface)
@@ -13,13 +12,11 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 This document provides guidelines for configuring core product settings in CloudBeaver. These settings control
 localization, themes, logging, the SQL editor, and more.
 > For more details on configuration, see the [CloudBeaver server configuration](Server-configuration).
 
-### Example configuration
+## Example configuration
 
 The Product settings configuration is located under the `productSettings` section of
 the main server configuration file.
@@ -38,16 +35,16 @@ productSettings: {
 },
 ```
 
-### Configuration properties  
+## Configuration properties  
 
-#### Interface
+### Interface
 
 | Name                             | Environment variable             | Description                         | Allowed values                                   |
 |----------------------------------|----------------------------------|-------------------------------------|--------------------------------------------------|
 | `core.localization.language` | `CLOUDBEAVER_CORE_LOCALIZATION`  | Default language for the interface. | See [Languages](Local-Preferences#interface). |
 | `core.theming.theme`             | `CLOUDBEAVER_CORE_THEMING_THEME` | Default application theme.          | See [Themes](Local-Preferences#interface).    |
 
-#### Log viewer
+### Log viewer
 
 | Name                              | Environment variable                     | Description                                  | Allowed values  |
 |-----------------------------------|------------------------------------------|----------------------------------------------|-----------------|
@@ -57,7 +54,7 @@ productSettings: {
 
 > For details on customizing logging level and pattern, see [Log customization](Log-customization).
 
-#### SQL editor
+### SQL editor
 
 | Name                            | Environment variable                   | Description                                                           | Allowed values  |
 |---------------------------------|----------------------------------------|-----------------------------------------------------------------------|-----------------|
@@ -67,13 +64,13 @@ productSettings: {
 
 > For more details on SQL Editor, see [our documentation](SQL-Editor).
 
-#### SQL proposals
+### SQL proposals
 
 | Name                               | Environment variable                           | Description                                      | Allowed values           |
 |------------------------------------|------------------------------------------------|--------------------------------------------------|--------------------------|
 | `sql.proposals.insert.table.alias` | `CLOUDBEAVER_SQL_PROPOSALS_INSERT_TABLE_ALIAS` | Default alias format for table insert proposals. | `PLAIN`, `SHORT`, `FULL` |
 
-#### Additional product settings
+### Additional product settings
 
 - [Authentication settings](Product-settings-authentication)  
 - [Connection settings](Product-settings-connections)  

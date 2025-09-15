@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Multi Source driver connection](#multi-source-driver-connection)
   - [Open a file from Cloud Storage](#open-a-file-from-cloud-storage)
   - [Create a connection](#create-a-connection)
@@ -13,8 +12,6 @@
   - [Internal database](#internal-database)
   - [Additional features](#additional-features)
 <!-- END doctoc -->
-
-### Overview
 
 This guide explains how to set up and use the **Multi Source** driver in CloudBeaver. This driver allows
 you to work with multiple files of different formats within a single connection, including:
@@ -30,14 +27,14 @@ You can query data from different sources simultaneously, apply filters and sort
 > **Important:** When using the **Multi Source** driver, all connected files are read-only. To make changes,
 > update the original files outside CloudBeaver.
 
-### Multi Source driver connection
+## Multi Source driver connection
 
 This section describes two ways to set up a connection: opening a file from Cloud Storage or creating a connection using
 the wizard.
 
 > **Note**: The connection from Cloud Storage is temporary and will be removed when the session ends.
 
-#### Open a file from Cloud Storage
+### Open a file from Cloud Storage
 
 You can open files directly from your [Cloud Storage](Cloud-Storage). Open **Cloud Storage**, find the file you need,
 and double-click it to create a connection. The connection will appear in the **File databases** folder in [Database Navigator](Database-Navigator).
@@ -45,7 +42,7 @@ and double-click it to create a connection. The connection will appear in the **
 > You'll need to be logged in using the [Identity Provider](Authentication-methods) associated with your Cloud
 > Storage.
 
-#### Create a connection
+### Create a connection
 
 To create a connection
 in CloudBeaver, [use the new connection wizard](Create-Connection#creating-a-new-database-connection),
@@ -68,9 +65,9 @@ select the **Files - Multi Source** driver, and fill the following fields:
 > files. If the folder contains multiple files, CloudBeaver organizes them into schemas based on their directory
 > structure. For more information, see [folder structure](#folder-structure).
 
-### Features and capabilities
+## Features and capabilities
 
-#### Advanced SQL query capabilities
+### Advanced SQL query capabilities
 
 The **Multi Source** driver supports the full range of SQL queries:  
 
@@ -83,7 +80,7 @@ The **Multi Source** driver supports the full range of SQL queries:
 > **Note**: If you want to join data from different files, they must be opened in the same connection. To do this, use a
 > folder path instead of a single file when creating the connection.
 
-#### Folder structure
+### Folder structure
 
 When working with multiple files and folders, CloudBeaver organizes them as follows:  
 
@@ -112,14 +109,14 @@ CloudBeaver will create:
 
 > **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.  
 
-#### Internal database
+### Internal database
 
 When you execute a complex query (such as `WHERE`, `JOIN`, `GROUP BY`, or `ORDER BY`.) on multiple files for the first
 time, the **Multi Source** driver processes the data by importing it into a temporary internal SQLite database.
 
 This internal database stores data temporarily on the server during your session and is cleared when session ends.
 
-#### Additional features
+### Additional features
 
 CloudBeaver provides additional features compatible with **Multi Source** driver, but not exclusive to it:
 

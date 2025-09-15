@@ -10,9 +10,9 @@
 
 We use [CSS Modules](https://github.com/css-modules/css-modules) for styling components.
 
-### Example
+## Example
 
-#### ExampleComponent.tsx
+### ExampleComponent.tsx
 ```jsx title="ExampleComponent.tsx"
 import { useState } from 'react';
 import { useS, s } from '@cloudbeaver/core-blocks';
@@ -49,7 +49,7 @@ function ExampleComponent({ className }) {
 }
 ```
 
-#### ExampleComponent.m.css
+### ExampleComponent.m.css
 ```css title="ExampleComponent.m.css"
 .box {
   border-radius: 3px;

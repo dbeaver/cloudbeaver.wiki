@@ -2,15 +2,12 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Object tree](#object-tree)
 - [Context menu](#context-menu)
 - [Shortcuts](#shortcuts)
 - [Configuring Database Navigator in the configuration file](#configuring-database-navigator-in-the-configuration-file)
 <!-- END doctoc -->
 
-
-### Overview
 
 The Database Navigator is a primary interface component for managing database structures and contents. It is positioned
 on the left-hand side of the application window. Key elements of the Database Navigator
@@ -21,7 +18,7 @@ include the Toolbar, the Settings menu, and a hierarchical Object tree.
 
 ![](images/navigator-view.png)
 
-### Object tree
+## Object tree
 
 The Database Navigator displays a hierarchical tree that includes the following types of objects:
 
@@ -32,7 +29,7 @@ The Database Navigator displays a hierarchical tree that includes the following 
 > **Tip**: You can store Database connections in folders. For more information,
 > see [Database Navigator folders](DB-Navigator-folders).
 
-### Context menu
+## Context menu
 
 To access the context menu for an object, hover your cursor over the object in the Database Navigator and click the
 sandwich button to the right of the object. You can also access the context menu by right-clicking on the object in the
@@ -56,7 +53,7 @@ these items depends on the specific database and object types.
 | **Generate SQL**     | Opens a submenu on which you can select the type of SQL query to generate: `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `MERGE`, DDL. Clicking one of the items (e.g., `INSERT`) generates a relevant query in a separate window. |
 | **Export**           | Opens the Export window for table data export. For more information, see [Data Export](Data-export).                                                                                                                      |
 
-### Shortcuts
+## Shortcuts
 
 | Shortcut                     | Description      |
 |------------------------------|------------------|
@@ -64,7 +61,7 @@ these items depends on the specific database and object types.
 | <kbd>Ctrl + Shift + ,</kbd>  | Link with editor |
 | <kbd>Ctrl + Shift + /</kbd>  | Collapse all     |
 
-### Configuring Database Navigator in the configuration file
+## Configuring Database Navigator in the configuration file
 
 Administrators can customize the Database Navigator settings in the `app.defaultNavigatorSettings` section of the
 configuration file. These settings control the visibility and organization of database objects within the navigator.

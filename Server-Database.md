@@ -3,15 +3,12 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Automated migration from H2 to PostgreSQL](#automated-migration-from-h2-to-postgresql)
   - [Migration conditions](#migration-conditions)
   - [Environment configuration](#environment-configuration)
   - [During migration](#during-migration)
   - [Post-migration](#post-migration)
 <!-- END doctoc -->
-
-### Overview
 
 By default, the H2 database is used as the internal database for the Community, Enterprise, and AWS Editions of
 CloudBeaver. The Team Edition employs PostgreSQL.
@@ -25,7 +22,7 @@ PostgreSQL with minimal intervention required.
 
 > **Warning:** Update only the database login and password. Any other changes will break the migration.
 
-### Automated migration from H2 to PostgreSQL
+## Automated migration from H2 to PostgreSQL
 
 To ensure the automated migration from H2 to PostgreSQL occurs, you need to use the version `24.2.0` or later. This
 migration is necessary for older installations. If it's a new deployment, migration is not required because there is
@@ -33,7 +30,7 @@ no old data and PostgreSQL will be used immediately.
 
 > For deployment details, refer to the repository: [CloudBeaver deploy](https://github.com/dbeaver/cloudbeaver-deploy).
 
-#### Migration conditions
+### Migration conditions
 
 For the migration to be initiated, the following conditions must be met:
 
@@ -43,7 +40,7 @@ For the migration to be initiated, the following conditions must be met:
       manual customization by the administrator.
     - `${workspace}/.data111111/cb.h2v2.dat` is also considered a custom database.
 
-#### Environment configuration
+### Environment configuration
 
 Standard environment values for database connection must be in place:
 
@@ -63,7 +60,7 @@ However, it is advisable to change the PostgreSQL username and password for secu
 - `CLOUDBEAVER_DB_USER=postgres`
 - `CLOUDBEAVER_DB_PASSWORD=StR0NgP2s`
 
-#### During migration
+### During migration
 
 - The application will not be accessible, and an error message will be displayed across the screen to prevent any
   operations that might disrupt the process.
@@ -72,7 +69,7 @@ However, it is advisable to change the PostgreSQL username and password for secu
 - If the QM has a substantial amount of data, the migration might take an extended period, during which it is advised
   not to turn off the server.
 
-#### Post-migration
+### Post-migration
 
 - Once migration is successful, the old databases are backed up and are not directly accessible; they will be stored
   with new names in their original locations.

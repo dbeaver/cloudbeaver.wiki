@@ -2,12 +2,9 @@
 <!-- META products: [CE, EE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [How it works](#how-it-works)
 <!-- END doctoc -->
 
-
-### Overview 
 
 We are using [React Suspense](https://17.reactjs.org/docs/concurrent-mode-suspense.html) for data loading. (It's part of [Concurrent Mode](https://17.reactjs.org/docs/concurrent-mode-intro.html))
 
@@ -35,7 +32,7 @@ export const ExtendedDDLViewerTabPanel: NavNodeTransformViewComponent = observer
 2. when we access `extendedDDLResource.data` and `connectionDialectResource.data` it triggers `suspense` API
 3. `<Loader suspense>` used in `TabPanel` will display loading states
 
-### How it works
+## How it works
 
 `useResource` will load data and track resource outdating. It's returning state with data and `isLoading`, `isLoaded`, `isOutdated`, `tryGetData`<br/>
 `tryGetData` is equivalent to `data` but it will not trigger `suspense` API and can be used to track loading states manually<br/>

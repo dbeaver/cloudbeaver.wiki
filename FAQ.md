@@ -12,7 +12,7 @@
 <!-- END doctoc -->
 
 
-### How to check driver version
+## How to check driver version
 
 The easiest way to check your driver version:
 
@@ -21,7 +21,7 @@ The easiest way to check your driver version:
 3. In the window that opens, click **Test**.
 4. In the summary pop-up, check the **Client version**-that’s your driver.
 
-### How to update driver version
+## How to update driver version
 
 To update a driver version:
 
@@ -40,15 +40,15 @@ To update a driver version:
 > **Note**: In the Community edition, you can update drivers only on the server.  
 > For details, see [Driver Management](Drivers-Management#adding-a-new-driver-through-server-configuration).
 
-### How to get logs
+## How to get logs
 
 To check logs for errors or connection issues, use one of the methods below.
 
-#### In the UI
+### In the UI
 
 Go to **Tools → [Log Viewer](Log-Viewer)**
 
-#### In Docker
+### In Docker
 
 ```sh
 docker compose ps  # find service name
@@ -57,7 +57,7 @@ docker logs <container_name> > container.log 2>&1
 
 > **Tip**: If the server won’t start after an update, run `docker compose ps -a` to list all containers, including stopped ones.
 
-#### In Kubernetes
+### In Kubernetes
 
 ```sh
 kubectl get pods  # list all pods
@@ -69,7 +69,7 @@ kubectl logs <pod_name> > pod.log 2>&1
 > - Add `-n <namespace>` if your pods run in a custom namespace
 > - Use `kubectl logs <pod_name> -c <container_name>` if the pod has multiple containers
 
-#### In CloudBeaver AWS
+### In CloudBeaver AWS
 
 If you deployed CloudBeaver on AWS, you can access logs through the AWS Console:
 

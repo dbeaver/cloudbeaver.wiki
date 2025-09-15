@@ -3,11 +3,8 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Capabilities](#capabilities)
 <!-- END doctoc -->
-
-### Overview
 
 CloudBeaver stores all executed queries in the internal database. You can view all your queries in the Query History.
 > For more information on an internal database, see [Server Database](Server-Database).
@@ -35,7 +32,7 @@ The following table describes each field in the **Query History**:
 > **Tip**: You can access the internal database with all queries from **Query History**. For more details,
 > see [How to access query history database](How-to-access-query-history-database).
 
-### Capabilities
+## Capabilities
 
 The Query History offers several features to enhance usability:
 

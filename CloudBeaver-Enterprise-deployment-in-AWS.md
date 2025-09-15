@@ -3,7 +3,6 @@
 > **Note**: This deployment method is available in the [Enterprise](CloudBeaver-Enterprise) edition only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Prerequisites](#prerequisites)
 - [Access the AMI catalog](#access-the-ami-catalog)
 - [Launch your instance](#launch-your-instance)
@@ -13,16 +12,14 @@
 - [Domain setup](#domain-setup)
 <!-- END doctoc -->
 
-### Overview
-
 CloudBeaver Enterprise can be deployed on AWS using a preconfigured Amazon Machine Image (AMI).
 
-### Prerequisites
+## Prerequisites
 
 Before you start, ensure you have an **AWS account**. If you don’t have one, you can create it on
 the [AWS signup page](https://aws.amazon.com/resources/create-account/?p=ft&z=subnav&loc=4).
 
-### Access the AMI catalog
+## Access the AMI catalog
 
 1. Log in to your AWS account and go to the **EC2 Dashboard**.
 2. From the left-hand menu, select **AMI Catalog** under **Images**.
@@ -32,7 +29,7 @@ the [AWS signup page](https://aws.amazon.com/resources/create-account/?p=ft&z=su
    
     > **Tip**: Choose the most up-to-date version to get the latest features.
 
-### Launch your instance
+## Launch your instance
 
 1. After selecting the AMI, click **Launch Instance with AMI**.
 2. Choose an **Instance Type** that meets the minimum requirements:
@@ -40,7 +37,7 @@ the [AWS signup page](https://aws.amazon.com/resources/create-account/?p=ft&z=su
     - 4 GB RAM
     - 100 GB SSD storage (recommended)
 
-### Security group setup
+## Security group setup
 
 1. During instance configuration, set up your **security group**:
     - For security reasons, it’s recommended **not to make the instance publicly accessible**.
@@ -52,7 +49,7 @@ the [AWS signup page](https://aws.amazon.com/resources/create-account/?p=ft&z=su
 > **Tip**: Learn more about AWS security group best practices in
 > the [AWS Security Groups documentation](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html).
 
-### Review and launch
+## Review and launch
 
 1. After configuring all the settings, review your instance details.
 2. (Optional) Select or create a
@@ -62,13 +59,13 @@ the [AWS signup page](https://aws.amazon.com/resources/create-account/?p=ft&z=su
 4. Once the instance launches, monitor its status in the EC2 dashboard.
 5. Begin the initial setup of the CloudBeaver.
 
-### Initial setup
+## Initial setup
 
 1. In your browser, go to `http://<Instance_IP>/`, where `<Instance_IP>` is the public IP address of your instance.
 
 2. You’ll be redirected to CloudBeaver’s initial configuration wizard to complete the setup.
 
-### Domain setup
+## Domain setup
 
 After the initial setup, you can configure the domain.
 

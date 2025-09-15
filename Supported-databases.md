@@ -2,13 +2,10 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Relational databases](#relational-databases)
 - [NoSQL databases](#nosql-databases)
 <!-- END doctoc -->
 
-
-### Overview
 
 CloudBeaver supports a wide range of databases, including relational, NoSQL, and embedded, providing easy integration with different systems and business needs.
 
@@ -16,7 +13,7 @@ CloudBeaver supports a wide range of databases, including relational, NoSQL, and
 > need, contact your server administrator. For instructions on adding new database drivers, refer
 > to [the instruction](Drivers-Management).
 
-### Relational databases
+## Relational databases
 - Apache Kyuubi
 - ClickHouse
 - Db2 iSeries/AS 400 for IBM i
@@ -118,7 +115,7 @@ databases for broader compatibility:
 - Yellowbrick
 - YugabyteDB
 
-### NoSQL databases
+## NoSQL databases
 - Apache Drill
 - Apache Hive
 - Apache Ignite

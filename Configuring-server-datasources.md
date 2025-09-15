@@ -2,12 +2,9 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Datasources configuration file](#datasources-configuration-file)
 <!-- END doctoc -->
 
-
-### Overview
 
 This article explains how to set up and manage pre-configured database connections for the CloudBeaver server. These
 connections are defined by the administrator and stored on the server, making them unmodifiable by end users. Users can
@@ -16,7 +13,7 @@ their username and password to access the datasource; no other parameters are ne
 
 > For information about server and workspace configuration, see [Server configuration](Server-configuration).
 
-### Datasources configuration file
+## Datasources configuration file
 
 All project-level configurations are located in the `${CLOUDBEAVER_WORKSPACE}/GlobalConfiguration/.dbeaver` folder. The
 datasources themselves are defined within the `data-sources.json` file.

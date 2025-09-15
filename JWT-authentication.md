@@ -3,13 +3,10 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration steps](#configuration-steps)
   - [Step 1: Enabling JWT authentication](#step-1--enabling-jwt-authentication)
   - [Step 2: Create JWT](#step-2--create-jwt)
 <!-- END doctoc -->
-
-### Overview
 
 In CloudBeaver, you can use JWT (JSON Web Tokens) authentication to securely exchange claims between
 the client and the server. This method allows you to authenticate using JWTs, which the server validates to grant access
@@ -17,9 +14,9 @@ to its resources. This article outlines the basic settings necessary for JWT aut
 
 > For more information on JWT standards, see [JWT official documentation](https://datatracker.ietf.org/doc/html/rfc7519)
 
-### Configuration steps
+## Configuration steps
 
-#### Step 1: Enabling JWT authentication
+### Step 1: Enabling JWT authentication
 
 1. As an administrator, navigate to the **Settings -> Server configuration**.
 
@@ -29,7 +26,7 @@ to its resources. This article outlines the basic settings necessary for JWT aut
 
 3. Save changes.
 
-#### Step 2: Create JWT
+### Step 2: Create JWT
 
 1. Create the payload of your JWT. Use the template below and modify its values according to your needs:
 
@@ -53,7 +50,7 @@ to its resources. This article outlines the basic settings necessary for JWT aut
 
     ![](images/authentication/jwt/jwt-generation.png)
 
-#### Step 3: Adding an Identity Provider
+### Step 3: Adding an Identity Provider
 
 1. As an administrator, navigate to **Settings -> Identity Providers**.
 
@@ -90,7 +87,7 @@ to its resources. This article outlines the basic settings necessary for JWT aut
 
 4. Click on the **Create** button.
 
-#### Step 4: Insert JWT in browser cookies
+### Step 4: Insert JWT in browser cookies
 
 You need to insert the JWT into your browser cookies at this step. Below is a straightforward method to achieve this:
 
@@ -107,7 +104,7 @@ You need to insert the JWT into your browser cookies at this step. Below is a st
 
 4. After inputting your cookie's name and value, save the changes.
 
-#### Step 5: Logging in
+### Step 5: Logging in
 
 By entering the JWT token into the cookie, users can automatically authenticate upon visiting the CloudBeaver login
 page. This method eliminates the need for refreshing the page or manually logging in each time, providing

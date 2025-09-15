@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web search.exclude=true -->
 <!-- META products: [EE] -->
 <!-- START doctoc -->
 <!-- END doctoc -->

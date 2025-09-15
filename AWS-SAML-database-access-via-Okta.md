@@ -3,18 +3,15 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Prerequisites](#prerequisites)
 - [Configuration Steps](#configuration-steps)
 <!-- END doctoc -->
-
-### Overview
 
 CloudBeaver allows for database connections through AWS SAML with Okta authentication. This guide details the process
 for establishing such connections. Please ensure you meet all the prerequisites outlined below before proceeding with
 the configuration steps.
 
-### Prerequisites
+## Prerequisites
 
 * **AWS IAM Configuration**: An active configuration of AWS IAM is necessary. This includes a properly set up AWS
   account with IAM Connect enabled. Additionally, ensure the account has the required permissions to create and
@@ -25,7 +22,7 @@ the configuration steps.
 For this type of authentication, proxy access keys and secret keys are not required. This means there is no need to
 generate static keys in AWS.
 
-### Configuration Steps
+## Configuration Steps
 
 1. **Log in to CloudBeaver as an Administrator**.
 

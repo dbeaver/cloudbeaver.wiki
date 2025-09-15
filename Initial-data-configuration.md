@@ -2,20 +2,17 @@
 <!-- META products: [CE, EE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Example configuration](#example-configuration)
 - [Configuration properties](#configuration-properties)
 <!-- END doctoc -->
 
-
-### Overview
 
 This document provides guidelines for configuring details about administrator credentials and
 predefined [teams](Teams#predefined-team-types) in the CloudBeaver, including their IDs, names, descriptions, and
 assigned permissions.
 > For more details on configuration, see the [CloudBeaver server configuration](Server-configuration).
 
-### Example configuration
+## Example configuration
 
 The path to the initial data configuration file is specified in the `server.database.initialDataConfiguration` section
 of the main server configuration file.
@@ -43,7 +40,7 @@ of the main server configuration file.
 }
 ```
 
-### Configuration properties
+## Configuration properties
 
 | Name             | Description                                                                                                                        |
 |------------------|------------------------------------------------------------------------------------------------------------------------------------|

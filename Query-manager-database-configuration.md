@@ -2,20 +2,17 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Example configuration](#example-configuration)
 - [Configuration properties](#configuration-properties)
 <!-- END doctoc -->
 
-
-### Overview
 
 This document provides guidelines for configuring the Query Manager database in CloudBeaver.
 
 > For more information on Query Manager, see [Query Manager](Query-Manager).
 > For more details on configuration, see the [CloudBeaver server configuration](Server-configuration).
 
-### Example configuration
+## Example configuration
 
 The Query Manager database configuration is located under the `qm` section of
 the main server configuration file.
@@ -37,7 +34,7 @@ qm: {
 }
 ```
 
-### Configuration properties
+## Configuration properties
 
 | Name                 | Environment variable                     | Description                                                      |
 |----------------------|------------------------------------------|------------------------------------------------------------------|

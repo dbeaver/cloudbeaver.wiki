@@ -2,7 +2,6 @@
 <!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [What types of new features are acceptable](#what-types-of-new-features-are-acceptable)
 - [Can I fix a bug by myself](#can-i-fix-a-bug-by-myself)
 - [Create pull request](#create-pull-request)
@@ -13,12 +12,10 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 This document provides guidelines for contributing to the CloudBeaver repository. It outlines the procedures for
 creating pull requests, fixing bugs, and maintaining consistency in code style within our codebase.
 
-### What types of new features are acceptable
+## What types of new features are acceptable
 
 Generally, you can suggest any feature you think is useful for the database management tool. However, we usually do not
 implement features that are too specific to your development process or specific to your internal company processes.
@@ -37,7 +34,7 @@ You can find code examples of all these features in our [codebase](https://githu
 > the [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview),
 > or [Team](https://dbeaver.com/dbeaver-team-edition) Editions, we may not merge it into the Community Edition.
 
-### Can I fix a bug by myself
+## Can I fix a bug by myself
 
 If you identify a bug on our [board](https://github.com/dbeaver/cloudbeaver/issues) that needs fixing and it is not
 scheduled for the nearest milestone, you are welcome to attempt fixing it yourself. It is a good idea to ask in the
@@ -47,7 +44,7 @@ If you decide to fix the bug and submit a pull request (refer to the [guidelines
 will review it and provide feedback if necessary. If the PR is merged, the fix will be included in the next release of
 the CloudBeaver Community Edition.
 
-### Create pull request
+## Create pull request
 
 Before creating a pull request, you should first create a ticket in our issue tracker. Leave a comment indicating that
 you intend to implement the feature or fix the bug yourself. Once the CloudBeaver development or QA team has responded to
@@ -67,14 +64,14 @@ for this process. Generally, you will need to:
 > You may make any number of commits. We typically perform a squash merge before integrating changes into the main
 > repository.
 
-#### Pull request guidelines
+### Pull request guidelines
 
 - Please avoid creating multiple pull requests for a single issue.
 - Provide a detailed description of the affected functionality.
 - Avoid force-pushing commits in the PR branch, as this makes reading the commit history more difficult.
 - If the UI is affected, it is recommended to provide screenshots or a video demonstrating the changes made.
 
-#### Code guidelines
+### Code guidelines
 
 The main rule is to use the same code style already applied in a particular source file.
 
@@ -100,7 +97,7 @@ The main rule is to use the same code style already applied in a particular sour
 | [Develop in Eclipse](Develop-in-Eclipse)                           | Instructions for working in Eclipse.             |
 | [Develop in VS Code](Develop-in-VS-Code)                           | Instructions for working in Visual Studio Code.  |
 
-##### Copyright notice
+#### Copyright notice
 
 Every file you add or modify must include the following copyright header at the top:
 
@@ -125,7 +122,7 @@ Every file you add or modify must include the following copyright header at the 
 
 > **Tip**: Ensure the copyright header is present and up to date for each file in your pull request.
 
-### Contribution rewards
+## Contribution rewards
 
 We appreciate your contributions and offer rewards for accepted pull requests. Keep contributing to improve the
 project and receive a reward from the team! For more details,

@@ -3,17 +3,14 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Settings](#settings)
 <!-- END doctoc -->
-
-### Overview
 
 CloudBeaver includes support for Oracle Wallet authentication, enabling secure connections to your databases.
 
 ![](images/auth_methods/Oracle_wallet/oracle-wallet-authentication-configuration.png)
 
-### Settings
+## Settings
 
 Here are the steps to configure Oracle Wallet authentication:
 

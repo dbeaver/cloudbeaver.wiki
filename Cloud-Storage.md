@@ -3,20 +3,17 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration](#configuration)
 - [Cloud storage](#cloud-storage)
   - [Work with SQL scripts](#work-with-sql-scripts)
 <!-- END doctoc -->
-
-### Overview
 
 **Cloud Storage** lets you manage files and work with `.sql` scripts in [Amazon S3](https://aws.amazon.com/s3/)
 and [Google Cloud Storage](https://cloud.google.com/storage/).
 
 ![](images/cloud-storage/Cloud-storage.png)
 
-### Configuration
+## Configuration
 
 
 1. As an administrator, go to **Settings -> Administration -> Server Configuration**.
@@ -31,7 +28,7 @@ and [Google Cloud Storage](https://cloud.google.com/storage/).
 > In the CloudBeaver AWS Edition, you can use default instance credentials. For more details,
 > see [AWS Settings](AWS-Settings#aws-settings-for-default-instance-credentials).
 
-### Cloud storage
+## Cloud storage
 
 After configuring your cloud provider, you can work with the data files. Navigate to **Tools -> Cloud Storage** to
 access it.
@@ -47,7 +44,7 @@ context menu and access options such as:
 > **Tip**: Use the **Settings** button ![](images/settings-button.png) for additional configuration options. For more
 > details, see the [Settings menu](DB-Navigator-Settings-menu).
 
-#### Work with SQL scripts
+### Work with SQL scripts
 
 **Cloud Storage** allows you to work with `.sql` files. Double-click a file to open it in
 the [SQL editor](SQL-Editor), where you can:

@@ -1,5 +1,12 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Connection views](#connection-views)
+<!-- END doctoc -->
+
+
+## Connection views
 
 Simple and Advanced Connection view defines what [the Database navigator](Database-Navigator) and the Metadata Editor structures will look like:
 

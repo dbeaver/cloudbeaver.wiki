@@ -4,17 +4,14 @@
 
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Settings](#settings)
 <!-- END doctoc -->
-
-### Overview
 
 CloudBeaver includes support for Microsoft Entra ID authentication, enabling secure connections to your databases.
 
 ![](images/auth_methods/Entra_ID/entra-id-authentication-configuration.png)
 
-### Settings
+## Settings
 
 Here are the steps to configure Microsoft Entra ID authentication:
 

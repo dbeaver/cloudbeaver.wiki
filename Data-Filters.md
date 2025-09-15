@@ -1,6 +1,13 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Using filters](#using-filters)
+<!-- END doctoc -->
+
 You can apply custom filters to table contents or query results. There are several ways in which you can filter data in a table.
+
+## Using filters
 
 One of the ways is to use the filter field above the table next to the top toolbar. To filter data, enter an SQL expression into the field and click the Apply filter criteria button ![Apply Button](images/Apply-filter-criteria-button.png) next to the field or press <kbd>Enter</kbd>.
 

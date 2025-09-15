@@ -3,11 +3,8 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Import users](#import-users)
 <!-- END doctoc -->
-
-### Overview
 
 You can import users from a third-party system to preconfigure access.
 
@@ -20,7 +17,7 @@ This feature supports the following identity providers:
 
 > **Tip**: Make sure at least one provider is configured before importing users.
 
-### Import users
+## Import users
 
 1. Go to **Settings -> Administration -> Users and Teams**
 2. Click **+ Import**. This opens the import form.

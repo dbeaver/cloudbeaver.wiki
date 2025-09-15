@@ -16,8 +16,7 @@ The rest steps are the same from the Eclipse perspective:
 
 ![Screenshot 2024-01-18 173737](https://github.com/dbeaver/cloudbeaver/assets/142215442/ea117c7b-3e38-438b-b5c4-d6632e4972e3)
 
-
-### Troubleshooting
+## Troubleshooting
 
 For some Linux systems, you also need to install the following GTK plugins to build DBeaver successfully:
 

@@ -2,20 +2,17 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuring SSH tunnels](#configuring-ssh-tunnels)
 - [Advanced settings](#advanced-settings)
 <!-- END doctoc -->
 
-
-### Overview
 
 CloudBeaver supports the following SSH authentication methods:
 
 - Username/password
 - Public key authentication
 
-### Configuring SSH tunnels
+## Configuring SSH tunnels
 
 1. Start by [creating a connection](Create-Connection).
 2. Set the hostname to `localhost` and the port to match the remote database in **Main** tab.
@@ -47,7 +44,7 @@ CloudBeaver supports the following SSH authentication methods:
 > Depending on the connection type, the checkbox name may vary. For more details,
 > see [Credential saving options](Create-Connection#credential-saving-options).
 
-### Advanced settings
+## Advanced settings
 
 | Setting                   | Description                                                                                                                                |
 |---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|

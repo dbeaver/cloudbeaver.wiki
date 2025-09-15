@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Setting up SSL configuration](#setting-up-ssl-configuration)
 - [Setting up SSL configuration via Driver properties](#setting-up-ssl-configuration-via-driver-properties)
 - [Import SSL certificates on startup](#import-ssl-certificates-on-startup)
@@ -12,13 +11,11 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 CloudBeaver supports the ability to establish connections using Secure Socket Layer (SSL), a protocol for creating authenticated and encrypted links between networked computers.
 
 > **Note**: SSL parameters are optional and should only be specified if required by your server configuration.
 
-### Setting up SSL configuration
+## Setting up SSL configuration
 
 1. Start by [creating a connection](Create-Connection).
 2. Go to the **SSL** tab in the connection settings.
@@ -48,7 +45,7 @@ CloudBeaver supports the ability to establish connections using Secure Socket La
 > Depending on the connection type, the checkbox name may vary. For more details,
 > see [Credential saving options](Create-Connection#credential-saving-options).
 
-### Setting up SSL configuration via Driver properties
+## Setting up SSL configuration via Driver properties
 
 For some databases, an alternative method to configure SSL settings is available through the **Driver properties** tab.
 This approach allows access to additional or driver-specific SSL options that may not be present in the main SSL tab:
@@ -63,11 +60,11 @@ This approach allows access to additional or driver-specific SSL options that ma
 3. If all other necessary connection settings are configured, complete the setup by clicking **Finish**, or test the
    configuration by clicking **Test Connection** to ensure that SSL is functioning correctly.
 
-### Import SSL certificates on startup
+## Import SSL certificates on startup
 
 CloudBeaver can import certificates from a predefined folder at startup. This method is useful for databases protected by self-signed certificates. It ensures secure connections without manual setup, especially when a firewall or internal security policies require specific certificates.
 
-#### For Docker Compose
+### For Docker Compose
 
 To add a certificate, place the file in the `{workspace}/.data/custom-certs` folder on the server.
 CloudBeaver will detect and import it on startup. 
@@ -84,12 +81,12 @@ After copying the certificate, restart the cluster (if it is already running) to
 ```sh
 docker compose restart
 ```
-#### For Kubernetes
+### For Kubernetes
 
 Since if you mount the folder with certificates inside the workspace before the first startup - there may be problems with access rights inside the system `.data` folder, it is recommended to use `/opt/cloudbeaver/conf/custom-certs` folder.
 So you need to create a volumen and mount it with the `/opt/cloudbeaver/conf/custom-certs`.
 
-#### All supported certificate folders
+### All supported certificate folders
 
 1. `{workspace}/.data/custom-certs`
 2. `{workspace}/.data/custom`

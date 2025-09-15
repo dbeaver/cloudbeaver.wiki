@@ -3,23 +3,20 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration steps](#configuration-steps)
   - [Step 1: Enabling Okta OpenID Authentication](#step-1--enabling-okta-openid-authentication)
   - [Step 2: Adding an Identity Provider](#step-2--adding-an-identity-provider)
   - [Step 3: Logging in](#step-3--logging-in)
 <!-- END doctoc -->
 
-### Overview
-
 Okta OpenID Authentication utilizes Okta as an identity provider to authenticate users in applications through OpenID
 Connect. It simplifies user access control by providing a centralized authentication mechanism, thereby reducing the
 need for separate account and password management. For detailed setup and configuration instructions for Okta OpenID
 Connect, refer to the [official Okta documentation](https://help.okta.com/en-us/content/topics/apps/apps_app_integration_wizard_oidc.htm).
 
-### Configuration steps
+## Configuration steps
 
-#### Step 1: Enabling Okta OpenID Authentication
+### Step 1: Enabling Okta OpenID Authentication
 
 1. As an administrator, go to **Settings -> Server Configuration**.
 
@@ -30,7 +27,7 @@ Connect, refer to the [official Okta documentation](https://help.okta.com/en-us/
 
 3. Save the changes.
 
-#### Step 2: Adding an Identity Provider
+### Step 2: Adding an Identity Provider
 
 1. As an administrator, navigate to **Settings -> Identity Providers**.
 
@@ -72,7 +69,7 @@ Connect, refer to the [official Okta documentation](https://help.okta.com/en-us/
 
     ![](images/authentication/aws_okta/okta-links-page.png)
 
-#### Step 3: Logging in
+### Step 3: Logging in
 
 1. With the Okta OpenID configuration now established, proceed to the login screen.
 

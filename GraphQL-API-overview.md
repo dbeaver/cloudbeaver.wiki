@@ -21,7 +21,7 @@ GraphQL API uses tokens for authentication.
 
 ## API documentation
 
-For a full list of available queries, mutations, and types, see the [GraphQL API documentation](../graphql-api-reference).
+For a full list of available queries, mutations, and types, see the [GraphQL API documentation](https://dbeaver.com/docs/cloudbeaver/graphql-api-reference/).
 
 ## Console
 

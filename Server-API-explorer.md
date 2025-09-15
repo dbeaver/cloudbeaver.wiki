@@ -1,7 +1,14 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Use GraphQL console](#use-graphql-console)
+<!-- END doctoc -->
+
 
 The GraphQL console in CloudBeaver lets you test requests directly from your browser. To open the console, go to the following URL:
+
+## Use GraphQL console
 
 ```
 https://${serverAddress}/api/gql/console

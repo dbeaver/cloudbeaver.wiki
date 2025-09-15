@@ -2,25 +2,22 @@
 <!-- META products: [CE, EE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Settings](#settings)
   - [Server configuration](#server-configuration)
   - [Create connection](#create-connection)
 <!-- END doctoc -->
 
 
-### Overview
-
 CloudBeaver is fully compatible with the PgPass authentication method, offering a secure way to access your PostgreSQL databases. 
 
 > **Note**: Only an admin can create a PgPass connection.
 
-### Settings
+## Settings
 
 PostgreSQL's PgPass method allows authentication using credentials stored in a `.pgpass` file. Follow the steps below to
 configure it in CloudBeaver.
 
-#### Server configuration
+### Server configuration
 
 1. Create the `.pgpass` file. Each line in the file follows the format:
    ```
@@ -49,7 +46,7 @@ configure it in CloudBeaver.
       docker exec "<container-id>" chmod 600 /opt/cloudbeaver/.pgpass
       ```
     > **Note**: Ensure the `.pgpass` file is placed in the correct directory based on your CloudBeaver version.
-#### Create connection
+### Create connection
 
 After transferring the `.pgpass` file to the container, follow these steps to finalize the configuration:
 

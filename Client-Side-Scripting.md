@@ -2,18 +2,15 @@
 <!-- META products: [CE, LE, EE, UE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Supported commands](#supported-commands)
 <!-- END doctoc -->
 
-
-### Overview
 
 You can use special commands in the [SQL Editor](SQL-Editor).  
 
 > These commands are executed on CloudBeaver's side, not on the server-side.
 
-### Supported commands
+## Supported commands
 
 CloudBeaver supports the following commands:
 

@@ -15,11 +15,11 @@
 <!-- END doctoc -->
 
 
-### Creating a new database connection
+## Creating a new database connection
 
 CloudBeaver provides multiple methods to set up a connection. To create a connection, do one of the following:
 
-#### Use the new connection wizard
+### Use the new connection wizard
 
 To establish a new connection, follow these steps:
 
@@ -52,14 +52,14 @@ To establish a new connection, follow these steps:
 
     ![](images/connection_management/access-and-modify-connection.png)
 
-#### Use the pre-configured connections
+### Use the pre-configured connections
 
 Access these connections through `${WORKSPACE}/GlobalConfiguration/.dbeaver/data-sources.json`. They are always visible
 in the [Database Navigator](Database-Navigator) and are not editable, as they are managed by administrators.
 
 <!-- PRO versions: [EE, AWS] start -->
 
-#### Use the Cloud Explorer
+### Use the Cloud Explorer
 
 Cloud connections are set up through your cloud service provider and automatically populated in your navigator tree,
 based on configurations managed by the server administrator. For a comprehensive guide on configuring and managing cloud
@@ -67,7 +67,7 @@ connections, please refer to the [Cloud Explorer](Cloud-Explorer) article.
 
 <!-- PRO versions: [EE, AWS] end -->
 
-### Configuring connection settings
+## Configuring connection settings
 
 In the **New connection** wizard, on the Main tab, you need to set all primary connection settings.
 
@@ -85,7 +85,7 @@ Here's what you typically need to configure:
 | **Description**                           | A short description of the connection.                                                     |
 | **Authentication**                        | Choose the type of authentication the database requires.                                   |
 
-#### Credential saving options
+### Credential saving options
 
 This table describes how credential options vary based on the project type:
 
@@ -96,7 +96,7 @@ This table describes how credential options vary based on the project type:
 
 > **Note**: **Save credentials** checkbox ignored when using [Secret Providers](Secret-Providers).
 
-#### Expert settings
+### Expert settings
 
 | Setting                     | Description                                                                                                                                          |
 |-----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -105,7 +105,7 @@ This table describes how credential options vary based on the project type:
 
 > **Note**: The number and type of connection properties are very dependent on the driver.
 
-#### Additional settings
+### Additional settings
 
 When setting up a new connection, you may need to configure additional options:
 
@@ -120,12 +120,12 @@ When setting up a new connection, you may need to configure additional options:
 > - **SSH Username**: Store your SSH username under `connections.configuration.handlers.ssh_tunnel.user`.
 
 <!-- PRO versions: [EE, AWS] start -->
-#### Secure Storage with Secret Providers  
+### Secure Storage with Secret Providers  
 
 CloudBeaver supports various cloud-based secret providers to retrieve database credentials securely. For detailed setup instructions, see [Secret Providers](Secret-Providers).
 <!-- PRO versions: [EE, AWS] end -->
 
-#### Manage access permissions
+### Manage access permissions
 
 In the Community, Enterprise and AWS Editions, you can manage access permissions for a database: 
 

@@ -2,13 +2,10 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Tabs](#tabs)
 - [Content area](#content-area)
 <!-- END doctoc -->
 
-
-### Overview
 
 The Database object editor, or Metadata editor, is a general-purpose tool that provides a comprehensive interface for
 working with various database objects such as tables, views, and schemas. It includes several key components that help
@@ -25,7 +22,7 @@ To open the Metadata editor for an object, in the [Database Navigator](Database-
 
 ![](images/properties_editor/metadata-editor.png)
 
-### Tabs
+## Tabs
 
 | **Tab**                                                 | **Description**                                                                              |
 |---------------------------------------------------------|----------------------------------------------------------------------------------------------|
@@ -33,7 +30,7 @@ To open the Metadata editor for an object, in the [Database Navigator](Database-
 | [**Data**](Data-editor)                              | Appears for tables and views, represents the Data Editor.                                    |
 | [**ER Diagram**](Entity-Diagrams) ![](images/commercial.png)  | Appears for tables and schemas, displays ERD (Entity-Relationship Diagrams).                 |
 
-### Content area
+## Content area
 
 The Content Area is key part of the Metadata editor. The Content Area shows information about a database
 object and things like its sub-parts or DDL.

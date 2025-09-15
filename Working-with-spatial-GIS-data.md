@@ -2,13 +2,10 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Spatial data viewer](#spatial-data-viewer)
   - [Abilities of the Spatial data viewer](#abilities-of-the-spatial-data-viewer)
 <!-- END doctoc -->
 
-
-### Overview
 
 CloudBeaver supports the visualization and management of spatial data. Spatial data, which includes geographic locations
 and geometric shapes.
@@ -37,14 +34,14 @@ CloudBeaver's support of spatial data covers the following databases:
 - Snowflake ![](images/commercial.png)
 - AlloyDB ![](images/commercial.png)
 
-### Spatial data viewer
+## Spatial data viewer
 
 To access the spatial data viewer, select one or more rows containing GIS data from your table. After selecting the
 rows, open the Value Panel to display the selected spatial data on a map. For more information, see [Value Panel](Value-Panel).
 
 ![](images/panels/spatial/Value-panel-gis-object-info.png)
 
-#### Abilities of the Spatial data viewer
+### Abilities of the Spatial data viewer
 
 - **Zooming:** Allows you to zoom in and out to tailor the map view, using either the mouse wheel or the on-screen
   icons.

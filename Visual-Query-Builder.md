@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Creating a Visual Query](#creating-a-visual-query)
   - [Filtering](#filtering)
   - [Sorting](#sorting)
@@ -16,8 +15,6 @@
 - [Visualization of an existing SQL query](#visualization-of-an-existing-sql-query)
 <!-- END doctoc -->
 
-### Overview
-
 The Visual Query Builder is a user-friendly visualization tool that can help you to create queries to the database and see results. You do not need to know SQL language to work in it.
 The Visual Query Builder may be useful for:
 
@@ -29,7 +26,7 @@ The Visual Query Builder may be useful for:
 
 To open the Visual Query Builder, click the Query Builder tab in the SQL Editor right toolbar.
 
-### Creating a Visual Query
+## Creating a Visual Query
 
 1. Select tables in the Navigator tree and drag-and-drop them into the Visual Query Builder area. The existing connections between the tables will automatically be displayed. The tables will also be added to the SQL expression which can be found in the field to the right of the diagram.
 
@@ -45,7 +42,7 @@ To open the Visual Query Builder, click the Query Builder tab in the SQL Editor 
 
     ![vqb column checkbox](images/vqb/vqb_checkbox.png)
 
-#### Filtering
+### Filtering
 
 WHERE condition with the filter value is used for filtering. To add a filter, write it in the top filter field.
 
@@ -57,7 +54,7 @@ Filter example:
 
  ![vqb_filter](images/vqb/vqb_filter.png)
 
-#### Sorting
+### Sorting
 
 To apply a sorting condition to a column, press the sorting icon next to a column name on the diagram. The column will be sorted in ascending order and the conditional expression ORDER BY will be added to the SQL script. 
 To sort the column in descending order,  press the sorting icon again to select the down arrow. 
@@ -67,10 +64,10 @@ You can sort numbers, texts, dates, time and other values.
 
  ![vqb sorting](images/vqb/vqb_sorting.png)
 
-### Executing a Visual Query
+## Executing a Visual Query
 Use the Execute SQL statement button  ![vqb Execute SQL statement button](images/vqb/execute_statement.png) on the left pane to execute a query and get the results in the same tab. If you want to see the result in a new tab, press the Execute SQL statement in a new tab button ![vqb Execute SQL statement in a new tab button](images/vqb/execute_in_new_tab.png).
 
-### Shortcuts
+## Shortcuts
 You can use the same shortcuts as in the SQL Editor to execute the Visual Query.
 
 | Key                        | Description                            |
@@ -79,10 +76,10 @@ You can use the same shortcuts as in the SQL Editor to execute the Visual Query.
 | Ctrl+\ or Ctrl+Shift+Enter | Execute the SQL statement in a new tab |
 
 
-### The Visual Query Builder symbols
+## The Visual Query Builder symbols
 The Visual Query Builder uses the following visual tools to display queries on the diagram:
 
-#### Table symbols
+### Table symbols
 
 | Symbol | Description                                                         |
 |--------|---------------------------------------------------------------------|
@@ -92,7 +89,7 @@ The Visual Query Builder uses the following visual tools to display queries on t
 |![vqb colourless header](images/vqb/vqb_table_colourless_header.png)        | Colorless header  marks a joined table in your Join Statement.      |
 |![vqb line](images/vqb/vqb_line.png)        | Line goes from the joined table to the first table.                 |
 
-#### Join symbols
+### Join symbols
 Available Join types are described in the table below. The Visual Query Builder can show results only for those types of Joins that are supported by your database.
 
 | Symbol | Description      |
@@ -107,7 +104,7 @@ Available Join types are described in the table below. The Visual Query Builder 
 |![vqb Cross Join](images/vqb/cross_join.png)        | Cross Join       |
 
 
-### Settings
+## Settings
 
 You can customize the diagram view using the bottom toolbar to make the work with the diagram easier.
 
@@ -125,7 +122,7 @@ You can customize the diagram view using the bottom toolbar to make the work wit
      - **Show Icons** adds icons of column types into entities.
      - **Notation** changes the representation of connection lines. Simple notation is set by default. You can change it to the IDEF1X language type.
 
-### Visualization of an existing SQL query
+## Visualization of an existing SQL query
 
 If you write a JOIN statement by yourself and then want to convert it to the diagram view, just switch the SQL Editor with your statement to the Visual Query Builder.
 

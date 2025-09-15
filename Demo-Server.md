@@ -2,19 +2,16 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Demo server](#demo-server)
 - [Custom Connections](#custom-connections)
 - [Security](#security)
 <!-- END doctoc -->
 
 
-### Overview
-
 CloudBeaver's demo server offers a comprehensive preview of the functionalities available in CloudBeaver Enterprise.
 This initial experience allows you to explore the software using pre-configured databases.
 
-### Demo server
+## Demo server
 
 Access the demo server at [https://demo.cloudbeaver.io](https://demo.cloudbeaver.io). The server comes pre-installed
 with the following databases:
@@ -24,7 +21,7 @@ with the following databases:
 - PostgreSQL
 - SQLite
 
-### Custom Connections
+## Custom Connections
 
 The CloudBeaver Enterprise demo server doesn’t support creating custom connections. To connect CloudBeaver to your
 databases, install CloudBeaver in your infrastructure. Deploy your own server instance to enable custom connection
@@ -38,7 +35,7 @@ features using one of these methods:
 > **Note**: An Enterprise license is required to deploy a custom server instance. For more details,
 > see [CloudBeaver licensing](License-Management).
 
-### Security
+## Security
 
 The demo server is not focused on security measures and contains no sensitive data. It operates in a completely isolated
 environment. If you identify any security vulnerabilities, please report them through

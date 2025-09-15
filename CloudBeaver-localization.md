@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Preparing for localization changes](#preparing-for-localization-changes)
   - [Registering a new language](#registering-a-new-language)
   - [Making changes](#making-changes)
@@ -12,19 +11,17 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 CloudBeaver, as an open-source project, welcomes contributions from the community. If you're interested in adding or
 improving localization, you have the opportunity to enhance accessibility and usability for users worldwide. Here are
 the steps to help you contribute your own localizations to the CloudBeaver interface.
 
-### Preparing for localization changes
+## Preparing for localization changes
 
 1. Fork the [CloudBeaver repository](https://github.com/dbeaver/cloudbeaver) on GitHub.
 2. Clone your fork to your local system.
 3. Create a new branch specifically for your localization changes, for example, `italian-localization`.
 
-#### Registering a new language
+### Registering a new language
 
 CloudBeaver allows you to add support for new languages by registering additional localization files. Follow the steps
 below to add new language:
@@ -46,7 +43,7 @@ below to add new language:
 
 5. Commit your changes to your branch and push them back to your repository.
 
-#### Making changes
+### Making changes
 
 To update existing translations, follow these steps:
 
@@ -63,7 +60,7 @@ To update existing translations, follow these steps:
 > **Tip**: You can utilize the GitHub web interface to find the correct localization files by using the **Go to file**
 > feature and searching for `en.` to display all relevant localization files.
 
-#### Special formatting considerations
+### Special formatting considerations
 
 - When you include words with apostrophes, such as `can't`, ensure the value is wrapped in double quotes, not single
   quotes, within the localization files. This avoids syntax issues in the code.
@@ -71,7 +68,7 @@ To update existing translations, follow these steps:
    - Correct: `["ui_error_message", "Can't connect to the server"]`
    - Incorrect: `['ui_error_message', 'Can't connect to the server']`
 
-#### Submitting changes
+### Submitting changes
 
 After pushing your changes to your fork, navigate back to your GitHub repository. Click on **Compare & pull request**
 to initiate the process. 
@@ -80,7 +77,7 @@ to initiate the process.
 > branch where you made changes as the compare branch. Follow the prompts to create a pull request to merge your changes
 > from your fork into the parent repository.
 
-#### Pull request approval process
+### Pull request approval process
 
 - Once you submit your pull request, it needs to go through a review process. At least two approvals are required
   before merging. During this stage, you may receive requests for revisions based on feedback from our developers.

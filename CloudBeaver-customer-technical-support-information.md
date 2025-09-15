@@ -7,12 +7,12 @@
 <!-- END doctoc -->
 
 
-### Accessing technical support
+## Accessing technical support
 
 CLoudBeaver ensures all users receive technical support for the duration of their paid license. Tickets for technical
 support can be submitted via the [website](https://dbeaver.com/tickets).
 
-### End of support
+## End of support
 
 Please be aware that technical support ends alongside the expiration of the license period. This occurs even though
-CLoudBeaver remains usable for users with a Perpetual license type.
+CloudBeaver remains usable for users with a Perpetual license type.

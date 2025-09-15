@@ -3,16 +3,13 @@
 > **Note**: This deployment method is available in the [AWS](AWS-Overview) edition only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Deployment steps](#deployment-steps)
 - [Initial setup](#initial-setup)
 <!-- END doctoc -->
 
-### Overview
-
 This guide provides step-by-step instructions for deploying CloudBeaver AWS on Amazon Web Services Marketplace. 
 
-### Deployment steps
+## Deployment steps
 
 1. Log in to [Amazon Marketplace](https://aws.amazon.com/marketplace). Search for `cloudbeaver aws`, then
    select [CloudBeaver AWS](https://aws.amazon.com/marketplace/pp/prodview-kijugxnqada5i). 
@@ -41,7 +38,7 @@ This guide provides step-by-step instructions for deploying CloudBeaver AWS on A
 
 8. Click **Launch instance**. 
 
-### Initial setup
+## Initial setup
 
 1. In your browser, go to `http://<Instance_IP>/`, where `<Instance_IP>` is the public IP address of your instance.
 

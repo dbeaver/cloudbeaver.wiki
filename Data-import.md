@@ -2,19 +2,16 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Supported formats](#supported-formats)
 - [Steps to import data](#steps-to-import-data)
 - [Configuration details](#configuration-details)
 <!-- END doctoc -->
 
 
-### Overview
-
 You can import data into CloudBeaver from various file formats. Start the import process from
 the [Data Editor](Data-editor).
 
-### Supported formats
+## Supported formats
 
 CloudBeaver supports the following formats for data import:
 
@@ -23,7 +20,7 @@ CloudBeaver supports the following formats for data import:
 - **XLSX** ![](images/commercial.png)
 
 > **Note**: The Community Edition supports only `CSV` files.
-### Steps to import data
+## Steps to import data
 
 To import data to the CloudBeaver, follow these steps:
 
@@ -43,7 +40,7 @@ To import data to the CloudBeaver, follow these steps:
 
 4. Check for a confirmation message indicating the import was successful.
 
-### Configuration details
+## Configuration details
 
 When importing data:
 

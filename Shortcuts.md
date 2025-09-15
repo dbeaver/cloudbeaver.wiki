@@ -2,23 +2,17 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-- [Shortcuts](#shortcuts)
 - [Data Viewer](#data-viewer)
 - [SQL Editor](#sql-editor)
 - [Database Navigator](#database-navigator)
 <!-- END doctoc -->
 
 
-### Overview
-
 CloudBeaver offers keyboard shortcuts to help you work more efficiently. You can find these shortcuts within the web
 application by clicking on the Shortcuts icon ![](images/Shortcuts-icon.png) in the top toolbar. You can also refer to
 the detailed list provided in this article below.
 
-### Shortcuts
-
-### Data Viewer
+## Data Viewer
 
 | Action                                     | Shortcut for macOS   | Shortcut for Windows/Linux |
 |--------------------------------------------|----------------------|----------------------------|
@@ -27,7 +21,7 @@ the detailed list provided in this article below.
 | Duplicate row                              | `SHIFT + OPTION + R` | `SHIFT + ALT + R`          |
 | Delete row                                 | `DELETE`             | `DELETE`                   |
 
-### SQL Editor
+## SQL Editor
 
 | Action                                      | Shortcut for macOS                 | Shortcut for Windows/Linux           |
 |---------------------------------------------|------------------------------------|--------------------------------------|
@@ -41,7 +35,7 @@ the detailed list provided in this article below.
 | Redo                                        | `CMD + Y` or `CMD + SHIFT + Z`     | `CTRL + Y` or `CTRL + SHIFT + Z`     |
 | Open SQL Editor in the separate browser Tab | `OPTION + T`                       | `ALT + T`                            |
 
-### Database Navigator
+## Database Navigator
 
 | Action           | Shortcut for macOS | Shortcut for Windows/Linux |
 |------------------|--------------------|----------------------------|

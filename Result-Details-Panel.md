@@ -2,12 +2,9 @@
 <!-- META products: [EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Metrics](#metrics)
 <!-- END doctoc -->
 
-
-### Overview
 
 The Result details panel provides you with information about the execution of a `SELECT` query. To open the panel, click
 the **Result Details** button on the right-hand side of the **Data tab**. 
@@ -16,7 +13,7 @@ the **Result Details** button on the right-hand side of the **Data tab**.
 
 ![](images/panels/result-details/result-details-panel.png)
 
-### Metrics
+## Metrics
 
 Result details panel includes the following metrics:
 

@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Example configuration](#example-configuration)
 - [Configuration properties](#configuration-properties)
 - [Applying password policy](#applying-password-policy)
@@ -12,14 +11,12 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 This document provides guidelines for configuring the password policy in CloudBeaver. Administrators can define rules
 for user passwords to enhance security and comply with organizational requirements. These settings, applied globally,
 ensure passwords meet the specified standards during creation and update processes.
 > For more details on configuration, see the [CloudBeaver server configuration](Server-configuration).
 
-### Example configuration
+## Example configuration
 
 The Password Policy configuration is located under the `server.sm` section of
 the main server configuration file.
@@ -46,7 +43,7 @@ sm: {
 }
 ```
 
-### Configuration properties
+## Configuration properties
 
 | Name                           | Environment Variable                                         | Description                                                                                                                                                                                                                              |
 |--------------------------------|--------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -64,7 +61,7 @@ sm: {
 | `errorAttemptsPeriodInMinutes` | `CLOUDBEAVER_CONNECTION_BF_PROTECTION_ERROR_ATTEMPTS_PERIOD` | Time window (in minutes) for checking failed connection attempts.                                                                                                                                                                        |
 | `blockTimeInMinutes`           | `CLOUDBEAVER_CONNECTION_BF_BLOCK_PERIOD`                     | Block duration (in minutes) after exceeding the allowed number of failed connection attempts.                                                                                                                                            |
 
-### Applying password policy
+## Applying password policy
 
 The configured password policy will be applied during password create and change processes. The CloudBeaver will check
 the entered passwords against the defined policy, and users will be prompted to update their passwords if they do not
@@ -72,7 +69,7 @@ meet the specified requirements.
 
 ![](images/administration/access_management/password_policy_validation.png)
 
-### Brute force protection policy
+## Brute force protection policy
 
 CloudBeaver supports two types of brute force protection:
 
@@ -90,14 +87,14 @@ The admin panel logs when the block happened and the reason.
 
 > To allow a user to connect again, wait for the timeout to expire or adjust the limits in the configuration.
 
-### Login brute force protection
+## Login brute force protection
 
 This policy controls how CloudBeaver reacts to multiple failed login attempts.
 
 When enabled, it tracks incorrect passwords during user authentication. After a set number of failures, the user is
 temporarily blocked and must wait before trying again.
 
-### Connection brute force protection
+## Connection brute force protection
 
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 

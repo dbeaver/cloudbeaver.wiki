@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Grouping panel](#grouping-panel)
 - [Function management](#function-management)
   - [Adding a function](#adding-a-function)
@@ -18,13 +17,11 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 The **Grouping panel** provides tools to calculate statistics based on a table or a custom SQL query.
 It uses `GROUP BY` queries to extract unique values for `COUNT` (default), `SUM`, `AVG`, `MIN`, `MAX`, and other
 analytics functions, displaying the results in dedicated columns.
 
-### Grouping panel
+## Grouping panel
 
 To obtain the grouping results for one or more columns of a data table, open the **Grouping Panel**. Then, in the result
 table, place the cursor on the table header and drag-and-drop the column into the panel:
@@ -36,9 +33,9 @@ statistics based on the grouping.
 
 ![](images/panels/grouping_panel/Grouping-Panel.png)
 
-### Function management
+## Function management
 
-#### Adding a function
+### Adding a function
 
 By default, the `COUNT` function is used. You can add other functions as well.
 
@@ -55,14 +52,14 @@ To add a function, follow these steps:
 
 3. To complete the process, click **Apply**.
 
-#### Removing a function
+### Removing a function
 
 To remove a function, navigate to the **Grouping Configuration** window, click the **Remove** button, and then click
 **Apply**.
 
-### Column management
+## Column management
 
-#### Adding a column
+### Adding a column
 
 You can also manage columns in the same **Grouping Configuration** window.
 
@@ -82,7 +79,7 @@ To add a column:
 
 ![](images/panels/grouping_panel/Grouping-column-expression.png)
 
-#### Removing a column
+### Removing a column
 
 - To remove a column, in the same **Grouping Configuration** window, click the cross (`X`) icon and then click **Apply**.
 
@@ -93,11 +90,11 @@ To add a column:
 To clear all results from the **Grouping Panel**, click the **Clear**
 button ![](images/panels/grouping_panel/Clear-columns-button.png).
 
-### Filtering
+## Filtering
 
 You can filter data in the **Grouping Panel**. For more information, refer to the [Data Filters](Data-Filters) article.
 
-### Default sorting
+## Default sorting
 
 Click the **Sort by Column** button ![](images/panels/grouping_panel/Default-sorting-button.png) to switch sorting
 options for the grouped data:
@@ -108,19 +105,19 @@ options for the grouped data:
 | **Ascending**  | ![](images/panels/grouping_panel/Descending-sorting-button.png) | Sorts the grouped data in ascending order.  |
 | **Descending** | ![](images/panels/grouping_panel/Ascending-sorting-button.png)  | Sorts the grouped data in descending order. |
 
-### Show duplicates only
+## Show duplicates only
 
 Click the **Show Duplicates** button ![](images/panels/grouping_panel/Show-duplicates-only-button.png) to filter the
 results and display only those rows where the `COUNT` is greater than `1`.
 
-### Charts
+## Charts
 
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
 You can create and manage various charts directly within the **Grouping Panel**. For more information, refer to
 the [Managing Charts](Managing-Charts#creating-charts-in-the-grouping-panel) article.
 
-### Export grouped data
+## Export grouped data
 
 You can export grouped data using the Export button ![](images/Export-button.png) in the **Grouping Panel**. For more
 details on exporting data, refer to the [Data Export](Data-export) article.

@@ -1,7 +1,14 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Use value panel](#use-value-panel)
+<!-- END doctoc -->
+
 
 The Value Panel provides additional space in the **Data editor** in which you can manipulate data. The panel is handy if you work with complex types (structures, arrays), long text data or BLOBs.
+
+## Use value panel
 
 To open the panel, click the **Value** button on the right hand side of the **Data tab**. Alternatively, you can open the **Value** panel by clicking **Show the in value panel** in the cell context menu.
 

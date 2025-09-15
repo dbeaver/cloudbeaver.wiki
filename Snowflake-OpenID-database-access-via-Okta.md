@@ -3,12 +3,9 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Prerequisites](#prerequisites)
 - [Configuration steps](#configuration-steps)
 <!-- END doctoc -->
-
-### Overview
 
 CloudBeaver allows for Snowflake connections through OpenID with Okta authentication. This guide details the process
 for establishing such connections. Please ensure you meet all the prerequisites outlined below before proceeding with
@@ -17,7 +14,7 @@ the configuration steps.
 > **Note**: While this article provides an example specifically for Okta, you may use any Snowflake-compatible identity provider.
 
 
-### Prerequisites
+## Prerequisites
 
 - **Snowflake Configuration**: You must have a configured Snowflake account. This account should include the necessary
   roles and users for database access. For guidance on creating users and roles in Snowflake, refer to
@@ -25,7 +22,7 @@ the configuration steps.
 - **Okta setup**: Access an Okta account with the necessary permissions to configure applications.
 - **CloudBeaver administrative access**: Ensure administrative privileges in CloudBeaver.
 
-### Configuration steps
+## Configuration steps
 
 1. **Create an Authorization Server in Okta**:
    Begin by setting up an authorization server in Okta. This server will manage the security tokens needed for user

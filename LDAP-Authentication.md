@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration steps](#configuration-steps)
   - [Step 1: Enabling LDAP Authentication](#step-1--enabling-ldap-authentication)
   - [Step 2: Adding an Identity Provider](#step-2--adding-an-identity-provider)
@@ -10,7 +9,6 @@
 - [Configuration steps for CloudBeaver Community Edition](#configuration-steps-for-cloudbeaver-community-edition)
 <!-- END doctoc -->
 
-### Overview
 
 LDAP (Lightweight Directory Access Protocol) is a protocol designed to manage and access distributed directory
 information services over an Internet Protocol network. LDAP is used to store and retrieve data in a hierarchical
@@ -21,9 +19,9 @@ and policy settings.
 > For comprehensive guidance on configuring and managing LDAP, refer to
 > the [official LDAP documentation](https://ldap.com/).
 
-### Configuration steps
+## Configuration steps
 
-#### Step 1: Enabling LDAP Authentication
+### Step 1: Enabling LDAP Authentication
 
 1. As an administrator, go to **Settings -> Server Configuration**.
 
@@ -33,7 +31,7 @@ and policy settings.
 
 3. Save the changes.
 
-#### Step 2: Adding an Identity Provider
+### Step 2: Adding an Identity Provider
 
 1. As an administrator, navigate to **Settings -> Identity Providers**.
 
@@ -71,7 +69,7 @@ and policy settings.
     > `gidNumber`. For example, if you specify `cn=groupName` in **LDAP Group name**, only users whose `member` attribute
     > is listed in `cn=groupName` will be mapped.
 
-#### Step 3: Logging in
+### Step 3: Logging in
 
 1. With the **LDAP** configuration now established, proceed to the login screen.
 
@@ -93,7 +91,7 @@ and policy settings.
 
 5. After entering the required information, click **Login** to access the application.
 
-### Configuration steps for CloudBeaver Community Edition
+## Configuration steps for CloudBeaver Community Edition
 
 In CloudBeaver Community Edition, configuration settings are not accessible through the user interface (UI).
 Instead, settings must be configured directly within the workspace configuration file.

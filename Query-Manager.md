@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Query Manager Options](#query-manager-options)
   - [Query types](#query-types)
   - [Object types](#object-types)
@@ -15,8 +14,6 @@
   - [Restore defaults](#restore-defaults)
 - [Cleanup old records](#cleanup-old-records)
 <!-- END doctoc -->
-
-### Overview
 
 The Query Manager in CloudBeaver is an administrative tool that allows only administrators to monitor and manage all
 queries executed within the system. It provides comprehensive details on the execution statistics, such as duration,
@@ -65,7 +62,7 @@ The Query Manager offers several features to enhance usability:
   feature by toggling the **Auto-Refresh** button ![](images/query_manager/auto-refresh-button.png) in the toolbar. This
   setting is adjustable, for information on how to customize it, see the section on [Auto Refresh](#auto-refresh).
 
-### Query Manager Options
+## Query Manager Options
 
 The Query Manager offers a range of customizable settings that allow administrators to tailor the view and behavior
 according to their specific needs. To access these settings, click the **Query Manager Options**
@@ -73,7 +70,7 @@ button ![](images/query_manager/query-manager-options-button.png).
 
 Here is a detailed breakdown of each configurable option available through this feature:
 
-#### Query types
+### Query types
 
 You can filter which types of queries are displayed in the Query Manager by selecting or deselecting the following
 options:
@@ -91,7 +88,7 @@ options:
 |                           | **Fail**: Shows only the queries that have failed.                                   |
 |                           | **Success**: Displays only the queries that have executed successfully.              |
 
-#### Object types
+### Object types
 
 Control visibility of different system object types involved in the queries:
 
@@ -100,23 +97,23 @@ Control visibility of different system object types involved in the queries:
 | **Sessions**     | Include queries related to user sessions.            |
 | **Queries**      | Include individual query executions.                 |
 
-#### Filter by date
+### Filter by date
 
 Specify the date range to view queries:
 
 - **From**: Start date and time for the filter.
 - **To**: End date and time for the filter.
 
-#### Filter by users
+### Filter by users
 
 You can filter the displayed queries by specific users. Use the search field to find and select the desired users to
 tailor the display of queries according to your needs.
 
-#### Filter by drivers
+### Filter by drivers
 
 This feature enables you to filter queries based on the database drivers. Search for and select the drivers that you are
 interested in to narrow down the results of displayed queries.
-#### Sorting and Settings
+### Sorting and Settings
 
 Adjust how query results are sorted and displayed:
 
@@ -126,7 +123,7 @@ Adjust how query results are sorted and displayed:
 | **Desc**       | Check this to sort in descending order.                                                                          |
 | **Row Count**  | Set the number of queries to display per page.                                                                   |
 
-#### Auto Refresh
+### Auto Refresh
 
 Configure automatic refresh of query information:
 
@@ -136,12 +133,12 @@ Configure automatic refresh of query information:
 | **Interval (seconds)** | Set how often the Query Manager updates.             |
 | **Stop on error**      | Check this to halt auto refresh if an error occurs.  |
 
-#### Restore defaults
+### Restore defaults
 
 To restore the default settings, press the **Restore Defaults** button at the bottom of the Query Manager Options
 window.
 
-### Cleanup old records
+## Cleanup old records
 
 CloudBeaver can automatically remove old query history records. This helps keep your query history clean and manageable
 by deleting outdated entries based on a set number of days.

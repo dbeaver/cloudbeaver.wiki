@@ -1,6 +1,13 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Variables](#variables)
+<!-- END doctoc -->
+
 [Product configuration parameters](Product-configuration-parameters)
+
+## Variables
 
 This parameters only available in Enterprise and AWS products
 

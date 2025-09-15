@@ -14,7 +14,7 @@ When you start typing an SQL code, CloudBeaver suggests auto-complete options ba
 
 ![](images/sql_editor/auto_complete/sql-assist.png)
 
-### Completion engines
+## Completion engines
 
 CloudBeaver offers two SQL completion engines:
 
@@ -27,7 +27,7 @@ CloudBeaver offers two SQL completion engines:
 > **Note**: The **Semantic** engine is actively being improved, but if you encounter issues, switching to **Legacy** may
 > provide more stable behavior. We still recommend using **Semantic** for the best overall experience.
 
-#### Change the completion engine
+### Change the completion engine
 
 To switch between engines:
 

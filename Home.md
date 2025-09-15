@@ -144,6 +144,7 @@ Out-of-the-box CloudBeaver offers:
     * [Enterprise edition](CloudBeaver-Enterprise) ![](images/commercial.png)
     * [AWS edition](AWS-Overview) ![](images/commercial.png)
   * [Release cycles](CloudBeaver-release-cycles)
+  * [Differences between license types](Differences-between-license-types) ![](images/commercial.png)
   * [Customer technical support](CloudBeaver-customer-technical-support-information)
   * [FAQ](FAQ)
 

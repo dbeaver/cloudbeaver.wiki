@@ -3,15 +3,12 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Supported databases](#supported-databases)
 - [Cloud configuration](#cloud-configuration)
   - [Identity provider configuration](#identity-provider-configuration)
 - [Cloud Explorer](#cloud-explorer)
   - [Database cloud information](#database-cloud-information)
 <!-- END doctoc -->
-
-### Overview 
 
 **Cloud Explorer** offers deep integration with popular cloud service providers. As of the latest version, it supports
 Amazon Web Services (AWS), Google Cloud Platform (GCP), and Microsoft Entra ID (Azure).
@@ -26,7 +23,7 @@ credentials, availability zones for database search, and other cloud-specific se
 
 > **Tip**: Use [Cloud Storage](Cloud-Storage) to manage files and work with `.sql` scripts in your cloud provider.
 
-### Supported databases
+## Supported databases
 
 The **Cloud Explorer** allows you to connect with and manage various databases:
 
@@ -58,7 +55,7 @@ The **Cloud Explorer** allows you to connect with and manage various databases:
 |                                | Azure CosmosDB (Cassandra) |
 |                                | Azure CosmosDB for NoSQL   |
 
-### Cloud configuration
+## Cloud configuration
 
 1. As an administrator, go to **Settings -> Administration -> Server Configuration**.  
 2. In the **Configuration** section, enable the relevant cloud service provider.  
@@ -70,7 +67,7 @@ The **Cloud Explorer** allows you to connect with and manage various databases:
 > You can use default instance credentials for **Cloud Explorer** authentication. For more details,
 > see [AWS Settings](AWS-Settings#aws-settings-for-default-instance-credentials).
 <!-- PRO versions: [AWS] end -->
-#### Identity provider configuration
+### Identity provider configuration
 
 Each cloud service provider requires specific settings for the identity provider. Below is a table outlining the basic 
 guides on configuring these settings.
@@ -81,7 +78,7 @@ guides on configuring these settings.
 | **GCP**   | [Google setup](Google-authentication#gcp-configuration).      |
 | **Azure** | [Microsoft Entra ID setup](Microsoft-Entra-ID-authentication) |
 
-### Cloud Explorer
+## Cloud Explorer
 
 Once you have configured your identity provider, open the **Cloud Explorer** window to add database connections to
 your [Database Navigator](Database-Navigator).
@@ -110,7 +107,7 @@ your [Database Navigator](Database-Navigator).
 5. Click on the **Create** button located in the bottom right corner of the **Cloud Explorer** dialog. Your database
    will then appear in the Database Navigator.
 
-#### Database cloud information
+### Database cloud information
 
 You can access your cloud database configuration directly from the Database Navigator. To do this, click on the menu
 button next to the database you are interested in and select **Edit Connection**. This action opens a special tab in the

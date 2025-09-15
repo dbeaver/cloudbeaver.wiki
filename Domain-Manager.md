@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Domain configuration during initial setup](#domain-configuration-during-initial-setup)
   - [Automatic domain generation](#automatic-domain-generation)
     - [Configuration fields](#configuration-fields)
@@ -14,19 +13,17 @@
   - [Modifications for automatically generated domain](#modifications-for-automatically-generated-domain)
 <!-- END doctoc -->
 
-### Overview
-
 Domain Manager enables you to configure a domain name and associated SSL certificate for your CloudBeaver instance.
 You can choose to automatically generate a domain at no cost or use your existing domain
 during [product installation](#domain-configuration-during-initial-setup) or later through
 the [administration interface](#adjusting-domain-settings-in-admin-panel).
 
-### Domain configuration during initial setup
+## Domain configuration during initial setup
 
 When setting up your server, you have two options for configuring the domain: automatic generation and manual setup.
 Follow the instructions below based on your preferred method.
 
-#### Automatic domain generation
+### Automatic domain generation
 
 When using automatic generation, the domain you create will have the
 format `<deployment_subdomain>.<organization_subdomain>.databases.team`.
@@ -60,7 +57,7 @@ follow these steps:
 > **Tip**: For more information on deployment,
 > see [CloudBeaver Enterprise deployment repository](https://github.com/dbeaver/cloudbeaver-deploy/).
 
-##### Configuration fields
+#### Configuration fields
 
 | Field/Button                        | Description                                                                                                                                    |
 |-------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -72,7 +69,7 @@ follow these steps:
 > **Tip**: Once your domain is active, you can safely [enable Force HTTPS](Proxy-Configuration#force-https-mode).
 > Domain Manager issues and renews Let's Encrypt certificates automatically, so you don’t need extra setup.
 
-#### Manual domain configuration
+### Manual domain configuration
 
 If you prefer to set up the domain manually, using a custom SSL certificate, follow these steps:
 
@@ -100,7 +97,7 @@ If you prefer to set up the domain manually, using a custom SSL certificate, fol
 > **Tip**: Provided certificates will be stored in the appropriate directory (e.g., `/etc/nginx/ssl/live/` on your
 > server).
 
-### Adjusting domain settings in admin panel
+## Adjusting domain settings in admin panel
 
 Once the application is operational, you can modify the domain settings.
 
@@ -116,7 +113,7 @@ To modify your domain settings, follow these steps:
 > - [Automatic domain generation](#automatic-domain-generation)
 > - [Manual domain configuration](#manual-domain-configuration)
 
-### Deleting the domain
+## Deleting the domain
 
 To delete a domain, follow these steps:
 
@@ -134,7 +131,7 @@ To delete a domain, follow these steps:
     functionalities.
 > - After deleting the domain, this server will be accessible with the Server Address (IP).
 
-### Modifying the domain
+## Modifying the domain
 
 To make changes to a domain:
 
@@ -148,7 +145,7 @@ To make changes to a domain:
 For existing domains, whether set up automatically or manually, you can switch between the automatic and manual setup
 types by clicking the **Change Type** button.
 
-#### Modifications for automatically generated domain
+### Modifications for automatically generated domain
 
 If your domain was configured using the automatic domain generation, consider the following additional steps and
 restrictions:

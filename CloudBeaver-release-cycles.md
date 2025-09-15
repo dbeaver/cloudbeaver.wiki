@@ -2,23 +2,19 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [CloudBeaver release cycles](#cloudbeaver-release-cycles)
   - [Release schedule](#release-schedule)
     - [Docker tags](#docker-tags)
-  - [Subscription license updates comparison](#subscription-license-updates-comparison)
 <!-- END doctoc -->
 
 
-### Overview
-
 This article explores the release cycles and support periods, detailing how we organize software updates and support.
 
-### CloudBeaver release cycles
+## CloudBeaver release cycles
 
 CloudBeaver releases updates on a structured schedule, providing users with regular enhancements, new features, and fixes.
 
-#### Release schedule
+### Release schedule
 
 - **Regular releases**: CloudBeaver releases a new stable version every three months, resulting in four major updates
   annually.
@@ -29,7 +25,7 @@ CloudBeaver releases updates on a structured schedule, providing users with regu
 > **Important**: The EA version may not be as stable as the regular releases. Users are advised to use EA versions with
 > caution.
 
-##### Docker tags
+#### Docker tags
 
 The following tags determine the version you install on your machine:
 
@@ -42,18 +38,3 @@ The following tags determine the version you install on your machine:
     `24` family.
 
 > **Tip**: For instruction on deployment, see [CloudBeaver Deployment](CloudBeaver-Deployment).
-
-#### Subscription license updates comparison
-
-The following comparison table details the specific differences between **Annual** and **Perpetual** subscription. You
-can view your license type in on the website: [https://dbeaver.com/profile/](https://dbeaver.com/profile/).
-
-|                        | Annual subscription                                                                        | Perpetual subscription (Discontinued after version `23.3`)                                       |
-|------------------------|--------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| **Version updates**    | Access to all updates during the active license period, including Regular and EA releases. | Access to all updates during the active license period, including Regular and EA releases.       |
-| **Duration of access** | After the subscription expiration, access to new updates ceases.                           | Continuous use of the last accessible version is permitted indefinitely post-license expiration. |
-| **Extension options**  | Annual renewal of the subscription is required for ongoing access to updates.              | Optional extensions are available for access to subsequent updates.                              |
-
-> **Note**: The primary distinctions between perpetual and annual subscriptions are tied to the **Duration of access**.
-> While Perpetual license holders can use CloudBeaver indefinitely with the last update received, Annual subscribers need to
-> renew their subscription to access CloudBeaver.

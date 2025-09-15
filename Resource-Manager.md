@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Opening the Resource Manager](#opening-the-resource-manager)
   - [Resource manager settings menu](#resource-manager-settings-menu)
 - [Saving a script](#saving-a-script)
@@ -12,8 +11,6 @@
 - [Deactivate Resource manager](#deactivate-resource-manager)
 <!-- END doctoc -->
 
-
-### Overview
 
 The Resource Manager allows users to store and manage scripts in the CloudBeaver server file system. Scripts can be saved in both projects, the Private or the Shared, and available to every user who has access to this project. 
 
@@ -26,7 +23,7 @@ Scripts can be associated with a specific connection. When a user opens such a s
 
 The Resource Manager is only available to logged users. Anonymous users may save scripts on a local machine.
 
-### Opening the Resource Manager
+## Opening the Resource Manager
 To open the Resource Manager select it in the Tools menu.
 
 ![sql_scripts_manager_open](images/resource_manager/sql_scripts_manager_open.png)
@@ -36,7 +33,7 @@ The panel contains the list of saved user’s scripts in ascending order. Every 
 
 ![sql_scripts_manager](images/resource_manager/sql_scripts_manager.png)
 
-#### Resource manager settings menu 
+### Resource manager settings menu 
 
 The Settings menu gives access to additional tools of the Resource Manager tree. To open it, press the Settings button
 in the upper left corner of the Resource Manager.
@@ -51,7 +48,7 @@ The table below describes each tool within the Resource Manager:
 | Folders          | Displays only the top level of folders. The full path to a folder is shown as breadcrumbs. When a user double-clicks on a script, the path to it is displayed in the Resource Manager tree.                                     |
 | Group by Project | Omits project names from the Resource Manager tree view, simplifying the display of scripts and folders.                                                                                                                        |
 
-### Saving a script
+## Saving a script
 To save an SQL script to the Resource Manager, press the Save button ![Resource Manager Save button](images/resource_manager/rm_save.png) on the left SQL Editor toolbar:
 
 
@@ -77,19 +74,19 @@ If necessary, when you want to specify a connection, just select a connection an
 To change the connection, select another one in the SQL Editor top toolbar. The changes will be saved automatically.
 To remove the connection, disconnect from the database in the Navigator tree and do not restore the connection for the script.
 
-### Opening a script
+## Opening a script
 To open a saved script, double click the script name in the Resource Manager panel or select Open in the script context menu.  
 
 ![sql_scripts_manager_context_menu](images/resource_manager/sql_scripts_manager_context_menu.png)
 
 The script will be opened in a separate SQL Editor and its name will be displayed on the SQL Editor tab. If a connection has not  been specified for the script, users will need to select a connection name in the SQL Editor top toolbar before execution. 
 
-### Deleting a script
+## Deleting a script
 To delete a script from the Resource Manager, select Delete in the script context menu in the Resource Manager panel. The script will disappear from the panel and will be deleted from the CloudBeaver server. The SQL Editor with the script will also be closed if it has been opened.
 The deleted script cannot be restored.
 Scripts from the Shared project can only be deleted by the administrators.
 
-### Script size limit
+## Script size limit
 
 You can configure the size limit for scripts in the Resource Manager. This can be useful if you need to control the
 amount of space on the CloudBeaver server. The limit also helps to improve the application performance, because opening
@@ -97,7 +94,7 @@ big scripts can take quite a long time. If a user is saving a large script, they
 has been exceeded and the script will not be saved. 
 > For more information, see [Resource quotas](Server-configuration#resource-quotas).
 
-### Deactivate Resource manager
+## Deactivate Resource manager
 
 Administrators can deactivate the Resource Manager in the Server Settings. The Resource Manager
 panel disappears from the CloudBeaver interface, and users don’t have access to scripts on the server.

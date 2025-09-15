@@ -2,18 +2,15 @@
 <!-- META products: [EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Supported databases](#supported-databases)
 - [How to use](#how-to-use)
   - [Session details](#session-details)
 <!-- END doctoc -->
 
 
-### Overview
-
 The **Session Manager** in CloudBeaver allows you to view and search for active database sessions.
 
-### Supported databases
+## Supported databases
 
 - **Altibase**
 - **Amazon Redshift**
@@ -27,7 +24,7 @@ The **Session Manager** in CloudBeaver allows you to view and search for active 
 - **Oracle Database**
 - **PostgreSQL**
 
-### How to use
+## How to use
 
 To open the **Session Manager**:
 
@@ -42,7 +39,7 @@ Once you have opened the **Session Manager**, you will have an ability to view a
 To terminate a session, click the **Terminate Session** button ![](images/session_manager/terminate-session-button.png)
 at the bottom of the **Session Manager** window.
 
-#### Session details
+### Session details
 
 For more detailed information, click the context menu button on a session and select **Show in value panel** from the
 context menu:

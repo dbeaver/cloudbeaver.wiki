@@ -1,7 +1,14 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [CE, EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [View execution plan](#view-execution-plan)
+<!-- END doctoc -->
+
 
 If your database driver supports it, you can view the execution plan for a query:
+
+## View execution plan
 
 - Press <kbd>Shift+Ctrl+E</kbd> (<kbd>Shift+CMD+E</kbd> on macOS)
 - Or click **Explain execution plan** (![Execution Plan Button](images/Execution-plan-button.png)) on the main toolbar

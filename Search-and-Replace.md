@@ -12,7 +12,7 @@ queries or updating values.
 
 ![](images/search-and-replace.png)
 
-### Search support
+## Search support
 
 In CloudBeaver, you can use it in the following areas:
 
@@ -20,7 +20,7 @@ In CloudBeaver, you can use it in the following areas:
 - [Value panel](Value-Panel)
 - [Visual Query Builder](Visual-Query-Builder) ![](images/commercial.png)
 
-### Use search
+## Use search
 
 1. Press <kbd>Ctrl+F</kbd> (Windows/Linux) or <kbd>Cmd+F</kbd> (macOS).
 

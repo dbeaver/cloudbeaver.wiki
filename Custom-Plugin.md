@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Creating a custom plugin](#creating-a-custom-plugin)
   - [Create plugin folder](#create-plugin-folder)
   - [Copy configuration files](#copy-configuration-files)
@@ -16,36 +15,34 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 This guide explains how to create a custom plugin for CloudBeaver. It walks you through the process of adding a simple
 button to the application's top bar.
 
-### Creating a custom plugin
+## Creating a custom plugin
 
 Follow these steps to create a custom plugin that adds a button to the top bar and logs `Hello, World!` to the console.
 
-#### Create plugin folder
+### Create plugin folder
 
 - Inside `/webapp/packages`, create a folder with your desired name, e.g., `plugin-hello-world`.
 
-#### Copy configuration files
+### Copy configuration files
 
 - Copy the following files from any existing package into your plugin folder:
     - `.gitignore`
     - `package.json`
     - `tsconfig.json`
 
-#### Update package.json
+### Update package.json
 
 - Open `package.json` and update the `name` field to your plugin's name, `@cloudbeaver/plugin-hello-world`.
 - Remove the `dependencies` and `devDependencies` sections.
 
-#### Update tsconfig.json
+### Update tsconfig.json
 
 - Remove the `references` section from `tsconfig.json`.
 
-#### Create source files
+### Create source files
 
 - Inside your plugin folder, create a `src` folder.
 - Add two files in `src`:
@@ -56,7 +53,7 @@ Follow these steps to create a custom plugin that adds a button to the top bar a
   export * from './manifest.js';
   ```
 
-#### Create a service
+### Create a service
 
 - Create a service to add the button.
 - It should:
@@ -113,7 +110,7 @@ export const ACTION_HELLO_WORLD = createAction('hello-world', {
 });
 ```
 
-#### Register the service
+### Register the service
 
 Register your service in `manifest.ts`:
 
@@ -128,7 +125,7 @@ export const helloWorldPlugin: PluginManifest = {
 };
 ```
 
-#### Connect plugin to product
+### Connect plugin to product
 
 Run the following command from `/webapp` and choose the name of your plugin:
 
@@ -146,6 +143,6 @@ yarn
 yarn run update-ts-references
 ```
 
-#### Final result
+### Final result
 
 Your button should now appear in the top bar and log `Hello, World!` to the console when clicked.

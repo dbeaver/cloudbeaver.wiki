@@ -3,23 +3,20 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration steps](#configuration-steps)
   - [Step 1: Enabling AWS OpenID Authentication](#step-1--enabling-aws-openid-authentication)
   - [Step 2: Adding an Identity Provider](#step-2--adding-an-identity-provider)
   - [Step 3: Logging in](#step-3--logging-in)
 <!-- END doctoc -->
 
-### Overview
-
 AWS-OpenID Authentication uses AWS credentials to authenticate users in applications, leveraging OpenID Connect with AWS
 IAM. It enables secure, efficient user access control, minimizing separate account management. For comprehensive setup
 information of AWS OpenID itself, refer to
 the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_create_oidc.html).
 
-### Configuration steps
+## Configuration steps
 
-#### Step 1: Enabling AWS OpenID Authentication
+### Step 1: Enabling AWS OpenID Authentication
 
 1. As an administrator, go to **Settings -> Server Configuration**.
 
@@ -36,7 +33,7 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
 
 > For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#configure-aws-partitions-and-regions).
 
-#### Step 2: Adding an Identity Provider
+### Step 2: Adding an Identity Provider
 
 1. As an administrator, navigate to **Settings -> Identity Providers**.
 
@@ -78,7 +75,7 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
 
 6. **Update Redirect URIs in the authorization service**.
 
-#### Step 3: Logging in
+### Step 3: Logging in
 
 1. With the AWS OpenID configuration now established, proceed to the login screen.
 

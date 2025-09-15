@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Creating Charts in the SQL Editor](#creating-charts-in-the-sql-editor)
 - [Creating Charts in the Data Editor](#creating-charts-in-the-data-editor)
 - [Creating Charts in the Grouping Panel](#creating-charts-in-the-grouping-panel)
@@ -13,15 +12,13 @@
   - [Setting other options](#setting-other-options)
 <!-- END doctoc -->
 
-### Overview
-
 The default grid view of query results may look unremarkable. Use CloudBeaver's Charts feature to transform your
 `SELECT` queries into colorized Charts. You can visualize data in **Bar**, **Line**, or **Pie** formats.
 
 Create a chart directly in the [SQL Editor](SQL-Editor), [Data Editor](Data-editor)
 or [Grouping Panel](Grouping-Panel).
 
-### Creating Charts in the SQL Editor
+## Creating Charts in the SQL Editor
 
 ![](images/charts/line-chart.png)
 
@@ -31,7 +28,7 @@ To create a chart in the **SQL Editor**:
 2. Click the **Charts** button on the left toolbar in the result area.
 3. Your data will appear as a chart.
 
-### Creating Charts in the Data Editor
+## Creating Charts in the Data Editor
 
 ![](images/charts/bar-chart.png)
 
@@ -43,7 +40,7 @@ To visualize data from Data Editor:
 
 > **Note**: By default, the data for Y-axis is taken from the first column of the table containing numeric values.
 
-### Creating Charts in the Grouping Panel
+## Creating Charts in the Grouping Panel
 
 ![](images/charts/pie-chart.png)
 
@@ -53,7 +50,7 @@ To create charts from grouped data:
 2. Click the **Charts** button.
 3. Your data will appear as a chart.
 
-### Editing Chart settings
+## Editing Chart settings
 
 ![](images/charts/chart-settings.png)
 
@@ -62,17 +59,17 @@ To edit your chart:
 1. Click the **Configure** button in the bottom menu.
 2. Adjust settings in the dialog box that appears.
 
-#### Setting Axis X
+### Setting Axis X
 
 * From the **Column** dropdown, select a column for the X-axis.
 * Name the X-axis in the **Label** field.
 
-#### Setting Axis Y
+### Setting Axis Y
 
 * Choose a column for the Y-axis from the **Column** dropdown.
 * Label the Y-axis in the **Label** field.
 
-#### Setting other options
+### Setting other options
 
 You can also set the following chart options:
 

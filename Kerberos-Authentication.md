@@ -3,18 +3,15 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Supported databases](#supported-databases)
 - [Settings](#settings)
 <!-- END doctoc -->
-
-### Overview
 
 CloudBeaver includes support for Kerberos authentication, enabling secure connections to your databases.
 
 ![](images/auth_methods/Kerberos/kerberos-authentication.png)
 
-### Supported databases
+## Supported databases
 
 - **AlloyDB for PostgreSQL**
 - **CockroachDB**
@@ -36,7 +33,7 @@ CloudBeaver includes support for Kerberos authentication, enabling secure connec
 - **Yellowbrick Data Warehouse**
 - **YugabyteDB**
 
-### Settings
+## Settings
 
 Here are the steps to configure Kerberos authentication:
 

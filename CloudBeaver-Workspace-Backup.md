@@ -11,7 +11,7 @@
 <!-- END doctoc -->
 
 
-### Backup and restore data
+## Backup and restore data
 
 CloudBeaver stores all data on disk in the `/opt/cloudbeaver/workspace` directory, which is typically mounted to a
 folder on the host machine (`/var/cloudbeaver/workspace` or `/var/cloudbeaver-ee/workspace`).
@@ -21,7 +21,7 @@ official [Docker CLI Documentation](https://docs.docker.com/reference/cli/docker
 
 To back up this data, follow these Docker commands for common tasks:
 
-#### Access a running container
+### Access a running container
 
 List services:
 
@@ -45,7 +45,7 @@ docker-compose exec -it <service_name> /bin/bash
   docker-compose exec -it <service_name> sh
   ```
 
-#### Backup the database
+### Backup the database
 
 If CloudBeaver uses a PostgreSQL database, back up the database to a dump file before stopping the container.
 
@@ -57,7 +57,7 @@ To create a backup of all PostgreSQL databases:
 docker-compose exec <service_name> pg_dump -C -d cloudbeaver -U postgres > postgres_backup.sql
 ```
 
-#### Copy workspace files from the container
+### Copy workspace files from the container
 
 First, create a backup of the workspace inside the running container:
 
@@ -75,7 +75,7 @@ docker cp $(docker-compose ps -q <service_name>):/opt/cloudbeaver/backup.tgz /pa
 
 - Replace `/path/to/backup/location/` with the desired local destination.
 
-#### Restore the database
+### Restore the database
 
 > **Important**: Ensure you have a PostgreSQL cluster running. If PostgreSQL isn't running, start it with:
 >
@@ -110,7 +110,7 @@ To restore the PostgreSQL database:
     docker-compose exec postgres rm /postgres_backup.sql
     ```
 
-#### Restore the workspace
+### Restore the workspace
 
 To restore the workspace data:
 

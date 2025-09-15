@@ -74,12 +74,6 @@ nav:
   - Data transfer:
       - Data export: Data-export.md
       - Data import: Data-import.md
-  - About CloudBeaver:
-      - Editions:
-        - Enterprise edition: CloudBeaver-Enterprise.md
-        - AWS edition: AWS-Overview.md
-      - Release cycles: CloudBeaver-release-cycles.md
-      - Customer technical support: CloudBeaver-customer-technical-support-information.md
   - General user guide:
       - Database Object Editor: Database-Object-Editor.md
       - Local preferences: Local-Preferences.md
@@ -182,4 +176,11 @@ nav:
       - DBeaver Proxy driver:
           - Overview: DBeaver-Proxy-driver.md
           - Connect Tableau to a database using DBeaver Proxy Driver: Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver.md
+  - About CloudBeaver:
+      - Editions:
+        - Enterprise edition: CloudBeaver-Enterprise.md
+        - AWS edition: AWS-Overview.md
+      - Release cycles: CloudBeaver-release-cycles.md
+      - License types: Differences-between-license-types.md
+      - Customer technical support: CloudBeaver-customer-technical-support-information.md
   - FAQ: FAQ.md

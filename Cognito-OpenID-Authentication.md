@@ -3,23 +3,20 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration steps](#configuration-steps)
   - [Step 1: Enabling Cognito OpenID Authentication](#step-1--enabling-cognito-openid-authentication)
   - [Step 2: Adding an Identity Provider](#step-2--adding-an-identity-provider)
   - [Step 3: Logging in](#step-3--logging-in)
 <!-- END doctoc -->
 
-### Overview
-
 Cognito OpenID Authentication provides a robust solution for managing user authentication and access in applications. By
 integrating with Amazon Cognito, it utilizes the OpenID Connect protocol to offer a secure and scalable user management
 system. This method simplifies the authentication process. For detailed instructions on setting up Cognito OpenID, it is
 advisable to consult the [official Amazon Cognito documentation](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-oidc-idp.html).
 
-### Configuration steps
+## Configuration steps
 
-#### Step 1: Enabling Cognito OpenID Authentication
+### Step 1: Enabling Cognito OpenID Authentication
 
 1. As an administrator, go to **Settings -> Server Configuration**.
 
@@ -30,7 +27,7 @@ advisable to consult the [official Amazon Cognito documentation](https://docs.aw
 
 3. Save the changes.
 
-#### Step 2: Adding an Identity Provider
+### Step 2: Adding an Identity Provider
 
 1. As an administrator, navigate to **Settings -> Identity Providers**.
 
@@ -65,7 +62,7 @@ advisable to consult the [official Amazon Cognito documentation](https://docs.aw
 
 6. **Update Redirect URIs in Amazon Cognito**.
 
-#### Step 3: Logging in
+### Step 3: Logging in
 
 1. With the Cognito OpenID configuration now established, proceed to the login screen.
 

@@ -2,7 +2,6 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Creating user](#creating-user)
   - [Local users](#local-users)
   - [Connection access](#connection-access)
@@ -16,11 +15,9 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 This article gives you an overview of how to create user in CloudBeaver.
 
-### Creating user
+## Creating user
 
 There are two types of users:
 
@@ -29,7 +26,7 @@ There are two types of users:
   authorized to access the system via Single Sign-On (SSO). ![](images/commercial.png)
 > For more information on Identity providers, see [Authentication methods](Authentication-methods).
 
-#### Local users
+### Local users
 
 To create a new local user, follow these steps:
 
@@ -55,7 +52,7 @@ To create a new local user, follow these steps:
 
 <!-- PRO versions: [CE, EE] start -->
 
-#### Connection access
+### Connection access
 
 If necessary, you can provide the user with connection access. This setting can be found and adjusted within
 the **Connection Access** tab. See the additional information on [Connection management](Create-Connection).
@@ -68,7 +65,7 @@ the **Connection Access** tab. See the additional information on [Connection man
 <!-- PRO versions: [CE, EE] end -->
 
 
-#### Enabling Federated authentication for local users
+### Enabling Federated authentication for local users
 
 To allow a local user to authenticate through AWS/Federated auth methods, the local user's username must match the
 user's email address, which will connect via SSO (Single Sign-On). This alignment is necessary for the federated
@@ -78,7 +75,7 @@ authentication process to succeed.
 
 <!-- PRO versions: [EE, AWS] start -->
 
-#### AWS and Federated users
+### AWS and Federated users
 
 When a user logs in using AWS or Federated authentication for the first time, CloudBeaver
 automatically creates a user profile assigned to the default team. Administrators can later change this team assignment
@@ -88,20 +85,20 @@ as necessary.
 > only works with existing AWS and Federated users. 
 
 <!-- PRO versions: [EE, AWS] end -->
-#### Managing users in CloudBeaver AWS Edition
+### Managing users in CloudBeaver AWS Edition
 
 CloudBeaver AWS Edition is designed to support only [AWS and Federated users](#aws-and-federated-users), excluding
 local user access. Therefore, it is not possible to create local users within this environment. Users must be imported
 into the system.
 
 > For more information, refer to [Administration Users Provisioning](Administration-Users-Provisioning).
-### Editing user
+## Editing user
 
 The process of editing a user is similar to [creating](#creating-user) one, except you need to access an existing user.
 
 When editing an existing user, you also have additional options:
 
-#### Auth methods
+### Auth methods
 
 In the **Auth Methods** tab, administrators can see and remove the authentication methods associated with a user. 
 
@@ -115,7 +112,7 @@ You can remove an existing authentication method:
 > **Tip**: If you need to restore local authentication for the user, navigate to the **Info** tab and assign a new
 > password to the user. This action will re-enable local authentication.
 
-#### Enabled and disabled users
+### Enabled and disabled users
 
 Admins can temporarily disable a user to block access without deleting the account.
 To re-enable a user, select the **Enabled** checkbox in the user profile.
@@ -123,7 +120,7 @@ To re-enable a user, select the **Enabled** checkbox in the user profile.
 Disabled users are hidden by default. To view them, set **User status** to **DISABLED** or **ALL** in the filter above
 the user list.
 
-#### Deleting a user
+### Deleting a user
 
 If you need to permanently remove a user from the system, you can do so through the **Delete** user option. When you
 attempt to delete a user, a confirmation dialog will appear to ensure that this action is intentional.

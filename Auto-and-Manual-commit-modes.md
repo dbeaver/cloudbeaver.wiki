@@ -2,19 +2,16 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Manual commit mode](#manual-commit-mode)
   - [Transaction log](#transaction-log)
   - [Limitations of Rollback capabilities](#limitations-of-rollback-capabilities)
 <!-- END doctoc -->
 
 
-### Overview
-
 By default, the SQL Editor uses **Auto-commit** mode, automatically saving changes after each SQL statement. Switch to 
 **Manual commit** for more control over transactions.
 
-### Manual commit mode
+## Manual commit mode
 
 In **Manual commit** mode, you can commit or rollback transactions manually. Use it for multiple queries or to review
 changes before saving.
@@ -29,7 +26,7 @@ changes before saving.
 
 > After committing in **Manual commit** mode, click **Refresh** to update the Result tab.
 
-#### Transaction log
+### Transaction log
 
 The **Transaction Log** shows all transactions (queries of the transaction type, such as `INSERT`, `DELETE`, `UPDATE`,
 and others) made during the current CloudBeaver session. To open the **Transaction Log**, click **Open transaction
@@ -52,7 +49,7 @@ In the **Transaction log** window, you can interact with the following fields:
 
 > **Tip**: Double-click a **Query** field to view the full query.
 
-#### Limitations of Rollback capabilities
+### Limitations of Rollback capabilities
 
 In database management, not all commands support rollback operations. It is crucial to understand that Data Definition
 Language (DDL) commands-such as `CREATE`, `DROP`, or `ALTER` cannot be reversed with transactions for some databases.

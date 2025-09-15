@@ -2,18 +2,15 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Tool descriptions](#tool-descriptions)
 <!-- END doctoc -->
 
-
-### Overview
 
 The [Database Navigator](Database-Navigator) contains various tools on the top toolbar.
 
 ![](images/navigator_toolbar/navigator_toolbar.png)
 
-### Tool descriptions
+## Tool descriptions
 
 The table below contains a detailed description of each tool.
 

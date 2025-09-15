@@ -18,7 +18,7 @@ The application uses [Reshadow](https://reshadow.dev) library and CSS modules fo
 
 We use [react-data-grid](https://github.com/adazzle/react-data-grid) to display big and functionally rich tables and [CodeMirror](https://codemirror.net/) to edit SQL queries.
 
-### Supported browsers
+## Supported browsers
 
 CloudBeaver officially supports the current and previous major releases of the following browsers, provided they are not
 older than one year:
@@ -32,7 +32,7 @@ For the best performance, use the latest version of these browsers. Browsers old
 experience.
 
 
-### Development
+## Development
 1. Run the local server as described in the [Build and deploy](Build-and-deploy) section
 2. Execute
 ```
@@ -47,9 +47,9 @@ yarn run dev -- --env server=http://localhost:8978
 
 3. Open `localhost:8080` in web browser
 
-### Frontend development guidelines
+## Frontend development guidelines
 
-### Plugins
+## Plugins
 The application consists of several plugins and submodules which are located in the `webapp\packages` folder.
 * **core-administration** - Administration API
 * **core-app** - Base application folder

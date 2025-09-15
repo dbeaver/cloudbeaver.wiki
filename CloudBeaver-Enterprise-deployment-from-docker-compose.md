@@ -3,7 +3,6 @@
 > **Note**: This deployment method is available in the [Enterprise](CloudBeaver-Enterprise) edition only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Required network access](#required-network-access)
   - [Required domains](#required-domains)
   - [Check access from the command line](#check-access-from-the-command-line)
@@ -23,8 +22,6 @@
   - [CloudBeaver configuration variables](#cloudbeaver-configuration-variables)
 <!-- END doctoc -->
 
-### Overview
-
 CloudBeaver Enterprise can be easily deployed using Docker Compose. This guide provides step-by-step instructions for
 setting up CloudBeaver Enterprise on Ubuntu, macOS, and Windows.
 
@@ -33,13 +30,13 @@ setting up CloudBeaver Enterprise on Ubuntu, macOS, and Windows.
 
 > **Note**: CloudBeaver Enterprise's Docker Compose setup includes a pre-configured web service.
 
-### Required network access
+## Required network access
 
 To ensure that CloudBeaver can be deployed and updated successfully, make sure the server has outbound access to
 specific websites. These domains are required for downloading Docker images, validating licenses, updating components,
 and resolving database drivers.
 
-#### Required domains
+### Required domains
 
 Add the following domains to your firewall or proxy allowlist:
 
@@ -57,7 +54,7 @@ Add the following domains to your firewall or proxy allowlist:
 > **Important**: The `cloudbeaver` container **must** have outbound access to all required domains.
 
 
-#### Check access from the command line
+### Check access from the command line
 
 Before starting the containers, make sure your environment can access essential external services:
 
@@ -116,22 +113,22 @@ Misconfigured DNS can block access even when the network itself is available.
 > curl -I https://<domain>
 > ```
 
-#### Deploying with host networking
+### Deploying with host networking
 
 By default, CloudBeaver Enterprise runs using `docker-compose.yml`, which uses Docker's bridge network. If you need
 containers to run directly on the host network (for example, to bind CloudBeaver to a specific network
 interface), use `docker-compose-host.yml`.
 
-### Installation on Ubuntu
+## Installation on Ubuntu
 
-#### Required tools setup
+### Required tools setup
 
 - Ensure Docker and Docker Compose are installed by following
   the [Docker installation guide for Linux](https://docs.docker.com/desktop/install/linux/).
 - Install [Docker Compose](https://docs.docker.com/compose/install/) if it’s not already installed.
 - Install [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) if it’s not already installed.
 
-#### Configuring and starting CloudBeaver Enterprise
+### Configuring and starting CloudBeaver Enterprise
 
 1. Clone the deployment repository:
    ```bash
@@ -157,9 +154,9 @@ interface), use `docker-compose-host.yml`.
     > **Tip**: Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
     > setup. For more details, see [Domain Manager](Domain-Manager).
 
-### Installation on macOS
+## Installation on macOS
 
-#### Required tools setup
+### Required tools setup
 
 - Install Docker Desktop for macOS from [Docker website](https://docs.docker.com/desktop/install/mac-install/). Make
   sure Docker Desktop is running before proceeding.
@@ -183,7 +180,7 @@ interface), use `docker-compose-host.yml`.
     git --version
     ```
 
-#### Configuring and starting CloudBeaver Enterprise
+### Configuring and starting CloudBeaver Enterprise
 
 1. Clone the deployment repository:
 
@@ -212,16 +209,16 @@ interface), use `docker-compose-host.yml`.
     > **Tip**: Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
     > setup. For more details, see [Domain Manager](Domain-Manager).
 
-### Installation on Windows
+## Installation on Windows
 
-#### Required tools setup
+### Required tools setup
 
 - Install Docker Desktop.
 - Install Git.
 
 > **Tip**: Supported on Windows 10 and 11. Docker Desktop doesn’t work on Windows Server.
 
-#### Configuring and starting CloudBeaver Enterprise
+### Configuring and starting CloudBeaver Enterprise
 
 1. Clone the deployment repository:
 
@@ -255,15 +252,15 @@ interface), use `docker-compose-host.yml`.
     > **Tip**: Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
     > setup. For more details, see [Domain Manager](Domain-Manager).
 
-### Update CloudBeaver Enterprise
+## Update CloudBeaver Enterprise
 
 For detailed update instructions, see [Update version](CloudBeaver-Enterprise-Update#update-docker-compose).
 
-### Environment file configuration
+## Environment file configuration
 
 The `.env` file provides configuration settings for CloudBeaver Enterprise. Below are key variables:
 
-#### Docker Compose variables
+### Docker Compose variables
 
 | Variable                  | Description                                                                                                                                                                   | Default value       |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
@@ -274,6 +271,6 @@ The `.env` file provides configuration settings for CloudBeaver Enterprise. Belo
 | `REPLICA_COUNT_EE`        | Specifies the number of replicas for Enterprise Edition. See [Docker Service Scale Documentation](https://docs.docker.com/engine/reference/commandline/service_scale/).       | `1`                 |
 | `PROXY_TYPE`              | Specifies the proxy server to use. Supported values: `nginx`, `haproxy`. For more details on configuring proxy server, see the [Proxy configuration](Proxy-Configuration). | `nginx`           |
 
-#### CloudBeaver configuration variables
+### CloudBeaver configuration variables
 
 For the full list of CloudBeaver configuration variables and their descriptions, see [Server configuration](Server-configuration).

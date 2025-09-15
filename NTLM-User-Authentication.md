@@ -3,22 +3,19 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Configuration steps](#configuration-steps)
   - [Step 1: Enabling NTLM Authentication](#step-1--enabling-ntlm-authentication)
   - [Step 2: Adding an Identity Provider](#step-2--adding-an-identity-provider)
   - [Step 3: Logging in](#step-3--logging-in)
 <!-- END doctoc -->
 
-### Overview
-
 NTLM (NT LAN Manager) Authentication is a protocol used by Microsoft to authenticate users and provide secure network
 communications. NTLM uses a challenge-response mechanism for authentication, where the user credentials are never sent
 over the network directly. For detailed setup and configuration of NTLM, refer to the [official NTLM documentation](https://learn.microsoft.com/en-us/troubleshoot/windows-server/windows-security/ntlm-user-authentication).
 
-### Configuration steps
+## Configuration steps
 
-#### Step 1: Enabling NTLM Authentication
+### Step 1: Enabling NTLM Authentication
 
 1. As an administrator, go to **Settings -> Server Configuration**.
 
@@ -28,7 +25,7 @@ over the network directly. For detailed setup and configuration of NTLM, refer t
 
 3. Save the changes.
 
-#### Step 2: Adding an Identity Provider
+### Step 2: Adding an Identity Provider
 
 1. As an administrator, navigate to **Settings -> Identity Providers**.
 
@@ -52,7 +49,7 @@ over the network directly. For detailed setup and configuration of NTLM, refer t
 
 4. Click on the **Create** button.
 
-#### Step 3: Logging in
+### Step 3: Logging in
 
 1. With the **NTLM** configuration now established, proceed to the login screen.
 

@@ -25,7 +25,7 @@
 With the SQL Editor in CloudBeaver, you can write and execute multiple SQL scripts within a single database connection,
 save them as files, and reuse them later.
 
-### Getting started
+## Getting started
 
 To start working with the SQL Editor, you have two options:
 
@@ -42,24 +42,24 @@ To start working with the SQL Editor, you have two options:
 > **Note**: A connection is created when you open the first SQL editor tab. Additional tabs for the same database reuse
 > that connection.
 
-### SQL Editor overview
+## SQL Editor overview
 
 The SQL Editor contains the Script panel, the Result panel, and the Toolbar.
 
 ![](images/sql_editor/sql-editor.png)
 
-#### Script panel
+### Script panel
 
 The Script Panel is the primary area where you can write, edit, and manage your SQL scripts. It provides basic text
 editing features with the added benefits of specialized functionalities tailored for SQL development:
 
-#### Results Panel
+### Results Panel
 
 The results panel displays tabs with results in various formats. The tabs resulting from script execution represent
 instances of the [Data Editor](Data-editor). You can create, edit and execute SQL scripts in the script panel and
 then see the results in the result tabs.
 
-#### Toolbar
+### Toolbar
 
 The Toolbar in the SQL Editor is equipped with various buttons:
 
@@ -76,7 +76,7 @@ The Toolbar in the SQL Editor is equipped with various buttons:
 | **Download SQL script**              | ![](images/sql_editor/toolbar_buttons/download-sql-script.png)              | Downloads the SQL script to the local machine.                        |                                                       |
 | **Upload SQL script**                | ![](images/sql_editor/toolbar_buttons/upload-sql-script.png)                | Uploads a SQL script from your local machine to the SQL Editor.       |                                                       |
 
-#### Active database
+### Active database
 You can change the connection linked to the current SQL editor or switch the active database/schema from
 the [main toolbar](CloudBeaver-overview#toolbar), without losing your SQL query.
 
@@ -94,9 +94,9 @@ the [main toolbar](CloudBeaver-overview#toolbar), without losing your SQL query.
 > editor** ![](images/navigator_toolbar/link-with-editor-button.png) or press <kbd>CTRL + SHIFT + ,</kbd> 
 > (<kbd>CMD + SHIFT + ,</kbd> for macOS).
 
-### Query execution
+## Query execution
 
-#### Statement execution
+### Statement execution
 
 Place the cursor on the line with the statement or select part of the script to execute the statement. Click on the
 **Execute SQL statement** button (![](images/sql_editor/toolbar_buttons/execute-sql-statement.png)) in the left toolbar or use the [shortcut](#shortcuts). The result of the statement execution will be
@@ -108,7 +108,7 @@ is finished with more than one result.
 > **Tip**: To view results in a separate tab, click **Execute SQL statement in a new tab**
 > (![](images/sql_editor/toolbar_buttons/execute-sql-statement-in-new-tab.png)) instead. This opens the result in a new tab below the editor.
 
-#### Script execution
+### Script execution
 
 Click on the **Execute SQL script** button (![](images/sql_editor/toolbar_buttons/execute-sql-script.png)) in the
 left toolbar or use the [shortcut](#shortcuts) to execute the script. The summary result will be shown in the
@@ -116,22 +116,22 @@ left toolbar or use the [shortcut](#shortcuts) to execute the script. The summar
 
 ![](images/sql_editor/sql-editor-script-executing.png)
 
-#### Execution plan
+### Execution plan
 
 Click **Explain execution plan** button (![](images/Execution-plan-button.png)) or use the [shortcut](#shortcuts) to
 view the query plan if supported by the driver.
 
 > See [Query execution plan](Query-Execution-Plan) for details.
 
-### SQL Editor features
+## SQL Editor features
 
-#### SQL assist and auto-complete
+### SQL assist and auto-complete
 
 SQL Assist suggests SQL keywords, object names, and code snippets as you type.
 
 > Read more in [SQL Assist and auto-complete](SQL-Assist-and-Auto-Complete).
 
-#### Display multiple tab rows
+### Display multiple tab rows
 
 When many tabs are open, show them in multiple rows instead of scrolling:
 
@@ -142,17 +142,17 @@ When many tabs are open, show them in multiple rows instead of scrolling:
 
 > **Tip**: Use this to avoid horizontal scrolling when many tabs are open.
 
-#### Resource manager
+### Resource manager
 
 To manage SQL scripts on the server file system, use the [Resource Manager](Resource-Manager).
 
-#### Auto and Manual commit
+### Auto and Manual commit
 
 By default, all database connections in the SQL Editor operate in **Auto-commit** mode.
 
 > See more information on [Auto and Manual commit modes](Auto-and-Manual-commit-modes).
 
-### SQL Editor preferences
+## SQL Editor preferences
 
 To configure the SQL Editor, navigate to **Settings -> Preferences**
 or **Settings -> Administration -> Settings**. 
@@ -165,7 +165,7 @@ or **Settings -> Administration -> Settings**.
 |                                            | **my_table AS mt**: Inserts `AS mt` explicitly as the alias.      |
 | **Use long object names (schema/catalog)** | Includes schema or catalog details in table names for clarity.    |
 
-### Shortcuts
+## Shortcuts
 
 You can use keyboard shortcuts to speed up your work in the SQL Editor. See the full list in
 the [Shortcuts](Shortcuts#sql-editor) article.

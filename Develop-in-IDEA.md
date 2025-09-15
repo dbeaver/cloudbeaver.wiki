@@ -6,5 +6,6 @@
 <!-- END doctoc -->
 
 
-# Develop in IDEA
+## Develop in IDEA
+
 The complete setup guide is available at [Develop in IDEA](https://github.com/dbeaver/dbeaver/wiki/Develop-in-IDEA).

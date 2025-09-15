@@ -2,17 +2,14 @@
 <!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Deployment steps](#deployment-steps)
 - [Initial setup](#initial-setup)
 <!-- END doctoc -->
 
 
-### Overview
-
 This guide provides step-by-step instructions for deploying CloudBeaver Community on Amazon Web Services Marketplace. 
 
-### Deployment steps
+## Deployment steps
 
 1. Log in to [Amazon Marketplace](https://aws.amazon.com/marketplace). Search for `cloudbeaver community`, then
    select [CloudBeaver Community](https://aws.amazon.com/marketplace/pp/prodview-44ibqklm4oiwy).
@@ -40,7 +37,7 @@ This guide provides step-by-step instructions for deploying CloudBeaver Communit
 
 8. Click **Launch instance**. 
 
-### Initial setup
+## Initial setup
 
 1. In your browser, go to `http://<Instance_IP>/`, where `<Instance_IP>` is the public IP address of your instance.
 

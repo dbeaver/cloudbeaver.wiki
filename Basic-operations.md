@@ -15,7 +15,7 @@
 
 This guide outlines the essential steps to quickly get started with CloudBeaver.
 
-### First access
+## First access
 
 When you open CloudBeaver in your browser for the first time, you’ll land directly on the login page. After logging
 in, you can start working with your databases right away.
@@ -25,7 +25,7 @@ in, you can start working with your databases right away.
 > **Tip**: For a detailed understanding of CloudBeaver interface, refer to
 > the [Application Window Overview](CloudBeaver-overview) article.
 
-### Database navigator
+## Database navigator
 
 After logging in, you’ll see the [Database Navigator](Database-Navigator). It’s your main workspace for accessing and
 managing databases.
@@ -37,7 +37,7 @@ managing databases.
 - To explore the database objects, click on the arrow next to a database name to expand and see tables, views, and other
 metadata objects.
 
-### Object editor
+## Object editor
 
 From the Database Navigator, you can open the [Object Editor](Database-Object-Editor) to explore and manage database
 objects.
@@ -54,11 +54,11 @@ The Object Editor has three tabs to organize your work:
 | **Data**                      | Open the Data Editor to manage table and view data.              | [Data Editor](Data-editor)             |
 | **Diagram** ![](images/commercial.png) | Visualize table relationships with Entity-Relationship Diagrams. | [Diagrams](Entity-Diagrams)            |
 
-### Basic operations
+## Basic operations
 
 Now let’s explore how to manage your data in CloudBeaver.
 
-#### How to create the first connection
+### How to create the first connection
 
 After logging in, create your first database connection:
 
@@ -79,7 +79,7 @@ After logging in, create your first database connection:
 
 > **Tip**: For a full list of supported databases, see [Supported Databases](Supported-databases).
 
-#### Object creation
+### Object creation
 
 Create new objects like tables, views, or schemas using SQL scripts.
 
@@ -107,7 +107,7 @@ Create new objects like tables, views, or schemas using SQL scripts.
 
 > **Tip**: See more information on [SQL Editor](SQL-Editor).
 
-#### Work with data
+### Work with data
 
 1. **View and edit data**:
 
@@ -128,7 +128,7 @@ Create new objects like tables, views, or schemas using SQL scripts.
 
 > **Tip**: See more information on [Data Editor](Data-editor).
 
-#### Execute SQL queries
+### Execute SQL queries
 1. In the **Database Navigator**, locate your database.
 
 2. Click **Open SQL Editor** button in the top toolbar.

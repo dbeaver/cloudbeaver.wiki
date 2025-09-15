@@ -3,7 +3,6 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [CSV Files driver connection](#csv-files-driver-connection)
   - [Open a file from Cloud Storage](#open-a-file-from-cloud-storage)
   - [Create a connection](#create-a-connection)
@@ -14,8 +13,6 @@
   - [Additional features](#additional-features)
 <!-- END doctoc -->
 
-### Overview
-
 This guide provides instructions on how to set up and use CSV files with CloudBeaver. The **CSV Pro** driver allows you 
 to work with CSV data as if it were in a database. You can retrieve data and apply filters, sorting, and other
 operations, even combining data from multiple CSV files.
@@ -23,21 +20,21 @@ operations, even combining data from multiple CSV files.
 > **Important:** When using the **CSV Pro** driver, all connected CSV files are read-only. To make changes, you need
 > to update the original files outside CloudBeaver.
 
-### CSV Files driver connection
+## CSV Files driver connection
 
 This section describes two ways to set up a connection: opening a file from Cloud Storage or creating a connection using
 the wizard.
 
 > **Note**: The connection from Cloud Storage is temporary and will be removed when the session ends.
 
-#### Open a file from Cloud Storage
+### Open a file from Cloud Storage
 
 You can open files directly from your [Cloud Storage](Cloud-Storage). Open **Cloud Storage**, find the file you need,
 and double-click it to create a connection. The connection will appear in the **File databases** folder in [Database Navigator](Database-Navigator).
 > You'll need to be logged in using the [Identity Provider](Authentication-methods) associated with your Cloud
 > Storage.
 
-#### Create a connection
+### Create a connection
 
 To create a connection in CloudBeaver, [use the new connection wizard](Create-Connection#creating-a-new-database-connection), select the **CSV** driver, and fill the following fields:
 
@@ -58,9 +55,9 @@ To create a connection in CloudBeaver, [use the new connection wizard](Create-Co
 > files. If the folder contains multiple files, CloudBeaver organizes them into schemas based on their directory
 > structure. For more information, see [folder structure](#folder-structure).
 
-### Features and capabilities
+## Features and capabilities
 
-#### Advanced SQL query capabilities
+### Advanced SQL query capabilities
 
 The **CSV Pro** driver supports the full range of SQL queries:
 
@@ -72,7 +69,7 @@ The **CSV Pro** driver supports the full range of SQL queries:
 > **Note**: If you want to join data from different files, they must be opened in the same connection. To do this, use a
 > folder path instead of a single file when creating the connection.
 
-#### Folder structure
+### Folder structure
 
 When working with a folder containing multiple CSV files, CloudBeaver organizes them as follows:
 
@@ -100,14 +97,14 @@ CloudBeaver will create:
 
 > **Tip**: To focus on specific files, consider selecting individual files or folders when configuring the connection.
 
-#### Internal database
+### Internal database
 
 When you execute a complex query (such as `WHERE`, `JOIN`, `GROUP BY`, or `ORDER BY`.), on an **CSV** file for the first
 time, the **CSV Pro** driver processes the data by importing it into a temporary internal SQLite database.
 
 This internal database stores data temporarily on the server during your session and is cleared when session ends.
 
-#### Additional features
+### Additional features
 
 CloudBeaver provides additional features compatible with **CSV Pro** driver, but not exclusive to it:
 

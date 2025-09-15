@@ -2,13 +2,10 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Libraries](#libraries)
 - [Supported databases](#supported-databases)
 <!-- END doctoc -->
 
-
-## Overview
 
 The CloudBeaver server is a Java application. It is based on the OSGI framework and utilizes several Eclipse bundles.
 

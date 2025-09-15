@@ -3,8 +3,7 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [Prerequisites](#prerequisites)
+- [Prerequisites](#prerequisites)
 - [Configuration steps](#configuration-steps)
   - [Enable Entra ID Authentication](#enable-entra-id-authentication)
   - [Azure Active Directory configuration](#azure-active-directory-configuration)
@@ -13,14 +12,12 @@
   - [Login](#login)
 <!-- END doctoc -->
 
-### Overview
-
 Microsoft Entra ID (formerly Azure AD) is a cloud-based identity and access management solution. It secures user
 authentication, enforces access policies, and enables single sign-on (SSO) for CloudBeaver.
 
 > For details, see the [Microsoft Entra ID documentation](https://learn.microsoft.com/en-us/entra/fundamentals/whatis).
 
-#### Prerequisites
+## Prerequisites
 
 Make sure you have:
 
@@ -29,9 +26,9 @@ Make sure you have:
 
 > For more details on permissions, see [Azure permissions](Azure-Permissions).
 
-### Configuration steps
+## Configuration steps
 
-#### Enable Entra ID Authentication
+### Enable Entra ID Authentication
 
 1. As an administrator, go to **Settings -> Server Configuration**.
 
@@ -42,7 +39,7 @@ Make sure you have:
 > **Tip**: For more information on Server Configuration,
 > see [Server configuration administration](Server-configuration-administration#services)
 
-#### Azure Active Directory configuration
+### Azure Active Directory configuration
 
 To enable authorization with the Microsoft platform, you need a registered application in Azure. If one doesn't
 exist, create and configure it as follows:
@@ -58,7 +55,7 @@ exist, create and configure it as follows:
    > **Important:** Record the value of the client secret immediately after creating it. It can only be viewed once. If
    you miss this step, you’ll need to create a new secret.
 
-#### Optional configuration
+### Optional configuration
 
 To enhance functionality, CloudBeaver can read and display the user's first and last name from the OpenID token. To
 enable this, add the **family_name** and **given_name** fields to the response token.
@@ -72,7 +69,7 @@ to configure optional claims.
 > **Tip**: Adding these fields ensures a more personalized user experience by displaying the full name in the
 > application.
 
-#### Add an Identity Provider
+### Add an Identity Provider
 
 1. As an administrator, navigate to **Settings -> Identity Providers**.
 
@@ -113,7 +110,7 @@ to configure optional claims.
 
    ![](images/authentication/entra/entra-redirect-link.png)
 
-#### Login
+### Login
 
 1. Once the **Microsoft Entra ID** configuration is complete, navigate to the login screen to test authentication.
 

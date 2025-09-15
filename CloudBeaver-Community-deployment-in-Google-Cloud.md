@@ -2,7 +2,6 @@
 <!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Prerequisites](#prerequisites)
   - [Permissions](#permissions)
 - [Deployment in Google Cloud Console](#deployment-in-google-cloud-console)
@@ -16,12 +15,10 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 This guide covers how to deploy CloudBeaver Community Edition on Google Cloud Platform (GCP) using both the Google Cloud
 Console and the Google Cloud CLI.
 
-### Prerequisites
+## Prerequisites
 
 Before you begin, make sure you have:
 
@@ -30,7 +27,7 @@ Before you begin, make sure you have:
 
 > If you don’t have a GCP account, sign up on the [Google Cloud signup page](https://cloud.google.com/).
 
-#### Permissions
+### Permissions
 
 To deploy CloudBeaver Community Edition in Google Cloud, you need certain permissions to create and manage resources
 like virtual machines, disks, and networks. Ensure you have the necessary permissions for your project.
@@ -39,9 +36,9 @@ like virtual machines, disks, and networks. Ensure you have the necessary permis
 > official [Google Cloud Permissions documentation](https://cloud.google.com/iam/docs/permissions-reference).If you
 > don’t have the required permissions, contact your system administrator.
 
-### Deployment in Google Cloud Console
+## Deployment in Google Cloud Console
 
-#### Import the CloudBeaver Community Edition custom image
+### Import the CloudBeaver Community Edition custom image
 
 1. Log in to the [Google Cloud Console](https://console.cloud.google.com/), then go to **Compute Engine -> Images**.
    Click **[+] Create image**.
@@ -56,7 +53,7 @@ like virtual machines, disks, and networks. Ensure you have the necessary permis
 
 3. Click **Create**. The image import process can take up to 15 minutes.
 
-#### Create a Compute Engine instance from the imported image
+### Create a Compute Engine instance from the imported image
 
 1. After the image is imported, navigate to the **Images** tab, find your imported image, and click **[+] Create
    instance**.
@@ -74,16 +71,16 @@ like virtual machines, disks, and networks. Ensure you have the necessary permis
 
 5. Begin the initial configuration of the CloudBeaver server in your browser.
 
-### Deployment with Google Cloud CLI
+## Deployment with Google Cloud CLI
 
-#### Activate Cloud Shell
+### Activate Cloud Shell
 
 1. In the [Google Cloud Console](https://console.cloud.google.com/), go to **Compute Engine** and click **Activate Cloud
    Shell** to launch the CLI within GCP.
 
 2. Authorize any prompts if needed.
 
-#### Run the deployment command
+### Run the deployment command
 
 Run this `gcloud` command to create a new instance:
 
@@ -102,7 +99,7 @@ the [official documentation](https://cloud.google.com/sdk/gcloud/reference/beta/
 
 > **Tip**: Replace the `--image` URL with a different [version](#cloudbeaver-public-image-uris) if needed.
 
-#### Start with CloudBeaver server setup
+### Start with CloudBeaver server setup
 
 1. After the instance is created, retrieve its external IP (needed for accessing the CloudBeaver server):
 
@@ -121,7 +118,7 @@ the [official documentation](https://cloud.google.com/sdk/gcloud/reference/beta/
 > **Tip**: For guidance on locating your instance's public IP address,
 > see [GCP: Viewing IP Addresses](https://cloud.google.com/compute/docs/instances).
 
-### CloudBeaver public image URIs
+## CloudBeaver public image URIs
 
 - `https://www.googleapis.com/compute/v1/projects/dbeaver-public/global/images/cloudbeaver-ce-ubuntu-%version%`
 - `https://www.googleapis.com/compute/v1/projects/dbeaver-public/global/images/cloudbeaver-ce-rhel-%version%`

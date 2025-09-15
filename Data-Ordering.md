@@ -9,7 +9,7 @@
 
 You can order data in a column by clicking the header or using the context menu.
 
-### Order data using the column header
+## Order data using the column header
 
 Click the ordering icon (![](images/Order-unknown.png)) in a column header.
 
@@ -28,7 +28,7 @@ Each click changes the sort state:
 > **Tip**: To order by multiple columns, hold <kbd>Ctrl</kbd> (Windows) or <kbd>Cmd</kbd> (Mac) and click columns in the
 > order you want to apply sorting.
 
-### Reset data ordering
+## Reset data ordering
 
 To reset data ordering:
 

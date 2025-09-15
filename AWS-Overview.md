@@ -2,8 +2,7 @@
 <!-- META products: [AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
-  - [CloudBeaver AWS key features](#cloudbeaver-aws-key-features)
+- [CloudBeaver AWS key features](#cloudbeaver-aws-key-features)
 - [Integrated database drivers](#integrated-database-drivers)
 - [Supported databases](#supported-databases)
 - [Subscription and licensing](#subscription-and-licensing)
@@ -14,15 +13,13 @@
 <!-- END doctoc -->
 
 
-### Overview
-
 [CloudBeaver AWS](https://aws.amazon.com/marketplace/pp/prodview-kijugxnqada5i) is a multi-user web tool for managing
 databases, built to work with Amazon Web Services (AWS). It allows teams to collaborate easily and take advantage of AWS
 infrastructure. This edition is especially useful for teams and organizations using AWS cloud environments. It provides
 a shared, web-based platform for managing databases, making it easier to collaborate, access, and manage data while
 using AWS infrastructure.
 
-#### CloudBeaver AWS key features
+## CloudBeaver AWS key features
 
 The CloudBeaver AWS Edition provides a powerful set of features tailored for database management within the AWS
 ecosystem. These features focus on seamless integration with AWS services, scalability, security, and collaboration.
@@ -68,17 +65,17 @@ ecosystem. These features focus on seamless integration with AWS services, scala
     - **Visual query builder**: Provides a graphical interface to construct SQL queries without writing
       code. [Learn more](Visual-Query-Builder).
 
-### Integrated database drivers
+## Integrated database drivers
 
 CloudBeaver AWS has a comprehensive set of JDBC drivers, offering connectivity to various databases without needing
 separate downloads and configurations.
 
-### Supported databases
+## Supported databases
 
 The CloudBeaver AWS provides support for a wide range of databases. For a full list of supported databases, refer
 to [Supported databases](Supported-databases).
 
-### Subscription and licensing
+## Subscription and licensing
 
 CloudBeaver AWS is available for subscription through
 the [AWS Marketplace](https://aws.amazon.com/marketplace/pp/B08QTY2JTF). The subscription price depends on the instance
@@ -93,14 +90,14 @@ Marketplace subscription.
 > interface, it might be unable to communicate with the EC2 instance metadata. Refer to
 > the [Troubleshooting](#troubleshooting) section for guidance on resolving this issue.
 
-#### Initial setup
+### Initial setup
 
 After subscribing, navigate to `http://<EC2_IP>/` in your browser, where `<EC2_IP>` is the public IP of your EC2
 instance. This will open the initial CloudBeaver configuration wizard, which guides you through the setup process.
 
 > For more information on initial configuration, see [Server configuration wizard](Administration).
 
-#### CloudBeaver AWS updates
+### CloudBeaver AWS updates
 
 CloudBeaver AWS runs as a Docker Compose cluster on your EC2 instance. To update it manually, connect to your EC2 instance
 via SSH or the instance console, and pull the desired Docker image.
@@ -115,7 +112,7 @@ via SSH or the instance console, and pull the desired Docker image.
 > - [AWS key pairs](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html)
 > - [Docker compose documentation](https://docs.docker.com/compose/)
 
-### Support
+## Support
 
 For technical support with CloudBeaver AWS, you will need to submit a ticket through the DBeaver customer portal
 on [dbeaver.com](https://dbeaver.com). When creating a support request, ensure to include your AWS **Agreement ID**, which
@@ -131,7 +128,7 @@ Once you have your Agreement ID, log into your account on the [DBeaver website](
 **Profile -> Tickets**, and create a new support ticket. Be sure to include all relevant details about the issue to allow
 the support team to assist you effectively.
 
-#### Troubleshooting
+### Troubleshooting
 
 CloudBeaver AWS installations from the AWS Marketplace may prompt for a license due to issues with EC2 metadata service
 availability. This can happen when AWS policies enforce the use of IMDSv2 and restrict access to IMDSv1.

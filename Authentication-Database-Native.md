@@ -2,12 +2,9 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Settings](#settings)
 <!-- END doctoc -->
 
-
-## Overview
 
 CloudBeaver includes support for Database Native authentication, enabling secure connections to your databases.
 
