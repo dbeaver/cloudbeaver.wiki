@@ -6,7 +6,7 @@
 - [Entering administration page](#entering-administration-page)
 - [Access Management](#access-management)
 - [Server configuration](#server-configuration)
-- [Local preferences](#local-preferences)
+- [Preferences](#preferences)
 <!-- END doctoc -->
 
 
@@ -50,7 +50,7 @@ On the administration page, select the **Users and Teams** tab.
 ## Server configuration
 On the administration page, select the **Server configuration** tab. On the **Server configuration** tab, you can edit the base application settings. You can read more about it [here](Server-configuration-administration).
 
-## Local preferences
+## Preferences
 
 On the administration page, select the **Preferences** tab. On the **Preferences** tab, you can customize settings for
 the interface, Data Viewer, SQL Editor, and Tools. You can find initial guidelines

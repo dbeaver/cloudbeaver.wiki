@@ -71,7 +71,7 @@ Example:
 </root>
 ```
 
-> To enable detailed logging of GraphQL queries, turn it on in [Global preferences](Local-Preferences#logger).
+> To enable detailed logging of GraphQL queries, turn it on in [Global preferences](Managing-Preferences#logger).
 
 ## Logging pattern
 
@@ -95,4 +95,4 @@ options let you:
 - choose how many days to keep logs
 - log GraphQL requests to console
 
-For details, see [Preferences - Logger settings](Local-Preferences#logger).
+For details, see [Preferences - Logger settings](Managing-Preferences#logger).

@@ -9,10 +9,11 @@
   - [Understand and troubleshoot queries](#understand-and-troubleshoot-queries)
   - [Get insights about database objects](#get-insights-about-database-objects)
   - [Data privacy](#data-privacy)
+    - [Privacy policy](#privacy-policy)
 - [Disable AI assistance](#disable-ai-assistance)
 <!-- END doctoc -->
 
-CloudBeaver provides **AI Chat** for working with databases in natural language. You can ask questions,
+CloudBeaver provides **AI assistance** for working with databases in natural language. You can ask questions,
 create and edit queries, troubleshoot errors, or explore database objects. This capability is powered by integrations
 with the following AI services:
 
@@ -21,8 +22,9 @@ with the following AI services:
 - **Azure OpenAI** ([Azure OpenAI Service](https://azure.microsoft.com/en-us/products/ai-services/openai-service))
 - **Google Gemini** ([Gemini](https://gemini.google.com/))
 - **Ollama** ([Ollama](https://ollama.com/))
+- **Anthropic Claude** ([Claude](https://console.anthropic.com/))
 
-CloudBeaver is not affiliated with OpenAI, Microsoft Azure, Google, Ollama or GitHub Copilot. Integration with AI
+CloudBeaver isn’t affiliated with these providers. Integration with AI
 assistance is achieved through the public APIs. To use AI assistance, register with the respective service provider and
 [get a secret key](AI-Assistance-settings).
 
@@ -78,11 +80,19 @@ transmitted to third-party AI services. This step is crucial for accurately tran
   transmitted.
 - **Log transparency**: The entire request can be logged for your review. To enable this, navigate to **AI Settings tab**
   and check the **Write GPT queries to debug log** option.
-- **Azure OpenAI privacy**: If you use Azure OpenAI, be aware that it operates under its
-  own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended
-  to review their terms before using.
-- **Google Gemini privacy**: When using Google Gemini, it is important to understand the specific
-  data [privacy measures](https://www.gemini.com/legal/privacy-policy).
+
+#### Privacy policy
+
+In addition to these general principles, each AI provider applies its own privacy policy:
+
+| Provider             | Privacy policy                                                                                                                                                        |
+|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **OpenAI**           | Requests are processed under the [OpenAI privacy policy](https://openai.com/policies/privacy-policy).                                                                 |
+| **GitHub Copilot**   | Copilot follows the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).                                     |
+| **Azure OpenAI**     | Operates under its own [privacy policy](https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy). It's recommended to review their terms.      |
+| **Google Gemini**    | Data is handled according to [Gemini privacy measures](https://ai.google.dev/terms).                                                                                  |
+| **Ollama**           | Ollama follows a local-first design: all AI processing happens on your machine, and prompts, code, or documents never leave your computer.                            |
+| **Anthropic Claude** | Requests are processed according to [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy). Review their terms to understand how your data is handled. |
 
 ## Disable AI assistance  
 

@@ -5,7 +5,6 @@
 - [Overview](#overview)
 - [Server information](#server-information)
 - [Configuration](#configuration)
-  - [Services](#services)
   - [Resource management](#resource-management)
 - [Authentication settings](#authentication-settings)
 - [Security](#security)
@@ -50,6 +49,8 @@ The sections within the Server Configuration include:
 | **Navigator simple view**      | Shows only basic information in new connections within the navigation tree.     | [Simple and advanced view](Simple-and-Advanced-View).             |
 
 <!-- PRO versions: [EE, AWS] start -->
+<!--
+
 ### Services
 
 | Setting name                   | Description                                                                                                                                                        | Additional article                                    |
@@ -61,6 +62,8 @@ The sections within the Server Configuration include:
 | **Cloud (Google)**             | Enables Google Cloud services.                                                                                                                                     | [Cloud Explorer](Cloud-Explorer)                   |
 | **Cloud Storage**              | Enables cloud file systems (e.g. S3). Users can access files in cloud storages if they have appropriate permissions.                                               | [Cloud Storage](Cloud-Storage)                     |
 | **DBeaver Proxy Driver**       | Adds DBeaver Proxy Driver protocol support. It allows using JDBC proxy to connect to databases accessible to DBeaver server.                                       |                                                       |
+
+-->
 <!-- PRO versions: [EE, AWS] end -->
 
 ### Resource management

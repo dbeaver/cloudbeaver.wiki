@@ -24,7 +24,7 @@ includes options for theme customization, shortcuts and support for screen reade
 
 You can customize the appearance of CloudBeaver by adjusting the theme settings. This allows you to synchronize the
 theme with your system settings or choose from a light or dark theme based on your preference. For more information,
-see [Local preferences](Local-Preferences).
+see [Preferences](Local-Preferences).
 
 > **Tip**: Consider using browser extensions for high contrast themes for even more customization options.
 

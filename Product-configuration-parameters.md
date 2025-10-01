@@ -41,8 +41,8 @@ productSettings: {
 
 | Name                             | Environment variable             | Description                         | Allowed values                                   |
 |----------------------------------|----------------------------------|-------------------------------------|--------------------------------------------------|
-| `core.localization.language` | `CLOUDBEAVER_CORE_LOCALIZATION`  | Default language for the interface. | See [Languages](Local-Preferences#interface). |
-| `core.theming.theme`             | `CLOUDBEAVER_CORE_THEMING_THEME` | Default application theme.          | See [Themes](Local-Preferences#interface).    |
+| `core.localization.language` | `CLOUDBEAVER_CORE_LOCALIZATION`  | Default language for the interface. | See [Languages](Managing-Preferences#interface). |
+| `core.theming.theme`             | `CLOUDBEAVER_CORE_THEMING_THEME` | Default application theme.          | See [Themes](Managing-Preferences#interface).    |
 
 ### Log viewer
 

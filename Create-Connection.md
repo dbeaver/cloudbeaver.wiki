@@ -5,12 +5,10 @@
 - [Creating a new database connection](#creating-a-new-database-connection)
   - [Use the new connection wizard](#use-the-new-connection-wizard)
   - [Use the pre-configured connections](#use-the-pre-configured-connections)
-  - [Use the Cloud Explorer](#use-the-cloud-explorer)
 - [Configuring connection settings](#configuring-connection-settings)
   - [Credential saving options](#credential-saving-options)
   - [Expert settings](#expert-settings)
   - [Additional settings](#additional-settings)
-  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
   - [Manage access permissions](#manage-access-permissions)
 <!-- END doctoc -->
 
@@ -58,6 +56,8 @@ Access these connections through `${WORKSPACE}/GlobalConfiguration/.dbeaver/data
 in the [Database Navigator](Database-Navigator) and are not editable, as they are managed by administrators.
 
 <!-- PRO versions: [EE, AWS] start -->
+<!--
+
 
 ### Use the Cloud Explorer
 
@@ -65,6 +65,8 @@ Cloud connections are set up through your cloud service provider and automatical
 based on configurations managed by the server administrator. For a comprehensive guide on configuring and managing cloud
 connections, please refer to the [Cloud Explorer](Cloud-Explorer) article.
 
+
+-->
 <!-- PRO versions: [EE, AWS] end -->
 
 ## Configuring connection settings
@@ -120,9 +122,13 @@ When setting up a new connection, you may need to configure additional options:
 > - **SSH Username**: Store your SSH username under `connections.configuration.handlers.ssh_tunnel.user`.
 
 <!-- PRO versions: [EE, AWS] start -->
+<!--
+
 ### Secure Storage with Secret Providers  
 
 CloudBeaver supports various cloud-based secret providers to retrieve database credentials securely. For detailed setup instructions, see [Secret Providers](Secret-Providers).
+
+-->
 <!-- PRO versions: [EE, AWS] end -->
 
 ### Manage access permissions

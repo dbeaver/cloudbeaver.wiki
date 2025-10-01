@@ -2,166 +2,23 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Preferences](#preferences)
-  - [Interface](#interface)
-  - [Data viewer](#data-viewer)
-    - [Global permissions for Data viewer](#global-permissions-for-data-viewer)
-  - [SQL Editor](#sql-editor)
-  - [Tools](#tools)
-  - [Diagram](#diagram)
-  - [Administration](#administration)
-    - [Query Manager](#query-manager)
-    - [Logger](#logger)
-      - [Accessing audit logs](#accessing-audit-logs)
-  - [Navigation tree](#navigation-tree)
+- [Access Preferences](#access-preferences)
 <!-- END doctoc -->
 
 
-CloudBeaver provides extensive customization and management capabilities through its **Settings** page, allowing both
-administrators and regular users to tailor the application according to their needs. To access these settings:
+Preferences are available to every user. They affect only the current user’s session and do not impact others.
 
-- **Administrators**: Navigate to **Settings -> Administration -> Settings**.
-- **Users**: 
+## Access Preferences
 
-    - Go to **Settings -> Preferences**.
-    - Alternatively, navigate to **Profile -> Preferences**
+- Go to **Settings -> Preferences**, or
+- Navigate to **Profile -> Preferences**
 
-## Preferences
+Preferences are typically used to configure:
 
-Upon accessing the preference page, you will encounter the following settings for customization:
+- interface language and theme
+- SQL Editor options (auto-completion, formatting, aliases)
+- data viewer behavior (fetch size, show descriptions)
+- navigation tree settings
 
-### Interface
-
-| Setting                    | Description                                                                               | Admin only | Variable values |
-|----------------------------|-------------------------------------------------------------------------------------------|------------|-----------------|
-| **Language**               | Sets the application's language.                                                          | No         |                 |
-|                            | Available languages:                                                                      |            |                 |
-|                            | - **English**                                                                             |            | `en`            |
-|                            | - **Arabic**                                                                              |            | `ar`            |
-|                            | - **French**                                                                              |            | `fr`            |
-|                            | - **German**                                                                              |            | `de`            |
-|                            | - **Italian**                                                                             |            | `it`            |
-|                            | - **Japanese**                                                                            |            | `jp`            |
-|                            | - **Korean**                                                                              |            | `ko`            |
-|                            | - **Portuguese (BR)**                                                                     |            | `pt_BR`         |
-|                            | - **Romanian**                                                                            |            | `ro`            |
-|                            | - **Russian**                                                                             |            | `ru`            |
-|                            | - **Simplified Chinese**                                                                  |            | `zh`            |
-|                            | - **Spanish**                                                                             |            | `es`            |
-|                            | - **Traditional Chinese**                                                                 |            | `tw`            |
-|                            | - **Ukrainian**                                                                           |            | `uk`            |
-|                            | - **Vietnamese**                                                                          |            | `vi`            |
-| **Theme**                  | Application color theme. Available themes:                                                | No         |                 |
-|                            | - **Light**                                                                               |            | `light`         |
-|                            | - **Dark**                                                                                |            | `dark`          |
-|                            | - **Device** (default)                                                                    |            | `system`        |
-| **Multiple rows for tabs** | Show [SQL Editor](SQL-Editor) tabs in multiple rows instead of a single scrollable row | No         |                 |
-
-> **Tip**: Variables are part of **Product settings parameters**. For more details,
-> see [Product settings parameters](Product-configuration-parameters).
-
-### Data viewer
-
-| Setting                        | Description                                                         | Admin only |
-|--------------------------------|---------------------------------------------------------------------|------------|
-| **Show column description**    | Shows column description in the [Data Editor grid](Data-editor). | No         |
-| **Default fetch size**         | Default number of rows to fetch.                                    | No         |
-| **Maximum fetch size**         | Maximum number of rows to fetch.                                    | Yes        |
-
-#### Global permissions for Data viewer
-
-> **Note**: In Enterprise and AWS editions, these global permissions are managed under  
-> **Settings -> Administration -> Users and Teams -> Global Permissions**. To restrict specific actions for selected
-> Teams (for example, copy, edit, import, or export), see [Permission management](Teams#permission-management).
-
-| Setting                        | Description                                                         | Admin only |
-|--------------------------------|---------------------------------------------------------------------|------------|
-| **Disable Import**             | Disables importing of data in Data Viewer for non-admin users.      | Yes        |
-| **Disable Table presentation** | Disables the table view in Data Viewer.                             | Yes        |
-| **Disable Copy**               | Disables copying of data in Data Viewer.                            | Yes        |
-| **Disable Export**             | Disables exporting of data in Data Viewer for non-admin users.      | Yes        |
-| **Disable Edit**               | Disables editing of data in Data Viewer.                            | Yes        |
-
-
-### SQL Editor
-
-| Setting                   | Description                                                                                  | Admin only |
-|---------------------------|----------------------------------------------------------------------------------------------|------------|
-| **Autosave script files** | Automatically save the script files.                                                         | No         |
-| **Import limit (KB)**     | Sets the maximum file size that can be imported (in `KB`).                                   | No         |
-| **Completion engine**     | Selects the engine used for [SQL auto-completion](SQL-Assist-and-Auto-Complete). Options: | No         |
-|                           | - **Semantic** (default)                                                                     |            |
-|                           | - **Legacy**                                                                                 |            |
-| **Insert table aliases**  | Automatically inserts table aliases in the FROM clause of a SQL query. <br/>Options:         | No         |
-|                           | - **Disable**: Do not insert any aliases automatically.                                      |            |
-|                           | - **my_table mt**: Use a short alias for tables.                                             |            |
-|                           | - **my_table AS mt**: Use the AS keyword with a short alias for tables.                      |            |
-| **Use long object names** | Always use schema/catalog for object names.                                                  | No         |
-
-> Read more about [SQL Editor](SQL-Editor).
-
-### Tools
-
-| Setting                | Description                                      | Admin only |
-|------------------------|--------------------------------------------------|------------|
-| **Disable log viewer** | Disables the ability to view logs for all users. | Yes        |
-| **Disable Tools**      | Removes Tools menu from the top menu bar.        | Yes        |
-
-<!-- PRO versions: [EE, AWS] start -->
-### Diagram
-
-| Setting                     | Description                                                                          | Admin only |
-|-----------------------------|--------------------------------------------------------------------------------------|------------|
-| **Max elements to display** | Sets the maximum number of elements (tables, columns, etc.) shown in the ERD viewer. | No         |
-
-> Read more about [ERD viewer](Entity-Diagrams)
-
-### Administration
-
-#### Query Manager
-
-| Setting                                   | Description                                                                                                                                                                                                                                                                                                                   | Admin only |
-|-------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| **Automatic history cleanup**             | Automatically deletes old query history once a day. If turned off, history is kept forever. Cleanup removes entire log files based on their last modification date, not individual records. A new log file is created on each server restart. Only complete files are deleted - partial cleanup inside files isn’t supported. | Yes        |
-| **Days to store history**                 | Number of days to keep query history. Files older than the set number of days (based on last modification date) are deleted daily.                                                                                                                                                                                            | Yes        |
-| **Number of days to retain record files** | Deletes record files once per day if they were last modified earlier than the specified number of days.                                                                                                                                                                                                                       | Yes        |
-| **Save records to a file**                | Saves query manager records to a file in the metadata folder (`/opt/workspace/.metadata`). Customize the path using a `.env` variable. [Read more](CloudBeaver-Enterprise-deployment-from-docker-compose#environment-file-configuration) about environment file configuration.  | Yes        |
-
-> Read more about [Query Manager](Query-Manager).
-<!-- PRO versions: [EE, AWS] end -->
-
-#### Logger
-
-| Setting                                                      | Description                                                                                                                                                                                                                                                                                                                                                                                                                       | Admin only |
-|--------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| **Audit all API requests to the database** ![](images/commercial.png) | Stores API call logs in the [database](How-to-access-query-history-database)) (`qm_api_call_log` table, QM schema). <br><br>Audit logs include: <br>- session ID and User ID <br>- [user](Users) creation, modification, and logout <br>- [resource manager](Resource-Manager) activity <br>- [S3/cloud storage](Cloud-Storage) actions <br>- all GraphQL and administration [API](Server-API-explorer) parameters | Yes        |
-| **Audit log retention (days)** ![](images/commercial.png)             | Number of days to keep API call logs. Older logs are deleted automatically once per day. <br><br>If the field is empty, logs are stored indefinitely.                                                                                                                                                                                                                                                                             | Yes        |
-| **Log GraphQL requests to console**                          | Enables detailed logging of GraphQL queries in the server log, including all provided variables.                                                                                                                                                                                                                                                                                                                                  | Yes        |
-
-> Sensitive information such as passwords, private keys, credentials, and tokens is never logged.
-
-<!-- PRO versions: [EE, AWS] start -->
-
-##### Accessing audit logs
-
-You can access logs in two ways:
-
-- **Database** - stored in the `QM_API_CALL_LOG` table of the internal query manager database. For more details, see [How to access the query manager database](How-to-access-query-history-database).
-- **Browser** - open `http://<your-host>:<your-port>/api/apiCallLog?from=2025-06-26T20:00:00&to=2025-06-26T23:59:59`
-
-    > **Tip**: Always apply filters (`from`, `to`, etc.) to avoid overloading the server. You must be logged in as an
-    administrator to view logs in the browser.
-
-<!-- PRO versions: [EE, AWS] end -->
-
-See also:
-
-- [Log viewer](Log-Viewer)
-- [Log customization](Log-customization)
-- [Log viewer configuration](Product-configuration-parameters#log-viewer)(server-side settings)
-
-### Navigation tree
-
-| Setting                      | Description                                                                                                             | Admin only |
-|------------------------------|-------------------------------------------------------------------------------------------------------------------------|------------|
-| **Amount of nodes to load**  | Loads this number of child items in the database navigator, scripts, and datasets. Default is `100`, maximum is `1000`. | No         |
+> **Tip**: For the full list of available settings, see [Preferences](Managing-Preferences).
+> Settings marked as **Admin only = No** are local.

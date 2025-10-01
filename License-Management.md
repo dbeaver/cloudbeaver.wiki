@@ -48,7 +48,8 @@ You can install the license without using the UI.
 > UI will be ignored and overwritten by the mounted file after restart.
 
 Set the `DBEAVER_LICENSE_CUSTOM_PATH` environment variable to the full path of the license file (including the file
-name). 
+name). The license file must be available **inside the container** (for example, mounted with a volume).
+
 For more information on setting environment variables, see [CloudBeaver configuration variables](CloudBeaver-Enterprise-deployment-from-docker-compose#cloudbeaver-configuration-variables).
 
 ## License update

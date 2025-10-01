@@ -14,10 +14,6 @@
   - [Delete an existing driver](#delete-an-existing-driver)
   - [Filtering drivers](#filtering-drivers)
   - [Driver parameters](#driver-parameters)
-- [Adding a new driver through server configuration](#adding-a-new-driver-through-server-configuration)
-  - [Driver dependencies](#driver-dependencies)
-  - [Registering the new driver in the server](#registering-the-new-driver-in-the-server)
-    - [Configuration lines](#configuration-lines)
 <!-- END doctoc -->
 
 CloudBeaver includes a selection of built-in drivers, but not all are preloaded with `.jar` files. This keeps the installation lightweight while allowing you to manage drivers as needed.  
@@ -145,6 +141,8 @@ To access filter options, click the filter button:
 | **Description**      | A brief explanation or notes about the driver. This is useful for adding contextual information, such as the database type, special requirements, or any custom configurations.                                                                                                              |
 
 <!-- PRO versions: [EE] start -->
+<!--
+
 
 ## Adding a new driver through server configuration
 
@@ -228,4 +226,6 @@ To make the new driver available within the CloudBeaver platform, perform the fo
   This line enables the DBeaver driver in CloudBeaver. The driver ID should match the one specified in the
   database-specific `plugin.xml` files on the CloudBeaver platform.
 
+
+-->
 <!-- PRO versions: [EE] end -->

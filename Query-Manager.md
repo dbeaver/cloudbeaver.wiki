@@ -143,4 +143,4 @@ window.
 CloudBeaver can automatically remove old query history records. This helps keep your query history clean and manageable
 by deleting outdated entries based on a set number of days.
 
-> For more details, see the [Local Preferences](Local-Preferences#query-manager).
+> For more details, see the [Preferences](Managing-Preferences#query-manager).

@@ -4,9 +4,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Steps to configure AWS services](#steps-to-configure-aws-services)
-  - [Access AWS configuration](#access-aws-configuration)
   - [Configure an Identity Provider](#configure-an-identity-provider)
-- [AWS settings for default instance credentials](#aws-settings-for-default-instance-credentials)
 - [Configure AWS partitions and regions](#configure-aws-partitions-and-regions)
 <!-- END doctoc -->
 
@@ -18,6 +16,8 @@ This article guides you through the initial steps to configure AWS integration i
 ## Steps to configure AWS services
 
 <!-- PRO versions: [EE] start -->
+<!--
+
 ### Access AWS configuration
 
 1. As an administrator, go to **Settings -> Administration -> Server Configuration -> Configuration**.
@@ -25,6 +25,8 @@ This article guides you through the initial steps to configure AWS integration i
 > **Tip**: For users of the AWS Edition, activating **Cloud (AWS)** is not required as it comes pre-enabled.
 
 ![](images/aws/aws-access-server-configuration.png)
+
+-->
 <!-- PRO versions: [EE] end -->
 ### Configure an Identity Provider
 
@@ -35,6 +37,8 @@ Configuring an Identity Provider is essential for authenticating and authorizing
 ![](images/authentication/aws_openid/aws-openid-identity-provider.png)
 
 <!-- PRO versions: [AWS] start -->
+<!--
+
 ## AWS settings for default instance credentials
 
 You can configure how AWS credentials are applied for authentication in Cloud Explorer, and Cloud Storage.
@@ -52,6 +56,8 @@ You can configure how AWS credentials are applied for authentication in Cloud Ex
 > - CloudBeaver supports various cloud-based [Secret Providers](Secret-Providers) to retrieve database credentials.
 
 
+
+-->
 <!-- PRO versions: [AWS] end -->
 
 ## Configure AWS partitions and regions

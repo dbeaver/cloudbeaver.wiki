@@ -6,7 +6,6 @@
   - [Local users](#local-users)
   - [Connection access](#connection-access)
   - [Enabling Federated authentication for local users](#enabling-federated-authentication-for-local-users)
-  - [AWS and Federated users](#aws-and-federated-users)
   - [Managing users in CloudBeaver AWS Edition](#managing-users-in-cloudbeaver-aws-edition)
 - [Editing user](#editing-user)
   - [Auth methods](#auth-methods)
@@ -50,6 +49,20 @@ To create a new local user, follow these steps:
 
 4. To complete the process, click on the **Create** button. Once created, the user can be authenticated using local authentication methods. The user's permissions will be determined by their assigned profile.
 
+<!-- PRO versions: [EE, AWS] start -->
+<!--
+
+
+### Global permissions
+
+Every non-administrator user is also subject to [Global permissions](Global-Permissions).  
+These permissions define the baseline rights for all users, such as whether they can copy, edit, import, or export data.
+
+Global permissions are configured by administrators under **Settings -> Administration -> Users and Teams -> Global Permissions**.
+
+
+-->
+<!-- PRO versions: [EE, AWS] end -->
 <!-- PRO versions: [CE, EE] start -->
 
 ### Connection access
@@ -74,6 +87,8 @@ authentication process to succeed.
 > **Note**: This step is crucial during user creation as the username cannot be changed later.
 
 <!-- PRO versions: [EE, AWS] start -->
+<!--
+
 
 ### AWS and Federated users
 
@@ -84,6 +99,8 @@ as necessary.
 > **Note**: Administrators cannot create AWS or Federated users directly in the application. CloudBeaver
 > only works with existing AWS and Federated users. 
 
+
+-->
 <!-- PRO versions: [EE, AWS] end -->
 ### Managing users in CloudBeaver AWS Edition
 

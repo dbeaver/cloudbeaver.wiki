@@ -5,8 +5,6 @@
 - [Access workspace](#access-workspace)
 - [Workspace in Amazon S3](#workspace-in-amazon-s3)
   - [Update docker compose](#update-docker-compose)
-  - [Configure S3 workspace](#configure-s3-workspace)
-  - [Limitations of using S3 Workspace](#limitations-of-using-s3-workspace)
 <!-- END doctoc -->
 
 
@@ -59,6 +57,8 @@ services:
       - CLOUDBEAVER_WORKSPACE_LOCATION=${CLOUDBEAVER_WORKSPACE_LOCATION}
 ```
 <!-- PRO versions: [EE, AWS] start -->
+<!--
+
 ### Configure S3 workspace  
 
 Define these variables in your `.env` file:
@@ -89,4 +89,6 @@ CLOUDBEAVER_WORKSPACE_LOCATION=s3:///dbeaver-downloads/test_workspace
    - Make sure the database is properly defined in `docker-compose.yml` and
      `CLOUDBEAVER_DB_*` environment variables.
 > For more information on CloudBeaver's database, see [Server Database](Server-Database).
+
+-->
 <!-- PRO versions: [EE, AWS] end -->

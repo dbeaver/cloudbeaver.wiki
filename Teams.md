@@ -6,9 +6,6 @@
   - [Predefined Team types](#predefined-team-types)
 - [User management](#user-management)
 - [Connection management](#connection-management)
-- [Permission management](#permission-management)
-- [Auto mapping of users from identity providers](#auto-mapping-of-users-from-identity-providers)
-  - [Configuration steps](#configuration-steps)
   - [Updating Team memberships](#updating-team-memberships)
   - [Troubleshooting mismatches](#troubleshooting-mismatches)
 <!-- END doctoc -->
@@ -75,11 +72,19 @@ In the Connections tab, you can manage which connections are available to the Te
 ![](images/team_creation/add-connections-to-the-team.png)
 
 <!-- PRO versions: [EE, AWS] start -->
+<!--
+
 
 ## Permission management
 
-In the Permissions tab, administrators can control what actions Team members are allowed to perform in the
-**Data Editor** and **SQL Editor**:
+Permissions control what actions users can perform in the **Data Editor** and **SQL Editor**.  
+
+There are two levels of permissions:  
+
+- [**Global permissions**](Global-Permissions) - define the default rights for all teams and users, except administrators.  
+- **Team permissions** - allow you to customize rights for each team individually. Team permissions override the global defaults.
+
+In the **Permissions** tab of a team, administrators can configure what actions team members are allowed to perform:  
 
 | Permission               | Description                                       | Related articles              |
 |--------------------------|---------------------------------------------------|-------------------------------|
@@ -91,13 +96,11 @@ In the Permissions tab, administrators can control what actions Team members are
 
 ![](images/team_creation/add-permissions-to-the-team.png)
 
-Team permissions have priority over global defaults. Each team can have its own set of permissions, managed
+Team permissions have priority over global permissions. Each team can have its own set of permissions, managed
 independently.
 
 When you change the global defaults, these updates are applied automatically to all teams that are still using the
 defaults. Teams with custom permissions set by an administrator are not affected.
-
-> **Tip**: You can always reset Team permissions to global defaults by clicking **Restore to global defaults**.
 
 ## Auto mapping of users from identity providers
 
@@ -143,6 +146,8 @@ reads group claims from the authentication token and maps users to Teams based o
     > - Any string format is accepted
     > - Some providers (e.g., Azure) may limit the number of groups sent in the token
 
+
+-->
 <!-- PRO versions: [EE, AWS] end -->
 
 ### Updating Team memberships

@@ -3,7 +3,7 @@ nav:
       - Welcome: index.md
       - First steps: Getting-started.md
       - License management: License-Management.md
-      - Application overview: CloudBeaver-overview.md
+      - CloudBeaver overview: CloudBeaver-overview.md
       - Basic operations: Basic-operations.md
       - Demo Server: Demo-Server.md
   - Configure connection:
@@ -76,7 +76,10 @@ nav:
       - Data import: Data-import.md
   - General user guide:
       - Database Object Editor: Database-Object-Editor.md
-      - Local preferences: Local-Preferences.md
+      - Managing preferences:
+        - Managing preferences: Managing-Preferences.md
+        - Preferences: Local-Preferences.md
+        - Settings: Settings.md
       - Accessibility: Accessibility-Guide.md
       - Keyboard Shortcuts: Shortcuts.md
       - Search: Search-and-Replace.md
@@ -121,13 +124,16 @@ nav:
           - Microsoft Entra ID authentication: Microsoft-Entra-ID-authentication.md
           - Google authentication: Google-authentication.md
         - Access management:
-          - Users: Users.md
-          - Provisioning users: Administration-Users-Provisioning.md
-          - Password policy: Password-policy.md
+          - Users:
+            - Users: Users.md
+            - Provisioning users: Administration-Users-Provisioning.md
+            - Password policy: Password-policy.md
+            - User credentials storage: User-credentials-storage.md
           - Teams: Teams.md
-          - User credentials storage: User-credentials-storage.md
+          - Global preferences: Settings.md
           - Admin password recovery: Admin-Password-Recovery.md
           - Initial data configuration: Initial-data-configuration.md
+          - Global Permissions: Global-Permissions.md
         - Proxy configuration: Proxy-Configuration.md
         - Multiple Server URLs: Multiple-Server-URLs.md
         - Secret management: Secret-Providers.md
@@ -165,16 +171,16 @@ nav:
           - Configuring HTTPS for Jetty server: Configuring-HTTPS-for-Jetty-server.md
           - Managing cloud deployed services: Managing-cloud-deployed-services.md
   - API and Integration:
-      - Overview: API-and-integration.md
+      - API and Integration overview: API-and-integration.md
       - GraphQL API:
-        - Overview: GraphQL-API-overview.md
+        - GraphQL API overview: GraphQL-API-overview.md
         - GraphQL API documentation: graphql-api-reference
         - Generate API token: Generate-API-access-token.md
         - GraphQL console: Server-API-explorer.md
         - Run GraphQL requests from CLI: Run-GraphQL-requests-from-CLI.md
         - GraphQL examples: https://github.com/dbeaver/cloudbeaver-graphql-examples
       - DBeaver Proxy driver:
-          - Overview: DBeaver-Proxy-driver.md
+          - Proxy driver overview: DBeaver-Proxy-driver.md
           - Connect Tableau to a database using DBeaver Proxy Driver: Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver.md
   - About CloudBeaver:
       - Editions:

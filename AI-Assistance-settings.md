@@ -8,6 +8,7 @@
 - [Google Gemini](#google-gemini)
 - [Ollama](#ollama)
 - [GitHub Copilot](#github-copilot)
+- [Anthropic Claude](#anthropic-claude)
 - [Preferences](#preferences)
 - [Disabling AI features](#disabling-ai-features)
 <!-- END doctoc -->
@@ -15,8 +16,17 @@
 To use the AI assistance in CloudBeaver, you’ll need to complete a few setup steps. This article explains how to add
 your service credentials, and adjust specific settings for your AI service.
 
-Switch from **OpenAI** to **Azure OpenAI**, **Gemini**, **Ollama** or **GitHub Copilot** by using the **Engine** dropdown menu. To get
-started, follow this guide to add your service keys and configure settings specific to the AI service you’re using:
+Use the **Engine** dropdown menu to switch between supported providers:
+
+- **OpenAI**
+- **Azure OpenAI**
+- **Gemini**
+- **Ollama**
+- **GitHub Copilot**
+- **Anthropic Claude**
+
+To get started, follow this guide to add your service keys and configure settings specific to the AI service you’re
+using:
 
 ## OpenAI
 
@@ -65,6 +75,14 @@ installed to proceed.
 5. Choose the model
 6. Save changes
 
+## Anthropic Claude
+
+1. Sign up on the [Anthropic Console](https://console.anthropic.com/).
+2. Navigate to the [Dashboard](https://console.anthropic.com/dashboard) and generate a new API key.
+3. In CloudBeaver, go to [Engine Settings](#preferences) and insert this key into the **API token** field.
+4. Choose the model.
+5. Apply the changes.
+
 ## Preferences
 
 For configuring specific settings, navigate to **Settings -> Administration -> AI Settings -> Engine settings**.
@@ -79,6 +97,7 @@ For configuring specific settings, navigate to **Settings -> Administration -> A
 | **API version**                    | Select the version of the API you wish to use.                                                                                                                                                             |
 | **Deployment**                     | Specify the deployment name chosen during model deployment.                                                                                                                                                |
 | **Context window size**            | Choose the context size between `2048` and `32768`. A larger number allows the AI to use more data for better answers but may slow down response time. Choose based on your balance of accuracy and speed. |
+| **Enable thinking mode**           | Increases the answer quality by letting the AI reason more deeply, but slows down the response time.                                                                                                       |
 
 > **Note**: The availability of these settings may vary depending on the service you are using.
 

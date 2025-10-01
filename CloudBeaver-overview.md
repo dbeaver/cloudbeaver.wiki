@@ -30,7 +30,7 @@ The **Toolbar** may contain the following menus and buttons:
 - The **Profile** menu contains user info, [preferences](Local-Preferences), and capability for password management.
 - The **Shortcuts** button contains shortcuts for CloudBeaver usage.
 - The **Settings** menu provides options to open an [Administration menu](Administration), view Product information,
-  open [Local preferences](Local-Preferences), and Logout.
+  open [Preferences](Local-Preferences), and Logout.
 
 > **Note**: The availability of these buttons depends on the version of CloudBeaver you are using.
 

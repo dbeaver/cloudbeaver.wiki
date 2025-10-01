@@ -62,10 +62,14 @@ The **Cloud Explorer** allows you to connect with and manage various databases:
 3. Save the changes.
 
 <!-- PRO versions: [AWS] start -->
+<!--
+
 > **Note**: In the CloudBeaver AWS Edition, the **AWS** option is enabled by default. The **GCP** and
 > **Microsoft Entra ID (Azure)** configurations are not available.
 > You can use default instance credentials for **Cloud Explorer** authentication. For more details,
 > see [AWS Settings](AWS-Settings#aws-settings-for-default-instance-credentials).
+
+-->
 <!-- PRO versions: [AWS] end -->
 ### Identity provider configuration
 

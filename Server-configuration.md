@@ -238,7 +238,7 @@ In the section `app`:
 | `enabledDrivers`                        | Not available                                                | List of allowed drivers. If the list is empty, all drivers are allowed. For more details on drivers, see [Driver management](Drivers-Management)                    |
 | `disabledDrivers`                       | Not available                                                | List of prohibited drivers. If the list is empty, all drivers are allowed.                                                                                             |
 | `defaultNavigatorSettings`              | Not available                                                | Default database navigator settings. For more information, see [Navigator settings](#navigator-settings).                                                              |
-| `apiCallLoggingEnabled`                 | `CLOUDBEAVER_API_CALL_LOGGING_ENABLED`                       | Enables writing API call logs into the internal QM database (`qm_api_call_log` table). For details, see [Logger settings](Local-Preferences#logger).                |
+| `apiCallLoggingEnabled`                 | `CLOUDBEAVER_API_CALL_LOGGING_ENABLED`                       | Enables writing API call logs into the internal QM database (`qm_api_call_log` table). For details, see [Logger settings](Managing-Preferences#logger).                |
 
 ### Resource quotas
 

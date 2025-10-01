@@ -101,4 +101,4 @@ By default, CloudBeaver shows column descriptions (comments or metadata) in the 
 database, the description appears below each column name in the table header.
 
 > **Tip**: To hide descriptions, turn off **Show columns description**
-> in [Preferences](Local-Preferences#data-viewer).
+> in [Preferences](Managing-Preferences#data-viewer).

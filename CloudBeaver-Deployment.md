@@ -2,13 +2,6 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Enterprise deployment options](#enterprise-deployment-options)
-  - [On-premise deployment](#on-premise-deployment)
-- [Cloud deployment](#cloud-deployment)
-  - [Amazon Web Services](#amazon-web-services)
-  - [Google Cloud](#google-cloud)
-  - [Azure](#azure)
-- [AWS deployment options](#aws-deployment-options)
 - [Community deployment options](#community-deployment-options)
 <!-- END doctoc -->
 
@@ -17,6 +10,8 @@ CloudBeaver is a client-server application that requires server deployment. You 
 cloud, depending on your needs.
 
 <!-- PRO versions: [EE] start -->
+<!--
+
 ## Enterprise deployment options
 
 CloudBeaver can be deployed in various environments. Choose the option that works best for your needs:
@@ -46,13 +41,19 @@ CloudBeaver supports deployment on major cloud platforms:
 
 - [Azure image](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure)
 
+
+-->
 <!-- PRO versions: [EE] end -->
 <!-- PRO versions: [AWS] start -->
+<!--
+
 ## AWS deployment options
 
 - [AMI](CloudBeaver-AWS-Edition-deployment-in-AWS) - deploy using Amazon Machine Image.
 - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) - use the AWS Marketplace.
 
+
+-->
 <!-- PRO versions: [AWS] end -->
 ## Community deployment options
 
