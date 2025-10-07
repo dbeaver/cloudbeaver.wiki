@@ -135,6 +135,7 @@ nav:
           - Initial data configuration: Initial-data-configuration.md
           - Global Permissions: Global-Permissions.md
         - Proxy configuration: Proxy-Configuration.md
+        - WebSockets: WebSockets.md
         - Multiple Server URLs: Multiple-Server-URLs.md
         - Secret management: Secret-Providers.md
         - Pre-configured permissions for connections: Pre-configured-permissions-for-connections.md
@@ -186,7 +187,9 @@ nav:
       - Editions:
         - Enterprise edition: CloudBeaver-Enterprise.md
         - AWS edition: AWS-Overview.md
+      - Licenses:
+        - License types: Differences-between-license-types.md
+        - Multi server license: Multi-server-license.md
       - Release cycles: CloudBeaver-release-cycles.md
-      - License types: Differences-between-license-types.md
       - Customer technical support: CloudBeaver-customer-technical-support-information.md
   - FAQ: FAQ.md

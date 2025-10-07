@@ -4,6 +4,7 @@
 #### Table of contents
 - [Main server configuration](#main-server-configuration)
   - [Server parameters](#server-parameters)
+  - [WebSockets](#websockets)
     - [Product settings](#product-settings)
     - [Database configuration](#database-configuration)
   - [Database connection pool configuration](#database-connection-pool-configuration)
@@ -185,6 +186,13 @@ Configure main server settings directly in the file or using environment variabl
 | `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD` | Maximum idle time after which the user's session will be closed (in milliseconds).                                                                                             |
 | `forceHttps`               | `CLOUDBEAVER_FORCE_HTTPS`                 | Enforces secure connections. For details, see [Force HTTPS mode](Proxy-Configuration#force-https-mode).                                                                     |
 | `bindSessionToIp`          | `CLOUDBEAVER_BIND_SESSION_TO_IP`          | Bind user sessions to client IP addresses. For details, see [Bind session IDs to IP addresses](Server-configuration-administration#bind-session-to-ip).                     |
+
+### WebSockets
+
+CloudBeaver uses a persistent WebSocket for real-time events and async task status in the application. The socket shares
+the same host and port as the site and switches to `wss` when HTTPS is enabled. No extra domains or ports are required.
+
+For configuration details and troubleshooting, see [WebSockets](WebSockets).
 
 #### Product settings
 

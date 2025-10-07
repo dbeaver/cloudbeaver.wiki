@@ -9,6 +9,7 @@
   - [In Docker](#in-docker)
   - [In Kubernetes](#in-kubernetes)
   - [In CloudBeaver AWS](#in-cloudbeaver-aws)
+- [UI freeze or SSO stuck](#ui-freeze-or-sso-stuck)
 <!-- END doctoc -->
 
 
@@ -16,27 +17,27 @@
 
 The easiest way to check your driver version:
 
-1. In [Database Navigator](Database-Navigator), right-click your connection.
-2. Click **Edit Connection**.
-3. In the window that opens, click **Test**.
-4. In the summary pop-up, check the **Client version**-that’s your driver.
+1. In [Database Navigator](Database-Navigator), right-click your connection
+2. Click **Edit Connection**
+3. In the window that opens, click **Test**
+4. In the summary pop-up, check the **Client version**-that’s your driver
 
 ## How to update driver version
 
 To update a driver version:
 
-1. As an administrator, go to **Administration -> Driver Management**.
-2. Open the driver.
-3. Go to the **Libraries** tab.
+1. As an administrator, go to **Administration -> Driver Management**
+2. Open the driver
+3. Go to the **Libraries** tab
 4. Click **Add file** and upload the new version. You need to download the JAR file manually. Sources vary depending on
    the driver:
 
-    - **Official vendor site**-some drivers are only available on the database vendor’s site.
-    - **GitHub releases**-many open-source drivers publish binaries in the **Releases** section.
-    - **Maven Central**-some drivers are available at [search.maven.org](https://search.maven.org).
-    - **Other public repositories**-some projects host drivers on project-specific sites or custom registries.
+    - **Official vendor site**-some drivers are only available on the database vendor’s site
+    - **GitHub releases**-many open-source drivers publish binaries in the **Releases** section
+    - **Maven Central**-some drivers are available at [search.maven.org](https://search.maven.org)
+    - **Other public repositories**-some projects host drivers on project-specific sites or custom registries
 
-5. Delete the old file, then click **Save**.
+5. Delete the old file, then click **Save**
 > **Note**: In the Community edition, you can update drivers only on the server.  
 > For details, see [Driver Management](Drivers-Management#adding-a-new-driver-through-server-configuration).
 
@@ -46,7 +47,7 @@ To check logs for errors or connection issues, use one of the methods below.
 
 ### In the UI
 
-Go to **Tools → [Log Viewer](Log-Viewer)**
+Go to **Tools -> [Log Viewer](Log-Viewer)**
 
 ### In Docker
 
@@ -66,16 +67,16 @@ kubectl logs <pod_name> > pod.log 2>&1
 
 > **Tip**: 
 >
-> - Add `-n <namespace>` if your pods run in a custom namespace
-> - Use `kubectl logs <pod_name> -c <container_name>` if the pod has multiple containers
+> - add `-n <namespace>` if your pods run in a custom namespace
+> - use `kubectl logs <pod_name> -c <container_name>` if the pod has multiple containers
 
 ### In CloudBeaver AWS
 
 If you deployed CloudBeaver on AWS, you can access logs through the AWS Console:
 
-1. In the [EC2 Console](https://console.aws.amazon.com/), find your instance.
-2. Click **Connect**.
-3. Use **Session Manager** or **SSH**.
+1. In the [EC2 Console](https://console.aws.amazon.com/), find your instance
+2. Click **Connect**
+3. Use **Session Manager** or **SSH**
 4. Run:
 
     ```sh
@@ -85,3 +86,19 @@ If you deployed CloudBeaver on AWS, you can access logs through the AWS Console:
 
     > **Tip**: When you run `docker logs >> logs.txt`, the file is saved inside the instance, in the directory where the
     command was run.
+
+## UI freeze or SSO stuck
+
+If the UI looks normal but never updates, or SSO/login hangs, check if WebSockets are working:
+
+1. In your browser, open **DevTools -> Network**
+2. Filter by **ws**. You should see a `ws://<your-domain>/api/ws` or `wss://<your-domain>/api/ws` request 
+   with status **101 Switching Protocols**
+    
+    > 
+    > - if you see **101** and the connection stays open -> WebSockets are working
+    > - if it’s missing, shows errors like 404/502/503, or closes quickly -> the proxy or firewall may be blocking WebSockets
+
+3. If the connection closes quickly, increase proxy or load balancer timeouts
+
+For details, see [WebSockets](WebSockets).

@@ -4,6 +4,7 @@
 #### Table of contents
 - [Configure proxy server](#configure-proxy-server)
   - [Proxy ports](#proxy-ports)
+  - [WebSockets](#websockets)
   - [Extra step for Nginx](#extra-step-for-nginx)
 - [Force HTTPS mode](#force-https-mode)
   - [Why enable force HTTPS](#why-enable-force-https)
@@ -21,7 +22,7 @@ CloudBeaver includes a built-in reverse proxy for secure access and load balanci
 > - Community Edition users need to [configure the proxy manually](#nginx-configuration-in-cloudbeaver-community). 
 >  
 > For proxy configuration in other deployment types, see `README` in
-the [cloudbeaver-deploy](https://github.com/dbeaver/cloudbeaver-deploy) repository.
+> the [cloudbeaver-deploy](https://github.com/dbeaver/cloudbeaver-deploy) repository.
 
 ## Configure proxy server
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
@@ -49,6 +50,13 @@ LISTEN_PORT_HTTPS=443
 ```
 
 These control which ports the proxy listens to inside the container.
+
+### WebSockets
+
+For real-time updates and SSO, CloudBeaver requires sockets. For configuration details and troubleshooting, see [WebSockets](WebSockets).
+
+> **Important**: Default [deployments](CloudBeaver-Deployment) are preconfigured. The socket uses the same host and
+> port, and switches to `wss` when the server uses HTTPS. 
 
 ### Extra step for Nginx
 

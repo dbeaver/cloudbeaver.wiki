@@ -122,9 +122,9 @@ databases for broader compatibility:
 - Apache Phoenix
 - Apache Spark
 - Athena
-- Azure CosmosDB (Cassandra)
-- Azure CosmosDB (MongoDB)
-- Azure CosmosDB for NoSQL
+- Azure Cosmos DB for Cassandra
+- Azure Cosmos DB for MongoDB
+- Azure Cosmos DB for NoSQL
 - Cassandra
 - Cloudera Impala
 - CouchDB

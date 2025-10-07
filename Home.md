@@ -143,6 +143,7 @@ Out-of-the-box CloudBeaver offers:
       - [Admin password recovery](Admin-Password-Recovery)
       - [Initial data configuration](Initial-data-configuration)
     - [Proxy configuration](Proxy-Configuration)
+    - [WebSockets](WebSockets)
     - [Multiple Server URLs](Multiple-Server-URLs)
     - [Secret management](Secret-Providers) ![](images/commercial.png)
     - [Pre-configured permissions for connections](Pre-configured-permissions-for-connections)
@@ -196,8 +197,10 @@ Out-of-the-box CloudBeaver offers:
   - ### Editions
     - [Enterprise edition](CloudBeaver-Enterprise) ![](images/commercial.png)
     - [AWS edition](AWS-Overview) ![](images/commercial.png)
+  - ### Licenses
+    - [License types](Differences-between-license-types) ![](images/commercial.png)
+    - [Multi server license](Multi-server-license) ![](images/commercial.png)
   - [Release cycles](CloudBeaver-release-cycles)
-  - [License types](Differences-between-license-types) ![](images/commercial.png)
   - [Customer technical support](CloudBeaver-customer-technical-support-information)
 - [FAQ](FAQ)
 - ## Development 

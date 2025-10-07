@@ -27,33 +27,33 @@ credentials, availability zones for database search, and other cloud-specific se
 
 The **Cloud Explorer** allows you to connect with and manage various databases:
 
-| Providers                      | Databases                  |
-|--------------------------------|----------------------------|
-| **Amazon Web Services**        | PostgreSQL                 | 
-|                                | MySQL                      | 
-|                                | Oracle                     | 
-|                                | Amazon Redshift            | 
-|                                | Amazon Athena              | 
-|                                | Amazon DocumentDB          | 
-|                                | Amazon DynamoDB            | 
-|                                | Amazon Keyspaces           | 
-|                                | Amazon ElastiCache (Redis) | 
-|                                | Amazon Timestream          |
-|                                | Amazon Neptune             |
-| **Google Cloud Platform**      | AlloyDB for PostgreSQL     |
-|                                | Microsoft SQL Server       |
-|                                | PostgreSQL                 |
-|                                | MySQL                      |
-|                                | Spanner                    |
-|                                | Firestore                  |
-|                                | BigQuery                   |
-|                                | Bigtable                   |
-| **Microsoft Entra ID (Azure)** | Microsoft SQL Server       | 
-|                                | PostgreSQL                 |
-|                                | MySQL                      |
-|                                | Azure CosmosDB (MongoDB)   |
-|                                | Azure CosmosDB (Cassandra) |
-|                                | Azure CosmosDB for NoSQL   |
+| Providers                      | Databases                     |
+|--------------------------------|-------------------------------|
+| **Amazon Web Services**        | PostgreSQL                    | 
+|                                | MySQL                         | 
+|                                | Oracle                        | 
+|                                | Amazon Redshift               | 
+|                                | Amazon Athena                 | 
+|                                | Amazon DocumentDB             | 
+|                                | Amazon DynamoDB               | 
+|                                | Amazon Keyspaces              | 
+|                                | Amazon ElastiCache (Redis)    | 
+|                                | Amazon Timestream             |
+|                                | Amazon Neptune                |
+| **Google Cloud Platform**      | AlloyDB for PostgreSQL        |
+|                                | Microsoft SQL Server          |
+|                                | PostgreSQL                    |
+|                                | MySQL                         |
+|                                | Spanner                       |
+|                                | Firestore                     |
+|                                | BigQuery                      |
+|                                | Bigtable                      |
+| **Microsoft Entra ID (Azure)** | Microsoft SQL Server          | 
+|                                | PostgreSQL                    |
+|                                | MySQL                         |
+|                                | Azure Cosmos DB for MongoDB   |
+|                                | Azure Cosmos DB for Cassandra |
+|                                | Azure Cosmos DB for NoSQL     |
 
 ## Cloud configuration
 
