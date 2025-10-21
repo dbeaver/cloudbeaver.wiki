@@ -15,22 +15,24 @@ the [GraphQL API](Server-API-explorer).
 
 ## How to generate API token
 
-1. Navigate to your **Profile** page in the CloudBeaver.
+1. Enable the **API token** switch in **Settings -> Administration -> Server configuration -> Authentication settings**.
 
-2. Open the **API Token** tab.
+2. Navigate to your **Profile** page in the CloudBeaver.
 
-![](images/administration/api-token/api-token.png)
+3. Open the **API Token** tab.
 
-3. Click **+ Add**.
+    ![](images/administration/api-token/api-token.png)
 
-> **Note**: Users can create up to 5 tokens.
+4. Click **+ Add**.
 
-4. Choose **Name** and **Expiration** period. You can choose from options like 1 day, 1 week, 1 moth, 1 year, or no
+    > **Note**: Users can create up to 5 tokens.
+
+5. Choose **Name** and **Expiration** period. You can choose from options like 1 day, 1 week, 1 moth, 1 year, or no
    expiration (not recommended for security reasons).
 
-5. Copy the token after it’s generated.
+6. Copy the token after it’s generated.
 
-> **Important:** Tokens are displayed only once during creation.
+    > **Important:** Tokens are displayed only once during creation.
 
 ## How to delete API token
 
