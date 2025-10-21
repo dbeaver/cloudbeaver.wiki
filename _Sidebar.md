@@ -5,7 +5,6 @@
 #### CloudBeaver Documentation
 
 - [Getting started](Getting-started)
-  - [License management](License-Management)
   - [Application overview](CloudBeaver-overview)
   - [Basic operations](Basic-operations)
   - [Demo Server](Demo-Server)

@@ -36,12 +36,12 @@ To run a multi-server license, follow these steps:
 
     - when the license is imported, the initial user list is pulled from the License Manager on [dbeaver.com](https://dbeaver.com).
     - all servers share the same named users from License Manager.
-    - users can also be added in three ways:
+    - users can also be added in several ways:
 
         - via License Manager
-        - via the CloudBeaver UI
-        - via SSO login (users are created automatically if seats are available)
-        - via AWS IAM
+        - via the CloudBeaver UI. [Learn more](Users)
+        - via SSO login (users are created automatically if seats are available). [Learn more](Single-Sign-On)
+        - via AWS IAM (users are created automatically if seats are available). [Learn more](AWS-IAM)
 
 4. Changes in user management
 

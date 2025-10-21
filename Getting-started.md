@@ -51,7 +51,7 @@ The easiest way to run CloudBeaver is with Docker Compose:
 
     1. Follow the steps in the [easy config wizard](Administration).
 
-    2. If you’re using a paid version, you’ll need to provide your license key. [Learn more](License-Management)
+    2. If you’re using a paid version, you’ll need to provide your license key. [Learn more](How-to-Import-License)
 
     > **Need custom networking, HTTPS, or a proxy?**
     > See [Proxy configuration](Proxy-Configuration) and [Domain Manager](Domain-Manager).

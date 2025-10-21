@@ -1,8 +1,7 @@
 nav:
   - Getting started:
-      - Welcome: index.md
+      - How to use CloudBeaver: index.md
       - First steps: Getting-started.md
-      - License management: License-Management.md
       - CloudBeaver overview: CloudBeaver-overview.md
       - Basic operations: Basic-operations.md
       - Demo Server: Demo-Server.md
@@ -46,7 +45,7 @@ nav:
         - Result details Panel: Result-Details-Panel.md
       - Managing Charts: Managing-Charts.md
       - JSON and Document View: JSON-and-Document-View.md
-      - Working with Spatial Geographic Information System (GIS) data: Working-with-spatial-GIS-data.md
+      - Spatial GIS data: Working-with-spatial-GIS-data.md
   - SQL Editor:
       - SQL Editor: SQL-Editor.md
       - SQL Formatting: SQL-Formatting.md
@@ -183,13 +182,17 @@ nav:
       - DBeaver Proxy driver:
           - Proxy driver overview: DBeaver-Proxy-driver.md
           - Connect Tableau to a database using DBeaver Proxy Driver: Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver.md
+  - Licenses:
+    - Import license: How-to-Import-License.md
+    - Update license: How-to-Update-License.md
+    - Reassign license: How-to-Reassign-License.md
+    - License types:
+      - License types: Differences-between-license-types.md
+      - Multi server license: Multi-server-license.md
   - About CloudBeaver:
       - Editions:
         - Enterprise edition: CloudBeaver-Enterprise.md
         - AWS edition: AWS-Overview.md
-      - Licenses:
-        - License types: Differences-between-license-types.md
-        - Multi server license: Multi-server-license.md
       - Release cycles: CloudBeaver-release-cycles.md
       - Customer technical support: CloudBeaver-customer-technical-support-information.md
   - FAQ: FAQ.md

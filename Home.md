@@ -23,7 +23,6 @@ Out-of-the-box CloudBeaver offers:
 
 # Table of contents
 - ## [Getting started](Getting-started)
-  - [License management](License-Management)
   - [CloudBeaver overview](CloudBeaver-overview)
   - [Basic operations](Basic-operations)
   - [Demo Server](Demo-Server)
@@ -193,13 +192,17 @@ Out-of-the-box CloudBeaver offers:
     - [GraphQL examples](https://github.com/dbeaver/cloudbeaver-graphql-examples)
   - ### [DBeaver Proxy driver](DBeaver-Proxy-driver) ![](images/commercial.png)
     - [Connect Tableau to a database using DBeaver Proxy Driver](Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver) ![](images/commercial.png)
+- ## Licenses
+  - [Import license](How-to-Import-License)
+  - [Update license](How-to-Update-License) ![](images/commercial.png)
+  - [Reassign license](How-to-Reassign-License) ![](images/commercial.png)
+  - ### License types:
+    - [License types](Differences-between-license-types) ![](images/commercial.png)
+    - [Multi server license](Multi-server-license) ![](images/commercial.png)
 - ## About CloudBeaver
   - ### Editions
     - [Enterprise edition](CloudBeaver-Enterprise) ![](images/commercial.png)
     - [AWS edition](AWS-Overview) ![](images/commercial.png)
-  - ### Licenses
-    - [License types](Differences-between-license-types) ![](images/commercial.png)
-    - [Multi server license](Multi-server-license) ![](images/commercial.png)
   - [Release cycles](CloudBeaver-release-cycles)
   - [Customer technical support](CloudBeaver-customer-technical-support-information)
 - [FAQ](FAQ)
