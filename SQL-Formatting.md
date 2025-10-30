@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Learn how to format SQL text and manage comments in the CloudBeaver SQL editor." -->
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents

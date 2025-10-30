@@ -42,13 +42,13 @@ of the main server configuration file.
 
 ## Configuration properties
 
-| Name             | Description                                                                                                                        |
-|------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| `adminName`      | Admin name.                                                                                                                        |
-| `adminPassword`  | Admin password.                                                                                                                    |
-| `subjectId`      | ID for the team.                                                                                                                   |
-| `teamName`       | Name for the team.                                                                                                                 |
-| `description`    | Team description.                                                                                                                  |
-| `permissions`    | Permissions for the team. Only two roles are available: administrators and other users. To assign admin access, specify `"admin"`. |
+| Name            | Default value           | Units           | Description                                                                                                                        |
+|-----------------|-------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------|
+| `adminName`     | `cbadmin`               | string          | Admin name.                                                                                                                        |
+| `adminPassword` | `SuperSecretPassw00rd`  | string          | Admin password.                                                                                                                    |
+| `subjectId`     | -                       | string          | ID for the team.                                                                                                                   |
+| `teamName`      | -                       | string          | Name for the team.                                                                                                                 |
+| `description`   | -                       | string          | Team description.                                                                                                                  |
+| `permissions`   | `["admin"]` / `[]`      | list of strings | Permissions for the team. Only two roles are available: administrators and other users. To assign admin access, specify `"admin"`. |
 
 > **Note**: By default, admin configurations are not created automatically, but you can create them manually if needed.

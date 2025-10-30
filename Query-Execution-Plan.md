@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Learn to view query execution plans in CloudBeaver. Analyze SQL performance and efficiency visually with the execution plan tree viewer." -->
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents

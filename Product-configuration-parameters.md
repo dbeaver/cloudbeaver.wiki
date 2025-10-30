@@ -35,40 +35,40 @@ productSettings: {
 },
 ```
 
-## Configuration properties  
+## Configuration properties
 
 ### Interface
 
-| Name                             | Environment variable             | Description                         | Allowed values                                   |
-|----------------------------------|----------------------------------|-------------------------------------|--------------------------------------------------|
-| `core.localization.language` | `CLOUDBEAVER_CORE_LOCALIZATION`  | Default language for the interface. | See [Languages](Managing-Preferences#interface). |
-| `core.theming.theme`             | `CLOUDBEAVER_CORE_THEMING_THEME` | Default application theme.          | See [Themes](Managing-Preferences#interface).    |
+| Name                         | Environment variable             | Default value | Units  | Description                         | Allowed values                                      |
+|------------------------------|----------------------------------|---------------|--------|-------------------------------------|-----------------------------------------------------|
+| `core.localization.language` | `CLOUDBEAVER_CORE_LOCALIZATION`  | `en`          | string | Default language for the interface. | See [Languages](Managing-Preferences#interface). |
+| `core.theming.theme`         | `CLOUDBEAVER_CORE_THEMING_THEME` | `light`       | string | Default application theme.          | See [Themes](Managing-Preferences#interface).    |
 
 ### Log viewer
 
-| Name                              | Environment variable                     | Description                                  | Allowed values  |
-|-----------------------------------|------------------------------------------|----------------------------------------------|-----------------|
-| `plugin.log-viewer.disabled`      | `CLOUDBEAVER_LOG_VIEWER_DISABLED`        | Disables the log viewer plugin.              | `true`, `false` |
-| `plugin.log-viewer.logBatchSize`  | `CLOUDBEAVER_LOG_VIEWER_LOG_BATCH_SIZE`  | Number of log entries retrieved per request. | Integer         |
-| `plugin.log-viewer.maxLogRecords` | `CLOUDBEAVER_LOG_VIEWER_MAX_LOG_RECORDS` | Maximum number of log records stored.        | Integer         |
+| Name                              | Environment variable                     | Default value | Units   | Description                                  | Allowed values  |
+|-----------------------------------|------------------------------------------|---------------|---------|----------------------------------------------|-----------------|
+| `plugin.log-viewer.disabled`      | `CLOUDBEAVER_LOG_VIEWER_DISABLED`        | `false`       | boolean | Disables the log viewer plugin.              | `true`, `false` |
+| `plugin.log-viewer.logBatchSize`  | `CLOUDBEAVER_LOG_VIEWER_LOG_BATCH_SIZE`  | `2`           | integer | Number of log entries retrieved per request. | Integer         |
+| `plugin.log-viewer.maxLogRecords` | `CLOUDBEAVER_LOG_VIEWER_MAX_LOG_RECORDS` | `2000`        | integer | Maximum number of log records stored.        | Integer         |
 
 > For details on customizing logging level and pattern, see [Log customization](Log-customization).
 
 ### SQL editor
 
-| Name                            | Environment variable                   | Description                                                           | Allowed values  |
-|---------------------------------|----------------------------------------|-----------------------------------------------------------------------|-----------------|
-| `plugin.sql-editor.autoSave`    | `CLOUDBEAVER_SQL_EDITOR_AUTOSAVE`      | Enables auto-saving for SQL editor sessions.                          | `true`, `false` |
-| `plugin.sql-editor.disabled`    | `CLOUDBEAVER_SQL_EDITOR_DISABLED`      | Disables the SQL editor plugin.                                       | `true`, `false` |
-| `plugin.sql-editor.maxFileSize` | `CLOUDBEAVER_SQL_EDITOR_MAX_FILE_SIZE` | Maximum file size (in bytes) for importing files in the SQL editor.   | Integer         |
+| Name                            | Environment variable                   | Default value | Units   | Description                                              | Allowed values  |
+|---------------------------------|----------------------------------------|---------------|---------|----------------------------------------------------------|-----------------|
+| `plugin.sql-editor.autoSave`    | `CLOUDBEAVER_SQL_EDITOR_AUTOSAVE`      | `true`        | boolean | Enables auto-saving for SQL editor sessions.             | `true`, `false` |
+| `plugin.sql-editor.disabled`    | `CLOUDBEAVER_SQL_EDITOR_DISABLED`      | `false`       | boolean | Disables the SQL editor plugin.                          | `true`, `false` |
+| `plugin.sql-editor.maxFileSize` | `CLOUDBEAVER_SQL_EDITOR_MAX_FILE_SIZE` | `10240`       | integer | Maximum file size for importing files in the SQL editor. | Integer         |
 
 > For more details on SQL Editor, see [our documentation](SQL-Editor).
 
 ### SQL proposals
 
-| Name                               | Environment variable                           | Description                                      | Allowed values           |
-|------------------------------------|------------------------------------------------|--------------------------------------------------|--------------------------|
-| `sql.proposals.insert.table.alias` | `CLOUDBEAVER_SQL_PROPOSALS_INSERT_TABLE_ALIAS` | Default alias format for table insert proposals. | `PLAIN`, `SHORT`, `FULL` |
+| Name                               | Environment variable                           | Default value | Units  | Description                                      | Allowed values           |
+|------------------------------------|------------------------------------------------|---------------|--------|--------------------------------------------------|--------------------------|
+| `sql.proposals.insert.table.alias` | `CLOUDBEAVER_SQL_PROPOSALS_INSERT_TABLE_ALIAS` | `PLAIN`       | string | Default alias format for table insert proposals. | `PLAIN`, `SHORT`, `FULL` |
 
 ### Additional product settings
 

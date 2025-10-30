@@ -36,15 +36,15 @@ qm: {
 
 ## Configuration properties
 
-| Name                 | Environment variable                     | Description                                                      |
-|----------------------|------------------------------------------|------------------------------------------------------------------|
-| `driver`             | `CLOUDBEAVER_QM_DB_DRIVER`               | Database driver (e.g., `postgres-jdbc`, `oracle-thin`, etc.).    |
-| `url`                | `CLOUDBEAVER_QM_DB_URL`                  | Database JDBC URL (e.g., `jdbc:postgresql://localhost:5432/qm`). |
-| `user`               | `CLOUDBEAVER_QM_DB_USER`                 | Database user name.                                              |
-| `password`           | `CLOUDBEAVER_QM_DB_PASSWORD`             | Database user password.                                          |
-| `schema`             | `CLOUDBEAVER_QM_DB_SCHEMA`               | Database schema.                                                 |
-| `minIdleConnections` | `CLOUDBEAVER_QM_DB_MIN_IDLE_CONNECTIONS` | Minimum idle connections for the connection pool.                |
-| `maxIdleConnections` | `CLOUDBEAVER_QM_DB_MAX_IDLE_CONNECTIONS` | Maximum idle connections for the connection pool.                |
-| `maxConnections`     | `CLOUDBEAVER_QM_DB_MAX_CONNECTIONS`      | Maximum total connections in the pool.                           |
-| `validationQuery`    | `CLOUDBEAVER_QM_DB_VALIDATION_QUERY`     | Query to validate connections.                                   |
-| `backupEnabled`      | `CLOUDBEAVER_QM_DB_BACKUP_ENABLED`       | Enables/disables backup of the Query Manager database.           |
+| Name                 | Environment variable                     | Default value                              | Units   | Description                                                      |
+|----------------------|------------------------------------------|--------------------------------------------|---------|------------------------------------------------------------------|
+| `driver`             | `CLOUDBEAVER_QM_DB_DRIVER`               | `h2_embedded_v2`                           | string  | Database driver (e.g., `postgres-jdbc`, `oracle-thin`, etc.).    |
+| `url`                | `CLOUDBEAVER_QM_DB_URL`                  | `jdbc:h2:${workspace}/.metadata/qmdb/qmdb` | string  | Database JDBC URL (e.g., `jdbc:postgresql://localhost:5432/qm`). |
+| `user`               | `CLOUDBEAVER_QM_DB_USER`                 | `''`                                       | string  | Database user name.                                              |
+| `password`           | `CLOUDBEAVER_QM_DB_PASSWORD`             | `''`                                       | string  | Database user password.                                          |
+| `schema`             | `CLOUDBEAVER_QM_DB_SCHEMA`               | `''`                                       | string  | Database schema.                                                 |
+| `minIdleConnections` | `CLOUDBEAVER_QM_DB_MIN_IDLE_CONNECTIONS` | `4`                                        | number  | Minimum idle connections for the connection pool.                |
+| `maxIdleConnections` | `CLOUDBEAVER_QM_DB_MAX_IDLE_CONNECTIONS` | `10`                                       | number  | Maximum idle connections for the connection pool.                |
+| `maxConnections`     | `CLOUDBEAVER_QM_DB_MAX_CONNECTIONS`      | `100`                                      | number  | Maximum total connections in the pool.                           |
+| `validationQuery`    | `CLOUDBEAVER_QM_DB_VALIDATION_QUERY`     | `SELECT 1`                                 | string  | Query to validate connections.                                   |
+| `backupEnabled`      | `CLOUDBEAVER_QM_DB_BACKUP_ENABLED`       | `true`                                     | boolean | Enables or disables backup of the Query Manager database.        |
