@@ -2,41 +2,83 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Modify run-server script](#modify-run-server-script)
-- [Pass parameters using the environment variable](#pass-parameters-using-the-environment-variable)
-  - [Manual](#manual)
+- [Modify the run script](#modify-the-run-script)
+- [Pass parameters using environment variables](#pass-parameters-using-environment-variables)
+  - [Manual start](#manual-start)
   - [Docker](#docker)
+- [System parameters](#system-parameters)
+  - [VM parameters](#vm-parameters)
 <!-- END doctoc -->
 
 
-CloudBeaver support the same [system parameters](https://github.com/dbeaver/dbeaver/wiki/Command-Line#system-parameters) as DBeaver.
+There are two ways to pass command line parameters to the CloudBeaver server.
 
-There are two ways to pass command line parameters to CloudBeaver server
+## Modify the run script
 
-## Modify run-server script
+Modify the `run-cloudbeaver-server.sh` script and add extra [parameters](#system-parameters) after the `java` command in the last line.
 
-- Modify `run-server.sh` script, add extra parameters after `java` command in last line.
-For example, add parameter `-Xmx2048` in server start: 
+For example, add a memory limit and UI language parameter:
+
 ```sh
-java -Xmx2048M -jar ${launcherJar} -product io.cloudbeaver.product.ce.product -web-config conf/cloudbeaver.conf -nl en -registryMultiLanguage
+java -Xmx2048M -jar ${launcherJar} \
+  -product io.cloudbeaver.product.ce.product \
+  -web-config conf/cloudbeaver.conf \
+  -nl en -registryMultiLanguage
 ```
 
-Note: _to be able to modify run script you must build CloudBeaver from sources. It doesn't make sense to modify the script in docker container because all changes will be reset after container restart_.
+Then restart the server:
 
-## Pass parameters using the environment variable
-
-Set variable `JAVA_OPTS` to appropriate parameters value. It works for manual server start and for docker container start.  
-
-### Manual
 ```sh
-export JAVA_OPTS=-Xmx2048
-./run-server.sh
+./run-cloudbeaver-server.sh
+```
+
+> **Note**: to modify the script, you must [build CloudBeaver from sources](Build-and-deploy).
+
+## Pass parameters using environment variables
+
+You can set the `JAVA_OPTS` environment variable with JVM parameters.
+This works for both manual startup and Docker containers.
+
+### Manual start
+
+```sh
+export JAVA_OPTS=-Xmx1000m
+./run-cloudbeaver-server.sh
 ```
 
 ### Docker
-You can pass JAVA_OPTS variable to docker container by using `-e` docker parameter:
+
+Pass `JAVA_OPTS` to the container using the `-e` option:
+
 ```sh
-sudo docker run -d --restart unless-stopped -p 80:8978 \
-  -e JAVA_OPTS=-Xmx2048 \ 
-  -v /var/cloudbeaver/workspace:/opt/cloudbeaver/workspace dbeaver/cloudbeaver:latest`}
+docker run -d --name cloudbeaver-ee -p 8978:8978 \
+  -e JAVA_OPTS="-Xmx2048M" \
+  -v /var/cloudbeaver-ee/workspace:/opt/cloudbeaver/workspace \
+  dbeaver/cloudbeaver-ee:latest
 ```
+
+> **Note**: only JVM [parameters](#vm-parameters) can be passed with `JAVA_OPTS`.
+
+## System parameters
+
+| Name        | Value                                                                                                                                                     | Example                                  |
+|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
+| `-nl`       | UI language and locale (affects UI translation, number/date formats). For supported values, see [Supported languages](Managing-Preferences#interface). | `-nl "en"`                               |
+| `-data`     | Workspace path.                                                                                                                                           | `-data "/opt/cloudbeaver/"`              |
+| `-clean`    | Clears all Eclipse caches. Use it if CloudBeaver fails to start after it upgrades.                                                                   |                                          |
+| `-vmargs`   | Passes VM parameters.                                                                                                                                     | See [VM arguments table](#vm-parameters) |
+
+> **Important**: The `-data` parameter only affects the **workspace** location. Other folders are created in
+> the [default location](Workspace-Location).
+
+### VM parameters
+
+You can pass any advanced Java parameters supported by your local JVM.
+Parameters supported by HotSpot JVM (21): `https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html`
+
+Parameters supported by all JVMs:
+
+| Name   | Value                                               | Example     |
+|--------|-----------------------------------------------------|-------------|
+| `-Xms` | Sets initial memory available for CloudBeaver. | `-Xmx1000m` |
+| `-Xmx` | Sets maximum memory available for CloudBeaver. | `-Xmx4000m` |

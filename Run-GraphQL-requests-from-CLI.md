@@ -6,8 +6,10 @@
 - [Write a GraphQL script file](#write-a-graphql-script-file)
 - [Enter the running container](#enter-the-running-container)
 - [Execute the script](#execute-the-script)
-  - [Save output to a file](#save-output-to-a-file)
+- [Save output to a file](#save-output-to-a-file)
+- [Command line parameters](#command-line-parameters)
 - [Use in AWS](#use-in-aws)
+- [Exit codes](#exit-codes)
 <!-- END doctoc -->
 
 
@@ -75,7 +77,7 @@ docker compose ps -q <service_name>
 Copy your script from the host into the service container:
 
 ```bash
-docker cp /path/on/host/create-connection.json $(docker compose ps -q <service_name>):/tmp/create-connection.json
+docker cp /path/on/host/create-connection.json $(docker compose ps -q <service_name>):/<your_custom_directory>/create-connection.json
 ```
 
 > **Tip**: if you use the older v1 CLI, replace `docker compose` with `docker-compose`.
@@ -85,35 +87,34 @@ docker cp /path/on/host/create-connection.json $(docker compose ps -q <service_n
 Run the command:
 
 ```bash
-docker compose exec <service_name> ./server-cli.sh \
-  -input-file /tmp/create-connection.json \
-  -gql \
-  -access-token <your_api_token>
+docker compose exec <service_name> ./cbvr.sh -gql \
+  -input-file /<your_custom_directory>/create-connection.json \
+  --access-token <api_token>
 ```
 
-- `-input-file` - path to the script file inside the container
-- `-gql` - runs the file as a GraphQL request
-- `-access-token` - your API token string
+The command prints the GraphQL response to stdout in `JSON`, including `data`, and, if present, `errors`. If errors
+occur, the command returns a non-zero [exit code](#exit-codes).
 
-The command prints the GraphQL response to stdout in `JSON`, including `data`, and, if present, `errors`.
+## Save output to a file
 
-### Save output to a file
-
-By default, the server CLI prints the GraphQL response to stdout.
-If you want to save the response into a file inside the container, use the `-output-file` option:
+To save the GraphQL response to a file:
 
 ```bash
-docker compose exec <service_name> ./server-cli.sh \
-  -input-file /tmp/create-connection.json \
+docker compose exec <service_name> ./cbvr.sh -gql \
+  -input-file /<your_custom_directory>/create-connection.json \
   -output-file /opt/cloudbeaver/workspace/out.txt \
-  -gql \
-  -access-token <your_api_token>
+  --access-token <api_token>
 ```
 
-- `-output-file` - path to the output file inside the container. The server CLI writes the GraphQL response to this
-  file.
+## Command line parameters
 
-    > **Tip**: Not every path inside the container is valid for writing. A safe location is `/opt/cloudbeaver/workspace/`.
+| Option / Command                            | Applies to     | Description                                                                                                                          |
+|---------------------------------------------|----------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| `-gql`                                      | GraphQL        | Runs a GraphQL request from a file                                                                                                   |
+| `import-license`                            | License import | Imports a license file into CloudBeaver. [Learn more](How-to-Import-License#install-license-using-cli)                       |
+| `--access-token <token>` / `-token <token>` | GraphQL        | API access token for authentication                                                                                                  |
+| `-input-file <path>`                        | Both           | Path to the input file inside the container (`.json`, `.txt`, or license file)                                                       |
+| `-output-file <path>`                       | GraphQL        | Path to the file where the response is saved (optional). A safe writable path inside the container is `/opt/cloudbeaver/workspace/`. |
 
 ## Use in AWS
 
@@ -125,3 +126,14 @@ the `JSON` file on the instance, then run the CLI there.
 > - [connect to your Linux instance using SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-linux-inst-ssh.html)
 > - [connect using EC2 Instance Connect](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-connect-methods.html)
 > - [transfer files with scp](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/linux-file-transfer-scp.html)
+
+## Exit codes
+
+When CloudBeaver finishes executing a command, it returns an **exit code** to indicate the result.
+
+| Code | Name                          | Description                                                                                            |
+|------|-------------------------------|--------------------------------------------------------------------------------------------------------|
+| `-1` | `EXIT_CODE_CONTINUE`          | Indicates that the process continues running. You won’t normally see this code when running commands.  |
+| `0`  | `EXIT_CODE_OK`                | Command executed successfully.                                                                         |
+| `1`  | `EXIT_CODE_ERROR`             | A general error occurred during execution.                                                             |
+| `2`  | `EXIT_CODE_ILLEGAL_ARGUMENTS` | Invalid command line arguments were provided.                                                          |

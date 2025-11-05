@@ -76,7 +76,7 @@ The final artifacts can be found in `deploy/cloudbeaver`.
 
 ```bash
 cd cloudbeaver
-./run-server.sh
+./run-cloudbeaver-server.sh
 ```
 
 By default, the server listens to port `8978` (you can change it in conf/cloudbeaver.conf). So just navigate to http://localhost:8978.
@@ -139,7 +139,7 @@ More about Corepack: [https://yarnpkg.com/corepack](https://yarnpkg.com/corepack
    - **For macOS/Linux:**
 
      ```bash
-     ./run-server.sh
+     ./run-cloudbeaver-server.sh
      ```
 
    - **For Windows:**

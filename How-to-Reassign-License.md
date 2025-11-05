@@ -4,6 +4,7 @@
 #### Table of contents
 - [Steps to reassign](#steps-to-reassign)
 - [Manage group licenses](#manage-group-licenses)
+  - [Import users from CSV](#import-users-from-csv)
 <!-- END doctoc -->
 
 
@@ -44,6 +45,9 @@ can reassign the license to another user in your personal account.
 If you have a group license, you can add users to it. To let another user manage the license, check **Allow User 1 to
 manage license users**. This user becomes a **license manager** and can add or remove users.
 
+> You can assign multiple license managers for the same group license. Each of them will be able to manage the list of  
+> users independently.  
+
 ![](images/license/as-group.png)
 
 The license stays in your account, but the assigned user’s email appears in the **End user** column on the
@@ -54,3 +58,23 @@ They can’t change any license details.
 
 If the new user doesn’t have an account yet, it’s created automatically.
 They’ll get an email with a link to set a password, and the previous user will get an email that the license was removed.
+
+### Import users from CSV  
+  
+You can also upload a list of end users for a group license using a CSV file. Use this method when you need to assign  
+many users at once.  
+  
+To do this:  
+  
+1. Go to your **Assignment** tab  
+2. Click **Import from CSV**  
+3. Upload your `CSV` file containing the user details  
+  
+Each line in the CSV represents a user to be assigned to the group license.  
+  
+> **Example**:   
+>  
+> ```csv  
+> alice@dbeaver.com;Alice Cooper  
+> user-bob;Bob Bundy  
+> ```  

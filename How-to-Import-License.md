@@ -7,6 +7,7 @@
 - [Activate license](#activate-license)
   - [Install license during initial server configuration](#install-license-during-initial-server-configuration)
   - [Install license using environment variable](#install-license-using-environment-variable)
+  - [Install license using CLI](#install-license-using-cli)
 <!-- END doctoc -->
 
 
@@ -88,3 +89,23 @@ Set the `DBEAVER_LICENSE_CUSTOM_PATH` environment variable to the full path of t
 name). The license file must be available **inside the container** (for example, mounted with a volume).
 
 For more information on setting environment variables, see [CloudBeaver configuration variables](CloudBeaver-Enterprise-deployment-from-docker-compose#cloudbeaver-configuration-variables).
+
+### Install license using CLI
+
+You can also install the license from the command line using the built-in CLI tool (`cbvr.sh`).
+
+> **Tip**: use this method when the UI isn’t available, for example, in automated setups, AWS instances, or headless
+> servers.
+
+Run the following command inside the service container:
+
+```bash
+docker compose exec <service_name> ./cbvr.sh import-license \
+  -input-file /opt/cloudbeaver/<your_custom_directory>/CB-471MUZET-ZKLX.txt
+```
+
+This command installs the license file into the current workspace.
+The path must point to a file that exists **inside the container**.
+
+> **Note**: the `cbvr.sh import-license` command doesn’t require an API token and can be run before the server is
+> fully initialized.

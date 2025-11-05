@@ -115,4 +115,4 @@ running your application with SSL enabled.
 
 4. Start the application using the following command:
     - In docker: `docker run --name={container name} -p 8978:8978 -ti -v {absolute path to workspace}:/opt/cloudbeaver/workspace dbeaver/cloudbeaver-ee:{container name}`
-    - From sources: `./run-server.sh`
+    - From sources: `./run-cloudbeaver-server.sh`
