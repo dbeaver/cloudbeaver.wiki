@@ -1,0 +1,33 @@
+<!-- frontmatter client=Web -->
+<!-- META products: [EE, AWS, TE] -->
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+<!-- START doctoc -->
+<!-- END doctoc -->
+
+Use this page to configure the general behavior of AI in CloudBeaver.
+
+![](images/ai/ai-settings-administration.png)
+
+## AI Assistant setup
+
+To activate the AI features in CloudBeaver, configure the API token:
+
+1. Navigate to **Settings -> Administration -> Server Configuration**
+2. Ensure the **AI** option is activated
+3. Navigate to **AI Settings** tab
+4. Use the **Engine** dropdown menu to switch between and set up supported providers:
+
+    - [OpenAI](AI-integration-with-OpenAI)
+    - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
+    - [Azure OpenAI](AI-integration-with-Azure-OpenAI)
+    - [Google Gemini](AI-integration-with-Google-Gemini)
+    - [Ollama](AI-integration-with-Ollama)
+    - [Anthropic Claude](AI-integration-with-Anthropic-Claude)
+
+## Disable AI Assistant
+
+To disable AI Assistant features:
+
+1. Navigate to **Settings -> Administration -> Server Configuration -> Services section**
+2. Deselect **AI option**
+3. Save changes

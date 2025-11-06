@@ -1,0 +1,66 @@
+<!-- frontmatter client=Web -->
+<!-- META products: [EE, AWS, TE] -->
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+<!-- START doctoc -->
+<!-- END doctoc -->
+
+CloudBeaver provides AI powered features for working with databases in natural language, using popular providers. It can 
+[answer questions](AI-chat), [troubleshoot errors](AI-error-explanation), or [explore database objects](AI-smart-metadata-description). 
+
+## Supported providers
+
+AI Assistant in CloudBeaver works with several AI providers.
+
+- [OpenAI](AI-integration-with-OpenAI)
+- [GitHub Copilot](AI-integration-with-GitHub-Copilot)
+- [Azure OpenAI](AI-integration-with-Azure-OpenAI)
+- [Google Gemini](AI-integration-with-Google-Gemini)
+- [Ollama](AI-integration-with-Ollama)
+- [Anthropic Claude](AI-integration-with-Anthropic-Claude)
+
+CloudBeaver isn’t affiliated with these providers. Integration with AI
+assistance is achieved through the public APIs. To use AI Assistant, register with the respective service provider and
+[get a secret key](AI-Assistance-settings).
+
+> **Important**: Some paid AI provider plans don’t allow access for use in third-party applications. Make sure your
+> subscription includes this capability before connecting.
+
+## AI Assistant features
+
+### Chat
+
+- [AI Chat](AI-chat). Chat naturally with AI to ask questions and get queries.
+
+### Work with SQL
+
+- [Explain query](AI-query-explanation). Run AI to explain what a query does in plain
+  language.
+- [Fix SQL errors](AI-error-explanation). See what went
+  wrong and how to fix a failed query.
+- [AI command](AI-command). Run AI command directly in the SQL Editor. Type command like  
+  `@ai show films in which Grace Mostel starred`, and let AI generate the SQL for you.
+
+### Work with objects
+
+- [Describe object with AI](AI-smart-metadata-description). Let AI describe the purpose
+  of a table, view, or other object.
+
+### Best practices for prompt formulation
+
+Follow these guidelines to get the most accurate results from AI:
+
+- **Use English**: While AI supports multiple languages, English usually gives the best results.
+- **Know your database**: The better you know your tables, columns, and relationships, the more accurate the generated queries.
+- **Be specific**: Include table and column names when possible to help AI produce precise queries.
+- **Provide full context**: Instead of refining step by step, write a complete, well-structured prompt that clearly describes your goal.
+
+## Disable AI Assistant  
+
+Learn more about [disabling AI Assistant](AI-Assistance-settings#disable-ai-assistant).
+
+## Data privacy
+
+CloudBeaver protect your data and privacy with strict safeguards. AI Assistant works with the minimum information
+required, and all processing follows provider privacy policies.
+
+> Learn more in [Data privacy](AI-Assistance-and-Data-Privacy).

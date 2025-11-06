@@ -134,6 +134,7 @@ CloudBeaver supports a wide range of databases, including relational, NoSQL, and
 - DocumentDB
 - DynamoDB
 - Elasticsearch
+- FerretDB
 - Firestore
 - Gemfire XD
 - Google BigQuery

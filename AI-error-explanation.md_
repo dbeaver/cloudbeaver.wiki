@@ -2,8 +2,6 @@
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
-#### Table of contents
-- [Using AI error explanation](#using-ai-error-explanation)
 <!-- END doctoc -->
 
 AI error explanation helps you understand and fix SQL errors using AI.
@@ -15,7 +13,7 @@ To get help with a SQL error:
 1. After running a query, if an error occurs, the **Fix with AI** button appears below the error message in the
    Results panel.
 
-    > **Note**: AI assistant must be activated first. [Learn how to enable it](AI-Smart-Assistance#ai-assistant-setup).
+    > **Note**: AI assistant must be activated first. [Learn how to enable it](AI-Assistance-settings#ai-assistant-setup).
 
     ![](images/ai/ai-explain-and-fix.png)
 

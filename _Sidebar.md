@@ -52,7 +52,7 @@
   - [Explain query with AI](AI-query-explanation) ![](images/commercial.png)
   - [Describe object with AI](AI-smart-metadata-description) ![](images/commercial.png)
   - [Explain SQL errors](AI-error-explanation) ![](images/commercial.png)
-  - [AI Assistance settings](AI-Assistance-settings) ![](images/commercial.png)
+  - [AI Assistant settings](AI-Assistance-settings) ![](images/commercial.png)
 - Data transfer
   - [Data export](Data-export)
   - [Data import](Data-import)

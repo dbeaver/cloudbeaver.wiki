@@ -63,13 +63,27 @@ nav:
         - AWS Settings: AWS-Settings.md
         - Azure Permissions: Azure-Permissions.md
   - AI:
-      - AI Smart assistance: AI-Smart-Assistance.md
+    - AI Assistant: AI-Smart-Assistance.md
+    - Data privacy: AI-Assistance-and-Data-Privacy.md
+    - Features:
       - AI Chat: AI-chat.md
-      - AI command: AI-command.md
-      - Explain query with AI: AI-query-explanation.md
-      - Describe object with AI: AI-smart-metadata-description.md
-      - Explain SQL errors: AI-error-explanation.md
-      - AI Assistance settings: AI-Assistance-settings.md
+      - Work with SQL:
+        - Explain query: AI-query-explanation.md
+        - Fix SQL errors: AI-error-explanation.md
+        - AI command: AI-command.md
+      - Work with objects:
+        - Describe object with AI: AI-smart-metadata-description.md
+    - Tutorials:
+      - Quick start with AI: Quick-start-with-AI-Assistance.md
+    - Settings:
+      - AI Assistant settings: AI-Assistance-settings.md
+      - Providers:
+        - OpenAI: AI-integration-with-OpenAI.md
+        - GitHub Copilot: AI-integration-with-GitHub-Copilot.md
+        - Azure OpenAI: AI-integration-with-Azure-OpenAI.md
+        - Google Gemini: AI-integration-with-Google-Gemini.md
+        - Ollama: AI-integration-with-Ollama.md
+        - Anthropic Claude: AI-integration-with-Anthropic-Claude.md
   - Data transfer:
       - Data export: Data-export.md
       - Data import: Data-import.md

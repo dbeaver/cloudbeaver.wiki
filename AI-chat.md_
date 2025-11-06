@@ -2,17 +2,11 @@
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
-#### Table of contents
-- [AI Chat configuration](#ai-chat-configuration)
-  - [Connection field](#connection-field)
-  - [Multiple conversations](#multiple-conversations)
-  - [Resetting query context](#resetting-query-context)
-  - [Defining the scope](#defining-the-scope)
 <!-- END doctoc -->
 
 To use the **AI Chat**:
 
-1. [Activate](AI-Smart-Assistance#ai-assistant-setup) the AI assistant.
+1. [Activate](AI-Assistance-settings#ai-assistant-setup) the AI assistant.
 2. Select **Tools -> AI Chat** from the top [toolbar](CloudBeaver-overview#toolbar).
 
     - Alternatively, click on the **AI assistant** icon ![](images/ai/ai-smart-completion-button.png) located in the left toolbar
