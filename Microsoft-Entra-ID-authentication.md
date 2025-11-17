@@ -6,7 +6,7 @@
 - [Prerequisites](#prerequisites)
 - [Configuration steps](#configuration-steps)
   - [Enable Entra ID Authentication](#enable-entra-id-authentication)
-  - [Azure Active Directory configuration](#azure-active-directory-configuration)
+  - [Microsoft Entra ID configuration](#microsoft-entra-id-configuration)
   - [Optional configuration](#optional-configuration)
   - [Add an Identity Provider](#add-an-identity-provider)
   - [Login](#login)
@@ -39,7 +39,7 @@ Make sure you have:
 > **Tip**: For more information on Server Configuration,
 > see [Server configuration administration](Server-configuration-administration#services)
 
-### Azure Active Directory configuration
+### Microsoft Entra ID configuration
 
 To enable authorization with the Microsoft platform, you need a registered application in Azure. If one doesn't
 exist, create and configure it as follows:
@@ -50,7 +50,7 @@ exist, create and configure it as follows:
 
 2. **Configure application secrets**
    CloudBeaver uses the OpenID Connect protocol for authorization with Microsoft Entra ID. To enable this, configure 
-   application secrets. Detailed instructions are available in the [official Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app?tabs=certificate#add-a-client-secret).  
+   application secrets. Detailed instructions are available in the [official Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/security-best-practices-for-app-registration).  
 
    > **Important:** Record the value of the client secret immediately after creating it. It can only be viewed once. If
    you miss this step, you’ll need to create a new secret.

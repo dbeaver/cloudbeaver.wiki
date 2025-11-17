@@ -70,7 +70,7 @@ To run a multi-server license, follow these steps:
 ## Multi-server license specifics
 
 - minimum of 5 users per license.
-- Can be deployed on-premise, in private or public clouds, or in hybrid environments. 
+- Can be deployed On-premises, in private or public clouds, or in hybrid environments. 
 
 > For details, see [Deployment options](CloudBeaver-Deployment).
 

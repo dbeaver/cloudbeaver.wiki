@@ -16,7 +16,7 @@ cloud, depending on your needs.
 
 CloudBeaver can be deployed in various environments. Choose the option that works best for your needs:
 
-### On-premise deployment
+### On-premises deployment
 
 - [Docker Compose](CloudBeaver-Enterprise-deployment-from-docker-compose) - the simplest way to deploy and run the
   server on a single host.
