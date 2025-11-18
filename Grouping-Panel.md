@@ -114,8 +114,9 @@ results and display only those rows where the `COUNT` is greater than `1`.
 
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 
-You can create and manage various charts directly within the **Grouping Panel**. For more information, refer to
-the [Managing Charts](Managing-Charts#creating-charts-in-the-grouping-panel) article.
+You can create and manage various charts directly within the **Grouping Panel**. For details, see [Charts](Managing-Charts).
+
+![](images/charts/pie-chart.png)
 
 ## Export grouped data
 

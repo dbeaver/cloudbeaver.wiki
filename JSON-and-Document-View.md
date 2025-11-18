@@ -3,24 +3,30 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Document selection](#document-selection)
-- [Editing](#editing)
+- [Viewing documents](#viewing-documents)
+- [Editing documents](#editing-documents)
 <!-- END doctoc -->
 
-JSON data representation is available in several databases such as **DocumentDB**, **DynamoDB** and other **NoSQL databases**.
-Data is represented as formatted JSON. The headline of the latter is _unique identification_ of the document.
+CloudBeaver lets you view and edit `JSON` documents in databases such as **MongoDB**, **DynamoDB**, and
+other **NoSQL databases**.
 
-![JSON View](images/json_view/json_view.png)
+![](images/json_view/json_view_actions.png)
 
-## Document selection
-The document can be selected in order to display all available actions.
+### Viewing documents
 
-![JSON View Actions](images/json_view/json_view_actions.png)
+To work with `JSON` data, switch to the **JSON** tab available on the left side of the [Data Editor](Data-editor).
 
+> You can collapse or expand `JSON` entries to focus on specific parts of the document.
+> Click the arrow button (![](images/json_view/collapse-button.png)) next to a key to fold or unfold that section.
 
-## Editing
-To start editing, click on the _pencil icon_ in the left panel. You will have your document switched to _the editing mode_.
-In the editing mode, you can see a toolbar with _apply_ and _revert_ buttons.
-If the document has some unsaved changes in it, it will be highlighted with an orange border.
+### Editing documents
 
-![JSON View Editing](images/json_view/json_view_editing.png)
+To edit a document:
+
+1. Click the **Pencil** button (![](images/json_view/pencil-button.png)) in the left panel.
+2. The document switches to **editing mode**.
+3. Click **Apply** (![](images/json_view/apply-changes-button.png)) or **Cancel** (![](images/json_view/cancel-changes-button.png)) to save or discard your changes.
+
+> If a document contains unsaved changes, it’s highlighted with an orange border.
+> 
+> ![](images/json_view/json_view_editing.png)
