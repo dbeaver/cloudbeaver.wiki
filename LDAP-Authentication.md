@@ -38,6 +38,8 @@ and policy settings.
 2. Click on the **+ Add** button.
 
 3. Fill in the following fields:
+
+
     ![](images/authentication/ldap/ldap-identity-provider.png)
 
     | Field                                  | Description                                                                                                                                                                                                                                                                                 | Parameters used to configure LDAP in the CloudBeaver Community |
@@ -52,14 +54,16 @@ and policy settings.
     | **Port**                               | Specify the port number used for LDAP communication. Default port is `389` for standard mode, `636` for SSL.                                                                                                                                                                                | `ldap-port`: ""                                                |
     | **User identifier attribute**          | Enter the attribute used to uniquely identify LDAP users. Default value in PRO versions is `cn`.                                                                                                                                                                                            | `ldap-identifier-attr`: ""                                     |
     | **Base Distinguished Name**            | (Optional) Enter the Base Distinguished Name (DN) for LDAP queries. It should be in the format appropriate for your LDAP directory, such as `dc=example,dc=com`. If not explicitly specified, this value will be automatically appended to the end of the **User DN** during authorization. | `ldap-dn`: ""                                                  |
-    | **Bind User DN**                       | (Optional) Enter the Distinguished Name (DN) of the user who has permissions to search for entries (e.g., users) in the directory. This user will be used to verify access to the application with the specified filter.                                                                    | `ldap-bind-user`: ""                                           |
-    | **Bind User Password**                 | (Optional) Enter the password associated with the Bind User DN account.                                                                                                                                                                                                                     | `ldap-bind-user-pwd`: ""                                       |
+    | **Bind User DN**                       | (Optional) Enter the Distinguished Name (DN) of the user who has permissions to search for entries (e.g., users) in the directory. This user will be used to verify access to the application with the specified filter. The bind user is required if you want to log in with something other than the full DN. | `ldap-bind-user`: ""                                           |
+    | **Bind User Password**                 | (Optional) Enter the password associated with the Bind User DN account. Bind User DN and Bind User Password are both mandatory if you want to log in with something other than the full DN.                                                                                                 | `ldap-bind-user-pwd`: ""                                       |
     | **User Filter**                        | (Optional) Specify criteria for searching specific entries (users, groups, attributes). The filter must always be written in parentheses. Logical operators are supported. Bind User DN and Bind User Password must be configured for this field to work.                                   | `ldap-filter`: "()"                                            |
     | **User login parameter**               | (Optional) Enter the LDAP attribute to be used as the user login. The attribute must be unique. This parameter enables users to log in with the specified LDAP attribute `sAMAccountName`. Bind User DN and Bind User Password must be configured for this field to work.                   | `ldap-login`: ""                                               | 
     | **Enable SSL**                         | (Optional) Set to `true` to enable SSL encryption for LDAP communication.                                                                                                                                                                                                                   | `ldap-enable-ssl`: true                                        |
-    | **SSL certificate**                    | (Optional) Provide the SSL certificate in `base64` format to trust the LDAP server.                                                                                                                                                                                                         | `ldap-ssl-cert`: ""                                            |
+    | **Certificate (PEM format)**           | (Optional) Provide the SSL certificate in `base64` format to trust the LDAP server.                                                                                                                                                                                                         | `ldap-ssl-cert`: ""                                            |
+    | **Referral handling**                  | (Optional) Define how LDAP referrals to other servers are handled, for example when part of your directory (e.g., `dc=us`) is stored on another domain controller. Use `follow` to follow referrals to other domains, or `ignore` to skip them. Default is `ignore`.                        | "ldap-referral": "ignore"                                      |
     | **First name field** ![](images/commercial.png) | (Optional) Enter the name of the LDAP attribute used for the user's first name (e.g., `fn`). This attribute will be automatically detected during user provisioning.                                                                                                                        |                                                                |
     | **Last name field** ![](images/commercial.png)  | (Optional) Enter the name of the LDAP attribute used for the user's last name (e.g., `ln`). This attribute will be automatically detected during user provisioning.                                                                                                                         |                                                                |
+
 4. Click on the **Create** button.
 
     > **Tip**: You can specify organizational units within the Base Distinguished Name to streamline access, such
@@ -123,6 +127,7 @@ Instead, settings must be configured directly within the workspace configuration
               "ldap-dn": "ou=users,dc=company,dc=com",
               "ldap-enable-ssl": true,
               "ldap-ssl-cert": "your_cert_in_base64_format",
+              "ldap-referral": "ignore",
               "ldap-identifier-attr": "cn",
               "ldap-bind-user": "cn=serviceAccount1,ou=serviceAccounts,dc=company,dc=com",
               "ldap-bind-user-pwd": "serviceAccount1password",

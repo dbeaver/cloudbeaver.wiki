@@ -19,6 +19,5 @@ To use the **AI command**:
 
 4. Execute the AI command. The results will appear in the [**Result**](SQL-Editor#results-panel) panel.
 
-> **Warning**: The query isn’t shown before execution, so changes to the database (including deletes) may run without
-> you seeing the command first. The query appears in the [log viewer](Log-Viewer) only after execution. If you want to
-> preview queries, use [chat](AI-chat). The AI command is for those who prefer not to see them.
+> **Important**: The AI command shows a confirmation for any risky query, including `UPDATE`, `DELETE`, and any `DROP TABLE`
+> operation. These commands always prompt you before execution.

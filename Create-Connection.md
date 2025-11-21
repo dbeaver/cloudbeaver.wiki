@@ -52,8 +52,10 @@ To establish a new connection, follow these steps:
 
 ### Use the pre-configured connections
 
-Access these connections through `${WORKSPACE}/GlobalConfiguration/.dbeaver/data-sources.json`. They are always visible
+Access these connections through `${WORKSPACE}/workspace/GlobalConfiguration/.dbeaver/data-sources.json`. They are always visible
 in the [Database Navigator](Database-Navigator) and are not editable, as they are managed by administrators.
+
+> For details, see [Pre-configured database connections](Configuring-server-datasources).
 
 <!-- PRO versions: [EE, AWS] start -->
 <!--

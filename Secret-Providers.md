@@ -173,12 +173,12 @@ mappings.
 ## Creating a connection  
 
 1. Start [creating a connection](Create-Connection)
-2. In the **Create Connection** wizard, go to the **Main** tab, choose a secret provider configuration and enter the
-   secret name in the **Settings** field.
+2. In the **Create Connection** wizard, go to the **Main** tab, choose a **Secret Configuration ID** and enter the
+   **Secret Name** in the **Secret Parameters** section.
 
     > The secret name must match the name stored in your secret provider:
     >
-    > -for **HashiCorp Vault**, use `secret/your_secret_name`
+    > - for **HashiCorp Vault**, use `secret/your_secret_name`
     > - for **AWS Secrets Manager**, use `your_secret_name`
     > - for **CyberArk**, use the full variable path, for example: `app/dev/db/password`. In Conjur, secret names
         reflect the full variable ID defined in your policy. For more details,

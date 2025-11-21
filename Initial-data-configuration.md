@@ -1,5 +1,5 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [CE, EE] -->
+<!-- META products: [CE, EE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Example configuration](#example-configuration)
@@ -7,34 +7,32 @@
 <!-- END doctoc -->
 
 
-This document provides guidelines for configuring details about administrator credentials and
-predefined [teams](Teams#predefined-team-types) in the CloudBeaver, including their IDs, names, descriptions, and
-assigned permissions.
-> For more details on configuration, see the [CloudBeaver server configuration](Server-configuration).
+This document provides guidelines for configuring administrator credentials and predefined teams in
+the CloudBeaver, including their IDs, names, descriptions, and assigned permissions. The configuration is applied
+during the first server initialization. If you need to add new teams later, create them through
+the [UI](Teams).
+
+> For more details on configuration, see the [CloudBeaver server configuration](Server-configuration#database-configuration).
+
+> **Tip**: By default, the file is located at `{WORKSPACE}/conf/initial-data.conf` (see [Workspace location](Workspace-Location) for details).
 
 ## Example configuration
-
-The path to the initial data configuration file is specified in the `server.database.initialDataConfiguration` section
-of the main server configuration file.
-
-> **Tip**: By default, the file is located at `/opt/cloudbeaver/conf/initial-data.conf`.
-
 ```JSONC
 {
     adminName: "cbadmin",
-    adminPassword: "cbadmin20",
+    adminPassword: "cbadmin_password",
     teams: [
         {
             subjectId: "admin",
             teamName: "Admin",
             description: "Administrative access. Has total and full authority.",
-            permission: ["admin"]
+            permissions: ["admin"]
         },
         {
             subjectId: "user",
             teamName: "User",
             description: "Standard user",
-            permission: []
+            permissions: []
         }
     ]
 }
@@ -42,13 +40,13 @@ of the main server configuration file.
 
 ## Configuration properties
 
-| Name            | Default value           | Units           | Description                                                                                                                        |
-|-----------------|-------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------|
-| `adminName`     | `cbadmin`               | string          | Admin name.                                                                                                                        |
-| `adminPassword` | `SuperSecretPassw00rd`  | string          | Admin password.                                                                                                                    |
-| `subjectId`     | -                       | string          | ID for the team.                                                                                                                   |
-| `teamName`      | -                       | string          | Name for the team.                                                                                                                 |
-| `description`   | -                       | string          | Team description.                                                                                                                  |
-| `permissions`   | `["admin"]` / `[]`      | list of strings | Permissions for the team. Only two roles are available: administrators and other users. To assign admin access, specify `"admin"`. |
+| Name             | Description                                                                                                                        |
+|------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| `subjectId`      | ID for the team.                                                                                                                   |
+| `teamName`       | Name for the team.                                                                                                                 |
+| `description`    | Team description.                                                                                                                  |
+| `adminName`      | Admin name.                                                                                                                        |
+| `adminPassword`  | Admin password.                                                                                                                    |
+| `permissions`    | Permissions for the team. Only two roles are available: administrators and other users. To assign admin access, specify `"admin"`. |
 
 > **Note**: By default, admin configurations are not created automatically, but you can create them manually if needed.

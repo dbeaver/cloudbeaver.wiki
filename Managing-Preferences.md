@@ -77,18 +77,20 @@ In the tables below you can see all available settings.
 
 ## SQL Editor
 
-| Setting                   | Description                                                                                  | Admin only |
-|---------------------------|----------------------------------------------------------------------------------------------|------------|
-| **Autosave script files** | Automatically save the script files.                                                         | No         |
-| **Import limit (KB)**     | Sets the maximum file size that can be imported (in `KB`).                                   | No         |
-| **Completion engine**     | Selects the engine used for [SQL auto-completion](SQL-Assist-and-Auto-Complete). Options: | No         |
-|                           | - **Semantic** (default)                                                                     |            |
-|                           | - **Legacy**                                                                                 |            |
-| **Insert table aliases**  | Automatically inserts table aliases in the FROM clause of a SQL query. <br/>Options:         | No         |
-|                           | - **Disable**: Do not insert any aliases automatically.                                      |            |
-|                           | - **my_table mt**: Use a short alias for tables.                                             |            |
-|                           | - **my_table AS mt**: Use the AS keyword with a short alias for tables.                      |            |
-| **Use long object names** | Always use schema/catalog for object names.                                                  | No         |
+| Setting                                      | Description                                                                                  | Admin only |
+|----------------------------------------------|----------------------------------------------------------------------------------------------|------------|
+| **Autosave script files**                    | Automatically save the script files.                                                         | No         |
+| **Import limit (KB)**                        | Sets the maximum file size that can be imported (in `KB`).                                   | No         |
+| **Request dangerous queries confirmation**   | Warn before running `UPDATE` or `DELETE` queries without a `WHERE` clause.                   | No         |
+| **Request DROP TABLE queries confirmation**  | Warn before running any `DROP TABLE` query.                                                  | No         |
+| **Completion engine**                        | Selects the engine used for [SQL auto-completion](SQL-Assist-and-Auto-Complete). Options: | No         |
+|                                              | - **Semantic** (default)                                                                     |            |
+|                                              | - **Legacy**                                                                                 |            |
+| **Insert table aliases**                     | Automatically inserts table aliases in the FROM clause of a SQL query. <br/>Options:         | No         |
+|                                              | - **Disable**: Do not insert any aliases automatically.                                      |            |
+|                                              | - **my_table mt**: Use a short alias for tables.                                             |            |
+|                                              | - **my_table AS mt**: Use the AS keyword with a short alias for tables.                      |            |
+| **Use long object names**                    | Always use schema/catalog for object names.                                                  | No         |
 
 > Read more about [SQL Editor](SQL-Editor).
 

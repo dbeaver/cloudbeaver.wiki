@@ -33,6 +33,8 @@ the detailed list provided in this article below.
 | Save as script                              | `CMD + S`                          | `CTRL + S`                           |
 | Undo                                        | `CMD + Z`                          | `CTRL + Z`                           |
 | Redo                                        | `CMD + Y` or `CMD + SHIFT + Z`     | `CTRL + Y` or `CTRL + SHIFT + Z`     |
+| Find                                        | `CMD + F`                          | `CTRL + F`                           |
+| Comment/Uncomment selection                 | `CMD + /`                          | `CTRL + /`                           |
 | Open SQL Editor in the separate browser Tab | `OPTION + T`                       | `ALT + T`                            |
 
 ## Database Navigator

@@ -143,7 +143,6 @@ nav:
             - Password policy: Password-policy.md
             - User credentials storage: User-credentials-storage.md
           - Teams: Teams.md
-          - Global preferences: Settings.md
           - Admin password recovery: Admin-Password-Recovery.md
           - Initial data configuration: Initial-data-configuration.md
           - Global Permissions: Global-Permissions.md
@@ -151,7 +150,9 @@ nav:
         - WebSockets: WebSockets.md
         - Multiple Server URLs: Multiple-Server-URLs.md
         - Secret management: Secret-Providers.md
-        - Pre-configured permissions for connections: Pre-configured-permissions-for-connections.md
+        - Pre-configured database connections:
+          - Pre-configured database connections: Configuring-server-datasources.md
+          - Pre-configured permissions for connections: Pre-configured-permissions-for-connections.md
       - Logs:
           - Log viewer: Log-Viewer.md
           - Log customization: Log-customization.md
@@ -161,7 +162,6 @@ nav:
           - Query manager database: How-to-access-query-history-database.md
       - Workspace location: Workspace-Location.md
       - Workspace migration guide: How-to-Migrate-your-CloudBeaver-Enterprise-Workspace.md
-      - Configuring server datasources: Configuring-server-datasources.md
       - Command line parameters: Command-line-parameters.md
       - Session manager: Session-Manager.md
   - Deployment:
