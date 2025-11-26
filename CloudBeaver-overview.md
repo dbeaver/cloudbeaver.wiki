@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Explore CloudBeaver's web interface with toolbar, database navigator, SQL editor, and workspace views for browser-based management." -->
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents

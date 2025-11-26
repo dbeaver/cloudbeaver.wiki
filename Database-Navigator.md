@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Browse database schemas, tables, and objects in CloudBeaver's hierarchical tree view with search, filters, and customizable settings." -->
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents

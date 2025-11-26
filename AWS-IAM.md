@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web te_description="Set up AWS IAM authentication in Team Edition. Enable secure login with IAM credentials and access cloud databases from the web interface." -->
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->

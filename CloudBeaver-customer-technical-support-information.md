@@ -9,8 +9,11 @@
 
 ## Accessing technical support
 
-CLoudBeaver ensures all users receive technical support for the duration of their paid license. Tickets for technical
+CloudBeaver ensures all users receive technical support for the duration of their paid license. Tickets for technical
 support can be submitted via the [website](https://dbeaver.com/tickets).
+
+> **Tip**: If you’re an administrator, open **Settings - Administration** to find the **Tech Support** link in the
+> sidebar. It takes you straight to the support request page.
 
 ## End of support
 

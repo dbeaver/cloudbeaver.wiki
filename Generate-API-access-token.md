@@ -11,7 +11,7 @@
 The CloudBeaver allows you to generate API tokens for automating tasks and interacting with
 the [GraphQL API](Server-API-explorer).
 
-> **Note**: Tokens are available only for administrators. Each administrator must create their own tokens.
+> **Note**: Each user must create their own tokens.
 
 ## How to generate API token
 

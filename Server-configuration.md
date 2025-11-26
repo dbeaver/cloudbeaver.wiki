@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Configure CloudBeaver Docker Compose deployments with server settings, environment variables, and authentication options." -->
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents

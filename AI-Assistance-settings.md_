@@ -24,6 +24,15 @@ To activate the AI features in CloudBeaver, configure the API token:
     - [Ollama](AI-integration-with-Ollama)
     - [Anthropic Claude](AI-integration-with-Anthropic-Claude)
 
+### Send only relevant objects to AI
+
+This option enables Retrieval-Augmented Generation behavior (RAG). When it’s on, CloudBeaver looks at your request and sends only
+the tables, columns, or other objects that are actually needed for the answer. This keeps responses faster, reduces
+token usage, and helps the assistant build replies based on real, relevant data instead of your full schema.
+
+> **Note**: RAG works only with the [OpenAI](AI-integration-with-OpenAI) provider, and only when the server runs on
+> a PostgreSQL database. For information on setting up the server database, see [Server database](Server-Database).
+
 ## Disable AI Assistant
 
 To disable AI Assistant features:

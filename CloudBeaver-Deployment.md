@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Learn more about CloudBeaver deployment options. On-premise: Docker Compose or Kubernetes. Cloud deployment: AWS, ECS, Google Cloud or Azure." -->
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents

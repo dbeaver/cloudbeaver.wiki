@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Upgrade CloudBeaver Enterprise Edition with Docker. Pull the latest version and restart your container to update the server." -->
 <!-- META products: [EE] -->
 <!-- START doctoc -->
 #### Table of contents

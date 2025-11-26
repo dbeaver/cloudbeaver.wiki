@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Deploy CloudBeaver Enterprise on Google Cloud: use Console or CLI to create Compute Engine instances from custom images." -->
 <!-- META products: [EE] -->
 > **Note**: This deployment method is available in the [Enterprise](CloudBeaver-Enterprise) edition only.
 <!-- START doctoc -->

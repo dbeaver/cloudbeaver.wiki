@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web description="Learn how to format SQL text and manage comments in the CloudBeaver SQL editor." -->
+<!-- frontmatter client=Web te_description="Format SQL scripts in Team Edition web editor with Ctrl+Shift+F. Get formatted SQL instantly using shortcuts or toolbar buttons." description="Learn how to format SQL text and manage comments in the CloudBeaver SQL editor." -->
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents

@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Sort data in CloudBeaver by clicking column headers. Use Ctrl+click for multi-column sorting with ascending or descending order." -->
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents

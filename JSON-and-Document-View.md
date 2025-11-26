@@ -12,14 +12,14 @@ other **NoSQL databases**.
 
 ![](images/json_view/json_view_actions.png)
 
-### Viewing documents
+## Viewing documents
 
 To work with `JSON` data, switch to the **JSON** tab available on the left side of the [Data Editor](Data-editor).
 
 > You can collapse or expand `JSON` entries to focus on specific parts of the document.
 > Click the arrow button (![](images/json_view/collapse-button.png)) next to a key to fold or unfold that section.
 
-### Editing documents
+## Editing documents
 
 To edit a document:
 

@@ -15,7 +15,7 @@ transmitted to third-party AI services. This step is crucial for accurately tran
 - **Log transparency**: The entire request can be logged for your review. To enable this, navigate to **AI Settings tab**
   and check the **Write AI queries to debug log** option.
 
-#### Privacy policy
+## Privacy policy
 
 In addition to these general principles, each AI provider applies its own privacy policy:
 

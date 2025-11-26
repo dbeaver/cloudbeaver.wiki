@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Try CloudBeaver Enterprise with the demo server at demo.cloudbeaver.io. Explore pre-configured databases—no installation needed." -->
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents

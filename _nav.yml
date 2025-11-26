@@ -2,21 +2,22 @@ nav:
   - Getting started:
       - How to use CloudBeaver: index.md
       - First steps: Getting-started.md
-      - CloudBeaver overview: CloudBeaver-overview.md
+      - Application window overview: CloudBeaver-overview.md
       - Basic operations: Basic-operations.md
-      - Demo Server: Demo-Server.md
+      - Demo server: Demo-Server.md
   - Configure connection:
-      - Create Connection: Create-Connection.md
-      - Connection network options:
+      - Create connection: Create-Connection.md
+      - Network configuration settings:
         - SSH configuration: SSH-Configuration.md
         - SSL configuration: SSL-Configuration.md
       - Database authentication methods:
-          - Database Native: Authentication-Database-Native.md
-          - MongoDB: Authentication-MongoDB.md
-          - Microsoft Entra ID: Authentication-Microsoft-Entra-ID.md
-          - Oracle wallet: Authentication-Oracle-Wallet.md
-          - PostgreSQL Pgpass: Authentication-PostgreSQL-Pgpass.md
-          - Salesforce: Authentication-Salesforce.md
+          - Database Native authentication: Authentication-Database-Native.md
+          - MongoDB authentication: Authentication-MongoDB.md
+          - Microsoft Entra ID authentication: Authentication-Microsoft-Entra-ID.md
+          - Oracle wallet authentication: Authentication-Oracle-Wallet.md
+          - Pgpass authentication: Authentication-PostgreSQL-Pgpass.md
+          - Salesforce authentication: Authentication-Salesforce.md
+          - Kerberos authentication: Kerberos-Authentication.md
   - Databases support:
       - Supported databases: Supported-databases.md
       - File drivers:
@@ -27,32 +28,32 @@ nav:
           - XLSX: Database-driver-XLSX.md
           - XML: Database-driver-XML.md
           - File based driver properties: File-based-driver-properties.md
-      - Drivers Management: Drivers-Management.md
+      - Drivers management: Drivers-Management.md
   - Navigation:
       - Database Navigator: Database-Navigator.md
       - Toolbar: DB-Navigator-toolbar.md
       - Settings menu: DB-Navigator-Settings-menu.md
       - Folders: DB-Navigator-folders.md
-      - Simple and Advanced View: Simple-and-Advanced-View.md
+      - Simple and Advanced view: Simple-and-Advanced-View.md
   - Properties Editor: Properties-Editor.md
   - Data Editor:
       - Data Editor: Data-editor.md
-      - Data Filters: Data-Filters.md
-      - Data Ordering: Data-Ordering.md
+      - Data filters: Data-Filters.md
+      - Data ordering: Data-Ordering.md
       - Panels:
         - Value Panel: Value-Panel.md
         - Grouping Panel: Grouping-Panel.md
         - Result details Panel: Result-Details-Panel.md
-      - Managing Charts: Managing-Charts.md
-      - JSON and Document View: JSON-and-Document-View.md
+      - Managing charts: Managing-Charts.md
+      - JSON and Document view: JSON-and-Document-View.md
       - Spatial GIS data: Working-with-spatial-GIS-data.md
   - SQL Editor:
       - SQL Editor: SQL-Editor.md
-      - SQL Formatting: SQL-Formatting.md
+      - SQL formatting: SQL-Formatting.md
       - SQL assist and auto complete: SQL-Assist-and-Auto-Complete.md
       - Query Execution Plan: Query-Execution-Plan.md
       - Visual Query Builder: Visual-Query-Builder.md
-      - Client Side Commands: Client-Side-Scripting.md
+      - Client-side commands: Client-Side-Scripting.md
       - Auto and Manual commit modes: Auto-and-Manual-commit-modes.md
       - Resource Manager: Resource-Manager.md
       - Server Output: Server-Output.md
@@ -60,8 +61,8 @@ nav:
   - Cloud services:
         - Cloud Explorer: Cloud-Explorer.md
         - Cloud Storage: Cloud-Storage.md
-        - AWS Settings: AWS-Settings.md
-        - Azure Permissions: Azure-Permissions.md
+        - AWS settings: AWS-Settings.md
+        - Azure permissions: Azure-Permissions.md
   - AI:
     - AI Assistant: AI-Smart-Assistance.md
     - Data privacy: AI-Assistance-and-Data-Privacy.md
@@ -93,14 +94,14 @@ nav:
         - Managing preferences: Managing-Preferences.md
         - Preferences: Local-Preferences.md
         - Settings: Settings.md
-      - Accessibility: Accessibility-Guide.md
-      - Keyboard Shortcuts: Shortcuts.md
+      - Accessibility guide: Accessibility-Guide.md
+      - Keyboard shortcuts: Shortcuts.md
       - Search: Search-and-Replace.md
   - Administration:
       - Server configuration:
           - Server configuration: Server-configuration.md
           - Web server configuration: Server-configuration-administration.md
-          - First launch guide: Administration.md
+          - How to start: Administration.md
           - Server architecture: Server-Architecture.md
           - Server database: Server-Database.md
           - Domain manager: Domain-Manager.md
@@ -132,7 +133,6 @@ nav:
           - Okta OpenID authentication: Okta-OpenID-Authentication.md
           - Cognito OpenID authentication: Cognito-OpenID-Authentication.md
           - JWT authentication: JWT-authentication.md
-          - Kerberos authentication: Kerberos-Authentication.md
           - NTLM user authentication: NTLM-User-Authentication.md
           - Microsoft Entra ID authentication: Microsoft-Entra-ID-authentication.md
           - Google authentication: Google-authentication.md
@@ -194,7 +194,7 @@ nav:
         - Run GraphQL requests from CLI: Run-GraphQL-requests-from-CLI.md
         - GraphQL examples: https://github.com/dbeaver/cloudbeaver-graphql-examples
       - DBeaver Proxy driver:
-          - Proxy driver overview: DBeaver-Proxy-driver.md
+          - Proxy Driver: DBeaver-Proxy-driver.md
           - Connect Tableau to a database using DBeaver Proxy Driver: Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver.md
   - Licenses:
     - Import license: How-to-Import-License.md

@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Write and execute SQL scripts in CloudBeaver's web-based editor. Run queries, view results, save scripts, and manage databases in a browser." -->
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents

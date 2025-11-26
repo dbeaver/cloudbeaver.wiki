@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web te_description="Learn PostgreSQL authentication methods: configure .pgpass file for Team Edition with Docker container setup and secure connections." description="Use .pgpass file authentication for secure PostgreSQL connections in CloudBeaver. Setup guide for Docker containers and configuration." -->
 <!-- META products: [CE, EE, TE] -->
 <!-- START doctoc -->
 #### Table of contents
