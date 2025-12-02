@@ -8,11 +8,11 @@ To use Anthropic Claude as an AI provider in CloudBeaver, configure it as follow
 
 1. As an administrator, sign up on the [Anthropic Console](https://console.anthropic.com/)
 2. Navigate to the [Dashboard](https://console.anthropic.com/dashboard) and generate a new API key
-3. In CloudBeaver, go to **Engine Settings** and insert this key into the **API token** field
+3. In CloudBeaver, go to **Model Settings** and insert this key into the **API token** field
 4. Choose the model
 5. Apply the changes
 
-## Engine settings
+## Model settings
 
 | Setting                           | Description                                                                                                                                                                                                | default                    |
 |-----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|                                                                                                                                                                                                                                                          

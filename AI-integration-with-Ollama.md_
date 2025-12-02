@@ -13,7 +13,7 @@ To use Ollama as an AI provider in CloudBeaver, configure it as follows:
 2. Insert the **Model**, **Context Size**, and **Temperature** you need for your integration
 3. Save changes
 
-## Engine settings
+## Model settings
 
 | Setting                           | Description                                                                                                                                                                                                | default         |
 |-----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|                                                                                                                                                                                                                                                          

@@ -9,11 +9,11 @@ To use GitHub Copilot as an AI provider in CloudBeaver, configure it as follows:
 1. As an administrator, sign in to your [GitHub account](https://github.com/)
 2. Go to the [GitHub Copilot page](https://github.com/features/copilot) and activate a free trial or subscription
 3. Get your Copilot access token
-4. Paste the token into CloudBeaver's Engine Settings
+4. Paste the token into CloudBeaver's Model Settings
 5. Choose the model
 6. Save changes
 
-## Engine settings
+## Model settings
 
 | Setting                           | Description                                                                                                                                                                                                | default         |
 |-----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|                                                                                                                                                                                                                                                          

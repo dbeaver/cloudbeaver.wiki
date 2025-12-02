@@ -10,12 +10,12 @@ To use Gemini as an AI provider in CloudBeaver, configure it as follows:
 2. Navigate to the [Google Cloud Console](https://console.cloud.google.com/) and create a new project
 3. Enable the Gemini API for your project by searching for the Gemini API in the marketplace and clicking **Enable**
 4. Create credentials for your project by navigating to the **Credentials** page under **APIs & Services**. Choose **Create credentials** and select the appropriate type for your Gemini integration
-5. Insert these credentials into CloudBeaver's **Engine Settings**.
+5. Insert these credentials into CloudBeaver's **Model Settings**.
 6. Save changes
 
 > **Note**: Google Gemini services are subject to regional availability. Check the list of [available regions](https://ai.google.dev/available_regions) to ensure access in your area.
 
-## Engine settings
+## Model settings
 
 | Setting                           | Description                                                                                                                                                                                                | default |
 |-----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|                                                                                                                                                                                                                                                          

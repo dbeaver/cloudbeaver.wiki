@@ -8,13 +8,13 @@ To use OpenAI as an AI provider in CloudBeaver, configure it as follows:
 
 1. As an administrator, sign up on the [OpenAI platform](https://openai.com/api/).
 2. Navigate to the [API Keys section](https://platform.openai.com/account/api-keys) and generate a new secret key.
-3. Insert this key into CloudBeaver's **Engine Settings**.
+3. Insert this key into CloudBeaver's **Model Settings**.
 4. Choose the model.
 5. Save changes.
 
 > **Note**: OpenAI services are available in specific countries. Consult the [supported countries](https://platform.openai.com/docs/supported-countries) list to verify availability in your location.
 
-## Engine settings
+## Model settings
 
 | Setting                           | Description                                                                                                                                                                                                | Default                    |
 |-----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|                                                                                                                                                                                                                                                          

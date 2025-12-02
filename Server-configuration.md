@@ -33,12 +33,11 @@ The main configuration file is `cloudbeaver.conf`. By default, you'll find it in
 If you want to use a different file, you can specify its location with the command line parameter
 `-web-config <config-file-path>`.
 
+> Use `/opt/cloudbeaver/workspace/.data/.cloudbeaver.runtime.conf` when the server is already running - it has higher
+> priority and overrides settings from `cloudbeaver.conf`.
+
 The server configuration uses a `JSONC` format (like `JSON`, but with comments and no extra quotes), so it's easy for
 most `JSON` parsers to handle.
-
-You can also set configuration options in another file: `/opt/cloudbeaver/workspace/.data/.cloudbeaver.runtime.conf`.
-This is handy if you're using a shared Docker volume for the workspace. This file works the same as `cloudbeaver.conf`
-but takes priority, meaning its settings will override those in `cloudbeaver.conf`.
 
 > **Tip**: If you're using Docker, the `.cloudbeaver.runtime.conf` file can be especially useful for customizing
 > configurations across different containers easily. All paths can be absolute or relative to the server start 
@@ -124,6 +123,7 @@ but takes priority, meaning its settings will override those in `cloudbeaver.con
     },
     app: {
         anonymousAccessEnabled: "${CLOUDBEAVER_APP_ANONYMOUS_ACCESS_ENABLED:false}",
+        anonymousUserRole: "user",
         supportsCustomConnections: "${CLOUDBEAVER_APP_SUPPORTS_CUSTOM_CONNECTIONS:false}",
         publicCredentialsSaveEnabled: "${CLOUDBEAVER_APP_PUBLIC_CREDENTIALS_SAVE_ENABLED:true}",
         adminCredentialsSaveEnabled: "${CLOUDBEAVER_APP_ADMIN_CREDENTIALS_SAVE_ENABLED:true}",
@@ -229,6 +229,7 @@ In the section `app`:
 | Name                                    | Environment variable                                         | Default value                                                                                                      | Units           | Description                                                                                                                                                            |
 |-----------------------------------------|--------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `anonymousAccessEnabled`                | `CLOUDBEAVER_APP_ANONYMOUS_ACCESS_ENABLED`                   | `false`                                                                                                            | boolean         | Allows anonymous access. Anonymous users are assigned to the `anonymousUserTeam`.                                                                                      |
+| `anonymousUserRole`                     | Not available                                                | `user`                                                                                                             | string          | Defines which role anonymous users receive by default.                                                                                                                 |
 | `supportsCustomConnections`             | `CLOUDBEAVER_APP_SUPPORTS_CUSTOM_CONNECTIONS`                | `false`                                                                                                            | boolean         | Allows users to create custom connections to any databases. Otherwise, only the CloudBeaver administrator can create/edit connections.                            |
 | `publicCredentialsSaveEnabled`          | `CLOUDBEAVER_APP_PUBLIC_CREDENTIALS_SAVE_ENABLED`            | `true`                                                                                                             | boolean         | Allows saving user database credentials in a local cache.                                                                                                              |
 | `adminCredentialsSaveEnabled`           | `CLOUDBEAVER_APP_ADMIN_CREDENTIALS_SAVE_ENABLED`             | `true`                                                                                                             | boolean         | Allows saving global database credentials in a local cache.                                                                                                            |

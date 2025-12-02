@@ -20,10 +20,11 @@ see [Workspace location](Workspace-Location) for details).
 
 ```js
 {
-    "test-mysql-1234567890": ["test_team"],
-    "test-postgresql-1234567890": ["test_team", "test_user"]
+    "cql-19a9cde51ac-5136c4907ffd12f4": ["test_team"],
+    "postgres-jdbc-19a9ccb2c0e-201a227bc74f6a48": ["test_team", "user"]
 }
 ```
 
-- `"test-mysql-1234567890"` and `"test-postgresql-1234567890"` - connection IDs. You can get them from the [connection configuration file](Create-Connection).  
-- `["test_team", "test_user"]` - list of users and teams who will have access to the connection.
+- `"cql-19a9cde51ac-5136c4907ffd12f4"` and `"postgres-jdbc-19a9ccb2c0e-201a227bc74f6a48"` - connection IDs. You can get
+  them from the [connection configuration file](Configuring-server-datasources).
+- `["test_team", "user"]` - list of users and teams who will have access to the connection.

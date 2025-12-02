@@ -85,6 +85,7 @@ nav:
         - Google Gemini: AI-integration-with-Google-Gemini.md
         - Ollama: AI-integration-with-Ollama.md
         - Anthropic Claude: AI-integration-with-Anthropic-Claude.md
+        - Amazon Bedrock: AI-integration-with-Amazon-Bedrock.md
   - Data transfer:
       - Data export: Data-export.md
       - Data import: Data-import.md

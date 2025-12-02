@@ -32,7 +32,7 @@ Then restart the server:
 ./run-cloudbeaver-server.sh
 ```
 
-> **Note**: to modify the script, you must [build CloudBeaver from sources](Build-and-deploy).
+> **Note**: To modify the script, you must [build CloudBeaver from sources](https://github.com/dbeaver/cloudbeaver/wiki/Build-and-deploy).
 
 ## Pass parameters using environment variables
 

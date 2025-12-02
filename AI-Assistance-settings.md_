@@ -23,8 +23,10 @@ To activate the AI features in CloudBeaver, configure the API token:
     - [Google Gemini](AI-integration-with-Google-Gemini)
     - [Ollama](AI-integration-with-Ollama)
     - [Anthropic Claude](AI-integration-with-Anthropic-Claude)
+    - [Amazon Bedrock](AI-integration-with-Amazon-Bedrock)
 
 ### Send only relevant objects to AI
+<!-- version 25.3 -->
 
 This option enables Retrieval-Augmented Generation behavior (RAG). When it’s on, CloudBeaver looks at your request and sends only
 the tables, columns, or other objects that are actually needed for the answer. This keeps responses faster, reduces
