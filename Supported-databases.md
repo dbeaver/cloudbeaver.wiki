@@ -34,6 +34,7 @@ CloudBeaver supports a wide range of databases, including relational, NoSQL, and
 - Apache Arrow
 - Apache Calcite Avatica
 - Apache Kylin
+- Aurora DSQL
 - Databricks OSS
 - Azure SQL Server
 - Babelfish via TDS (beta)
@@ -60,6 +61,7 @@ CloudBeaver supports a wide range of databases, including relational, NoSQL, and
 - Google AlloyDB
 - Google Cloud Spanner
 - Greenplum
+- Greengage
 - H2 Embedded V.2
 - H2 Server
 - H2GIS Embedded
