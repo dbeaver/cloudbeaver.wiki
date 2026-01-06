@@ -6,6 +6,7 @@
 - [How it works](#how-it-works)
   - [Setup](#setup)
 - [Multi-server license specifics](#multi-server-license-specifics)
+- [Manage users for multi-server licenses](#manage-users-for-multi-server-licenses)
 - [Differences with single-server license](#differences-with-single-server-license)
 <!-- END doctoc -->
 
@@ -36,12 +37,8 @@ To run a multi-server license, follow these steps:
 
     - when the license is imported, the initial user list is pulled from the License Manager on [dbeaver.com](https://dbeaver.com).
     - all servers share the same named users from License Manager.
-    - users can also be added in several ways:
 
-        - via License Manager
-        - via the CloudBeaver UI. [Learn more](Users)
-        - via SSO login (users are created automatically if seats are available). [Learn more](Single-Sign-On)
-        - via AWS IAM (users are created automatically if seats are available). [Learn more](AWS-IAM)
+    > For information on how to manage users, see [Manage users for multi-server licenses](#manage-users-for-multi-server-licenses).
 
 4. Changes in user management
 
@@ -80,6 +77,24 @@ renewal.
 
 The number of servers can also be changed, but only by email request. As with users, servers can be reduced only before
 renewal.
+
+## Manage users for multi-server licenses
+
+Multi-server subscriptions use **named user licensing**. The complete user list is maintained on [dbeaver.com](https://dbeaver.com) in the
+License Manager, and this list applies to all servers that use the same license key.
+
+You manage the list on dbeaver.com: add or remove users, assign license managers, or import users from CSV.
+
+Users can also join the system in several ways:
+
+- via License Manager. [Learn more](How-to-Reassign-License#manage-group-licenses)
+- via the CloudBeaver UI. [Learn more](Users) 
+- via SSO login (users are created automatically if seats are available). [Learn more](Single-Sign-On) 
+- via AWS IAM (users are created automatically if seats are available). [Learn more](AWS-IAM)
+
+Automatic synchronization pulls updates from dbeaver.com to every server that has internet access.
+
+> **Tip**: If a server works offline, apply user list updates by reimporting the license file.
 
 ## Differences with single-server license
 
