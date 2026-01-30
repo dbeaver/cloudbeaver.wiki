@@ -1,12 +1,12 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Supported databases](#supported-databases)
 - [How to use](#how-to-use)
   - [Session details](#session-details)
 <!-- END doctoc -->
-
 
 The **Session Manager** in CloudBeaver allows you to view and search for active database sessions.
 

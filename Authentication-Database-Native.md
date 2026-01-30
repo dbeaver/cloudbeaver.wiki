@@ -6,15 +6,15 @@
 <!-- END doctoc -->
 
 
-CloudBeaver includes support for Database Native authentication, enabling secure connections to your databases.
+CloudBeaver includes support for Database username/password authentication, enabling secure connections to your databases.
 
 ![](images/auth_methods/Database_Native/database-native-authentication-configuration.png)
 
 ## Settings
 
-Here are the steps to configure Database Native authentication:
+Here are the steps to configure Database username/password authentication:
 
-1. From the **Authentication** dropdown menu, select the **Database Native** method.
+1. From the **Authentication** dropdown menu, select the **Username/Password** method.
 2. Enter the username and password that are associated with your database in the **Username** and **Password** fields
    respectively.
 
@@ -23,5 +23,5 @@ Here are the steps to configure Database Native authentication:
     > see [Create Connection](Create-Connection).
 
 3. Once you have input your credentials, click the **Test** button to verify your settings. If everything is 
-   configured correctly, CloudBeaver should now be able to connect to your database using the Database Native
+   configured correctly, CloudBeaver should now be able to connect to your database using the username/password
    authentication method.

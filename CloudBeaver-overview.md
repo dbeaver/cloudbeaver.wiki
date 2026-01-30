@@ -20,11 +20,11 @@ The CloudBeaver window contains a **Toolbar** and a workspace with one or more *
 
 The **Toolbar** may contain the following menus and buttons:
 
-- The **Connection** menu contains buttons for [creating new connections](Create-Connection), finding local databases,
+- The **Connection** menu contains buttons for [creating new connections](Create-Connection), opening the Find Database view,
   and opening [Cloud Explorer](Cloud-Explorer).
 - The **SQL Editor** button is for opening the [SQL Editor](SQL-Editor).
-- The **Tools** menu provides options to open the [Cloud Storage](Cloud-Storage) view, [AI chat](AI-chat), Scripts viewer, Query history,
-  and Log viewer and Datasets viewer.
+- The **Tools** menu provides options to open the [Cloud Storage](Cloud-Storage) view, [AI chat](AI-chat), Scripts
+  viewer, [Query history](Query-History) and [Log viewer](Log-Viewer).
 - The menu for switching between [**Auto and Manual commit mode**](Auto-and-Manual-commit-modes).
 - The **Database** menu allows for the management of database drivers and connections.
 - The **Profile** menu contains user info, [preferences](Local-Preferences), and capability for password management.

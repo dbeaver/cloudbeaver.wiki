@@ -19,6 +19,8 @@ CloudBeaver's support of spatial data covers the following databases:
 - PostgreSQL (PostGIS)
 - Greenplum ![](images/commercial.png)
 - CockroachDB ![](images/commercial.png)
+- Clickhouse
+- Databricks ![](images/commercial.png)
 - MySQL
 - MariaDB
 - SQLite (GeoPackage)

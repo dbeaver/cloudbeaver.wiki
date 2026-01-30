@@ -32,7 +32,7 @@ Out-of-the-box CloudBeaver offers:
     - [SSH configuration](SSH-Configuration)
     - [SSL configuration](SSL-Configuration)
   - ### Database authentication methods
-    - [Database Native](Authentication-Database-Native)
+    - [Username/Password](Authentication-Database-Native)
     - [MongoDB](Authentication-MongoDB) ![](images/commercial.png)
     - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) ![](images/commercial.png)
     - [Oracle wallet](Authentication-Oracle-Wallet) ![](images/commercial.png)

@@ -33,11 +33,12 @@ The system uses an internal database to store query history, API call logs, and 
     > The `H2 Embedded V.2` driver might be disabled by default. To enable it,
     see [Server configuration and administration](Server-configuration-administration#disabled-drivers).
 
+
 4. Explore the internal tables to view stored data:
 
-   | Table             | Description                                                                                            |
-   |-------------------|--------------------------------------------------------------------------------------------------------|
-   | `qm_query`        | Contains query history                                                                                 |
-   | `qm_api_call_log` | Contains API call logs. For configuration details, see [Logger settings](Managing-Preferences#logger). |
+    | Table             | Description                                                                                            |
+    |-------------------|--------------------------------------------------------------------------------------------------------|
+    | `qm_query`        | Contains query history                                                                                 |
+    | `qm_api_call_log` | Contains API call logs. For configuration details, see [Logger settings](Managing-Preferences#logger). |
 
      ![](images/query_manager/query_history/query-history-data-editor.png)

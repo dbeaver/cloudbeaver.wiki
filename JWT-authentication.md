@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Configure JWT authentication in CloudBeaver to enable secure token-based access, create payloads, and validate tokens." te_description="Configure JWT authentication in Team Edition to enable secure token-based access, create payloads, and validate tokens." keywords="jwt authentication" -->
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
 <!-- START doctoc -->

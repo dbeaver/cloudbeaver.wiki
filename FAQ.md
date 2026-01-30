@@ -10,6 +10,7 @@
   - [In Kubernetes](#in-kubernetes)
   - [In CloudBeaver AWS](#in-cloudbeaver-aws)
 - [UI freeze or SSO stuck](#ui-freeze-or-sso-stuck)
+- [UI doesn’t load or render correctly](#ui-doesn’t-load-or-render-correctly)
 <!-- END doctoc -->
 
 
@@ -101,4 +102,13 @@ If the UI looks normal but never updates, or SSO/login hangs, check if WebSocket
 
 3. If the connection closes quickly, increase proxy or load balancer timeouts
 
-For details, see [WebSockets](WebSockets).
+> For details, see [WebSockets](WebSockets).
+
+## UI doesn’t load or render correctly
+
+This usually happens when you’re using an unsupported or outdated browser.
+
+If the page doesn’t load, freezes, or parts of the UI are missing, try updating your browser or opening CloudBeaver
+in another supported one.
+
+> For more information, see [Supported browsers](Frontend-technical-overview).

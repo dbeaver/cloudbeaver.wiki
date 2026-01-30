@@ -154,16 +154,12 @@ By default, all database connections in the SQL Editor operate in **Auto-commit*
 
 ## SQL Editor preferences
 
-To configure the SQL Editor, navigate to **Settings -> Preferences**
-or **Settings -> Administration -> Settings**. 
+Use [SQL Editor preferences](Managing-Preferences#sql-editor) to control how queries are written, executed, and validated.
 
-| Setting                                    | Description                                                       |
-|--------------------------------------------|-------------------------------------------------------------------|
-| **Insert table aliases (in FROM clause)**  | Controls how aliases are inserted. Options:                       |
-|                                            | **Disable**: No aliases will be automatically inserted.           |
-|                                            | **my_table mt**: Inserts the alias `mt` for the table `my_table`. |
-|                                            | **my_table AS mt**: Inserts `AS mt` explicitly as the alias.      |
-| **Use long object names (schema/catalog)** | Includes schema or catalog details in table names for clarity.    |
+> You can configure SQL Editor settings in one of the following ways:
+> 
+> - **Settings -> Preferences** - for user-level preferences
+> - **Settings -> Administration -> Settings -> SQL Editor** - for global settings, available to administrators only
 
 ## Shortcuts
 

@@ -3,10 +3,10 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Interface](#interface)
-- [Data viewer](#data-viewer)
-  - [Global permissions for Data viewer](#global-permissions-for-data-viewer)
-- [SQL Editor](#sql-editor)
+- [Data editor](#data-editor)
+- [Connections](#connections)
 - [Tools](#tools)
+- [SQL Editor](#sql-editor)
 - [Diagram](#diagram)
 - [Administration](#administration)
   - [Query Manager](#query-manager)
@@ -57,45 +57,28 @@ In the tables below you can see all available settings.
 > **Tip**: Variables are part of **Product settings parameters**. For more details,
 > see [Product settings parameters](Product-configuration-parameters).
 
-## Data viewer
+## Data editor
 
-| Setting                        | Description                                                         | Admin only |
-|--------------------------------|---------------------------------------------------------------------|------------|
-| **Show column description**    | Shows column description in the [Data Editor grid](Data-editor). | No         |
-| **Default fetch size**         | Default number of rows to fetch.                                    | No         |
-| **Maximum fetch size**         | Maximum number of rows to fetch.                                    | Yes        |
+| Setting                     | Description                                                         | Admin only |
+|-----------------------------|---------------------------------------------------------------------|------------|
+| **Show column description** | Shows column description in the [Data Editor grid](Data-editor). | No         |
+| **Default fetch size**      | Default number of rows to fetch.                                    | No         |
+| **Maximum fetch size**      | Maximum number of rows to fetch.                                    | Yes        |
 
-### Global permissions for Data viewer
+<!-- PRO versions: [EE, AWS] start -->
+<!--
 
-> **Note**: In Enterprise and AWS editions, you can restrict specific actions (for example, copy, edit, import, or
+> You can restrict specific actions (for example, copy, edit, import, or
 > export) using global permission settings. For details, see [Global permissions](Global-Permissions).
 
-| Setting                        | Description                                                         | Admin only |
-|--------------------------------|---------------------------------------------------------------------|------------|
-| **Disable Import**             | Disables importing of data in Data Viewer for non-admin users.      | Yes        |
-| **Disable Copy**               | Disables copying of data in Data Viewer.                            | Yes        |
-| **Disable Export**             | Disables exporting of data in Data Viewer for non-admin users.      | Yes        |
-| **Disable Edit**               | Disables editing of data in Data Viewer.                            | Yes        |
+-->
+<!-- PRO versions: [EE, AWS] end -->
 
+## Connections
 
-## SQL Editor
-
-| Setting                                      | Description                                                                                  | Admin only |
-|----------------------------------------------|----------------------------------------------------------------------------------------------|------------|
-| **Autosave script files**                    | Automatically save the script files.                                                         | No         |
-| **Import limit (KB)**                        | Sets the maximum file size that can be imported (in `KB`).                                   | No         |
-| **Request dangerous queries confirmation**   | Warn before running `UPDATE` or `DELETE` queries without a `WHERE` clause.                   | No         |
-| **Request DROP TABLE queries confirmation**  | Warn before running any `DROP TABLE` query.                                                  | No         |
-| **Completion engine**                        | Selects the engine used for [SQL auto-completion](SQL-Assist-and-Auto-Complete). Options: | No         |
-|                                              | - **Semantic** (default)                                                                     |            |
-|                                              | - **Legacy**                                                                                 |            |
-| **Insert table aliases**                     | Automatically inserts table aliases in the FROM clause of a SQL query. <br/>Options:         | No         |
-|                                              | - **Disable**: Do not insert any aliases automatically.                                      |            |
-|                                              | - **my_table mt**: Use a short alias for tables.                                             |            |
-|                                              | - **my_table AS mt**: Use the AS keyword with a short alias for tables.                      |            |
-| **Use long object names**                    | Always use schema/catalog for object names.                                                  | No         |
-
-> Read more about [SQL Editor](SQL-Editor).
+| Setting                      | Description                                                                                  | Admin only |
+|------------------------------|----------------------------------------------------------------------------------------------|------------|
+| **Disable "Find Database"**  | Disables the **Find Database** option from the [toolbar](CloudBeaver-overview#toolbar).   | Yes        |
 
 ## Tools
 
@@ -103,6 +86,28 @@ In the tables below you can see all available settings.
 |------------------------|--------------------------------------------------|------------|
 | **Disable log viewer** | Disables the ability to view logs for all users. | Yes        |
 | **Disable Tools**      | Removes Tools menu from the top menu bar.        | Yes        |
+
+## SQL Editor
+
+| Setting                                     | Description                                                                                  | Admin only |
+|---------------------------------------------|----------------------------------------------------------------------------------------------|------------|
+| **Enable SQL parameters**                   | Enable placeholders like `:paramName` in queries to pass values at execution time.           | No         |
+| **Enable variables**                        | Enable variables like `${VAR_NAME}` in SQL scripts for dynamic values.                       | No         |
+| **Autosave script files**                   | Automatically save the script files.                                                         | No         |
+| **Highlight white space characters**        | Highlight spaces, tabs, and other whitespace characters in the SQL Editor.                   | No         |
+| **Import limit (KB)**                       | Sets the maximum file size that can be imported (in `KB`).                                   | No         |
+| **Request dangerous queries confirmation**  | Warn before running `UPDATE` or `DELETE` queries without a `WHERE` clause.                   | No         |
+| **Request DROP TABLE queries confirmation** | Warn before running any `DROP TABLE` query.                                                  | No         |
+| **Completion engine**                       | Selects the engine used for [SQL auto-completion](SQL-Assist-and-Auto-Complete). Options: | No         |
+|                                             | - **Semantic** (default)                                                                     |            |
+|                                             | - **Legacy**                                                                                 |            |
+| **Insert table aliases**                    | Automatically inserts table aliases in the FROM clause of a SQL query. <br/>Options:         | No         |
+|                                             | - **Disable**: Do not insert any aliases automatically.                                      |            |
+|                                             | - **my_table mt**: Use a short alias for tables.                                             |            |
+|                                             | - **my_table AS mt**: Use the AS keyword with a short alias for tables.                      |            |
+| **Use long object names**                   | Always use schema/catalog for object names.                                                  | No         |
+
+> Read more about [SQL Editor](SQL-Editor).
 
 ## Diagram
 

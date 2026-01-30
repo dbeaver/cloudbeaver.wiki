@@ -11,7 +11,7 @@ nav:
         - SSH configuration: SSH-Configuration.md
         - SSL configuration: SSL-Configuration.md
       - Database authentication methods:
-          - Database Native authentication: Authentication-Database-Native.md
+          - Database username/password authentication: Authentication-Database-Native.md
           - MongoDB authentication: Authentication-MongoDB.md
           - Microsoft Entra ID authentication: Authentication-Microsoft-Entra-ID.md
           - Oracle wallet authentication: Authentication-Oracle-Wallet.md
@@ -154,6 +154,7 @@ nav:
         - Pre-configured database connections:
           - Pre-configured database connections: Configuring-server-datasources.md
           - Pre-configured permissions for connections: Pre-configured-permissions-for-connections.md
+        - Supported browsers: Frontend-technical-overview.md
       - Logs:
           - Log viewer: Log-Viewer.md
           - Log customization: Log-customization.md
