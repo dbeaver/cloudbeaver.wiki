@@ -160,7 +160,6 @@ Out-of-the-box CloudBeaver offers:
     - [Kubernetes](https://github.com/dbeaver/cloudbeaver-deploy/tree/main/k8s)
   - ### CloudBeaver AWS
     - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) ![](images/commercial.png)
-    - [AWS AMI](CloudBeaver-AWS-Edition-deployment-in-AWS) ![](images/commercial.png)
   - ### CloudBeaver Community
     - [Docker image](CloudBeaver-Community-deployment-from-docker-image)
     - [Google Cloud](CloudBeaver-Community-deployment-in-Google-Cloud)

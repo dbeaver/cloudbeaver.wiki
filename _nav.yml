@@ -177,7 +177,6 @@ nav:
           - Kubernetes: https://github.com/dbeaver/cloudbeaver-deploy/tree/main/k8s
       - CloudBeaver AWS:
           - AWS Marketplace: CloudBeaver-AWS-deployment-on-the-AWS-Marketplace.md
-          - AWS AMI: CloudBeaver-AWS-Edition-deployment-in-AWS.md
       - Additional setup and management:
           - Version update: CloudBeaver-Enterprise-Update.md
           - Workspace backup: CloudBeaver-Workspace-Backup.md

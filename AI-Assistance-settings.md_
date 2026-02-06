@@ -32,8 +32,7 @@ This option enables Retrieval-Augmented Generation behavior (RAG). When it’s o
 the tables, columns, or other objects that are actually needed for the answer. This keeps responses faster, reduces
 token usage, and helps the assistant build replies based on real, relevant data instead of your full schema.
 
-> **Note**: RAG works only with the [OpenAI](AI-integration-with-OpenAI) provider, and only when the server runs on
-> a PostgreSQL database. For information on setting up the server database, see [Server database](Server-Database).
+> **Note**: RAG works only with the [OpenAI](AI-integration-with-OpenAI), [Azure OpenAI](AI-integration-with-Azure-OpenAI) and [GitHub Copilot](AI-integration-with-GitHub-Copilot) providers, and only when the [server database](Server-Database) is PostgreSQL.
 
 ## Disable AI Assistant
 

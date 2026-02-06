@@ -88,7 +88,9 @@ CLOUDBEAVER_WORKSPACE_LOCATION=s3:///dbeaver-downloads/test_workspace
      supported DB**.
    - Make sure the database is properly defined in `docker-compose.yml` and
      `CLOUDBEAVER_DB_*` environment variables.
+
 > For more information on CloudBeaver's database, see [Server Database](Server-Database).
+
 
 -->
 <!-- PRO versions: [EE, AWS] end -->

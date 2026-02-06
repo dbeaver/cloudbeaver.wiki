@@ -1,8 +1,9 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [CE, EE, AWS] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
+<!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
+- [Accessing the database](#accessing-the-database)
+- [Changing the database password](#changing-the-database-password)
 - [Automated migration from H2 to PostgreSQL](#automated-migration-from-h2-to-postgresql)
   - [Migration conditions](#migration-conditions)
   - [Environment configuration](#environment-configuration)
@@ -10,25 +11,73 @@
   - [Post-migration](#post-migration)
 <!-- END doctoc -->
 
-By default, the H2 database is used as the internal database for the Community, Enterprise, and AWS Editions of
-CloudBeaver. The Team Edition employs PostgreSQL.
 
-Starting with version `24.2.0`, PostgreSQL becomes the default database in the Docker Compose configurations we provide
-for the Enterprise and AWS Editions. The Community Edition continues to use the H2 database.
+CloudBeaver supports the following internal databases: 
 
-If you have previously used the H2 database and are transitioning to new Docker Compose setup, an automatic
-migration to PostgreSQL will be triggered. This migration is designed to seamlessly transfer all server data from H2 to
-PostgreSQL with minimal intervention required.
+- PostgreSQL (default) ![](images/commercial.png)
+- MariaDB ![](images/commercial.png)
+- Oracle ![](images/commercial.png)
+- SQL Server ![](images/commercial.png)
+- H2
 
-> **Warning:** Update only the database login and password. Any other changes will break the migration.
+> Starting with version `24.2.0`, PostgreSQL becomes the default database in the Docker Compose configurations we provide
+> for the Enterprise and AWS Editions. The Community Edition continues to use the H2 database.
+> 
+> If you have previously used the H2 database and are transitioning to new Docker Compose setup, an [automatic
+> migration](#automated-migration-from-h2-to-postgresql) to PostgreSQL will be triggered.
+## Accessing the database
+
+1. Identify database connection parameters used by the server
+
+    > **Tip**: Look for `CLOUDBEAVER_DB_*` in the `.env` file or `backend.cloudbeaver_db_*`in `k8s/values.yaml`.
+
+2. [Create a connection](Create-Connection)
+
+    > **Example**: Typical PostgreSQL connection settings.
+    >
+    > - Host: `postgres`
+    > - Port: default is `5432`
+    > - Database: default is `cloudbeaver`
+    > - User: value of `CLOUDBEAVER_DB_USER`
+    > - Password: value of `CLOUDBEAVER_DB_PASSWORD`
+    > 
+    > Default credentials depend on your deployment configuration and may differ from standard PostgreSQL defaults.
+    > 
+    > ![](images/query_manager/query_history/query-history-internal-database.png)
+
+3. Open the `cloudbeaver` database.
+
+## Changing the database password
+1. Change passwords value:
+
+    - for compose `.env` value of `CLOUDBEAVER_DB_PASSWORD` variable
+    - for k8s in `k8s/values.yaml` value of `backend.cloudbeaver_db_password` variable
+    
+    > **Example**: `CLOUDBEAVER_DB_PASSWORD=NewStR0NgP2sSw0rD`.
+
+2. Login into postgres container:
+
+    - for compose from deployment dir run `docker compose exec -it postgres psql -U postgres`
+    - for k8s with kubectl run `kubectl exec -it postgres-*********-***** -- psql -U postgres`
+
+3. Change postgres password:
+
+    - `ALTER USER postgres WITH PASSWORD 'NewStR0NgP2sSw0rD';`
+
+4. Restart or redeploy cluster services:
+
+    - for compose in deployment dir execute `docker compose up -d` command
+    - for k8s in deployment dir execute `helm upgrade cloudbeaver ./k8s`
 
 ## Automated migration from H2 to PostgreSQL
+
+> **Warning:** Update only the database login and password. Any other changes will break the migration.
 
 To ensure the automated migration from H2 to PostgreSQL occurs, you need to use the version `24.2.0` or later. This
 migration is necessary for older installations. If it's a new deployment, migration is not required because there is
 no old data and PostgreSQL will be used immediately.
 
-> For deployment details, refer to the repository: [CloudBeaver deploy](https://github.com/dbeaver/cloudbeaver-deploy).
+> For deployment details, refer to the [CloudBeaver deploy repository](https://github.com/dbeaver/cloudbeaver-deploy).
 
 ### Migration conditions
 

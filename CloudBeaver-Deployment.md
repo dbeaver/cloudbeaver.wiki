@@ -49,7 +49,6 @@ CloudBeaver supports deployment on major cloud platforms:
 
 ## AWS deployment options
 
-- [AMI](CloudBeaver-AWS-Edition-deployment-in-AWS) - deploy using Amazon Machine Image.
 - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) - use the AWS Marketplace.
 
 

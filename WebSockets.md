@@ -4,6 +4,7 @@
 #### Table of contents
 - [Requirements for WebSockets](#requirements-for-websockets)
 - [Quick checklist](#quick-checklist)
+- [WebSockets fallback](#websockets-fallback)
 <!-- END doctoc -->
 
 
@@ -50,3 +51,17 @@ needed:
 
 > **Tip**: If the socket connects, then closes after a minute or two, it is usually a proxy or load balancer timeout.
 > Increase the read timeout, and keep HTTP/1.1 with upgrade headers.
+
+## WebSockets fallback
+
+CloudBeaver uses WebSockets for real-time communication. If WebSockets are not available because of network or proxy
+restrictions, the server automatically switches to HTTP Long-Polling.
+
+No configuration is required. The fallback works automatically and uses the same event flow.
+
+What changes when fallback is used:
+
+- the UI loads and continues to work
+- SSO and background tasks still run
+- updates may appear with a short delay compared to WebSockets
+- HTTP requests are used more often than with a persistent WebSocket connection

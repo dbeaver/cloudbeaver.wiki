@@ -6,39 +6,30 @@
 - [Accessing the database](#accessing-the-database)
 <!-- END doctoc -->
 
-The system uses an internal database to store query history, API call logs, and other service data.
+By default, the system uses an internal PostgreSQL database to store Query manager.
 
 ## Accessing the database
 
-1. Create the target folder inside the container.
+1. Identify database connection parameters used by the server.
 
-    ```bash
-    docker compose exec cloudbeaver mkdir -p /opt/cloudbeaver/workspace/sample
-    ```
+    > **Tip**: Look for `CLOUDBEAVER_QM_DB_*` in the `.env` file or `backend.cloudbeaver_db_*`in `k8s/values.yaml`.
 
-2. Copy the database folder.
+2. [Create a connection](Create-Connection) to the database used by Query Manager.
 
-    ```bash
-    docker compose exec cloudbeaver cp -r /opt/cloudbeaver/workspace/.metadata/qmdb/ /opt/cloudbeaver/workspace/sample/
-    ```
+    > **Example**: Typical PostgreSQL connection settings:
+    > 
+    > - Host: `postgres`
+    > - Port: default is `5432`
+    > - Database: default is `cloudbeaver`
+    > - User: value of `CLOUDBEAVER_QM_DB_USER`
+    > - Password: value of `CLOUDBEAVER_QM_DB_PASSWORD`
+    > 
+    > Default credentials depend on your deployment configuration and may differ from standard PostgreSQL defaults.
+    > 
+    > ![](images/query_manager/query_history/query-history-internal-database.png)
 
-3. [Connect](Create-Connection) to the [internal server database](Server-Database) used in your deployment (for example, `H2 Embedded V.2`):
-
-    - Set the path to `${workspace}/sample/qmdb/qmdb`.
-
-    - Default login and password aren't required unless changed in
-      the [Query manager database configuration](Query-manager-database-configuration).
-
-    ![](images/query_manager/query_history/query-history-internal-database.png)
-    > The `H2 Embedded V.2` driver might be disabled by default. To enable it,
-    see [Server configuration and administration](Server-configuration-administration#disabled-drivers).
-
-
-4. Explore the internal tables to view stored data:
-
-    | Table             | Description                                                                                            |
-    |-------------------|--------------------------------------------------------------------------------------------------------|
-    | `qm_query`        | Contains query history                                                                                 |
-    | `qm_api_call_log` | Contains API call logs. For configuration details, see [Logger settings](Managing-Preferences#logger). |
+3. Open the `qm` schema to view Query Manager data.
 
      ![](images/query_manager/query_history/query-history-data-editor.png)
+
+     > **Tip**: Query history is stored in the `qm_query` table.

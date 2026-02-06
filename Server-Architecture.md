@@ -40,3 +40,6 @@ but never refresh.
 
 > **Important**: Default [deployments](CloudBeaver-Deployment) already include WebSocket support.  
 > For requirements and troubleshooting, see [WebSockets](WebSockets).
+
+If WebSockets are not supported by the network, proxy, or firewall, the server falls back to HTTP Long-Polling to
+deliver updates and task status.

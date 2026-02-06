@@ -73,11 +73,11 @@ most `JSON` parsers to handle.
             "sql.proposals.insert.table.alias": "${CLOUDBEAVER_SQL_PROPOSALS_INSERT_TABLE_ALIAS:PLAIN}"
         },
         database: {
-            driver: "${CLOUDBEAVER_DB_DRIVER:h2_embedded_v2}",
-            url: "${CLOUDBEAVER_DB_URL:jdbc:h2:${workspace}/.data/cb.h2v2.dat}",
-            schema: "${CLOUDBEAVER_DB_SCHEMA:''}",
+            driver: "${CLOUDBEAVER_DB_DRIVER:postgres-jdbc}",
+            url: "${CLOUDBEAVER_DB_URL:jdbc:postgresql://postgres:5432/cloudbeaver}",
             user: "${CLOUDBEAVER_DB_USER:''}",
             password: "${CLOUDBEAVER_DB_PASSWORD:''}",
+            schema: "${CLOUDBEAVER_DB_SCHEMA:'cb'}",
             initialDataConfiguration: "${CLOUDBEAVER_DB_INITIAL_DATA:conf/initial-data.conf}",
             pool: {
                 minIdleConnections: "${CLOUDBEAVER_DB_MIN_IDLE_CONNECTIONS:4}",
@@ -108,8 +108,8 @@ most `JSON` parsers to handle.
         },
     },
     qm: {
-        driver: "${CLOUDBEAVER_QM_DB_DRIVER:h2_embedded_v2}",
-        url: "${CLOUDBEAVER_QM_DB_URL:jdbc:h2:${workspace}/.metadata/qmdb/qmdb}",
+        driver: "${CLOUDBEAVER_QM_DB_DRIVER:postgres-jdbc}",
+        url: "${CLOUDBEAVER_QM_DB_URL:jdbc:postgresql://postgres:5432/cloudbeaver}",
         user: "${CLOUDBEAVER_QM_DB_USER:''}",
         password: "${CLOUDBEAVER_QM_DB_PASSWORD:''}",
         schema: "${CLOUDBEAVER_QM_DB_SCHEMA:''}",
@@ -199,15 +199,15 @@ For details on configuring `productSettings`, see the [Product settings paramete
 
 Configures the database for storing users, credentials, and permissions in `server.database`.
 
-| Name                       | Environment variable            | Default value                            | Units     | Description                                                                                                                                                                                                           |
-|----------------------------|---------------------------------|------------------------------------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `driver`                   | `CLOUDBEAVER_DB_DRIVER`         | `h2_embedded_v2`                         | driver ID | Database driver (e.g., `h2_embedded`, `postgres-jdbc`).                                                                                                                                                               |
-| `url`                      | `CLOUDBEAVER_DB_URL`            | `jdbc:h2:${workspace}/.data/cb.h2v2.dat` | JDBC URL  | Database JDBC URL (e.g., `jdbc:postgresql://localhost:5432/cb`).                                                                                                                                                      |
-| `schema`                   | `CLOUDBEAVER_DB_SCHEMA`         | -                                        | string    | Specifies the database schema where CloudBeaver will store its data (e.g., `public`).                                                                                                                            |
-| `user`                     | `CLOUDBEAVER_DB_USER`           | -                                        | string    | Database user name.                                                                                                                                                                                                   |
-| `password`                 | `CLOUDBEAVER_DB_PASSWORD`       | -                                        | string    | Database user password.                                                                                                                                                                                               |
-| `initialDataConfiguration` | `CLOUDBEAVER_DB_INITIAL_DATA`   | `conf/initial-data.conf`                 | file path | Path to the admin configuration and team data file (`initial-data.conf`) that will be loaded the first time the server runs. For more details, see [Initial data configuration guide](Initial-data-configuration). |
-| `backupEnabled`            | `CLOUDBEAVER_DB_BACKUP_ENABLED` | `true`                                   | boolean   | Enables or disables backups of the database.                                                                                                                                                                          |
+| Name                       | Environment variable            | Default value                                 | Units     | Description                                                                                                                                                                                                                                                                       |
+|----------------------------|---------------------------------|-----------------------------------------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `driver`                   | `CLOUDBEAVER_DB_DRIVER`         | `postgres-jdbc`                               | driver ID | Database driver ID for the internal database:</br>- PostgreSQL (recommended) ![](images/commercial.png) - `postgres-jdbc`</br>- MariaDB ![](images/commercial.png) - `mariaDB`</br>- Oracle ![](images/commercial.png) - `oracle_thin`</br>- SQL Server ![](images/commercial.png) - `mssql`</br>- H2 - `h2_embedded` |
+| `url`                      | `CLOUDBEAVER_DB_URL`            | `jdbc:postgresql://postgres:5432/cloudbeaver` | JDBC URL  | Database JDBC URL (e.g., `jdbc:postgresql://localhost:5432/cloudbeaver`).                                                                                                                                                                                                         |
+| `schema`                   | `CLOUDBEAVER_DB_SCHEMA`         | -                                             | string    | Specifies the database schema where CloudBeaver will store its data (e.g., `public`).                                                                                                                                                                                        |
+| `user`                     | `CLOUDBEAVER_DB_USER`           | -                                             | string    | Database user name.                                                                                                                                                                                                                                                               |
+| `password`                 | `CLOUDBEAVER_DB_PASSWORD`       | -                                             | string    | Database user password.                                                                                                                                                                                                                                                           |
+| `initialDataConfiguration` | `CLOUDBEAVER_DB_INITIAL_DATA`   | `conf/initial-data.conf`                      | file path | Path to the admin configuration and team data file (`initial-data.conf`) that will be loaded the first time the server runs. For more details, see [Initial data configuration guide](Initial-data-configuration).                                                             |
+| `backupEnabled`            | `CLOUDBEAVER_DB_BACKUP_ENABLED` | `true`                                        | boolean   | Enables or disables backups of the database.                                                                                                                                                                                                                                      |
 
 > For more information on CloudBeaver's database, see [Server Database](Server-Database)
 
