@@ -34,6 +34,18 @@ token usage, and helps the assistant build replies based on real, relevant data 
 
 > **Note**: RAG works only with the [OpenAI](AI-integration-with-OpenAI), [Azure OpenAI](AI-integration-with-Azure-OpenAI) and [GitHub Copilot](AI-integration-with-GitHub-Copilot) providers, and only when the [server database](Server-Database) is PostgreSQL.
 
+### Language
+
+Select the default language for AI responses. The assistant uses this language when generating explanations, SQL
+suggestions, and other text-based answers.
+
+To configure the language:
+
+1. Open the **Language** dropdown
+2. Select the language you want the AI to respond in.
+
+> **Note**: The selected language applies to all AI interactions unless the provider or prompt explicitly overrides it.
+
 ## Disable AI Assistant
 
 To disable AI Assistant features:
