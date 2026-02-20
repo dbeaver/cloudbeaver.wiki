@@ -60,7 +60,7 @@ most `JSON` parsers to handle.
         serviceURI: "/api/",
         expireSessionAfterPeriod: "${CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD:1800000}",
         bindSessionToIp: "${CLOUDBEAVER_BIND_SESSION_TO_IP:dbeaverDomains}",
-        develMode: "${CLOUDBEAVER_DEVEL_MODE:true}",
+        develMode: "${CLOUDBEAVER_DEVEL_MODE:false}",
         productSettings: {
             "core.localization.language": "${CLOUDBEAVER_CORE_LOCALIZATION:en}",
             "core.theming.theme": "${CLOUDBEAVER_CORE_THEMING_THEME:light}",
@@ -179,7 +179,7 @@ Configure main server settings directly in the file or using environment variabl
 | `serviceURI`               | Not available                             | `/api/`                          | URI path     | Services API URI prefix (relative to rootURI). `/api/` by default. For more information on Server API, see [API explorer](Server-API-explorer).         |
 | `productConfiguration`     | Not available                             | -                                | file path    | Path to product (web interface) configuration file (`JSON`).                                                                                               |
 | `sslConfigurationPath`     | `CLOUDBEAVER_SSL_CONF_PATH`               | `workspace/.data/ssl-config.xml` | file path    | Path to the SSL configuration file for HTTPS connections.                                                                                                  |
-| `develMode`                | `CLOUDBEAVER_DEVEL_MODE`                  | `true`                           | boolean      | When set to true, extra debug information is printed in logs, and the GraphQL console is enabled on the server.                                            |
+| `develMode`                | `CLOUDBEAVER_DEVEL_MODE`                  | `false`                          | boolean      | When set to true, extra debug information is printed in logs, and the GraphQL console is enabled on the server.                                            |
 | `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD` | `1800000`                        | milliseconds | Maximum idle time after which the user's session will be closed.                                                                                           |
 | `forceHttps`               | `CLOUDBEAVER_FORCE_HTTPS`                 | `false`                          | boolean      | Enforces secure connections. For details, see [Force HTTPS mode](Proxy-Configuration#force-https-mode).                                                 |
 | `bindSessionToIp`          | `CLOUDBEAVER_BIND_SESSION_TO_IP`          | `dbeaverDomains`                 | string       | Bind user sessions to client IP addresses. For details, see [Bind session IDs to IP addresses](Server-configuration-administration#bind-session-to-ip). |

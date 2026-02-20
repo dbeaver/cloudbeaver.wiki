@@ -176,9 +176,10 @@ mappings.
 2. In the **Create Connection** wizard, go to the **Main** tab, choose a **Secret Configuration ID** and enter the
    **Secret Name** in the **Secret Parameters** section.
 
-    > The secret name must match the name stored in your secret provider:
+    > **Note**: The secret name must match the name stored in your secret provider:
     >
-    > - for **HashiCorp Vault**, use `secret/your_secret_name`
+    > - for **HashiCorp Vault**, use the full secret path - the mount path plus the secret name, for example, if the UI
+        shows `Secrets / sample_databases / db / oracle`, use `sample_databases/db/oracle`
     > - for **AWS Secrets Manager**, use `your_secret_name`
     > - for **CyberArk**, use the full variable path, for example: `app/dev/db/password`. In Conjur, secret names
         reflect the full variable ID defined in your policy. For more details,

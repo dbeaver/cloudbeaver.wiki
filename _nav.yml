@@ -54,7 +54,7 @@ nav:
       - Query Execution Plan: Query-Execution-Plan.md
       - Visual Query Builder: Visual-Query-Builder.md
       - Client-side commands: Client-Side-Scripting.md
-      - Auto and Manual commit modes: Auto-and-Manual-commit-modes.md
+      - Transaction mode: Auto-and-Manual-commit-modes.md
       - Resource Manager: Resource-Manager.md
       - Server Output: Server-Output.md
   - Entity relation diagrams: Entity-Diagrams.md
