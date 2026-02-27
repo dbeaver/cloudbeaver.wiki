@@ -144,8 +144,10 @@ Out-of-the-box CloudBeaver offers:
   - ### [Query manager](Query-Manager) ![](images/commercial.png)
     - [Query history](Query-History) ![](images/commercial.png)
     - [Query manager database](How-to-access-query-history-database) ![](images/commercial.png)
-  - [Workspace location](Workspace-Location)
-  - [Workspace migration guide](How-to-Migrate-your-CloudBeaver-Enterprise-Workspace) ![](images/commercial.png)
+  - ### Workspace
+    - [Workspace location](Workspace-Location)
+    - [AWS and S3-compatible workspace configuration](Workspace-on-AWS-and-S3-Storage) ![](images/commercial.png)
+    - [Workspace migration guide](How-to-Migrate-your-CloudBeaver-Enterprise-Workspace) ![](images/commercial.png)
   - [Configuring server datasources](Configuring-server-datasources)
   - [Command line parameters](Command-line-parameters)
   - [Session manager](Session-Manager) ![](images/commercial.png)

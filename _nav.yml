@@ -162,8 +162,10 @@ nav:
           - Query manager: Query-Manager.md
           - Query history: Query-History.md
           - Query manager database: How-to-access-query-history-database.md
-      - Workspace location: Workspace-Location.md
-      - Workspace migration guide: How-to-Migrate-your-CloudBeaver-Enterprise-Workspace.md
+      - Workspace:
+        - Workspace location: Workspace-Location.md
+        - AWS and S3-compatible workspace configuration: Workspace-on-AWS-and-S3-Storage.md
+        - Workspace migration guide: How-to-Migrate-your-CloudBeaver-Enterprise-Workspace.md
       - Command line parameters: Command-line-parameters.md
       - Session manager: Session-Manager.md
   - Deployment:

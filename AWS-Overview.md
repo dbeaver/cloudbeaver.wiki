@@ -97,6 +97,13 @@ instance. This will open the initial CloudBeaver configuration wizard, which gui
 
 > For more information on initial configuration, see [Server configuration wizard](Administration).
 
+Specify Agreement ID during the initial configuration or after completing the wizard in **Settings ->
+Administration -> AWS Settings -> Marketplace Configuration**. The Agreement ID is required for
+[Domain Manager](Domain-Manager) functionality and for validating your Marketplace subscription in support cases.
+
+> **Tip**: If you need assistance on how to find your Agreement ID, refer
+> to [the official AWS documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/marketplace-manage-subscriptions.html).
+
 ### CloudBeaver AWS updates
 
 CloudBeaver AWS runs as a Docker Compose cluster on your EC2 instance. To update it manually, connect to your EC2 instance
@@ -114,19 +121,24 @@ via SSH or the instance console, and pull the desired Docker image.
 
 ## Support
 
-For technical support with CloudBeaver AWS, you will need to submit a ticket through the DBeaver customer portal
-on [dbeaver.com](https://dbeaver.com). When creating a support request, ensure to include your AWS **Agreement ID**, which
-is necessary for verifying your subscription.
+For technical support with CloudBeaver AWS, submit a ticket through the DBeaver customer portal
+on [dbeaver.com](https://dbeaver.com).
 
-You can locate your **Agreement ID** by going to **AWS Marketplace > Manage Subscriptions** and selecting **CloudBeaver
-AWS**. This ID is essential for the CloudBeaver support team to handle your request properly.
+An administrator can click the **Tech Support** button in the CloudBeaver interface. This opens the ticket creation page
+in the DBeaver customer portal.
 
-> **Tip**: If you need assistance on how to access the **Manage Subscriptions** section, refer
+In the ticket form:
+
+1. Select **Technical support** as the ticket type
+2. The **License** field will be populated automatically with your Agreement ID
+3. Describe the issue and submit the request.
+
+Alternatively, log into your account on the [DBeaver website](https://dbeaver.com/), navigate to **Profile -> Tickets**,
+and create a new support ticket manually. If creating the ticket manually, make sure the Agreement ID is specified in
+the License field.
+
+> **Tip**: If you need assistance on how to find your Agreement ID, refer
 > to [the official AWS documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/marketplace-manage-subscriptions.html).
-
-Once you have your Agreement ID, log into your account on the [DBeaver website](https://dbeaver.com/), navigate to 
-**Profile -> Tickets**, and create a new support ticket. Be sure to include all relevant details about the issue to allow
-the support team to assist you effectively.
 
 ### Troubleshooting
 

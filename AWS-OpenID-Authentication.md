@@ -31,7 +31,7 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
 
 3. Save the changes.
 
-> For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#configure-aws-partitions-and-regions).
+> For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#aws-partitions-and-regions).
 
 ### Step 2: Adding an Identity Provider
 

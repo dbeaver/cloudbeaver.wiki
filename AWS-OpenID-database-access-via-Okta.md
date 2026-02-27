@@ -80,7 +80,7 @@ the configuration steps.
    
     - After filling in the fields, click on the **Create** button to complete the identity provider configuration.
     
-    > For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#configure-aws-partitions-and-regions).
+    > For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#aws-partitions-and-regions).
 
 7. **Copy Redirect and Sign out Links**:
    1. Enter the newly created identity provider.

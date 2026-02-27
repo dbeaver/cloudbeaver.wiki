@@ -27,7 +27,7 @@ and [Google Cloud Storage](https://cloud.google.com/storage/).
 
 > **Tip**: Use preconfigured authentication, like [AWS OpenID](AWS-OpenID-Authentication), to simplify access.
 > In the CloudBeaver AWS Edition, you can use default instance credentials. For more details,
-> see [AWS Settings](AWS-Settings#aws-settings-for-default-instance-credentials).
+> see [AWS Settings](AWS-Settings#instance-configuration).
 
 ## Cloud storage
 

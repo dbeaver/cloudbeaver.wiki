@@ -5,9 +5,6 @@
 - [Setting up SSL configuration](#setting-up-ssl-configuration)
 - [Setting up SSL configuration via Driver properties](#setting-up-ssl-configuration-via-driver-properties)
 - [Import SSL certificates on startup](#import-ssl-certificates-on-startup)
-  - [For Docker Compose](#for-docker-compose)
-  - [For Kubernetes](#for-kubernetes)
-  - [All supported certificate folders](#all-supported-certificate-folders)
 <!-- END doctoc -->
 
 
@@ -62,41 +59,13 @@ This approach allows access to additional or driver-specific SSL options that ma
 
 ## Import SSL certificates on startup
 
-CloudBeaver can import certificates from a predefined folder at startup. This method is useful for databases protected by self-signed certificates. It ensures secure connections without manual setup, especially when a firewall or internal security policies require specific certificates.
+CloudBeaver can import certificates from a predefined folder at startup. This method is useful for databases
+protected by self-signed certificates. It ensures secure connections without manual setup, especially when a firewall
+or internal security policies require specific certificates.
 
-### For Docker Compose
-
-To add a certificate, place the file in the `{workspace}/.data/custom-certs` folder on the server.
-CloudBeaver will detect and import it on startup. 
-
-> For more details on `workspace` location, see [Workspace location](Workspace-Location)
-
-To manually copy a certificate, use the following command from the Compose project directory:
-
-```sh
-docker compose cp /path/to/cacert/root.chain.pem cloudbeaver:/opt/cloudbeaver/workspace/.data/custom/
-```
-After copying the certificate, restart the cluster (if it is already running) to apply the changes:
-
-```sh
-docker compose restart
-```
-### For Kubernetes
-
-Since if you mount the folder with certificates inside the workspace before the first startup - there may be problems with access rights inside the system `.data` folder, it is recommended to use `/opt/cloudbeaver/conf/custom-certs` folder.
-So you need to create a volumen and mount it with the `/opt/cloudbeaver/conf/custom-certs`.
-
-### All supported certificate folders
-
-1. `{workspace}/.data/custom-certs`
-2. `{workspace}/.data/custom`
-3. `/opt/cloudbeaver/conf/custom-certs`
-4. `/opt/cloudbeaver/conf/custom`
-
-Read more about [CloudBeaver deployment](CloudBeaver-Deployment).
+To add a certificate, ensure it is available in the `{workspace}/.data/custom-certs` or `{workspace}/.data/custom` directory inside
+the container. CloudBeaver detects and imports certificates from this directory on startup. For more details on
+`workspace` location, see [Workspace location](Workspace-Location).
 
 
-> **Important**: 
-> 
-> - Only certificates are imported, not private keys.
-> - The `custom-certs` directory must not contain any extra files or subfolders.
+> **Important**: Only certificates are imported, not private keys.

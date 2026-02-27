@@ -40,7 +40,7 @@ generate static keys in AWS.
        links. The remaining fields will be completed later.
      * After filling in the fields, click on the **Create** button to complete the blank identity provider configuration.
 
-     > For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#configure-aws-partitions-and-regions).
+     > For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#aws-partitions-and-regions).
 
 4. **Copy links**:
     1. Enter the newly created identity provider.
