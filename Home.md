@@ -140,6 +140,7 @@ Out-of-the-box CloudBeaver offers:
     - [Pre-configured permissions for connections](Pre-configured-permissions-for-connections)
   - ### Logs
     - [Log viewer](Log-Viewer)
+    - [Audit logging](Audit-Logging) ![](images/commercial.png)
     - [Log customization](Log-customization)
   - ### [Query manager](Query-Manager) ![](images/commercial.png)
     - [Query history](Query-History) ![](images/commercial.png)
@@ -183,6 +184,7 @@ Out-of-the-box CloudBeaver offers:
     - [GraphQL console](Server-API-explorer)
     - [Run GraphQL requests from CLI](Run-GraphQL-requests-from-CLI)
     - [GraphQL examples](https://github.com/dbeaver/cloudbeaver-graphql-examples)
+  - ### [Model Context Protocol (MCP) server](Model-Context-Protocol-Server) ![](images/commercial.png)
   - ### [DBeaver Proxy driver](DBeaver-Proxy-driver) ![](images/commercial.png)
     - [Connect Tableau to a database using DBeaver Proxy Driver](Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver) ![](images/commercial.png)
 - ## Licenses

@@ -23,7 +23,7 @@ Logs appear with timestamps and brief descriptions. To get detailed info on a sp
 1. Click the error link in the log.
 2. View the detailed information in the panel displayed on the right.
 
-![](images/log_viewer.png)
+![](images/logs/log_viewer.png)
 
 > **Tip**: You can customize the default logging settings for your server. For information on configuring logs,
 > see [Product settings parameters](Product-configuration-parameters#log-viewer).

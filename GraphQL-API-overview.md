@@ -6,6 +6,7 @@
 - [API documentation](#api-documentation)
 - [Console](#console)
 - [CLI](#cli)
+- [Audit logging](#audit-logging)
 - [Examples](#examples)
 <!-- END doctoc -->
 
@@ -35,6 +36,13 @@ Use the built-in server CLI to run a single GraphQL operation from a file - perf
 environments.
 
 > Read more about [running GraphQL with the CLI](Run-GraphQL-requests-from-CLI).
+
+## Audit logging
+
+For monitoring API activity, you can use the Audit logging panel. When enabled, it records API requests and stores
+information about the user, timestamp, endpoint, IP address, and execution result.
+
+> For details, see [Audit logging](Audit-Logging).
 
 ## Examples
 

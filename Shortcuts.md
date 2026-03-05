@@ -2,7 +2,7 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Data Viewer](#data-viewer)
+- [Data Editor](#data-editor)
 - [SQL Editor](#sql-editor)
 - [Database Navigator](#database-navigator)
 <!-- END doctoc -->
@@ -12,14 +12,18 @@ CloudBeaver offers keyboard shortcuts to help you work more efficiently. You can
 application by clicking on the Shortcuts icon ![](images/Shortcuts-icon.png) in the top toolbar. You can also refer to
 the detailed list provided in this article below.
 
-## Data Viewer
+## Data Editor
 
-| Action                                     | Shortcut for macOS   | Shortcut for Windows/Linux |
-|--------------------------------------------|----------------------|----------------------------|
-| Revert Inline Editor changes               | `ESCAPE`             | `ESCAPE`                   |
-| Add a new Row                              | `OPTION + R`         | `ALT + R`                  |
-| Duplicate row                              | `SHIFT + OPTION + R` | `SHIFT + ALT + R`          |
-| Delete row                                 | `DELETE`             | `DELETE`                   |
+| Action                       | Shortcut for macOS             | Shortcut for Windows/Linux       |
+|------------------------------|--------------------------------|----------------------------------|
+| Revert Inline Editor changes | `ESCAPE`                       | `ESCAPE`                         |
+| Add a new Row                | `OPTION + R`                   | `ALT + R`                        |
+| Duplicate row                | `SHIFT + OPTION + R`           | `SHIFT + ALT + R`                |
+| Delete row                   | `CMD + SHIFT + ⌫`              | `CTRL + SHIFT + DELETE`          |
+| Save                         | `CMD + SHIFT + S`              | `CTRL + SHIFT + S`               |
+| Cancel                       | `CMD + .`                      | `CTRL + .`                       |
+| Undo                         | `CMD + Z`                      | `CTRL + Z`                       |
+| Redo                         | `CMD + Y` or `SHIFT + CMD + Z` | `CTRL + Y` or `SHIFT + CTRL + Z` |
 
 ## SQL Editor
 
@@ -30,17 +34,20 @@ the detailed list provided in this article below.
 | Execute script                              | `OPTION + X`                       | `ALT + X`                            |
 | Show Execution plan                         | `SHIFT + CMD + E`                  | `SHIFT + CTRL + E`                   |
 | Format script                               | `SHIFT + CMD + F`                  | `SHIFT + CTRL + F`                   |
-| Save as script                              | `CMD + S`                          | `CTRL + S`                           |
+| Save                                        | `CMD + S`                          | `CTRL + S`                           |
 | Undo                                        | `CMD + Z`                          | `CTRL + Z`                           |
-| Redo                                        | `CMD + Y` or `CMD + SHIFT + Z`     | `CTRL + Y` or `CTRL + SHIFT + Z`     |
+| Redo                                        | `CMD + Y` or `SHIFT + CMD + Z`     | `CTRL + Y` or `SHIFT + CTRL + Z`     |
 | Find                                        | `CMD + F`                          | `CTRL + F`                           |
 | Comment/Uncomment selection                 | `CMD + /`                          | `CTRL + /`                           |
 | Open SQL Editor in the separate browser Tab | `OPTION + T`                       | `ALT + T`                            |
+| Show autocomplete suggestions               | `CMD + SHIFT + SPACE`              | `CTRL + SHIFT + SPACE`               |
+| Accept autocompletion                       | `TAB` or `ENTER`                   | `TAB` or `ENTER`                     |
+| Escape editor                               | `ESC` or `TAB`                     | `ESC` or `TAB`                       |
 
 ## Database Navigator
 
 | Action           | Shortcut for macOS | Shortcut for Windows/Linux |
 |------------------|--------------------|----------------------------|
 | Enable filtering | `CMD + F`          | `CTRL + F`                 |
-| Collapse all     | `CMD + SHIFT + /`  | `CTRL + SHIFT + /`         |
-| Link with editor | `CMD + SHIFT + ,`  | `CTRL + SHIFT + ,`         |
+| Collapse all     | `SHIFT + CTRL + /` | `SHIFT + CTRL + /`         |
+| Link with editor | `SHIFT + CTRL + ,` | `SHIFT + CTRL + ,`         |

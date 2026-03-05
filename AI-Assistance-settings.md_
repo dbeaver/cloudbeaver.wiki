@@ -6,14 +6,12 @@
 
 Use this page to configure the general behavior of AI in CloudBeaver.
 
-![](images/ai/ai-settings-administration.png)
-
 ## AI Assistant setup
 
-To activate the AI features in CloudBeaver, configure the API token:
+To activate the AI features in CloudBeaver:
 
 1. Navigate to **Settings -> Administration -> Server Configuration**
-2. Ensure the **AI** option is activated
+2. Enable the **AI Integration** option
 3. Navigate to **AI Settings** tab
 4. Use the **Engine** dropdown menu to switch between and set up supported providers:
 
@@ -24,6 +22,13 @@ To activate the AI features in CloudBeaver, configure the API token:
     - [Ollama](AI-integration-with-Ollama)
     - [Anthropic Claude](AI-integration-with-Anthropic-Claude)
     - [Amazon Bedrock](AI-integration-with-Amazon-Bedrock)
+   
+    ![](images/ai/ai-settings-administration.png)
+
+5. Open the context menu for the connection where you want to use AI and select **Edit Connection**.
+6. Open the **AI** tab, enable **Transfer information to AI Vendor** and click **Save**.
+
+    ![](images/ai/transfer-information-to-ai-vendor.png)
 
 ### Send only relevant objects to AI
 <!-- version 25.3 -->

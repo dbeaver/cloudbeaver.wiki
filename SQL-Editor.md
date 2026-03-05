@@ -12,11 +12,11 @@
   - [Statement execution](#statement-execution)
   - [Script execution](#script-execution)
   - [Execution plan](#execution-plan)
-- [SQL Editor features](#sql-editor-features)
-  - [SQL assist and auto-complete](#sql-assist-and-auto-complete)
-  - [Display multiple tab rows](#display-multiple-tab-rows)
-  - [Resource manager](#resource-manager)
-  - [Auto and Manual commit](#auto-and-manual-commit)
+- [SQL assist and auto-complete](#sql-assist-and-auto-complete)
+- [Display multiple tab rows](#display-multiple-tab-rows)
+- [Resource manager](#resource-manager)
+- [Auto and Manual commit](#auto-and-manual-commit)
+- [Dynamic parameters](#dynamic-parameters)
 - [SQL Editor preferences](#sql-editor-preferences)
 - [Shortcuts](#shortcuts)
 <!-- END doctoc -->
@@ -123,15 +123,13 @@ view the query plan if supported by the driver.
 
 > See [Query execution plan](Query-Execution-Plan) for details.
 
-## SQL Editor features
-
-### SQL assist and auto-complete
+## SQL assist and auto-complete
 
 SQL Assist suggests SQL keywords, object names, and code snippets as you type.
 
 > Read more in [SQL Assist and auto-complete](SQL-Assist-and-Auto-Complete).
 
-### Display multiple tab rows
+## Display multiple tab rows
 
 When many tabs are open, show them in multiple rows instead of scrolling:
 
@@ -142,15 +140,25 @@ When many tabs are open, show them in multiple rows instead of scrolling:
 
 > **Tip**: Use this to avoid horizontal scrolling when many tabs are open.
 
-### Resource manager
+## Resource manager
 
 To manage SQL scripts on the server file system, use the [Resource Manager](Resource-Manager).
 
-### Auto and Manual commit
+## Auto and Manual commit
 
 By default, all database connections in the SQL Editor operate in **Auto-commit** mode.
 
 > See more information on [Auto and Manual commit modes](Auto-and-Manual-commit-modes).
+
+## Dynamic parameters
+
+You can use dynamic placeholders in SQL scripts:
+
+- `:paramName` - bind parameters
+- `${VAR_NAME}` - script variables
+
+> To use these placeholders, make sure parameter and variable support is enabled in the SQL Editor settings.
+> See [Managing preferences](Managing-Preferences#sql-editor).
 
 ## SQL Editor preferences
 

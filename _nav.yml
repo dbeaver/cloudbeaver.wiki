@@ -157,6 +157,7 @@ nav:
         - Supported browsers: Frontend-technical-overview.md
       - Logs:
           - Log viewer: Log-Viewer.md
+          - Audit logging: Audit-Logging.md
           - Log customization: Log-customization.md
       - Query manager:
           - Query manager: Query-Manager.md
@@ -196,6 +197,7 @@ nav:
         - GraphQL console: Server-API-explorer.md
         - Run GraphQL requests from CLI: Run-GraphQL-requests-from-CLI.md
         - GraphQL examples: https://github.com/dbeaver/cloudbeaver-graphql-examples
+      - Model Context Protocol (MCP) server: Model-Context-Protocol-Server.md
       - DBeaver Proxy driver:
           - Proxy Driver: DBeaver-Proxy-driver.md
           - Connect Tableau to a database using DBeaver Proxy Driver: Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver.md

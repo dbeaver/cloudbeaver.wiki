@@ -6,6 +6,7 @@
 - [Left sidebar](#left-sidebar)
 - [Right sidebar](#right-sidebar)
 - [Bottom toolbar](#bottom-toolbar)
+- [Table status indicators](#table-status-indicators)
 - [Cell context menu](#cell-context-menu)
 - [Column description](#column-description)
 <!-- END doctoc -->
@@ -24,7 +25,7 @@ and [cell context menu](#cell-context-menu):
 
 ![](images/data_editor/data-editor.png)
 
-> See all Data Editor [shortcuts](Shortcuts#data-viewer)
+> See all Data Editor [shortcuts](Shortcuts#data-editor)
 
 ## Filter field
 
@@ -81,6 +82,17 @@ The bottom toolbar provides the following buttons:
 > database, viewing the result of a complex query (such as a join on multiple tables), or working with a table that
 > doesn't have a primary or unique key.
 
+## Table status indicators
+
+In the Data Editor grid, icons in the top left corner of a table show whether the data can be edited. They indicate
+structural or connection-level constraints that affect data modification.
+
+| Icon                                                 | Indicator                                                   | Description                                                                                                               |
+|------------------------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
+| ![](images/data_editor/no-unique-key-found.png)      | No unique key was found. Data modification is not possible. | The table lacks a unique key, restricting editing.                                                                        |
+| ![](images/data_editor/unique-key-found.png)         | PRIMARY KEY `column_name`                                   | A unique key enables editing of the table.                                                                                |
+| ![](images/data_editor/read-only-connection.png)     | Read-only connection.                                       | A read-only connection prevents any edits.                                                                                |
+
 ## Cell context menu
 
 Every cell in the table has a context menu. Click the cell's context menu icon to open it. The menu includes the
@@ -92,8 +104,11 @@ following options:
 | **Filters**             | Filters data based on specified conditions. See the [Data Filters](Data-Filters) article. |
 | **Edit**                | Opens additional editing options.                                                            |
 | **Show in value panel** | Displays the selected cell's content in the value panel.                                     |
-| **Download**            | Available for XML and JSON cell data types. Downloads the cell content as a file.            |
-| **Download and Upload** | Available for BLOB cell data types. Allows downloading and uploading cell content.           |
+| **Pin Column**          | Pins the selected column so it remains visible when scrolling horizontally.                  |
+| **Unpin Column**        | Unpins the selected column.                                                                  |
+| **Unpin All Columns**   | Removes pinning from all columns in the table.                                               |
+| **Download**            | Available for `XML` and `JSON` cell data types. Downloads the cell content as a file.        |
+| **Download and Upload** | Available for `BLOB` cell data types. Allows downloading and uploading cell content.         |
 
 ## Column description
 
