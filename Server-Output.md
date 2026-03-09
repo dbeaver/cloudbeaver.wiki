@@ -58,5 +58,5 @@ To simplify viewing specific message types, filter logs:
 
 To wrap long log messages in the **Output** tab:
 
-1. In the **Output** tab toolbar, click the settings button (![](images/navigator_toolbar/settings-button.png)).
+1. In the **Output** tab toolbar, click the settings button (![](images/settings-button.png)).
 2. Select the **Wrap mode** checkbox.

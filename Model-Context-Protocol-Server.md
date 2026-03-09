@@ -1,6 +1,7 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web status=new -->
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+<!-- version 26.0 -->
 <!-- START doctoc -->
 #### Table of contents
 - [Enable MCP server](#enable-mcp-server)

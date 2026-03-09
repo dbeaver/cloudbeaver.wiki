@@ -72,3 +72,12 @@ specific database objects.
     | **Current Database**  | AI is limited to the currently selected database                                    |
     | **Current Schema**    | AI focuses only on the schema you’re currently using                                |
     | **Custom**            | Lets you define a more specific scope, such as a particular table or set of objects |
+
+### Token usage
+
+When enabled, **AI Chat** shows the total input and output token count for the current conversation.
+
+1. In the **AI Chat** toolbar, click the **Chat settings** button (![](images/settings-button.png)) to open the dropdown menu.
+2. Click **Enable metrics**
+
+Token usage appears as `0↑/0↓ Tokens` (input`↑`/output`↓`) below the chat header, and updates after each response.

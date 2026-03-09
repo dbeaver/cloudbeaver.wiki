@@ -16,7 +16,7 @@ include the Toolbar, the Settings menu, and a hierarchical Object tree.
 > For details about the options available in the Toolbar and the Settings menu,
 > see [the Toolbar](DB-Navigator-toolbar) and [the Settings menu](DB-Navigator-Settings-menu) guides.
 
-![](images/navigator-view.png)
+![](images/database-navigator/navigator-view.png)
 
 ## Object tree
 
@@ -44,9 +44,12 @@ these items depends on the specific database and object types.
 | **Filter**                  | Allows inclusion or exclusion of database objects based on specified criteria. You can apply masks (`%`, `_` and `*`) to define these criteria.                                                                              |
 | **SQL Editor**              | Opens a new SQL Editor for the connection. For more information, see [SQL Editor](SQL-Editor).                                                                                                                            |
 | **Connection view**         | Changes the view of the Database Navigator. For more information, see [Simple and advanced view](Simple-and-Advanced-View).                                                                                               |
+| **Connection info**         | Opens a window with information about the current connection.                                                                                                                                                                |
 | **Edit Connection**         | Opens the Connection Configuration window that allows the configuration of connection settings. For more information, see [Connection Configuration](Create-Connection#configuring-connection-settings).                  |
+| **Clone**                   | Creates a copy of the current connection with the same settings.                                                                                                                                                             |
 | **Disconnect**              | Disconnects from the database.                                                                                                                                                                                               |
 | **Disconnect all**          | Disconnects all database connections.                                                                                                                                                                                        |
+| **Session Manager**         | Opens the Session Manager, where you can view and manage active database sessions. For more details, see [Session Manager](Session-Manager).                                                                              |
 | **Delete**                  | Deletes an object. The **Delete** action is irreversible and will remove the object from both the navigator tree and the database or file system permanently.                                                                |
 | **Refresh**                 | Refreshes the object’s subnodes – mostly used for refreshing schemas.                                                                                                                                                        |
 | **Rename**                  | Opens the Rename dialog box for an object.                                                                                                                                                                                   |

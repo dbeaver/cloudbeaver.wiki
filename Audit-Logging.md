@@ -1,6 +1,7 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+<!-- version 26.0 -->
 <!-- START doctoc -->
 #### Table of contents
 - [Enable audit logging](#enable-audit-logging)

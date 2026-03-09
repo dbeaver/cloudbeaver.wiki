@@ -30,7 +30,7 @@ in, you can start working with your databases right away.
 After logging in, you’ll see the [Database Navigator](Database-Navigator). It’s your main workspace for accessing and
 managing databases.
 
-![](images/navigator-view.png)
+![](images/database-navigator/navigator-view.png)
 
 - To start, [create a connection](Create-Connection) to a database.
 

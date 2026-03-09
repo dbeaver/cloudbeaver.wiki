@@ -95,7 +95,7 @@ See [SQL Editor shortcuts](Shortcuts#sql-editor).
 When you focus on the first cell of the [Data Editor](Data-editor) in the result set, screen readers will tell you
 the table and column name. As you move to different cells, it will announce any change in column names.
 
-See [Data Viewer shortcuts](Shortcuts#data-viewer).
+See [Data Viewer shortcuts](Shortcuts#data-editor).
 
 ### ER Diagrams
 

@@ -9,6 +9,7 @@
 - [Table status indicators](#table-status-indicators)
 - [Cell context menu](#cell-context-menu)
 - [Column description](#column-description)
+- [Data editor settings](#data-editor-settings)
 <!-- END doctoc -->
 
 
@@ -115,5 +116,6 @@ following options:
 By default, CloudBeaver shows column descriptions (comments or metadata) in the data grid. If defined in the
 database, the description appears below each column name in the table header.
 
-> **Tip**: To hide descriptions, turn off **Show columns description**
-> in [Preferences](Managing-Preferences#data-editor).
+## Data editor settings
+
+You can configure the Data editor behavior in [Preferences](Managing-Preferences#data-editor).

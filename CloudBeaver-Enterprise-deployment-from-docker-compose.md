@@ -53,7 +53,6 @@ Add the following domains to your firewall or proxy allowlist:
 
 > **Important**: The `cloudbeaver` container **must** have outbound access to all required domains.
 
-
 ### Check access from the command line
 
 Before starting the containers, make sure your environment can access essential external services:
@@ -143,6 +142,7 @@ interface), use `docker-compose-host.yml`.
 3. Set up the `.env` file as described [here](#environment-file-configuration).
 
     > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
+    > Set `CLOUDBEAVER_DB_PASSWORD` to a strong password of your choice.
 
 4. Start the cluster:
    ```bash
@@ -197,6 +197,7 @@ interface), use `docker-compose-host.yml`.
 3. Set up the `.env` file as described [here](#environment-file-configuration).
 
     > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
+    > Set `CLOUDBEAVER_DB_PASSWORD` to a strong password of your choice.
 
 4. Start the cluster:
 
@@ -240,6 +241,7 @@ interface), use `docker-compose-host.yml`.
 4. Set up the `.env` file as described [here](#environment-file-configuration).
 
     > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
+    > Set `CLOUDBEAVER_DB_PASSWORD` to a strong password of your choice.
 
 5. Start the cluster:
 

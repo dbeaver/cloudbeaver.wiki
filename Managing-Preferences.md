@@ -59,11 +59,14 @@ In the tables below you can see all available settings.
 
 ## Data editor
 
-| Setting                     | Description                                                         | Admin only |
-|-----------------------------|---------------------------------------------------------------------|------------|
-| **Show column description** | Shows column description in the [Data Editor grid](Data-editor). | No         |
-| **Default fetch size**      | Default number of rows to fetch.                                    | No         |
-| **Maximum fetch size**      | Maximum number of rows to fetch.                                    | Yes        |
+| Setting                     | Description                                                                                                                     | Admin only |
+|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------|------------|
+| **Show column description** | Shows column description in the [Data Editor grid](Data-editor).                                                             | No         |
+| **Use locale formatting**   | Formats numbers and dates according to the selected locale. Affects data representation only - raw values are used for editing. | No         |
+| **Default fetch size**      | Default number of rows to fetch.                                                                                                | No         |
+| **Maximum fetch size**      | Maximum number of rows to fetch.                                                                                                | Yes        |
+
+> **Tip**: Enable **Use OS formatting** to sync number and date formatting with your operating system settings automatically.
 
 <!-- PRO versions: [EE, AWS] start -->
 <!--

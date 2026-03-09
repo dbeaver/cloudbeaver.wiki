@@ -53,7 +53,7 @@ CloudBeaver supports the following internal databases:
     - for compose `.env` value of `CLOUDBEAVER_DB_PASSWORD` variable
     - for k8s in `k8s/values.yaml` value of `backend.cloudbeaver_db_password` variable
     
-    > **Example**: `CLOUDBEAVER_DB_PASSWORD=NewStR0NgP2sSw0rD`.
+    > **Example**: `CLOUDBEAVER_DB_PASSWORD=**********`.
 
 2. Login into postgres container:
 
@@ -62,7 +62,7 @@ CloudBeaver supports the following internal databases:
 
 3. Change postgres password:
 
-    - `ALTER USER postgres WITH PASSWORD 'NewStR0NgP2sSw0rD';`
+    - `ALTER USER postgres WITH PASSWORD '**********';`
 
 4. Restart or redeploy cluster services:
 
@@ -107,7 +107,7 @@ The following Query Manager (QM) environment settings should match:
 However, it is advisable to change the PostgreSQL username and password for security reasons:
 
 - `CLOUDBEAVER_DB_USER=postgres`
-- `CLOUDBEAVER_DB_PASSWORD=StR0NgP2s`
+- `CLOUDBEAVER_DB_PASSWORD=**********`
 
 ### During migration
 
