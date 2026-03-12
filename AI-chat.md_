@@ -75,6 +75,8 @@ specific database objects.
 
 ### Token usage
 
+<!-- version 26.0 -->
+
 When enabled, **AI Chat** shows the total input and output token count for the current conversation.
 
 1. In the **AI Chat** toolbar, click the **Chat settings** button (![](images/settings-button.png)) to open the dropdown menu.
