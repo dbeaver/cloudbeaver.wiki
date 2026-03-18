@@ -31,7 +31,7 @@ The MCP server in CloudBeaver exposes a limited set of database tools. It allows
 To activate the MCP server:
 
 1. Navigate to **Settings -> Administration -> Server Configuration**
-2. Enable the **AI Integration** and **MCP** options
+2. Enable the **AI Integration** and **AI MCP Server** options
 3. Open the context menu for the connection where you want to use MCP and select **Edit Connection**.
 4. Open the **AI** tab, select the **Enable MCP** checkbox, and click **Save**.
 

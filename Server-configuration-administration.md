@@ -2,18 +2,16 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Overview](#overview)
 - [Server information](#server-information)
 - [Configuration](#configuration)
   - [Resource management](#resource-management)
+  - [Secret Management](#secret-management)
 - [Authentication settings](#authentication-settings)
 - [Security](#security)
   - [Bind session to IP](#bind-session-to-ip)
 - [Disabled drivers](#disabled-drivers)
 <!-- END doctoc -->
 
-
-## Overview
 
 The Server Configuration panel in CloudBeaver enables administrators to manage server settings important for the server.
 The panel is structured into distinct sections, each dedicated to specific aspects of server management.
@@ -35,43 +33,40 @@ The sections within the Server Configuration include:
 
 ## Server information
 
-| Setting name         | Description                                                                           |
-|----------------------|---------------------------------------------------------------------------------------|
-| **Server Name**      | The name assigned to the server for identification purposes.                          |
-| **Server URL**       | The URL through which the server can be accessed.                                     |
-| **Session lifetime** | Specify the duration, in minutes, for which a session remains active before expiring. |
+| Setting name            | Description                                                                                                                  |
+|-------------------------|------------------------------------------------------------------------------------------------------------------------------|
+| **Server Name**         | The name assigned to the server for identification purposes.                                                                 |
+| **Allowed Server URLs** | The URLs through which the server can be accessed. You can specify multiple server URLs separated by a new line.             |
+| **Session lifetime**    | Specify the duration, in minutes, for which a session remains active before expiring.                                        |
+| **Force HTTPS mode**    | Force HTTPS enforces secure connections across the entire application. [Learn more](Proxy-Configuration#force-https-mode) |
 
 ## Configuration
 
 | Setting name                   | Description                                                                     | Additional article                                                   |
 |--------------------------------|---------------------------------------------------------------------------------|----------------------------------------------------------------------|
-| **Enable private connections** | Allows users to create private connections that are not visible to other users. | [Anonymous access configuration](Anonymous-Access-Configuration). |
-| **Navigator simple view**      | Shows only basic information in new connections within the navigation tree.     | [Simple and advanced view](Simple-and-Advanced-View).             |
-
-<!-- PRO versions: [EE, AWS] start -->
-<!--
-
-### Services
-
-| Setting name                   | Description                                                                                                                                                        | Additional article                                    |
-|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
+| **Enable private connections** | Allows users to create private connections that are not visible to other users. | [Anonymous access configuration](Anonymous-Access-Configuration) |
+| **Navigator simple view**      | Shows only basic information in new connections within the navigation tree.     | [Simple and advanced view](Simple-and-Advanced-View)             |
 | **AI Integration**             | Enables AI-powered features throughout the application, including AI Chat, database object descriptions, intelligent SQL query optimization, and error correction. | [AI smart assistance](AI-Smart-Assistance)         |
+| **AI MCP Server**             | Enables retrieving information from data sources via MCP endpoints. | [MCP](Model-Context-Protocol-Server)         |
 | **Allow drivers downloading**  | Enables downloading JDBC drivers from external sources (Maven, GitHub).                                                                                            |                                                       |
 | **Cloud (AWS)**                | Enables AWS cloud services.                                                                                                                                        | [AWS Settings](AWS-Settings)                       |
 | **Cloud (Azure)**              | Enables Microsoft Azure cloud services.                                                                                                                            | [Cloud Explorer](Cloud-Explorer)                   |
 | **Cloud (Google)**             | Enables Google Cloud services.                                                                                                                                     | [Cloud Explorer](Cloud-Explorer)                   |
 | **Cloud Storage**              | Enables cloud file systems (e.g. S3). Users can access files in cloud storages if they have appropriate permissions.                                               | [Cloud Storage](Cloud-Storage)                     |
-| **DBeaver Proxy Driver**       | Adds DBeaver Proxy Driver protocol support. It allows using JDBC proxy to connect to databases accessible to DBeaver server.                                       |                                                       |
-
--->
+| **DBeaver Proxy Driver**       | Adds DBeaver Proxy Driver protocol support. It allows using JDBC proxy to connect to databases accessible to DBeaver server.                                       | [DBeaver Proxy driver](DBeaver-Proxy-driver)                                                      |
 <!-- PRO versions: [EE, AWS] end -->
 
 ### Resource management
 
-| Setting name                            | Description                                                                               | Additional article                            |
-|-----------------------------------------|-------------------------------------------------------------------------------------------|-----------------------------------------------|
-| **Enable Resource Manager**             | Activates the Resource Manager, allowing users to store and manage scripts on the server. | [Resource manager](Resource-Manager).      |
-| **Secret Management** ![](images/commercial.png) | Enables Secret Management functionality.                                                  | [Secret Management](Secret-Providers)      |
+| Setting name                            | Description                                                                               | Additional article                           |
+|-----------------------------------------|-------------------------------------------------------------------------------------------|----------------------------------------------|
+| **Enable Resource Manager**             | Activates the Resource Manager, allowing users to store and manage scripts on the server. | [Resource manager](Resource-Manager)      |
+
+### Secret Management
+
+| Setting name                                   | Description                                                                               | Additional article                            |
+|------------------------------------------------|-------------------------------------------------------------------------------------------|-----------------------------------------------|
+| **Enable Secret Management** ![](images/commercial.png) | Enables Secret Management functionality.                                                  | [Secret Management](Secret-Providers)      |
 
 ## Authentication settings
 
@@ -105,7 +100,7 @@ IP address changes (for example, behind `NAT` or when switching networks).
 | **Enable for databases.team** | `dbeaverDomains`     | Used only for `*.databases.team` deployments (generated by the [Domain Manager](Domain-Manager)) |
 
 > **Note**: In Community Edition, this option can be configured only with the `CLOUDBEAVER_BIND_SESSION_TO_IP`
-> environment variable (default is `false`). It’s not available in the web client.
+> environment variable (default is `false`).
 
 ## Disabled drivers
 

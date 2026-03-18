@@ -37,7 +37,7 @@ Make sure you have:
     ![](images/authentication/entra/entra-enable.png)
 
 > **Tip**: For more information on Server Configuration,
-> see [Server configuration administration](Server-configuration-administration#services)
+> see [Server configuration administration](Server-configuration-administration#configuration)
 
 ### Microsoft Entra ID configuration
 
