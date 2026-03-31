@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web description="CloudBeaver Proxy driver: connect to CloudBeaver databases via JDBC. Includes URL format, driver setup, and supported operations." -->
 <!-- META products: [EE, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) edition only.
 <!-- START doctoc -->
 #### Table of contents
 - [Download](#download)

@@ -5,7 +5,7 @@
 - [Use single sign-on](#use-single-sign-on)
 <!-- END doctoc -->
 
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 
 CloudBeaver supports Single Sign-On (SSO), allowing users to access the application with a single set of
 credentials. 

@@ -1,11 +1,14 @@
 <!-- frontmatter client=Web description="Configure JWT authentication in CloudBeaver to enable secure token-based access, create payloads, and validate tokens." te_description="Configure JWT authentication in Team Edition to enable secure token-based access, create payloads, and validate tokens." keywords="jwt authentication" -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Configuration steps](#configuration-steps)
   - [Step 1: Enabling JWT authentication](#step-1--enabling-jwt-authentication)
   - [Step 2: Create JWT](#step-2--create-jwt)
+  - [Step 3: Adding an Identity Provider](#step-3--adding-an-identity-provider)
+  - [Step 4: Insert JWT in browser cookies](#step-4--insert-jwt-in-browser-cookies)
+  - [Step 5: Logging in](#step-5--logging-in)
 <!-- END doctoc -->
 
 In CloudBeaver, you can use JWT (JSON Web Tokens) authentication to securely exchange claims between

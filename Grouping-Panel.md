@@ -112,7 +112,7 @@ results and display only those rows where the `COUNT` is greater than `1`.
 
 ## Charts
 
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 
 You can create and manage various charts directly within the **Grouping Panel**. For details, see [Charts](Managing-Charts).
 

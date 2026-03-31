@@ -210,8 +210,8 @@ nav:
       - Multi server license: Multi-server-license.md
   - About CloudBeaver:
       - Editions:
-        - Enterprise edition: CloudBeaver-Enterprise.md
-        - AWS edition: AWS-Overview.md
+        - CloudBeaver Enterprise: CloudBeaver-Enterprise.md
+        - CloudBeaver AWS: AWS-Overview.md
       - Release cycles: CloudBeaver-release-cycles.md
       - Customer technical support: CloudBeaver-customer-technical-support-information.md
   - FAQ: FAQ.md

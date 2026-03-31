@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Driver Manager](#driver-manager)
@@ -145,7 +145,6 @@ To access filter options, click the filter button:
 | **Description**      | A brief explanation or notes about the driver. This is useful for adding contextual information, such as the database type, special requirements, or any custom configurations.                                                                                                              |
 
 <!-- PRO versions: [CE] start -->
-
 ## Adding a new driver through server configuration
 
 This section provides detailed instructions on how to add a new database driver through server configuration.
@@ -227,5 +226,4 @@ To make the new driver available within the CloudBeaver platform, perform the fo
   ```
   This line enables the DBeaver driver in CloudBeaver. The driver ID should match the one specified in the
   database-specific `plugin.xml` files on the CloudBeaver platform.
-
 <!-- PRO versions: [CE] end -->

@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in Community and [Enterprise](CloudBeaver-Enterprise) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Configuration steps](#configuration-steps)

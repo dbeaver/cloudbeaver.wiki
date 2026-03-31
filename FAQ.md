@@ -39,8 +39,10 @@ To update a driver version:
     - **Other public repositories**-some projects host drivers on project-specific sites or custom registries
 
 5. Delete the old file, then click **Save**
+<!-- PRO versions: [CE] start -->
 > **Note**: In the Community edition, you can update drivers only on the server.  
 > For details, see [Driver Management](Drivers-Management#adding-a-new-driver-through-server-configuration).
+<!-- PRO versions: [CE] end -->
 
 ## How to get logs
 

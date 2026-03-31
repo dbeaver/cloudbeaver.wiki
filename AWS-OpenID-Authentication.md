@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [Team](https://dbeaver.com/docs/team-edition/) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Configuration steps](#configuration-steps)
@@ -43,29 +43,31 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
 
     ![](images/authentication/aws_okta/identity-provider-configuration.png)
 
-   | Field                         | Description                                                          |
-   |-------------------------------|----------------------------------------------------------------------|
-   | **Provider**                  | Select `AWS OpenID` from the dropdown menu.                          |
-   | **ID**                        | Enter a unique identifier for the configuration.                     |
-   | **Configuration name**        | Enter a descriptive name for this configuration.                     |
-   | **Description**               | Provide a brief description of this identity provider configuration. |
-   | **Icon URL**                  | Enter the URL of an icon to represent this provider.                 |
-   | **Disabled**                  | Leave unchecked to enable this identity provider.                    |
-   | **Client ID**                 | The client identifier provided by the OpenID Connect provider.       |
-   | **Client Secret**             | A secret key associated with the client ID for authentication.       |
-   | **IDP auth endpoint URL**     | The endpoint for initiating the authentication process.              |
-   | **IDP token endpoint URL**    | The endpoint for obtaining access and refresh tokens.                |
-   | **Custom scopes**             | The custom scopes. Use with `;` delimiter.                           |
-   | **Role ARN**                  | Enter the ARN for the WebIdentity role from AWS.                     |
-   | **Name of an AWS role claim** | Name of the AWS role claim that contains the name of the AWS role.   |
+    | Field                         | Description                                                          |
+    |-------------------------------|----------------------------------------------------------------------|
+    | **Provider**                  | Select `AWS OpenID` from the dropdown menu.                          |
+    | **ID**                        | Enter a unique identifier for the configuration.                     |
+    | **Configuration name**        | Enter a descriptive name for this configuration.                     |
+    | **Description**               | Provide a brief description of this identity provider configuration. |
+    | **Icon URL**                  | Enter the URL of an icon to represent this provider.                 |
+    | **Disabled**                  | Leave unchecked to enable this identity provider.                    |
+    | **Client ID**                 | The client identifier provided by the OpenID Connect provider.       |
+    | **Client Secret**             | A secret key associated with the client ID for authentication.       |
+    | **IDP auth endpoint URL**     | The endpoint for initiating the authentication process.              |
+    | **IDP token endpoint URL**    | The endpoint for obtaining access and refresh tokens.                |
+    | **Custom scopes**             | The custom scopes. Use with `;` delimiter.                           |
+    | **Role ARN**                  | Enter the ARN for the WebIdentity role from AWS.                     |
+    | **Name of an AWS role claim** | Name of the AWS role claim that contains the name of the AWS role.   |
 
-   > **Important**: The **Role ARN** added during this step acts as the default role. It's not advisable to use an
-   > administrator role at this step. It is recommended to use a role with minimum privileges during provider setup.
-   > </br></br> After the provider is configured, you will see an **AWS Role ARN** field for each user, where
-   > you can specify a role with higher privileges, if necessary.
+    > **Important**: The **Role ARN** added during this step acts as the default role. It's not advisable to use an
+    > administrator role at this step. It is recommended to use a role with minimum privileges during provider setup.
+    > </br></br> After the provider is configured, you will see an **AWS Role ARN** field for each user, where
+    > you can specify a role with higher privileges, if necessary.
 
-   > **Note**: The values for the **Client ID**, **Client Secret**, **IDP auth endpoint URL**, and **IDP token endpoint URL**
-   > depend on the specific OpenID Connect provider being used.
+    <div></div>
+
+    > **Note**: The values for the **Client ID**, **Client Secret**, **IDP auth endpoint URL**, and **IDP token endpoint URL**
+    > depend on the specific OpenID Connect provider being used.
 
 4. Click on the **Create** button.
 

@@ -6,6 +6,7 @@
 - [Dependencies flow](#dependencies-flow)
 - [Static content](#static-content)
 - [Debugging](#debugging)
+- [Internal packages validation](#internal-packages-validation)
 <!-- END doctoc -->
 
 
