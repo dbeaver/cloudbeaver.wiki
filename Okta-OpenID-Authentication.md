@@ -37,21 +37,21 @@ Connect, refer to the [official Okta documentation](https://help.okta.com/en-us/
 
     ![](images/authentication/okta_openid/okta-openid-identity-providers-creation.png)
 
-   | Field                                           | Description                                                                                                                |
-   |-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|
-   | **Provider**                                    | Select `Okta OpenID` from the dropdown menu.                                                                               |
-   | **ID**                                          | Enter a unique identifier for the configuration.                                                                           |
-   | **Configuration name**                          | Enter a descriptive name for this configuration.                                                                           |
-   | **Description**                                 | Provide a brief description of this identity provider configuration.                                                       |
-   | **Icon URL**                                    | Enter the URL of an icon to represent this provider.                                                                       |
-   | **Disabled**                                    | Leave unchecked to enable this identity provider.                                                                          |
-   | **Client ID**                                   | The client identifier provided by the OpenID Connect provider.                                                             |
-   | **Client Secret**                               | A secret key associated with the client ID for authentication.                                                             |
-   | **Okta Domain**                                 | Organization domain in Okta.                                                                                               |
-   | **Read Okta group information**                 | If checked than Active Directory user group information will be claimed. May be required for Okta permissions integration. |
-   | **Read user info**                              | Read user profile data, using `userinfo` endpoint URL.                                                                     |
-   | **Custom scopes**                               | The custom scopes. Use with `;` delimiter.                                                                                 |
-   | **Name of an AWS role claim**                   | Name of the AWS role claim that contains the name of the AWS role.                                                         |
+   | Field                           | Description                                                                                                                |
+   |---------------------------------|----------------------------------------------------------------------------------------------------------------------------|
+   | **Provider Type**               | Select `Okta OpenID` from the dropdown menu.                                                                               |
+   | **ID**                          | Enter a unique identifier for the configuration.                                                                           |
+   | **Configuration name**          | Enter a descriptive name for this configuration.                                                                           |
+   | **Description**                 | Provide a brief description of this identity provider configuration.                                                       |
+   | **Icon URL**                    | Enter the URL of an icon to represent this provider.                                                                       |
+   | **Disabled**                    | Leave unchecked to enable this identity provider.                                                                          |
+   | **Client ID**                   | The client identifier provided by the OpenID Connect provider.                                                             |
+   | **Client Secret**               | A secret key associated with the client ID for authentication.                                                             |
+   | **Okta Domain**                 | Organization domain in Okta.                                                                                               |
+   | **Read Okta group information** | If checked than Active Directory user group information will be claimed. May be required for Okta permissions integration. |
+   | **Read user info**              | Read user profile data, using `userinfo` endpoint URL.                                                                     |
+   | **Custom scopes**               | The custom scopes. Use with `;` delimiter.                                                                                 |
+   | **Name of an AWS role claim**   | Name of the AWS role claim that contains the name of the AWS role.                                                         |
 
 4. Click on the **Create** button.
 

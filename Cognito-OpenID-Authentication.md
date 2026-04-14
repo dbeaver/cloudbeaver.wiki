@@ -39,7 +39,7 @@ advisable to consult the [official Amazon Cognito documentation](https://docs.aw
 
    | Field                         | Description                                                                                  |
    |-------------------------------|----------------------------------------------------------------------------------------------|
-   | **Provider**                  | Select `Cognito OpenID` from the dropdown menu.                                              |
+   | **Provider Type**             | Select `Cognito OpenID` from the dropdown menu.                                              |
    | **ID**                        | Enter a unique identifier for the configuration.                                             |
    | **Configuration name**        | Enter a descriptive name for this configuration.                                             |
    | **Description**               | Provide a brief description of this identity provider configuration.                         |

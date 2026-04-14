@@ -37,7 +37,7 @@ over the network directly. For detailed setup and configuration of NTLM, refer t
 
    | Field                  | Description                                                                   |
    |------------------------|-------------------------------------------------------------------------------|
-   | **Provider**           | Select `NTLM` from the dropdown menu.                                         |
+   | **Provider Type**      | Select `NTLM` from the dropdown menu.                                         |
    | **ID**                 | Enter a unique identifier for the configuration.                              |
    | **Configuration name** | Enter a descriptive name for this configuration.                              |
    | **Description**        | Provide a brief description of this identity provider configuration.          |

@@ -125,6 +125,7 @@ Out-of-the-box CloudBeaver offers:
       - [NTLM user authentication](NTLM-User-Authentication) ![](images/commercial.png)
       - [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication) ![](images/commercial.png)
       - [Google authentication](Google-authentication) ![](images/commercial.png)
+    - [Pass-through authentication](Pass-Through-Authentication) ![](images/commercial.png)
     - #### Access management
       - [Users](Users)
       - [Provisioning users](Administration-Users-Provisioning) ![](images/commercial.png)

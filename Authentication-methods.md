@@ -55,6 +55,10 @@ subsequent sections.
 
 ![](images/authentication/enterprise-edition-authentication-methods.png)
 
+> **Tip**: CloudBeaver supports Pass-Through Authentication - users can access cloud
+> databases and storage using the same credentials they used to log in. For more details, see
+> [Pass-Through Authentication](Pass-Through-Authentication).
+
 ### AWS IAM access 
 
 AWS IAM authentication allows logging in with IAM credentials, automatically assigning a 'User' role in CloudBeaver. For
@@ -95,7 +99,7 @@ identity providers. For more information, refer to the [Cognito OpenID Authentic
 
 Microsoft Entra ID, previously known as Azure AD, is a service that allows you to use Microsoft's cloud-based identity
 and access management service as an identity provider. By integrating Microsoft Entra ID with CloudBeaver, users can
-sign in using their Microsoft accounts, leveraging Azure Active Directory (Azure AD) for authentication. For more
+sign in using their Microsoft accounts, leveraging Microsoft Entra ID for authentication. For more
 details, see the [Microsoft Entra ID Authentication](Microsoft-Entra-ID-authentication) article.
 
 ### Google
@@ -126,18 +130,18 @@ CloudBeaver supports various cloud-based secret providers to retrieve database c
 CloudBeaver Enterprise Edition for AWS offers compatibility with a range of authentication methods that facilitate
 integration with AWS services and other identity solutions. Below is the list of the supported authentication methods:
 
-* [Anonymous access configuration](Anonymous-Access-Configuration)
-* [Local access](Local-Access-Authentication) 
-* ADFS OpenID
-* AWS SAML
-* [AWS IAM](AWS-IAM)
-* [AWS OpenID](AWS-OpenID-Authentication)
-* [Cognito OpenID](Cognito-OpenID-Authentication)
-* [Microsoft Entra ID](Microsoft-Entra-ID-authentication)
-* [Reverse Proxy Header Authentication](Reverse-proxy-header-authentication)
-* [Google](Google-authentication)
-* [JWT](JWT-authentication)
-* [NTLM](NTLM-User-Authentication)
-* [Okta OpenID](Okta-OpenID-Authentication)
-* [OpenID](OpenID)
-* [SAML](SAML)
+- [Anonymous access configuration](Anonymous-Access-Configuration)
+- [Local access](Local-Access-Authentication) 
+- ADFS OpenID
+- AWS SAML
+- [AWS IAM](AWS-IAM)
+- [AWS OpenID](AWS-OpenID-Authentication)
+- [Cognito OpenID](Cognito-OpenID-Authentication)
+- [Microsoft Entra ID](Microsoft-Entra-ID-authentication)
+- [Reverse Proxy Header Authentication](Reverse-proxy-header-authentication)
+- [Google](Google-authentication)
+- [JWT](JWT-authentication)
+- [NTLM](NTLM-User-Authentication)
+- [Okta OpenID](Okta-OpenID-Authentication)
+- [OpenID](OpenID)
+- [SAML](SAML)

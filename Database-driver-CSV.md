@@ -8,6 +8,9 @@
   - [Create a connection](#create-a-connection)
 - [Features and capabilities](#features-and-capabilities)
   - [Advanced SQL query capabilities](#advanced-sql-query-capabilities)
+  - [Structuring CSV files with a schema](#structuring-csv-files-with-a-schema)
+    - [Why use a DDL file](#why-use-a-ddl-file)
+    - [How to create a DDL file](#how-to-create-a-ddl-file)
   - [Folder structure](#folder-structure)
   - [Internal database](#internal-database)
   - [Additional features](#additional-features)
@@ -51,6 +54,8 @@ To create a connection in CloudBeaver, [use the new connection wizard](Create-Co
 | **Auto commit**             | Enable automatic transaction commits. See more details on [Auto and Manual commit modes](Auto-and-Manual-commit-modes).    | Enabled by default.                                                                       |
 | **Read-only connection**    | Restrict the connection to read-only mode.                                                                                    | Optional checkbox.                                                                        |
 
+For details on driver properties, see [File-based driver properties](File-based-driver-properties).
+
 > **Tip**: When using the **folder** path in the **Database** field, CloudBeaver scans the directory up to two levels deep for supported
 > files. If the folder contains multiple files, CloudBeaver organizes them into schemas based on their directory
 > structure. For more information, see [folder structure](#folder-structure).
@@ -68,6 +73,51 @@ The **CSV Pro** driver supports the full range of SQL queries:
 
 > **Note**: If you want to join data from different files, they must be opened in the same connection. To do this, use a
 > folder path instead of a single file when creating the connection.
+
+### Structuring CSV files with a schema
+
+CSV files don't include metadata about their structure, such as column names or data types. To enhance how CloudBeaver
+interprets these files, you can define a schema using a DDL (Data Definition Language) file.
+
+#### Why use a DDL file
+
+A DDL file helps CloudBeaver interpret your data more accurately by defining:
+
+- Column names
+- Data types
+- Optional indexes for better performance
+
+#### How to create a DDL file
+
+1. Create a `.ddl` file with the same name as your CSV file, placing it in the same directory (e.g., `employees.csv` and
+   `employees.csv.ddl`).
+2. Write a schema using the `CREATE TABLE` statement:
+
+```ddl
+CREATE TABLE employees
+(
+    id         INTEGER,
+    name       TEXT NOT NULL,
+    age        INTEGER,
+    department TEXT
+);
+```
+
+You can also use the `WITH` clause to set a data range - add `firstRow` and `rowCount` to your `CREATE TABLE` statement:
+
+```ddl
+WITH (firstRow = 2, rowCount = 100)
+```
+
+- `firstRow` - row number to start reading from (default: 1)
+- `rowCount` - maximum number of rows to read
+
+> **Tip**: You can also set `firstRow` and `rowCount` in the [connection properties](File-based-driver-properties).
+> DDL file settings take priority.
+
+<div></div>
+
+> **Important**: If the DDL file contains errors, CloudBeaver will ignore it.
 
 ### Folder structure
 

@@ -99,7 +99,9 @@ When this option is enabled, the server automatically redirects all HTTP request
        ```
        > For details, see [Server configuration](Server-configuration#server-parameters).
 
-2. Confirm that your proxy already has valid SSL certificates (see [SSL certificates](SSL-Configuration))
+2. Confirm that your proxy already has valid SSL certificates
+
+    > For details, see [SSL certificates](CloudBeaver-SSL-certificate-configuration).
 
 Once enabled, all requests over port 80 will be redirected to 443, and session cookies will be marked secure.
 

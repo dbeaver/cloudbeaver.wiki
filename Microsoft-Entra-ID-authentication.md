@@ -30,14 +30,11 @@ Make sure you have:
 
 ### Enable Entra ID Authentication
 
-1. As an administrator, go to **Settings -> Server Configuration**.
-
-2. Find and activate the **Microsoft Entra ID** option in the Configuration section.
-
-    ![](images/authentication/entra/entra-enable.png)
+1. As an administrator, go to **Settings -> Administration -> Server Configuration**.
+2. Find and activate the **Microsoft Entra ID** option in the Authentication section.
 
 > **Tip**: For more information on Server Configuration,
-> see [Server configuration administration](Server-configuration-administration#configuration)
+> see [Server configuration administration](Server-configuration-administration#configuration).
 
 ### Microsoft Entra ID configuration
 
@@ -52,7 +49,7 @@ exist, create and configure it as follows:
    CloudBeaver uses the OpenID Connect protocol for authorization with Microsoft Entra ID. To enable this, configure 
    application secrets. Detailed instructions are available in the [official Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/security-best-practices-for-app-registration).  
 
-   > **Important:** Record the value of the client secret immediately after creating it. It can only be viewed once. If
+    > **Important:** Record the value of the client secret immediately after creating it. It can only be viewed once. If
    you miss this step, you’ll need to create a new secret.
 
 ### Optional configuration
@@ -81,7 +78,8 @@ to configure optional claims.
 
    | Field                                            | Description                                                                                                                                          |
    |--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-   | **Provider**                                     | Select the `Microsoft Entra ID` from the dropdown menu.                                                                                              |
+   | **Provider Type**                                | Select the `Microsoft Entra ID` from the dropdown menu.                                                                                              |
+   | **ID**                                           | Enter a unique identifier for the configuration.                                                                                                     |
    | **Configuration name**                           | Enter a descriptive name for this configuration.                                                                                                     |
    | **Description**                                  | (Optional) Provide a brief description of the Microsoft Entra identity provider configuration.                                                       |
    | **Icon URL**                                     | (Optional) Enter the URL of an icon to represent this provider in the UI.                                                                            |
@@ -101,14 +99,12 @@ to configure optional claims.
    
    ![](images/authentication/entra/entra-application-page-tenant-id.png)
 
-4. Click on the **Create** button.
+4. **Copy Redirect link**:
 
-5. **Copy Redirect link**:
-      - Enter the newly created identity provider.
-      - Copy the **Redirect** link.
-      - Add a Redirect link to the application in Microsoft Entra (select **Web** as platform) - [official Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app?tabs=certificate#add-a-redirect-uri)
+    1. Copy the **Redirect** link
+    2. Add a redirect link to the application in Microsoft Entra (select **Web** as platform) - [official Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app?tabs=certificate#add-a-redirect-uri)
 
-   ![](images/authentication/entra/entra-redirect-link.png)
+    ![](images/authentication/entra/entra-redirect-link.png)
 
 ### Login
 

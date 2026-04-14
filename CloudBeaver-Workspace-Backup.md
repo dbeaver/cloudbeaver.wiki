@@ -75,6 +75,12 @@ docker cp $(docker-compose ps -q <service_name>):/opt/cloudbeaver/backup.tgz /pa
 
 - Replace `/path/to/backup/location/` with the desired local destination.
 
+> If you're using CloudBeaver AWS, copy the backup from your EC2 instance to your local machine:
+> 
+> ```sh
+> scp -i your-key.pem ec2-user@your-instance-ip:/path/to/backup.tgz ./local-destination/
+> ```
+
 ### Restore the database
 
 > **Important**: Ensure you have a PostgreSQL cluster running. If PostgreSQL isn't running, start it with:

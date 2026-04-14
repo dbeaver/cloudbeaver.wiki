@@ -52,7 +52,7 @@ the [official AWS IAM documentation](https://docs.aws.amazon.com/iam/).
 
    | Field                    | Description                                                                             |
    |--------------------------|-----------------------------------------------------------------------------------------|
-   | **Provider**             | Select `AWS IAM` from the dropdown menu.                                                |
+   | **Provider Type**        | Select `AWS IAM` from the dropdown menu.                                                |
    | **ID**                   | Enter a unique identifier for the configuration.                                        |
    | **Configuration name**   | Enter a descriptive name for this configuration.                                        |
    | **Description**          | Provide a brief description of this identity provider configuration.                    |

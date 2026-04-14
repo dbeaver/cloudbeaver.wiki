@@ -59,8 +59,9 @@ nav:
       - Server Output: Server-Output.md
   - Entity relation diagrams: Entity-Diagrams.md
   - Cloud services:
-        - Cloud Explorer: Cloud-Explorer.md
-        - Cloud Storage: Cloud-Storage.md
+      - Cloud Explorer: Cloud-Explorer.md
+      - Cloud Storage: Cloud-Storage.md
+      - Settings:
         - AWS settings: AWS-Settings.md
         - Azure permissions: Azure-Permissions.md
   - AI:
@@ -137,6 +138,7 @@ nav:
           - NTLM user authentication: NTLM-User-Authentication.md
           - Microsoft Entra ID authentication: Microsoft-Entra-ID-authentication.md
           - Google authentication: Google-authentication.md
+        - Pass-through authentication: Pass-Through-Authentication.md
         - Access management:
           - Users:
             - Users: Users.md
@@ -181,7 +183,9 @@ nav:
       - CloudBeaver AWS:
           - AWS Marketplace: CloudBeaver-AWS-deployment-on-the-AWS-Marketplace.md
       - Additional setup and management:
-          - Version update: CloudBeaver-Enterprise-Update.md
+          - Version update:
+            - CloudBeaver Enterprise version update: CloudBeaver-Enterprise-Update.md
+            - CloudBeaver AWS version update: CloudBeaver-AWS-Update.md
           - Workspace backup: CloudBeaver-Workspace-Backup.md
           - SSL certificate configuration: CloudBeaver-SSL-certificate-configuration.md
           - How to change Java security properties: How-to-change-Java-security-properties.md

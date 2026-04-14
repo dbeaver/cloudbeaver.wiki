@@ -143,26 +143,9 @@ In the tables below you can see all available settings.
 
 > Sensitive information such as passwords, private keys, credentials, and tokens is never logged.
 
-<!-- PRO versions: [EE, AWS] start -->
-<!--
-
-
-#### Accessing audit logs
-
-You can access logs in two ways:
-
-- **Database** - stored in the `QM_API_CALL_LOG` table of the internal query manager database. For more details, see [How to access the query manager database](How-to-access-query-history-database).
-- **Browser** - open `http://<your-host>:<your-port>/api/apiCallLog?from=2025-06-26T20:00:00&to=2025-06-26T23:59:59`
-
-    > **Tip**: Always apply filters (`from`, `to`, etc.) to avoid overloading the server. You must be logged in as an
-    administrator to view logs in the browser.
-
-
--->
-<!-- PRO versions: [EE, AWS] end -->
-
 See also:
 
+- [Audit logging](Audit-Logging)
 - [Log viewer](Log-Viewer)
 - [Log customization](Log-customization)
 - [Log viewer configuration](Product-configuration-parameters#log-viewer) (server-side settings)

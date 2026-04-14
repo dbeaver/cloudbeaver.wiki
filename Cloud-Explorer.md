@@ -5,7 +5,9 @@
 #### Table of contents
 - [Supported databases](#supported-databases)
 - [Cloud configuration](#cloud-configuration)
-  - [Identity provider configuration](#identity-provider-configuration)
+  - [Amazon Web Services](#amazon-web-services)
+  - [Google Cloud Platform](#google-cloud-platform)
+  - [Microsoft Azure](#microsoft-azure)
 - [Cloud Explorer](#cloud-explorer)
   - [Database cloud information](#database-cloud-information)
 <!-- END doctoc -->
@@ -17,9 +19,15 @@ With **Cloud Explorer**, you can set up your cloud access once and then browse, 
 databases. It saves you from manually configuring each database connection, as it reads all database endpoint
 information directly from the cloud provider.
 
-Authentication is centralized. You can use your cloud account to access your cloud databases. Before you start using 
+Authentication is centralized. You can use your cloud account to access your cloud databases. Before you start using
 **Cloud Explorer**, you need to [set up your identity provider](#cloud-configuration) access. This setup includes access
 credentials, availability zones for database search, and other cloud-specific settings.
+
+> **Tip**: Cloud Explorer supports Pass-Through Authentication - once you log in with your identity provider, no
+> additional credentials are needed to access cloud databases. For more details, see
+> [Pass-Through Authentication](Pass-Through-Authentication).
+
+<div></div>
 
 > **Tip**: Use [Cloud Storage](Cloud-Storage) to manage files and work with `.sql` scripts in your cloud provider.
 
@@ -58,29 +66,39 @@ The **Cloud Explorer** allows you to connect with and manage various databases:
 ## Cloud configuration
 
 1. As an administrator, go to **Settings -> Administration -> Server Configuration**.  
-2. In the **Configuration** section, enable the relevant cloud service provider.  
+2. In the **Configuration** section, enable the cloud providers you need: **Cloud (AWS)**, **Cloud (Azure)**, or **Cloud (Google)**.
 3. Save the changes.
 
 <!-- PRO versions: [AWS] start -->
 <!--
 
-> **Note**: In the CloudBeaver AWS Edition, the **AWS** option is enabled by default. The **GCP** and
-> **Microsoft Entra ID (Azure)** configurations are not available.
-> You can use default instance credentials for **Cloud Explorer** authentication. For more details,
-> see [AWS Settings](AWS-Settings#instance-configuration).
+> In the CloudBeaver AWS Edition, the **Cloud (AWS)** option is enabled by default. The **Cloud (Google)** and
+> **Cloud (Azure)** configurations are not available.
 
 -->
 <!-- PRO versions: [AWS] end -->
-### Identity provider configuration
 
-Each cloud service provider requires specific settings for the identity provider. Below is a table outlining the basic 
-guides on configuring these settings.
+### Amazon Web Services
 
-| Provider  | Additional article                                               |
-|-----------|------------------------------------------------------------------|
-| **AWS**   | [AWS Settings](AWS-Settings).                                 |
-| **GCP**   | [Google setup](Google-authentication#gcp-configuration).      |
-| **Azure** | [Microsoft Entra ID setup](Microsoft-Entra-ID-authentication) |
+To use Cloud Explorer with AWS, make sure:
+
+- An AWS-compatible Identity Provider is configured. For available options, see [Authentication Methods](Authentication-methods).
+- The AWS regions where your databases are located are selected [AWS Settings](AWS-Settings).
+
+> **Tip**: Cloud Explorer only discovers databases in the regions you've enabled. If a database isn't showing up, check
+your region list in **AWS Settings**.
+
+### Google Cloud Platform
+
+To use Cloud Explorer with GCP, configure **Google** as an Identity Provider. 
+
+> For setup instructions, see [Google authentication](Google-authentication).
+
+### Microsoft Azure
+
+To use Cloud Explorer with Azure, configure **Microsoft Entra ID** as an Identity Provider.
+
+> For setup instructions, see [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication).
 
 ## Cloud Explorer
 

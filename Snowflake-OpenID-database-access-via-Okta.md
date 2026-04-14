@@ -145,7 +145,7 @@ the configuration steps.
     
     | Field                      | Description                                                                                        |
     |----------------------------|----------------------------------------------------------------------------------------------------|
-    | **Provider**               | Select **OpenID** from the dropdown menu.                                                          |
+    | **Provider Type**               | Select **OpenID** from the dropdown menu.                                                          |
     | **ID**                     | Enter a custom name for the identity provider.                                                     |
     | **Configuration name**     | Specify the configuration name.                                                                    |
     | **Description** (optional) | Provide a brief description of the identity provider.                                              |

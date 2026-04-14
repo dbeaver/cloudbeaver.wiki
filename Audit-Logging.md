@@ -6,6 +6,7 @@
 #### Table of contents
 - [Enable audit logging](#enable-audit-logging)
 - [Manage audit logs](#manage-audit-logs)
+- [Export audit logs](#export-audit-logs)
 <!-- END doctoc -->
 
 CloudBeaver provides an **Audit logging** panel for reviewing API activity. Use it to see who performed an action,
@@ -38,3 +39,15 @@ The Audit logging panel includes standard table controls. Use them to search rec
 | Refresh        | ![](images/query_manager/refresh-button.png)               | Manually reload the table data.                                                                                                        |
 | Auto refresh   | ![](images/query_manager/auto-refresh-button.png)          | Automatically update the table. Click the button to disable automatic refresh.                                                         |
 | Information    | ![](images/logs/information-button.png)                    | Open the selected record in a readable format. Clicking the icon expands a detailed view of the API request.                           |
+
+## Export audit logs
+
+Audit logs can be accessed from the following sources:
+
+- **Database** - logs are stored in the `QM_API_CALL_LOG` table of the internal query manager database. For details,
+  see [How to access the query manager database](How-to-access-query-history-database).
+- **Browser** - open:
+  `http://<your-host>:<your-port>/api/apiCallLog?from=2025-06-26T20:00:00&to=2025-06-26T23:59:59`
+
+  > **Tip**: Always apply filters (`from`, `to`, etc.) to avoid overloading the server. You must be logged in as an
+  administrator to view logs in the browser.

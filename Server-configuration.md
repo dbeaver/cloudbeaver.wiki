@@ -209,6 +209,11 @@ Configures the database for storing users, credentials, and permissions in `serv
 | `initialDataConfiguration` | `CLOUDBEAVER_DB_INITIAL_DATA`   | `conf/initial-data.conf`                      | file path | Path to the admin configuration and team data file (`initial-data.conf`) that will be loaded the first time the server runs. For more details, see [Initial data configuration guide](Initial-data-configuration).                                                             |
 | `backupEnabled`            | `CLOUDBEAVER_DB_BACKUP_ENABLED` | `true`                                        | boolean   | Enables or disables backups of the database.                                                                                                                                                                                                                                      |
 
+<!-- PRO versions: [CE] start -->
+> **Tip**: If you use PostgreSQL instead of H2 and a backup fails during an upgrade with a `pg_dump` error like
+`Can't locate PgCommon.pm`, disable backups by setting `CLOUDBEAVER_DB_BACKUP_ENABLED=false`.
+<!-- PRO versions: [CE] end -->
+
 > For more information on CloudBeaver's database, see [Server Database](Server-Database)
 
 ### Database connection pool configuration

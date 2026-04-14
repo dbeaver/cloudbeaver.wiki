@@ -65,7 +65,7 @@ to its resources. This article outlines the basic settings necessary for JWT aut
 
     | Field                                     | Description                                                                                       |
     |-------------------------------------------|---------------------------------------------------------------------------------------------------|
-    | **Provider**                              | Select `JWT` from the dropdown menu.                                                              |
+    | **Provider Type**                         | Select `JWT` from the dropdown menu.                                                              |
     | **ID**                                    | Enter a unique identifier for the configuration.                                                  |
     | **Configuration name**                    | Enter a descriptive name for this configuration.                                                  |
     | **Description**                           | Provide a brief description of this identity provider configuration.                              |

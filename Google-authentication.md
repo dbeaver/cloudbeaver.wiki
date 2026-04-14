@@ -3,66 +3,99 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Google configuration](#google-configuration)
-  - [Enabling Google authentication](#enabling-google-authentication)
-  - [Configuring identity provider](#configuring-identity-provider)
-  - [Configuring Google OAuth 2.0 application](#configuring-google-oauth-2.0-application)
-  - [Testing Google authentication](#testing-google-authentication)
-- [GCP configuration](#gcp-configuration)
-  - [Enable GCP Services](#enable-gcp-services)
-  - [Add custom scopes to the Google Identity Provider](#add-custom-scopes-to-the-google-identity-provider)
-  - [Testing](#testing)
+- [Prerequisites](#prerequisites)
+- [Configuration steps](#configuration-steps)
+  - [Enable Google authentication](#enable-google-authentication)
+  - [Add an identity provider](#add-an-identity-provider)
+  - [Login](#login)
+  - [Configure Google Cloud scopes](#configure-google-cloud-scopes)
 <!-- END doctoc -->
 
-# Google configuration
+Google OAuth 2.0 is an open standard for access delegation. It lets users log in to CloudBeaver using their Google
+account and enables single sign-on (SSO).
 
-## Enabling Google authentication
+> For details, see the [Google Identity documentation](https://developers.google.com/identity/openid-connect/openid-connect).
 
-Go to the Administration menu and enable **Google** in the Server configuration tab.
-![](https://github.com/dbeaver/cloudbeaver/assets/23139328/94b7844a-9e6c-4104-9a72-8bb09b5e6ca2)
+## Prerequisites
 
-## Configuring identity provider
-1. Go to the Identity Providers tab and create a new configuration using the OpenID details.
-![](https://github.com/dbeaver/cloudbeaver/assets/23139328/efe81901-63e1-441d-aa7b-eacaa6242157)
+Make sure you have:
 
-Client ID - Client ID from your Google OAuth 2.0 application
+- A Google account with access to [Google Cloud Console](https://console.cloud.google.com/).
+- An OAuth 2.0 application configured in Google Cloud.
 
-Client Secret - Client Secret from your Google OAuth 2.0 application
+## Configuration steps
 
-## Configuring Google OAuth 2.0 application
-Open identity provider in CloudBeaver, copy `Redirect url`, and [set up redirect in Google application](https://developers.google.com/identity/openid-connect/openid-connect?hl=en#setredirecturi)
+### Enable Google authentication
 
-## Testing Google authentication
+1. As an administrator, go to **Settings -> Server Configuration**
+2. Find and activate the **Google** option in the Configuration section.
 
-The new Federated tab becomes available after creating the configuration in the CloudBeaver authentication dialog. The user can select the configuration and thereafter login into the application using Google SSO.
+> **Tip**: For more information on Server Configuration,
+> see [Server configuration administration](Server-configuration-administration#configuration).
 
-![](https://github.com/dbeaver/cloudbeaver/assets/23139328/a037215d-5d58-4f4a-bc5a-575f02157834)
+<div></div>
 
-# GCP configuration
-In the CloudBeaver, it's possible to view and work with databases hosted in GCP, without the need to manually configure each connection to the database. To do this, you need to configure the integration of Google Identity provider with GCP.
+> **Note**: To use cloud-hosted databases or Google Cloud Storage, also enable the **Cloud (Google)** and **Cloud Storage** checkboxes.
 
-## Enable GCP Services
-Go to the Administration menu and enable **GCP** services in the Server configuration tab.
-![](https://github.com/dbeaver/cloudbeaver/assets/23139328/b9906936-d9dd-413d-9c20-a1db63d3eb7e)
+### Add an identity provider
 
-## Add custom scopes to the Google Identity Provider
-* Go to the Identity Providers tab and open your existing Google provider.
-* Enable `Add custom scopes` checkbox - this will allow you to specify additional scopes for your identity provider, and expand its capabilities
-* Specify the following scopes:
+1. As an administrator, navigate to **Settings -> Identity Providers**
+2. Click **+ Add**
+3. Fill in the following fields:
 
-```
-https://www.googleapis.com/auth/spanner.admin;https://www.googleapis.com/auth/bigquery;https://www.googleapis.com/auth/cloud-platform;https://www.googleapis.com/auth/devstorage.full_control
-```
+   | Field                         | Description                                                                                                                                                |
+   |-------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+   | **Provider type**             | Select `Google` from the dropdown menu.                                                                                                                    |
+   | **ID**                        | Enter a unique identifier for this configuration.                                                                                                          |
+   | **Configuration name**        | Enter a descriptive name for this configuration.                                                                                                           |
+   | **Description**               | (Optional) Provide a brief description of this identity provider.                                                                                          |
+   | **Icon URL**                  | (Optional) Enter the URL of an icon to represent this provider in the UI.                                                                                  |
+   | **Disabled**                  | (Optional) Leave unchecked to enable this identity provider.                                                                                               |
+   | **Client ID**                 | Enter the client ID from your Google OAuth 2.0 application.                                                                                                |
+   | **Client secret**             | Enter the client secret from your Google OAuth 2.0 application.                                                                                            |
+   | **Add custom scopes**         | (Optional) Enable to specify additional OAuth scopes. Required for Google Cloud integration.                                                               |
+   | **Read user info**            | (Optional) Retrieves user profile data using the `userinfo` endpoint.                                                                                      |
+   | **Custom scopes**             | (Optional) Additional OAuth scopes. Use `;` as a delimiter. Required for Google Cloud integration. [See supported scopes](#configure-google-cloud-scopes)  | 
+   | **Name of an AWS role claim** | (Optional) The name of the AWS role claim used for AWS authorization.                                                                                      |
 
-| Scope | Description |
-|-------------------------|------------------------------|
-| https://www.googleapis.com/auth/spanner.admin | Allow to administrate Spanner databases |
-| https://www.googleapis.com/auth/bigquery      | Allow to view and manage your data in Google BigQuery |
-| https://www.googleapis.com/auth/cloud-platform| Gives access to the GCP and is needed to read a list of databases |
-| https://www.googleapis.com/auth/devstorage.full_control  | Allow to manage BigQuery data |
+4. **Copy the redirect link**:
 
-![](https://github.com/dbeaver/cloudbeaver/assets/23139328/8f56204b-64fa-4b45-90b6-43bb53453e46)
+    1. Copy the **Redirect** link.
+    2. Add it to your Google OAuth 2.0 application. For instructions, see [Set a redirect URI](https://developers.google.com/identity/openid-connect/openid-connect#setredirecturi).
 
-## Testing
-After setting up the provider, you need to re-login. Now you can open `Cloud connections` in the connection creation menu, if everything is configured correctly - you will see your project and databases in it
-![](https://github.com/dbeaver/cloudbeaver/assets/23139328/74403afe-ba12-4316-be9c-7d9cd63e1f61)
+### Login
+
+1. Once configuration is complete, go to the login screen.
+2. Select the **Federated** authentication method labeled with the **Configuration name** you specified.
+3. Log in with your Google account to verify the integration works.
+
+> **Tip**: Once configured, users can access GCP databases and Google Cloud Storage without additional credentials.
+> For more details, see [Pass-through authentication](Pass-Through-Authentication).
+
+### Configure Google Cloud scopes
+
+To enable Google Cloud integration:
+
+1. Enable the **Add custom scopes** checkbox.
+2. Add the following scopes, separated by `;`:
+
+    ```
+       https://www.googleapis.com/auth/spanner.admin;https://www.googleapis.com/auth/bigquery;https://www.googleapis.com/auth/cloud-platform;https://www.googleapis.com/auth/devstorage.full_control
+    ```
+
+   | Scope                     | Description                                          |
+   |---------------------------|------------------------------------------------------|
+   | `spanner.admin`           | Manage Spanner databases.                            |
+   | `bigquery`                | View and manage data in Google BigQuery.             |
+   | `cloud-platform`          | Access GCP and read the list of available databases. |
+   | `devstorage.full_control` | Manage BigQuery data in Google Cloud Storage.        |
+
+    > **Note**: `cloud-platform` and `devstorage.full_control` are **restricted scopes** in Google's OAuth sensitivity
+    > model. Using them may require your Google Cloud project to go through Google's verification process before they work
+    > in production. For details, see [Google's OAuth API verification FAQ](https://support.google.com/cloud/answer/9110914).
+
+3. Save the configuration and re-login to apply the new scopes.
+4. Verify the integration:
+
+    - Open [Cloud Explorer](Cloud-Explorer) in the connection creation menu - you should see your GCP project and its databases.
+    - Open [Cloud Storage](Cloud-Storage) - you should see your Cloud Storage buckets.

@@ -256,7 +256,7 @@ interface), use `docker-compose-host.yml`.
 
 ## Update CloudBeaver Enterprise
 
-For detailed update instructions, see [Update version](CloudBeaver-Enterprise-Update#update-docker-compose).
+For detailed update instructions, see [Update version](CloudBeaver-Enterprise-Update#update-steps).
 
 ## Environment file configuration
 
