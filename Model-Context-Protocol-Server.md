@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web status=new -->
+<!-- frontmatter client=Web status=new description="Configure Model Context Protocol (MCP) server in CloudBeaver, connect AI tools, and manage MCP integration." te_description="Configure Model Context Protocol (MCP) server in Team Edition, connect AI tools, and manage MCP integration." keywords="MCP, MCP server, Model Context Protocol, Model Context Protocol Server, DBeaver MCP, CloudBeaver MCP, MCP integration, MCP configuration" -->
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- version 26.0 -->

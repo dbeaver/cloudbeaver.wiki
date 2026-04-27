@@ -15,11 +15,13 @@ nav:
           - MongoDB authentication: Authentication-MongoDB.md
           - Microsoft Entra ID authentication: Authentication-Microsoft-Entra-ID.md
           - Oracle wallet authentication: Authentication-Oracle-Wallet.md
-          - Pgpass authentication: Authentication-PostgreSQL-Pgpass.md
           - Salesforce authentication: Authentication-Salesforce.md
           - Kerberos authentication: Kerberos-Authentication.md
   - Databases support:
       - Supported databases: Supported-databases.md
+      - PostgreSQL:
+        - PostgreSQL: Database-driver-PostgreSQL.md
+        - PgPass authentication: Authentication-PostgreSQL-Pgpass.md
       - File drivers:
           - Multi Source: Database-driver-Files-MultiSource.md
           - CSV: Database-driver-CSV.md
@@ -201,7 +203,7 @@ nav:
         - GraphQL console: Server-API-explorer.md
         - Run GraphQL requests from CLI: Run-GraphQL-requests-from-CLI.md
         - GraphQL examples: https://github.com/dbeaver/cloudbeaver-graphql-examples
-      - Model Context Protocol (MCP) server: Model-Context-Protocol-Server.md
+      - Model Context Protocol Server (MCP): Model-Context-Protocol-Server.md
       - DBeaver Proxy driver:
           - Proxy Driver: DBeaver-Proxy-driver.md
           - Connect Tableau to a database using DBeaver Proxy Driver: Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver.md

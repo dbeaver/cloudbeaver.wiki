@@ -36,9 +36,10 @@ Out-of-the-box CloudBeaver offers:
     - [MongoDB](Authentication-MongoDB) ![](images/commercial.png)
     - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) ![](images/commercial.png)
     - [Oracle wallet](Authentication-Oracle-Wallet) ![](images/commercial.png)
-    - [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
     - [Salesforce](Authentication-Salesforce) ![](images/commercial.png)
 - ## [Supported databases](Supported-databases)
+  - ### [PostgreSQL](Database-driver-PostgreSQL)
+    - [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
   - ### File drivers
     - [Multi Source](Database-driver-Files-MultiSource) ![](images/commercial.png)
     - [CSV](Database-driver-CSV) ![](images/commercial.png)

@@ -1,169 +1,172 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [CE, EE, AWS, TE] -->
-<!-- START doctoc -->
-#### Table of contents
-- [Relational databases](#relational-databases)
-<!-- END doctoc -->
+<!-- META products: [CE, EE, AWS] -->
 
-
-CloudBeaver supports a wide range of databases, including relational, NoSQL, and embedded, providing easy integration with different systems and business needs.
+CloudBeaver supports a wide range of databases, including relational, NoSQL, and embedded, providing easy integration
+with different systems and business needs.
 
 > **Note**: Not all databases in the list are available for connection by default. If you don't see the database you
 > need, contact your server administrator. For instructions on adding new database drivers, refer
 > to [the instruction](Drivers-Management).
 
-## Relational databases
-- Apache Kyuubi
-- ClickHouse
-- Db2 iSeries/AS 400 for IBM i
-- Db2 LUW
-- DuckDB
-- Firebird
-- H2 Embedded
-- MariaDB
-- MySQL
-- Oracle
-- PostgreSQL
-- SQL Server
-- SQLite
-- Trino
+| Database           | Pre-downloaded driver |
+|--------------------|:---------------------:|
+| Apache Kyuubi      |           ✓           |
+| ClickHouse         |           ✓           |
+| Db2 for IBM i      |           ✓           |
+| Db2 LUW            |           ✓           |
+| DuckDB             |           ✓           |
+| Firebird           |           ✓           |
+| H2 Embedded        |           ✓           |
+| H2 Embedded V.2.1  |           ✓           |
+| H2 Embedded V.2.4+ |           ✓           |
+| MariaDB            |           ✓           |
+| MySQL              |           ✓           |
+| Oracle             |           ✓           |
+| PostgreSQL         |           ✓           |
+| SQL Server         |           ✓           |
+| SQLite             |           ✓           |
+| Trino              |           ✓           |
+| Databend           |           ✓           |
+| LibSQL             |           ✓           |
+
 <!-- PRO versions: [EE, AWS] start -->
 <!--
 
-- Altibase
-- Apache Arrow
-- Apache Calcite Avatica
-- Apache Kylin
-- Aurora DSQL
-- Databricks OSS
-- Azure SQL Server
-- Babelfish via TDS (beta)
-- CUBRID
-- Cache
-- ClickHouse (Legacy)
-- Cloudberry
-- CloudSQL - MySQL
-- CloudSQL - PostgreSQL
-- CloudSQL - SQL Server
-- CockroachDB
-- CrateDB
-- CrateDB (Legacy)
-- Dameng
-- Db2 for z/OS
-- Denodo 8
-- Derby Embedded
-- Derby Server
-- Dremio
-- EDB
-- Exasol
-- Fujitsu Enterprise Postgres
-- GaussDB
-- Google AlloyDB
-- Google Cloud Spanner
-- Greenplum
-- Greengage
-- H2 Embedded V.2
-- H2 Server
-- H2GIS Embedded
-- H2GIS Server
-- HANA
-- HSQL Embedded
-- HSQL Server
-- Informix
-- Ingres
-- InterSystems IRIS
-- JDBCX
-- Jennifer
-- MS Access (UCanAccess)
-- Materialize
-- MaxDB
-- Mimer SQL
-- MonetDB
-- MySQL 5 (Legacy)
-- NDB Cluster
-- NetSuite
-- Netezza
-- NuoDB
-- ODBC
-- OceanBase
-- Ocient
-- OmniSci (formerly MapD)
-- OpenEdge
-- OpenSearch
-- Pervasive SQL
-- PrestoDB
-- PrestoSQL
-- Raima
-- Redshift
-- Redshift Serverless
-- RisingWave
-- SAP ASE jConnect
-- SQL Server (Old driver, jTDS)
-- SQLite Crypt
-- SQream DB
-- Salesforce
-- Salesforce Data Cloud
-- SingleStore
-- Snowflake
-- StarRocks
-- Sybase jConnect
-- Sybase jTDS
-- Teradata
-- TiDB
-- Vertica
-- Virtuoso
-- Yellowbrick
-- YugabyteDB
 
-## NoSQL databases
-- Apache Drill
-- Apache Hive
-- Apache Ignite
-- Apache Phoenix
-- Apache Spark
-- Athena
-- Azure Cosmos DB for Cassandra
-- Azure Cosmos DB for MongoDB
-- Azure Cosmos DB for NoSQL
-- Cassandra
-- Cloudera Impala
-- CouchDB
-- Couchbase
-- Couchbase 5+
-- CSV 
-- CUBRID
-- DBF
-- DocumentDB
-- DynamoDB
-- Elasticsearch
-- FerretDB
-- Firestore
-- Gemfire XD
-- Google BigQuery
-- Google Cloud Bigtable
-- InfluxDB
-- InfluxDB 2
-- InfluxDB 3
-- Kafka (ksqlDB)
-- Keyspaces
-- Machbase
-- MongoDB
-- Neo4j
-- Neptune
-- Open Distro Elasticsearch
-- OrientDB
-- Parquet
-- Raima
-- Redis
-- ScyllaDB
-- SnappyData
-- Solr
-- TDengine
-- TDengine Cloud
-- TimescaleDB
-- Timestream
-- XLSX
-- Yugabyte CQL
+| Database                      | Pre-downloaded driver |
+|-------------------------------|:---------------------:|
+| Altibase                      |           ✓           |
+| Apache Arrow                  |                       |
+| Apache Calcite Avatica        |                       |
+| Apache Drill                  |                       |
+| Apache Hive 2                 |                       |
+| Apache Hive 4+                |                       |
+| Apache Ignite                 |                       |
+| Apache IoTDB                  |                       |
+| Apache Kylin                  |                       |
+| Apache Phoenix                |                       |
+| Apache Spark                  |                       |
+| Athena                        |           ✓           |
+| Athena (Legacy)               |                       |
+| Aurora DSQL                   |           ✓           |
+| Azure Cosmos DB for Cassandra |           ✓           |
+| Azure Cosmos DB for MongoDB   |           ✓           |
+| Azure Cosmos DB for NoSQL     |           ✓           |
+| Azure SQL Server              |           ✓           |
+| Babelfish via TDS (beta)      |           ✓           |
+| Cache                         |           ✓           |
+| Cassandra                     |           ✓           |
+| ClickHouse (Legacy)           |                       |
+| Cloudberry                    |           ✓           |
+| CloudSQL - MySQL              |                       |
+| CloudSQL - PostgreSQL         |           ✓           |
+| CloudSQL - SQL Server         |           ✓           |
+| CockroachDB                   |           ✓           |
+| Couchbase 5+                  |           ✓           |
+| CouchDB                       |           ✓           |
+| CrateDB                       |           ✓           |
+| CrateDB (Legacy)              |                       |
+| CSV                           |           ✓           |
+| CUBRID                        |           ✓           |
+| Dameng                        |           ✓           |
+| Databricks                    |           ✓           |
+| Db2 for z/OS                  |           ✓           |
+| Denodo                        |                       |
+| DocumentDB                    |           ✓           |
+| DolphinDB                     |                       |
+| Dremio                        |                       |
+| DynamoDB                      |           ✓           |
+| EDB                           |           ✓           |
+| Elasticsearch                 |           ✓           |
+| Exasol                        |                       |
+| FerretDB                      |           ✓           |
+| Files - Multi Source          |           ✓           |
+| Firestore                     |           ✓           |
+| Fujitsu Enterprise Postgres   |           ✓           |
+| GBase 8s                      |                       |
+| GaussDB                       |           ✓           |
+| Gemfire XD                    |                       |
+| Google AlloyDB                |           ✓           |
+| Google BigQuery               |           ✓           |
+| Google Cloud Bigtable         |           ✓           |
+| Google Cloud Spanner          |           ✓           |
+| Greengage                     |           ✓           |
+| Greenplum                     |           ✓           |
+| H2 Embedded V.2               |           ✓           |
+| H2 Server                     |           ✓           |
+| H2GIS Embedded                |                       |
+| H2GIS Server                  |                       |
+| HANA                          |           ✓           |
+| HSQL Server                   |           ✓           |
+| InfluxDB                      |           ✓           |
+| InfluxDB 2                    |           ✓           |
+| InfluxDB 3                    |                       |
+| Informix                      |           ✓           |
+| Ingres                        |           ✓           |
+| InterSystems IRIS             |           ✓           |
+| JDBCX                         |                       |
+| Jennifer                      |                       |
+| JSON                          |           ✓           |
+| Kafka (ksqlDB)                |           ✓           |
+| Keyspaces                     |           ✓           |
+| Kingbase                      |                       |
+| Machbase                      |                       |
+| Materialize                   |           ✓           |
+| MaxDB                         |           ✓           |
+| Mimer SQL                     |                       |
+| MonetDB                       |                       |
+| MongoDB                       |           ✓           |
+| MySQL 5 (Legacy)              |                       |
+| NDB Cluster                   |                       |
+| Neo4j                         |                       |
+| NetSuite                      |           ✓           |
+| Neptune                       |                       |
+| Netezza                       |           ✓           |
+| NuoDB                         |                       |
+| OceanBase                     |                       |
+| Ocient                        |                       |
+| OmniSci (formerly MapD)       |                       |
+| Open Distro Elasticsearch     |                       |
+| OpenEdge                      |                       |
+| OpenSearch                    |           ✓           |
+| Oracle (Legacy)               |           ✓           |
+| OrientDB                      |                       |
+| Parquet                       |           ✓           |
+| PrestoDB                      |                       |
+| PrestoSQL                     |                       |
+| Raima                         |           ✓           |
+| Redshift                      |           ✓           |
+| Redis                         |           ✓           |
+| RisingWave                    |           ✓           |
+| Salesforce                    |           ✓           |
+| Salesforce Data 360           |           ✓           |
+| Salesforce Data 360 (Legacy)  |                       |
+| ScyllaDB                      |           ✓           |
+| SingleStore                   |           ✓           |
+| SnappyData                    |                       |
+| Snowflake                     |           ✓           |
+| Solr                          |                       |
+| SQL Server (Old driver, jTDS) |                       |
+| SQLite Crypt                  |           ✓           |
+| SQream DB                     |                       |
+| StarRocks                     |                       |
+| Sybase jConnect               |           ✓           |
+| Sybase jTDS                   |           ✓           |
+| TDengine                      |                       |
+| TDengine Cloud                |                       |
+| Teiid                         |                       |
+| Teradata                      |           ✓           |
+| TiDB                          |                       |
+| TimescaleDB                   |           ✓           |
+| Timestream                    |           ✓           |
+| Valkey                        |           ✓           |
+| Vertica                       |           ✓           |
+| Virtuoso                      |                       |
+| XML                           |           ✓           |
+| XLSX                          |           ✓           |
+| Yellowbrick                   |           ✓           |
+| Yugabyte CQL                  |           ✓           |
+| YugabyteDB                    |           ✓           |
 
 
 -->
