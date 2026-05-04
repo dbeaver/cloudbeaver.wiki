@@ -27,7 +27,7 @@ in, you can start working with your databases right away.
 
 ## Database navigator
 
-After logging in, you’ll see the [Database Navigator](Database-Navigator). It’s your main workspace for accessing and
+After logging in, you’ll see the [Database Navigator](Database-Navigator). It’s your main panel for accessing and
 managing databases.
 
 ![](images/database-navigator/navigator-view.png)

@@ -89,7 +89,7 @@ Out-of-the-box CloudBeaver offers:
   - [Preferences](Local-Preferences)
   - [Accessibility](Accessibility-Guide)
   - [Keyboard Shortcuts](Shortcuts)
-  - [Search](Search-and-Replace)
+  - [Search](Find-and-Replace)
 - ## Administration
   - ### [Server configuration](Server-configuration)
     - [Web server configuration](Server-configuration-administration)

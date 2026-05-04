@@ -9,7 +9,7 @@
 <!-- END doctoc -->
 
 
-The CloudBeaver window contains a **Toolbar** and a workspace with one or more **Views** and **Editors**:
+The CloudBeaver window contains a **Toolbar** and a main area with one or more **Views** and **Editors**:
 
 ![](images/cloudbeaver-window-overview.png)
 
@@ -39,7 +39,7 @@ Server Configuration** tab.
 
 ## Views
 
-The **Views** in the workspace are designed to display data and provide navigation and may contain the following
+The **Views** in the main area are designed to display data and provide navigation and may contain the following
 buttons:
 
 - **[Database Navigator](Database-Navigator)**: Provides a tree structure view of all the databases you have access to,
@@ -55,7 +55,7 @@ from the list.
 
 ## Editors
 
-The **Editors** within the workspace are interactive windows that allow you to directly work with data and SQL queries.
+The **Editors** within the main area are interactive windows that allow you to directly work with data and SQL queries.
 
 - **[Data Editor](Data-editor)**: An interface for modifying and browsing table data.
 - **[SQL Editor](SQL-Editor)**: An interface for writing, editing, and running SQL queries.
@@ -88,6 +88,6 @@ To do this:
 
 - **Resize**: Click and drag the borderline separating the **View** from the **Editor**. This allows you to customize
   the size of the **View** pane to your preference.
-- **Maximize/Restore**: Use the maximize and restore buttons to toggle the View pane between the full workspace and its
+- **Maximize/Restore**: Use the maximize and restore buttons to toggle the View pane between full screen and its
   original size.
 - **Minimize**: Click the minimize button to collapse the **View** pane, providing more space for the **Editor** area.

@@ -100,7 +100,7 @@ nav:
         - Settings: Settings.md
       - Accessibility guide: Accessibility-Guide.md
       - Keyboard shortcuts: Shortcuts.md
-      - Search: Search-and-Replace.md
+      - Search: Find-and-Replace.md
   - Administration:
       - Server configuration:
           - Server configuration: Server-configuration.md
