@@ -2,21 +2,22 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Search support](#search-support)
+- [Where you can use search](#where-you-can-use-search)
 - [Use search](#use-search)
 <!-- END doctoc -->
 
 
-When you're working with data, search is the essential feature. It helps you move faster - whether you're editing SQL
-queries or updating values.
+Search data in CloudBeaver using the Find and Replace feature. It lets you quickly locate values, navigate results,
+and update data without manual scanning.
 
 ![](images/search-and-replace.png)
 
-## Search support
+## Where you can use search
 
-In CloudBeaver, you can use it in the following areas:
+In CloudBeaver, you can use it in:
 
 - [SQL Editor](SQL-Editor)
+- [Data Editor](Data-editor)
 - [Value panel](Value-Panel)
 - [Visual Query Builder](Visual-Query-Builder) ![](images/commercial.png)
 
@@ -40,3 +41,5 @@ In CloudBeaver, you can use it in the following areas:
     | **▼**           | Toggle replace.                             |                        |
     | **Replace**     | Replace the selected result.                |                        |
     | **Replace all** | Replace all results in the current context. |                        |
+
+> **Note**: In read-only tables, only Find is available.
