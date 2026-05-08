@@ -146,7 +146,6 @@ Out-of-the-box CloudBeaver offers:
     - [Log customization](Log-customization)
   - ### [Query manager](Query-Manager) ![](images/commercial.png)
     - [Query history](Query-History) ![](images/commercial.png)
-    - [Query manager database](How-to-access-query-history-database) ![](images/commercial.png)
   - ### Workspace
     - [Workspace location](Workspace-Location)
     - [AWS and S3-compatible workspace configuration](Workspace-on-AWS-and-S3-Storage) ![](images/commercial.png)

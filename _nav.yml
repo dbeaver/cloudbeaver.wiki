@@ -1,6 +1,6 @@
 nav:
   - Getting started:
-      - How to use CloudBeaver: index.md
+      - Guides & Tutorials: index.md
       - First steps: Getting-started.md
       - Application window overview: CloudBeaver-overview.md
       - Basic operations: Basic-operations.md
@@ -166,7 +166,6 @@ nav:
       - Query manager:
           - Query manager: Query-Manager.md
           - Query history: Query-History.md
-          - Query manager database: How-to-access-query-history-database.md
       - Workspace:
         - Workspace location: Workspace-Location.md
         - AWS and S3-compatible workspace configuration: Workspace-on-AWS-and-S3-Storage.md

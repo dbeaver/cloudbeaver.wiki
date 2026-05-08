@@ -45,7 +45,7 @@ The Audit logging panel includes standard table controls. Use them to search rec
 Audit logs can be accessed from the following sources:
 
 - **Database** - logs are stored in the `QM_API_CALL_LOG` table of the internal query manager database. For details,
-  see [How to access the query manager database](How-to-access-query-history-database).
+  see [Server database](Server-Database).
 - **Browser** - open:
   `http://<your-host>:<your-port>/api/apiCallLog?from=2025-06-26T20:00:00&to=2025-06-26T23:59:59`
 

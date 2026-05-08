@@ -25,6 +25,7 @@ CloudBeaver supports the following internal databases:
 > 
 > If you have previously used the H2 database and are transitioning to new Docker Compose setup, an [automatic
 > migration](#automated-migration-from-h2-to-postgresql) to PostgreSQL will be triggered.
+
 ## Accessing the database
 
 1. Identify database connection parameters used by the server

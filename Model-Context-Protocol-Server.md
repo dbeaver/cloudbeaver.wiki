@@ -8,7 +8,7 @@
 - [Configure an MCP client](#configure-an-mcp-client)
 <!-- END doctoc -->
 
-CloudBeaver can run as a Model Context Protocol (MCP) server. This allows external AI clients execute database
+CloudBeaver can run as a Model Context Protocol (MCP) server. This allows external AI clients to execute database
 operations through CloudBeaver.
 
 > **What is MCP**
@@ -40,46 +40,58 @@ To activate the MCP server:
     - the generated **MCP Endpoint** for the selected connection
     - ready-to-copy `mcp.json` examples for supported MCP clients
 
-    > **Example**:
-    > 
-    > ```json
-    > {
-    >   "mcpServers": {
-    >     "dbeaver": {
-    >       "type": "http",
-    >       "url": "https://server-example.com/api/mcp/projects/General/datasources/postgres-jdbc-19b9378f1f8-60bb24cfcd2979a7",
-    >       "headers": {
-    >         "Authorization": "Bearer ${token}"
-    >       }
-    >     }
-    >   }
-    > }
-    > ```
+        > **Example**:
+        > 
+        > ```json
+        > {
+        >   "mcpServers": {
+        >     "dbeaver": {
+        >       "type": "http",
+        >       "url": "https://server-example.com/api/mcp/projects/General/datasources/postgres-jdbc-19b9378f1f8-60bb24cfcd2979a7",
+        >       "headers": {
+        >         "X-API-Key": "${token}"
+        >       }
+        >     }
+        >   }
+        > }
+        > ```
 
-    <div></div>
+        <div></div>
 
-    > **Important**: The MCP endpoint is connection-specific. Each connection has its own endpoint and must be configured
-    separately in the client.
+        > **Important**: The MCP endpoint is connection-specific. Each connection has its own endpoint and must be configured
+        separately in the client.
 
-5. [Generate an API access token](Generate-API-access-token#how-to-generate-api-token) and replace `${token}` with the generated token.
+    - the **Use OAuth authentication instead of API key** option
+
+        By default, snippets use API token authentication. To use OAuth, select **Use OAuth authentication instead of API key**.
+        The generated snippets are updated automatically.
+
+        > **Note**: OAuth support depends on the MCP client. If your client doesn’t support OAuth for MCP servers, use API
+        > token authentication instead.
+
+5. If you use API token authentication, [generate an API access token](Generate-API-access-token#how-to-generate-api-token)
+   and replace `${token}` with the generated token.
 
 ## Configure an MCP client
 
 After you enable MCP for a connection, use the generated configuration snippet to register the server in your MCP
 client.
 
+The snippet depends on the selected authentication method:
+
+- with API token authentication, the snippet includes the endpoint and token header
+- with OAuth authentication, the client handles authentication through the OAuth flow
+
 Client configuration is performed entirely on the client side. Refer to your client’s documentation for instructions on
 adding an MCP server.
 
-CloudBeaver works with any MCP-compatible client. Configuration snippets are generated automatically for the
-following clients:
-
-| Client          | Reference                                                                                     |
-|-----------------|-----------------------------------------------------------------------------------------------|
-| **VS Code**     | [VS Code documentation](https://code.visualstudio.com/docs/copilot/customization/mcp-servers) |
-| **Cursor**      | [Cursor documentation](https://cursor.com/docs/context/mcp#installing-mcp-servers)            |
-| **Claude code** | [Claude code documentation](https://code.claude.com/docs/en/mcp)                              |
-| **ZED**         | [ZED documentation](https://zed.dev/docs/ai/mcp)                                              |
+| Client             | Reference                                                                                           |
+|--------------------|-----------------------------------------------------------------------------------------------------|
+| **Cursor**         | [Cursor documentation](https://cursor.com/docs/context/mcp#installing-mcp-servers)                  |
+| **VS Code**        | [VS Code documentation](https://code.visualstudio.com/docs/copilot/customization/mcp-servers)       |
+| **Claude code**    | [Claude code documentation](https://code.claude.com/docs/en/mcp)                                    |
+| **Claude Desktop** | [Claude Desktop documentation](https://modelcontextprotocol.io/docs/develop/connect-remote-servers) |
+| **ZED**            | [ZED documentation](https://zed.dev/docs/ai/mcp)                                                    |
 
 > **Tip**: For other MCP clients, use the generated endpoint URL and adapt the configuration according to the client’s
 > documentation.

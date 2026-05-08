@@ -20,7 +20,9 @@ and policy settings.
 > the [official LDAP documentation](https://ldap.com/).
 
 ## Configuration steps
-
+> **Note**: UI-based LDAP configuration is available only in Enterprise Edition and AWS Edition. For Community Edition
+> setup,
+> see [Configuration steps for CloudBeaver Community Edition](#configuration-steps-for-cloudbeaver-community-edition).
 ### Step 1: Enabling LDAP Authentication
 
 1. As an administrator, go to **Settings -> Server Configuration**.

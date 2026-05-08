@@ -37,4 +37,4 @@ To prevent users from viewing logs:
 3. Save your changes.
 
 > When this option is enabled, the **Log viewer** tab is hidden for all users, including administrators.  
-> Administrators can still access logs through other ways - on the server, in audit logs, or in the [Query Manager database](How-to-access-query-history-database).
+> Administrators can still access logs through other ways - on the server, in audit logs, or in the [Server database](Server-Database).

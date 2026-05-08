@@ -30,7 +30,7 @@ The following table describes each field in the **Query History**:
 | **Catalog**    | Represents the database catalog being accessed during the query.                                  |
 
 > **Tip**: You can access the internal database with all queries from **Query History**. For more details,
-> see [How to access query history database](How-to-access-query-history-database).
+> see [Server database](Server-Database).
 
 ## Capabilities
 
