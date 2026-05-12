@@ -83,11 +83,11 @@ renewal.
 Multi-server subscriptions use **named user licensing**. The complete user list is maintained on [dbeaver.com](https://dbeaver.com) in the
 License Manager, and this list applies to all servers that use the same license key.
 
-You manage the list on dbeaver.com: add or remove users, assign license managers, or import users from CSV.
+You manage the list on dbeaver.com: add or remove users, [assign license managers](License-Management-in-the-User-Portal#license-manager), or [import users from CSV](License-Management-in-the-User-Portal#import-users-from-csv).
 
 Users can also join the system in several ways:
 
-- via License Manager. [Learn more](How-to-Reassign-License#manage-group-licenses)
+- via License Manager. [Learn more](License-Management-in-the-User-Portal#manage-users)
 - via the CloudBeaver UI. [Learn more](Users) 
 - via SSO login (users are created automatically if seats are available). [Learn more](Single-Sign-On) 
 - via AWS IAM (users are created automatically if seats are available). [Learn more](AWS-IAM)

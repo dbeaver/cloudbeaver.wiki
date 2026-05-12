@@ -4,6 +4,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [General properties](#general-properties)
+  - [File partitioning](#file-partitioning)
 - [CSV driver properties](#csv-driver-properties)
 - [XLSX driver properties](#xlsx-driver-properties)
 - [JSON driver properties](#json-driver-properties)
@@ -17,16 +18,50 @@ and processed.
 
 ## General properties
 
-| Property                    | Description                                                        | Default value |
-|-----------------------------|--------------------------------------------------------------------|---------------|
-| `defaultSchema`             | Default schema name.                                               | `default`     |
-| `firstRow`                  | First row to read. Row numbering starts at 1.                      | `1`           |
-| `rowCount`                  | Maximum number of rows to read. `-1` means no limit.               | `-1`          |
-| `scanSubfolders`            | Scan subfolders for data files.                                    | `true`        |
-| `subfolderNameSeparator`    | Defines the separator used in subfolder names within schema names. | `__`          |
-| `internalDbBatchSize`       | Internal database batch size.                                      | `1000`        |
-| `internalDbTransactionSize` | A number of batches in a single transaction.                       | `10`          |
-| `useInternalDb`             | Use internal database for complex queries.                         | `true`        |
+| Property                    | Description                                                                                   | Default value  |
+|-----------------------------|-----------------------------------------------------------------------------------------------|----------------|
+| `defaultSchema`             | Default schema name.                                                                          | `default`      |
+| `firstRow`                  | First row to read. Row numbering starts at 1.                                                 | `1`            |
+| `rowCount`                  | Maximum number of rows to read. `-1` means no limit.                                          | `-1`           |
+| `scanSubfolders`            | Scan subfolders for data files.                                                               | `true`         |
+| `subfolderNameSeparator`    | Defines the separator used in subfolder names within schema names.                            | `__`           |
+| `internalDbBatchSize`       | Internal database batch size.                                                                 | `1000`         |
+| `internalDbTransactionSize` | A number of batches in a single transaction.                                                  | `10`           |
+| `useInternalDb`             | Use internal database for complex queries.                                                    | `true`         |
+| `partitioningStrategy`      | Defines how files are grouped into tables. Available values: `none`, `folder`, and `pattern`. | `none`         |
+| `partitioningRegex`         | Regular expression used with `pattern` to extract the logical table name from file names.     | `^(.+)[_-].*$` |
+
+### File partitioning
+
+Use `partitioningStrategy` to group multiple files of the same format into one logical table.
+
+A logical table is a table shown by the driver in CloudBeaver. It can represent one file or a group of files, depending on
+the partitioning strategy. The source files aren’t physically merged. The driver reads matching files together and
+displays them as one table.
+
+Available values:
+
+- `none`: Each file is a separate table.
+- `folder`: Files in the same folder are grouped into one table.
+- `pattern`: Files are grouped into separate logical tables by the table name extracted from file names.
+
+Use `partitioningRegex` with `pattern` to extract the logical table name. The first capture group defines the table
+name. For each extracted name, the driver creates a separate logical table and reads matching files into that table.
+Files with different extracted names are shown as separate tables.
+
+> **Example**:
+>
+> With the default regex `^(.+)[_-].*$`:
+>
+> | Files                                  | Logical table |
+> |----------------------------------------|---------------|
+> | `data_01.csv`, `data_02.csv`           | `data`        |
+> | `events-2023.json`, `events-2024.json` | `events`      |
+
+<div></div>
+
+> **Note**: Files with different formats aren’t combined into the same table. For example, `data_01.csv` and
+> `data_02.parquet` aren’t grouped together, even if the regex returns the same logical table name.
 
 ## CSV driver properties
 

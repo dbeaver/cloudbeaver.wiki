@@ -209,7 +209,7 @@ nav:
   - Licenses:
     - Import license: How-to-Import-License.md
     - Update license: How-to-Update-License.md
-    - Reassign license: How-to-Reassign-License.md
+    - License management in the user portal: License-Management-in-the-User-Portal.md
     - License types:
       - License types: Differences-between-license-types.md
       - Multi server license: Multi-server-license.md

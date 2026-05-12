@@ -191,7 +191,7 @@ Out-of-the-box CloudBeaver offers:
 - ## Licenses
   - [Import license](How-to-Import-License)
   - [Update license](How-to-Update-License) ![](images/commercial.png)
-  - [Reassign license](How-to-Reassign-License) ![](images/commercial.png)
+  - [License management in the user portal](License-Management-in-the-User-Portal)
   - ### License types:
     - [License types](Differences-between-license-types) ![](images/commercial.png)
     - [Multi server license](Multi-server-license) ![](images/commercial.png)

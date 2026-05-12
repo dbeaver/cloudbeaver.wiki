@@ -19,9 +19,11 @@ To start using commercial versions of CloudBeaver you can:
 - request a [Trial license](https://dbeaver.com/trial/) for 2 weeks
 - request an [Academic license](https://dbeaver.com/academic-license/) if you are a student or a teacher
 
-> You will receive a license text by email, and it will also be available in your personal account on our [website](https://dbeaver.com/). 
+> You will receive a license text by email, and it will also be available in your personal account on our [website](https://dbeaver.com/).
 > The license text contains your License ID (for example, `DB-841MRZHY-ZH54`), start date, and the license owner's name
 > and company.
+
+*For information on managing your license in the personal account, see [License management in the user portal](License-Management-in-the-User-Portal).*
 
 ## Import from email
 

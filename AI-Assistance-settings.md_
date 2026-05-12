@@ -30,15 +30,6 @@ To activate the AI features in CloudBeaver:
 
     ![](images/ai/transfer-information-to-ai-vendor.png)
 
-### Send only relevant objects to AI
-<!-- version 25.3 -->
-
-This option enables Retrieval-Augmented Generation behavior (RAG). When it’s on, CloudBeaver looks at your request and sends only
-the tables, columns, or other objects that are actually needed for the answer. This keeps responses faster, reduces
-token usage, and helps the assistant build replies based on real, relevant data instead of your full schema.
-
-> **Note**: RAG works only with the [OpenAI](AI-integration-with-OpenAI), [Azure OpenAI](AI-integration-with-Azure-OpenAI) and [GitHub Copilot](AI-integration-with-GitHub-Copilot) providers, and only when the [server database](Server-Database) is PostgreSQL.
-
 ### Language
 
 Select the default language for AI responses. The assistant uses this language when generating explanations, SQL
@@ -56,5 +47,5 @@ To configure the language:
 To disable AI Assistant features:
 
 1. Navigate to **Settings -> Administration -> Server Configuration -> Services section**
-2. Deselect **AI option**
+2. Deselect **AI Integration** option
 3. Save changes
