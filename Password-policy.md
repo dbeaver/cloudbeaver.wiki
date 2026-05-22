@@ -74,7 +74,7 @@ meet the specified requirements.
 CloudBeaver supports two types of brute force protection:
 
 - **Login brute force protection** - limits failed login attempts to the CloudBeaver
-- **Connection brute force protection** ![](images/commercial.png) - limits failed database connection attempts through CloudBeaver
+- **Connection brute force protection** ![](images/commercial.png 'Available only in PRO') - limits failed database connection attempts through CloudBeaver
 
 These policies help prevent unauthorized access by temporarily blocking logins or database connections after repeated failures.
 

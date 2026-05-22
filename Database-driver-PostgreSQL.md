@@ -6,6 +6,7 @@
   - [Main](#main)
     - [Connection](#connection)
     - [Authentication](#authentication)
+    - [Default connection view](#default-connection-view)
     - [Role](#role)
     - [Database list](#database-list)
     - [SQL](#sql)
@@ -43,7 +44,7 @@ The connection dialog is organized into tabs. Here's what each one covers:
 | **SSH tunnel**           | SSH tunnel configuration.                                                                   |
 | **SSL**                  | SSL certificate and encryption settings.                                                    |
 | **Access**               | User and team access control for this connection.                                           |
-| **AI** ![](images/commercial.png) | AI assistant and MCP server settings.                                                       |
+| **AI** ![](images/commercial.png 'Available only in PRO') | AI assistant and MCP server settings.                                                       |
 
 ### Main
 
@@ -64,8 +65,20 @@ The connection dialog is organized into tabs. Here's what each one covers:
 
 | Field                  | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 |------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Authentication**     | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Username/password](Authentication-Database-Native)<br> - [PgPass](Authentication-PostgreSQL-Pgpass)<br> - [PostgreSQL Kerberos](Kerberos-Authentication) ![](images/commercial.png)<br> - [AWS RDS IAM](AWS-IAM) ![](images/commercial.png)<br> - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) ![](images/commercial.png) |
+| **Authentication**     | Choose the type of authentication you want to use for the connection. For detailed guides on authentication types, please refer to the following articles:<br><br> - [Username/password](Authentication-Database-Native)<br> - [PgPass](Authentication-PostgreSQL-Pgpass)<br> - [PostgreSQL Kerberos](Kerberos-Authentication) ![](images/commercial.png 'Available only in PRO')<br> - [AWS RDS IAM](AWS-IAM) ![](images/commercial.png 'Available only in PRO')<br> - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) ![](images/commercial.png 'Available only in PRO') |
 | **Save credentials**   | Saves credentials so all users with access to this connection can use them without entering them manually. [Learn more](Create-Connection#credential-saving-options)                                                                                                                                                                                                                                                                                                                        |
+
+#### Default connection view
+
+> **Note**: This section is available only for shared connections. For details,
+> see [Connection name and description](#connection-name-and-description).
+
+| Option                  | Description                                                            |
+|-------------------------|------------------------------------------------------------------------|
+| **Simple / Advanced**   | Sets the default view for this connection in the database navigator.   |
+| **Show system objects** | Shows system objects in the database navigator.                        |
+
+> For more details on connection view, see [Simple and Advanced View](Simple-and-Advanced-View)
 
 <!-- PRO versions: [EE, AWS] start -->
 <!--
@@ -76,7 +89,7 @@ The connection dialog is organized into tabs. Here's what each one covers:
 CloudBeaver supports various cloud-based secret providers to retrieve database credentials. 
 
 > **Note**: This tab is only available if **Enable Secret Management** is enabled in **Settings -> Administration ->
-Server Configuration**. For detailed setup instructions, see [Secret Providers](Secret-Providers).
+Server Configuration**. [Learn more](Configure-Secret-Providers)
 
 
 -->
@@ -118,10 +131,11 @@ Server Configuration**. For detailed setup instructions, see [Secret Providers](
 
 #### Connection name and description
 
-| Field               | Description                                                         |
-|---------------------|---------------------------------------------------------------------|
-| **Connection name** | Assign a specific name to the connection for easier identification. |
-| **Description**     | Add descriptions for your connection for better understanding.      |
+| Field               | Description                                                                                                            |
+|---------------------|------------------------------------------------------------------------------------------------------------------------|
+| **Connection name** | Assign a specific name to the connection for easier identification.                                                    |
+| **Project**         | Choose where to store the connection:<br><br>- Private - only you can access it<br>- Shared - available to other users |
+| **Description**     | Add descriptions for your connection for better understanding.                                                         |
 
 ### Driver properties
 

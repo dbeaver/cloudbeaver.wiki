@@ -35,7 +35,7 @@ To create a new team, follow these steps:
 | **Team Name**                    | The name of the team.                                 |                                                                                           |
 | **Description**                  | A brief description of the team and its purpose.      |                                                                                           |
 | **Permissions**                  | Access level for team members                         | **Admin Full Access** grants full access to CloudBeaver settings                          |
-| **Parameters** ![](images/commercial.png) | For group mapping and other metadata, e.g. AWS roles  | See [Integration with identity providers](#auto-mapping-of-users-from-identity-providers) |
+| **Parameters** ![](images/commercial.png 'Available only in PRO') | For group mapping and other metadata, e.g. AWS roles  | See [Integration with identity providers](#auto-mapping-of-users-from-identity-providers) |
 
 > **Note**: The **Parameters** section is available only after you configure at least one [identity provider](Authentication-methods).
 

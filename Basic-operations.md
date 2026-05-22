@@ -52,7 +52,7 @@ The Object Editor has three tabs to organize your work:
 |-------------------------------|------------------------------------------------------------------|-------------------------------------------|
 | **Properties**                | View and edit the properties of the database object.             | [Properties Editor](Properties-Editor) |
 | **Data**                      | Open the Data Editor to manage table and view data.              | [Data Editor](Data-editor)             |
-| **Diagram** ![](images/commercial.png) | Visualize table relationships with Entity-Relationship Diagrams. | [Diagrams](Entity-Diagrams)            |
+| **Diagram** ![](images/commercial.png 'Available only in PRO') | Visualize table relationships with Entity-Relationship Diagrams. | [Diagrams](Entity-Diagrams)            |
 
 ## Basic operations
 

@@ -16,8 +16,8 @@ the [Data Editor](Data-editor).
 CloudBeaver supports the following formats for data import:
 
 - **CSV**
-- **XML** ![](images/commercial.png)
-- **XLSX** ![](images/commercial.png)
+- **XML** ![](images/commercial.png 'Available only in PRO')
+- **XLSX** ![](images/commercial.png 'Available only in PRO')
 
 > **Note**: The Community Edition supports only `CSV` files.
 ## Steps to import data

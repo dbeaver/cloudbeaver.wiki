@@ -9,6 +9,7 @@
   - [Credential saving options](#credential-saving-options)
   - [Expert settings](#expert-settings)
   - [Additional settings](#additional-settings)
+  - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
   - [Manage access permissions](#manage-access-permissions)
 <!-- END doctoc -->
 
@@ -123,15 +124,12 @@ When setting up a new connection, you may need to configure additional options:
 > - **SSH Key**: Assign your SSH key to `connections.configuration.handlers.ssh_tunnel.properties.keyValue`.
 > - **SSH Username**: Store your SSH username under `connections.configuration.handlers.ssh_tunnel.user`.
 
-<!-- PRO versions: [EE, AWS] start -->
-<!--
+### Secure Storage with Secret Providers
 
-### Secure Storage with Secret Providers  
+
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) edition only.
 
 CloudBeaver supports various cloud-based secret providers to retrieve database credentials securely. For detailed setup instructions, see [Secret Providers](Secret-Providers).
-
--->
-<!-- PRO versions: [EE, AWS] end -->
 
 ### Manage access permissions
 

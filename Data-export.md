@@ -34,7 +34,7 @@ CloudBeaver supports multiple output formats for data export:
 - **SQL**.
 - **TXT**.
 - **XML**.
-- **Parquet**. ![](images/commercial.png)
+- **Parquet**. ![](images/commercial.png 'Available only in PRO')
 - **XLSX**.
 - **HTML**.
 

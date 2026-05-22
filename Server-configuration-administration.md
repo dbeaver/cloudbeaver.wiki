@@ -64,9 +64,9 @@ The sections within the Server Configuration include:
 
 ### Secret Management
 
-| Setting name                                   | Description                                                                               | Additional article                            |
-|------------------------------------------------|-------------------------------------------------------------------------------------------|-----------------------------------------------|
-| **Enable Secret Management** ![](images/commercial.png) | Enables Secret Management functionality.                                                  | [Secret Management](Secret-Providers)      |
+| Setting name                                   | Description                                                                               | Additional article                                     |
+|------------------------------------------------|-------------------------------------------------------------------------------------------|--------------------------------------------------------|
+| **Enable Secret Management** ![](images/commercial.png 'Available only in PRO') | Enables Secret Management functionality.                                                  | [Secret Management](Configure-Secret-Providers)     |
 
 ## Authentication settings
 

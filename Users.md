@@ -22,7 +22,7 @@ There are two types of users:
 
 - **Local users**: Created by the Administrator.
 - **AWS and Federated users**: These users are managed externally through AWS or federated identity providers and are
-  authorized to access the system via Single Sign-On (SSO). ![](images/commercial.png)
+  authorized to access the system via Single Sign-On (SSO). ![](images/commercial.png 'Available only in PRO')
 > For more information on Identity providers, see [Authentication methods](Authentication-methods).
 
 ### Local users
@@ -44,8 +44,8 @@ To create a new local user, follow these steps:
     | **User Team**                                    | (Optional) Assign the user to one or more teams. | A team defines the permissions a user has within the system. For more information on teams, see [Teams](Teams).  |
     | **First Name**                                   | (Optional) Provide the user's first name.        |                                                                                                                                                                                            |
     | **Last Name**                                    | (Optional) Provide the user's last name.         |                                                                                                                                                                                            |
-    | **AWS Role ARN** ![](images/commercial.png)               | (Optional) Enter the AWS Role ARN.               | For more information about AWS roles, see [AWS Settings](AWS-Settings).                                                                                                                 |
-    | **Microsoft Entra ID User ID** ![](images/commercial.png) | (Optional) Enter the Microsoft Entra ID.         | For more information, see [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication).                                                                                      |
+    | **AWS Role ARN** ![](images/commercial.png 'Available only in PRO')               | (Optional) Enter the AWS Role ARN.               | For more information about AWS roles, see [AWS Settings](AWS-Settings).                                                                                                                 |
+    | **Microsoft Entra ID User ID** ![](images/commercial.png 'Available only in PRO') | (Optional) Enter the Microsoft Entra ID.         | For more information, see [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication).                                                                                      |
 
 4. To complete the process, click on the **Create** button. Once created, the user can be authenticated using local authentication methods. The user's permissions will be determined by their assigned profile.
 

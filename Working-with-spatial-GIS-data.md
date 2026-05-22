@@ -17,24 +17,24 @@ understanding of spatial data, you can refer to this [detailed explanation](http
 CloudBeaver's support of spatial data covers the following databases:
 
 - PostgreSQL (PostGIS)
-- Greenplum ![](images/commercial.png)
-- CockroachDB ![](images/commercial.png)
+- Greenplum ![](images/commercial.png 'Available only in PRO')
+- CockroachDB ![](images/commercial.png 'Available only in PRO')
 - Clickhouse
-- Databricks ![](images/commercial.png)
+- Databricks ![](images/commercial.png 'Available only in PRO')
 - MySQL
 - MariaDB
 - SQLite (GeoPackage)
-- H2GIS ![](images/commercial.png)
-- SAP HANA ![](images/commercial.png)
+- H2GIS ![](images/commercial.png 'Available only in PRO')
+- SAP HANA ![](images/commercial.png 'Available only in PRO')
 - DuckDB
-- Redshift ![](images/commercial.png)
-- Exasol ![](images/commercial.png)
-- Altibase ![](images/commercial.png)
-- BigQuery ![](images/commercial.png)
-- Oracle ![](images/commercial.png)
-- SQL Server ![](images/commercial.png)
-- Snowflake ![](images/commercial.png)
-- AlloyDB ![](images/commercial.png)
+- Redshift ![](images/commercial.png 'Available only in PRO')
+- Exasol ![](images/commercial.png 'Available only in PRO')
+- Altibase ![](images/commercial.png 'Available only in PRO')
+- BigQuery ![](images/commercial.png 'Available only in PRO')
+- Oracle ![](images/commercial.png 'Available only in PRO')
+- SQL Server ![](images/commercial.png 'Available only in PRO')
+- Snowflake ![](images/commercial.png 'Available only in PRO')
+- AlloyDB ![](images/commercial.png 'Available only in PRO')
 
 ## Spatial data viewer
 

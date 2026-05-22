@@ -14,10 +14,10 @@
 
 CloudBeaver supports the following internal databases: 
 
-- PostgreSQL (default) ![](images/commercial.png)
-- MariaDB ![](images/commercial.png)
-- Oracle ![](images/commercial.png)
-- SQL Server ![](images/commercial.png)
+- PostgreSQL (default) ![](images/commercial.png 'Available only in PRO')
+- MariaDB ![](images/commercial.png 'Available only in PRO')
+- Oracle ![](images/commercial.png 'Available only in PRO')
+- SQL Server ![](images/commercial.png 'Available only in PRO')
 - H2
 
 > Starting with version `24.2.0`, PostgreSQL becomes the default database in the Docker Compose configurations we provide

@@ -44,8 +44,8 @@ The left sidebar contains the following tabs:
 | Button                                                        | Name                        | Description                                             |
 |---------------------------------------------------------------|-----------------------------|---------------------------------------------------------|
 | ![](images/data_editor/buttons/left_sidebar/table-button.png) | **Table**                   | Switches to the grid view of data.                      |
-| ![](images/data_editor/buttons/left_sidebar/chart-button.png) | **Chart** ![](images/commercial.png) | Switches to the [Chart view](Managing-Charts).       |
-| ![](images/data_editor/buttons/left_sidebar/json-button.png)  | **JSON** ![](images/commercial.png)  | Switches to the [JSON view](JSON-and-Document-View). |
+| ![](images/data_editor/buttons/left_sidebar/chart-button.png) | **Chart** ![](images/commercial.png 'Available only in PRO') | Switches to the [Chart view](Managing-Charts).       |
+| ![](images/data_editor/buttons/left_sidebar/json-button.png)  | **JSON** ![](images/commercial.png 'Available only in PRO')  | Switches to the [JSON view](JSON-and-Document-View). |
 
 ## Right sidebar
 
@@ -56,7 +56,7 @@ The right sidebar contains the following tabs:
 | ![](images/data_editor/buttons/right_sidebar/value-panel-button.png)    | **Value**                              | Opens [Value panel](Value-Panel).                                                                                                            |
 | ![](images/data_editor/buttons/right_sidebar/grouping-button.png)       | **Grouping**                           | Opens [Grouping panel](Grouping-Panel) window tools.                                                                                         |
 | ![](images/data_editor/buttons/right_sidebar/result-details-button.png) | **Result Details**                     | Opens the [Result Details panel](Result-Details-Panel). The **Result Details** panel is compatible with specific databases such as BigQuery. |
-| ![](images/data_editor/buttons/right_sidebar/sub-collection-button.png) | **Sub Collections** ![](images/commercial.png)  | Enables a hierarchical structure for data organization with specific databases such as Firestore.                                               |
+| ![](images/data_editor/buttons/right_sidebar/sub-collection-button.png) | **Sub Collections** ![](images/commercial.png 'Available only in PRO')  | Enables a hierarchical structure for data organization with specific databases such as Firestore.                                               |
 
 > **Tip**: For more details on working with GIS data in right sidebar, see [Spatial data](Working-with-spatial-GIS-data)
 

@@ -19,7 +19,7 @@ In CloudBeaver, you can use it in:
 - [SQL Editor](SQL-Editor)
 - [Data Editor](Data-editor)
 - [Value panel](Value-Panel)
-- [Visual Query Builder](Visual-Query-Builder) ![](images/commercial.png)
+- [Visual Query Builder](Visual-Query-Builder) ![](images/commercial.png 'Available only in PRO')
 
 ## Use search
 

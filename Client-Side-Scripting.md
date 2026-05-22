@@ -16,4 +16,4 @@ CloudBeaver supports the following commands:
 
 | Command                         | Database | Description                                                                                                                                                                                                 |
 |---------------------------------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `@ai message` ![](images/commercial.png) | All      | Sends a natural-language message to the AI assistant. The AI processes the message and generates an appropriate SQL query or action based on your input. For more details, see [AI command](AI-command). |
+| `@ai message` ![](images/commercial.png 'Available only in PRO') | All      | Sends a natural-language message to the AI assistant. The AI processes the message and generates an appropriate SQL query or action based on your input. For more details, see [AI command](AI-command). |

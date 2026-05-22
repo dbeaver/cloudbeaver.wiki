@@ -22,6 +22,9 @@ nav:
       - PostgreSQL:
         - PostgreSQL: Database-driver-PostgreSQL.md
         - PgPass authentication: Authentication-PostgreSQL-Pgpass.md
+      - Snowflake:
+        - Snowflake: Database-driver-Snowflake.md
+        - Snowflake OAuth authentication: Authentication-Snowflake.md
       - File drivers:
           - Multi Source: Database-driver-Files-MultiSource.md
           - CSV: Database-driver-CSV.md
@@ -154,7 +157,11 @@ nav:
         - Proxy configuration: Proxy-Configuration.md
         - WebSockets: WebSockets.md
         - Multiple Server URLs: Multiple-Server-URLs.md
-        - Secret management: Secret-Providers.md
+        - Secret management:
+          - Secret providers: Secret-Providers.md
+          - Secret requirements: Secret-Requirements.md
+          - Configure secret providers: Configure-Secret-Providers.md
+          - Secret provider setup example: Secret-Provider-Setup-Example.md
         - Pre-configured database connections:
           - Pre-configured database connections: Configuring-server-datasources.md
           - Pre-configured permissions for connections: Pre-configured-permissions-for-connections.md
