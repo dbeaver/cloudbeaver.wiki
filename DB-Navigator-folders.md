@@ -2,71 +2,50 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Managing connections and folders](#managing-connections-and-folders)
-  - [Folder creation](#folder-creation)
-  - [Adding connections to folders](#adding-connections-to-folders)
-  - [Moving connections](#moving-connections)
-  - [Creating and managing subfolders](#creating-and-managing-subfolders)
-  - [Renaming a folder](#renaming-a-folder)
-  - [Deleting a folder](#deleting-a-folder)
-  - [Refreshing folder content](#refreshing-folder-content)
+- [Add folder](#add-folder)
+- [Add connection to folders](#add-connection-to-folders)
+- [Move connection](#move-connection)
+- [Rename a folder](#rename-a-folder)
+- [Delete a folder](#delete-a-folder)
 <!-- END doctoc -->
 
 
-Users can conveniently group and store connections using folders in the Database Navigator. Folders can be created
-by any logged-in user in the Private project, and by administrators in the Shared project.
+You can group and store connections using folders in the Database Navigator. Any logged-in user can create folders in
+the Private project. Administrators can create them in the Shared project.
 
-## Managing connections and folders
+## Add folder
 
-### Folder creation
+1. Click **New folder** (![](images/database-navigator/navigator_toolbar/new-folder.png)) on
+   the [Navigator toolbar](DB-Navigator-toolbar), or right-click in the Database Navigator and select **Create ->
+   Folder**.
 
-To create a folder in the Database Navigator, follow these steps:
+    > **Tip**: If the option to enable private connections is activated in
+    > the [settings](Server-configuration-administration), you can select whether folders are shared or private during
+    > creation. To create a folder in the Shared project, select the Shared project in the Database Navigator first, then
+    > click **New folder**.
 
-1. Press the **New folder** button (![](images/database-navigator/navigator_toolbar/new-folder.png)) on the [Navigator toolbar](DB-Navigator-toolbar).
-
-2. Enter a folder name in the popup dialog box and press the **Create** button.
-
-    > **Note**: Folder names may not contain the following symbols `?`, `U`, `[`, `^`, `/`, `:`, `'`, `"`, `\`, `<`,
-    > `>`, `|`, `?`, `]`, `+`,`*` and cannot start with a `.`. Each folder name must be unique within the project.
-    > If a user attempts to use unsupported characters or a non-unique name, an error message will prompt a name change.
+2. Enter a folder name and click **Create**.
 
     ![](images/database-navigator/navigator_folders/new_folder_name.png)
-   
-    > **Tip**: If the option to enable private connections is activated in
-    the [settings](Server-configuration-administration), you can select whether folders are shared or private during
-    creation.
 
-### Adding connections to folders
+## Add connection to folders
 
-To add a connection to a folder, drag and drop the connection into the folder. The connection will then appear in the
-Database Navigator within the folder.
+Drag and drop a connection into a folder.
 
 ![](images/database-navigator/navigator_folders/connection_in_the_folder.png)
 
-### Moving connections
+## Move connection
 
-To move a connection out of a folder, drag and drop it above the list of Navigator objects.
+Drag and drop a connection above the list of Navigator objects to move it out of a folder.
 
 ![](images/database-navigator/navigator_folders/move_connection_from_a_folder.png)
 
-### Creating and managing subfolders
+## Rename a folder
 
-To create a subfolder, drag and drop one folder into another, or click on a folder and create a new one. To move a
-subfolder, drag and drop it above the list of Navigator objects or into another folder.
+Select **Manage -> Rename** from the folder's context menu and enter the new name in the dialog.
 
-### Renaming a folder
+## Delete a folder
 
-To rename a folder, select **Rename** from the folder's context menu and change the name in the popup dialog box.
+Select **Manage -> Delete** from the folder's context menu and confirm in the dialog.
 
-![](images/database-navigator/navigator_folders/navigator_folder_context_menu.png)
-
-### Deleting a folder
-
-To delete a folder, select **Delete** from the folder context menu and confirm the action in the popup dialog box.
-
-> **Note**: Deleting a folder will only remove the folder and any subfolders. All connections will remain in the
-> Database Navigator.
-
-### Refreshing folder content
-
-To update a folder's content, select **Refresh** from the folder context menu.
+> Deleting a folder removes only the folder and its subfolders. Connections stay in the Database Navigator.

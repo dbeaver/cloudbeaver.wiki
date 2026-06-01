@@ -4,7 +4,6 @@
 #### Table of contents
 - [Object tree](#object-tree)
 - [Context menu](#context-menu)
-- [Shortcuts](#shortcuts)
 - [Configuring Database Navigator in the configuration file](#configuring-database-navigator-in-the-configuration-file)
 <!-- END doctoc -->
 
@@ -31,39 +30,30 @@ The Database Navigator displays a hierarchical tree that includes the following 
 
 ## Context menu
 
-To access the context menu for an object, hover your cursor over the object in the Database Navigator and click the
-sandwich button to the right of the object. You can also access the context menu by right-clicking on the object in the
-Database Navigator.
+Right-click an object in the Database Navigator, or hover over it and click the menu icon on the right.
 
-The table below summarizes the available context menu items for each object type within the tree. The availability of
-these items depends on the specific database and object types.
+The table below lists available actions per object type. Actions vary by database and object type.
 
-| Menu item                   | Description                                                                                                                                                                                                                  |
-|-----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Open**                    | Opens an object in a separate Document viewer.                                                                                                                                                                               |
-| **Filter**                  | Allows inclusion or exclusion of database objects based on specified criteria. You can apply masks (`%`, `_` and `*`) to define these criteria.                                                                              |
-| **SQL Editor**              | Opens a new SQL Editor for the connection. For more information, see [SQL Editor](SQL-Editor).                                                                                                                            |
-| **Connection view**         | Changes the view of the Database Navigator. For more information, see [Simple and advanced view](Simple-and-Advanced-View).                                                                                               |
-| **Connection info**         | Opens a window with information about the current connection.                                                                                                                                                                |
-| **Edit Connection**         | Opens the Connection Configuration window that allows the configuration of connection settings. For more information, see [Connection Configuration](Create-Connection#configuring-connection-settings).                  |
-| **Clone**                   | Creates a copy of the current connection with the same settings.                                                                                                                                                             |
-| **Disconnect**              | Disconnects from the database.                                                                                                                                                                                               |
-| **Disconnect all**          | Disconnects all database connections.                                                                                                                                                                                        |
-| **Session Manager**         | Opens the Session Manager, where you can view and manage active database sessions. For more details, see [Session Manager](Session-Manager).                                                                              |
-| **Delete**                  | Deletes an object. The **Delete** action is irreversible and will remove the object from both the navigator tree and the database or file system permanently.                                                                |
-| **Refresh**                 | Refreshes the object’s subnodes – mostly used for refreshing schemas.                                                                                                                                                        |
-| **Rename**                  | Opens the Rename dialog box for an object.                                                                                                                                                                                   |
-| **Generate SQL**            | Opens a submenu on which you can select the type of SQL query to generate: `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `MERGE`, DDL. Clicking one of the items (e.g., `INSERT`) generates a relevant query in a separate window. |
-| **Export**                  | Opens the Export window for table data export. For more information, see [Data Export](Data-export).                                                                                                                      |
-| **Describe object with AI** | Describe a selected table, view, or other object using AI. For more information, see [Describe database object](AI-smart-metadata-description).                                                                           |
+| Menu item                     | Description                                                                                                                                                                                                                  |
+|-------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Open**                      | Opens an object in a separate Document viewer.                                                                                                                                                                               |
+| **Filter**                    | Allows inclusion or exclusion of database objects based on specified criteria. You can apply masks (`%`, `_` and `*`) to define these criteria.                                                                              |
+| **SQL Editor**                | Opens a new SQL Editor for the connection. For more information, see [SQL Editor](SQL-Editor).                                                                                                                            |
+| **Connection view**           | Changes the view of the Database Navigator. For more information, see [Simple and advanced view](Simple-and-Advanced-View).                                                                                               |
+| **Connection info**           | Opens a window with information about the current connection.                                                                                                                                                                |
+| **Manage -> Edit Connection** | Opens the Connection Configuration window that allows the configuration of connection settings. For more information, see [Connection Configuration](Create-Connection#configuring-connection-settings).                  |
+| **Manage -> Clone**           | Creates a copy of the current connection with the same settings.                                                                                                                                                             |
+| **Disconnect**                | Disconnects from the database.                                                                                                                                                                                               |
+| **Disconnect all**            | Disconnects all database connections.                                                                                                                                                                                        |
+| **Session Manager**           | Opens the Session Manager, where you can view and manage active database sessions. For more details, see [Session Manager](Session-Manager).                                                                              |
+| **Manage -> Delete**          | Deletes an object. The **Delete** action is irreversible and will remove the object from both the navigator tree and the database or file system permanently.                                                                |
+| **Refresh**                   | Refreshes the object’s subnodes – mostly used for refreshing schemas.                                                                                                                                                        |
+| **Manage -> Rename**          | Opens the Rename dialog box for an object.                                                                                                                                                                                   |
+| **Generate SQL**              | Opens a submenu on which you can select the type of SQL query to generate: `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `MERGE`, DDL. Clicking one of the items (e.g., `INSERT`) generates a relevant query in a separate window. |
+| **Export**                    | Opens the Export window for table data export. For more information, see [Data Export](Data-export).                                                                                                                      |
+| **Describe object with AI**   | Describe a selected table, view, or other object using AI. For more information, see [Describe database object](AI-smart-metadata-description).                                                                           |
 
-## Shortcuts
-
-| Shortcut                     | Description      |
-|------------------------------|------------------|
-| <kbd>Ctrl + F</kbd>          | Enable filtering |
-| <kbd>Ctrl + Shift + ,</kbd>  | Link with editor |
-| <kbd>Ctrl + Shift + /</kbd>  | Collapse all     |
+> **Tip** You can use keyboard shortcuts to speed up your work in the Database Navigator. See the [Shortcuts](Shortcuts#database-navigator).
 
 ## Configuring Database Navigator in the configuration file
 

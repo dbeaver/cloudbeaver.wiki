@@ -2,33 +2,36 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Filter field](#filter-field)
-- [Left sidebar](#left-sidebar)
-- [Right sidebar](#right-sidebar)
-- [Bottom toolbar](#bottom-toolbar)
-- [Table status indicators](#table-status-indicators)
-- [Cell context menu](#cell-context-menu)
-- [Column description](#column-description)
-- [Data editor settings](#data-editor-settings)
+- [Data Editor interface](#data-editor-interface)
+  - [Filter field](#filter-field)
+  - [Left sidebar](#left-sidebar)
+  - [Right sidebar](#right-sidebar)
+  - [Bottom toolbar](#bottom-toolbar)
+- [Check if a table is editable](#check-if-a-table-is-editable)
+- [Sort, filter, and edit cells](#sort-filter-and-edit-cells)
+- [View column information](#view-column-information)
+- [Configure the data editor](#configure-the-data-editor)
 <!-- END doctoc -->
 
 
 The Data editor appears:
 
-* as the **Data** tab of the [Database Object Editor](Database-Object-Editor), which is only available for tables and
+- as the **Data** tab of the [Database Object Editor](Database-Object-Editor), which is only available for tables and
   views;
-* as the **Results** tab when you run a custom SQL query in [SQL Editor](SQL-Editor).
+- as the **Results** tab when you run a custom SQL query in [SQL Editor](SQL-Editor).
+
+## Data Editor interface
 
 The Data editor allows to view and edit data of a database table or view. The central part of the Data editor is the
 data grid. The editor also
 provides [filter field](#filter-field), [bottom toolbar](#bottom-toolbar), [left sidebar](#left-sidebar), [right sidebar](#right-sidebar)
-and [cell context menu](#cell-context-menu):
+and [cell context menu](#sort-filter-and-edit-cells):
 
 ![](images/data_editor/data-editor.png)
 
 > See all Data Editor [shortcuts](Shortcuts#data-editor)
 
-## Filter field
+### Filter field
 
 The top toolbar contains the following buttons:
 
@@ -37,7 +40,7 @@ The top toolbar contains the following buttons:
 | ![](images/data_editor/buttons/filters/apply-changes-button.png) | **Apply**                     | Applies filters/sorting from filter field.                                 |
 | ![](images/data_editor/buttons/filters/reset-filters-button.png) | **Reset all filters/sorting** | Removes all filters and orderings applied to the data in the filter field. |
 
-## Left sidebar
+### Left sidebar
 
 The left sidebar contains the following tabs:
 
@@ -47,7 +50,7 @@ The left sidebar contains the following tabs:
 | ![](images/data_editor/buttons/left_sidebar/chart-button.png) | **Chart** ![](images/commercial.png 'Available only in PRO') | Switches to the [Chart view](Managing-Charts).       |
 | ![](images/data_editor/buttons/left_sidebar/json-button.png)  | **JSON** ![](images/commercial.png 'Available only in PRO')  | Switches to the [JSON view](JSON-and-Document-View). |
 
-## Right sidebar
+### Right sidebar
 
 The right sidebar contains the following tabs:
 
@@ -60,7 +63,7 @@ The right sidebar contains the following tabs:
 
 > **Tip**: For more details on working with GIS data in right sidebar, see [Spatial data](Working-with-spatial-GIS-data)
 
-## Bottom toolbar
+### Bottom toolbar
 
 The bottom toolbar provides the following buttons:
 
@@ -83,7 +86,7 @@ The bottom toolbar provides the following buttons:
 > database, viewing the result of a complex query (such as a join on multiple tables), or working with a table that
 > doesn't have a primary or unique key.
 
-## Table status indicators
+## Check if a table is editable
 
 In the Data Editor grid, icons in the top left corner of a table show whether the data can be edited. They indicate
 structural or connection-level constraints that affect data modification.
@@ -94,7 +97,7 @@ structural or connection-level constraints that affect data modification.
 | ![](images/data_editor/unique-key-found.png)         | PRIMARY KEY `column_name`                                   | A unique key enables editing of the table.                                                                                |
 | ![](images/data_editor/read-only-connection.png)     | Read-only connection.                                       | A read-only connection prevents any edits.                                                                                |
 
-## Cell context menu
+## Sort, filter, and edit cells
 
 Every cell in the table has a context menu. Click the cell's context menu icon to open it. The menu includes the
 following options:
@@ -111,11 +114,14 @@ following options:
 | **Download**            | Available for `XML` and `JSON` cell data types. Downloads the cell content as a file.        |
 | **Download and Upload** | Available for `BLOB` cell data types. Allows downloading and uploading cell content.         |
 
-## Column description
+## View column information
 
 By default, CloudBeaver shows column descriptions (comments or metadata) in the data grid. If defined in the
 database, the description appears below each column name in the table header.
 
-## Data editor settings
+> **Tip**: Columns that are part of a unique key are marked with a key icon in the column header. This lets you identify key
+> columns at a glance directly in the data grid.
+
+## Configure the data editor
 
 You can configure the Data editor behavior in [Preferences](Managing-Preferences#data-editor).

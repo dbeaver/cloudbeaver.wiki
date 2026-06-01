@@ -14,16 +14,18 @@ the detailed list provided in this article below.
 
 ## Data Editor
 
-| Action                       | Shortcut for macOS             | Shortcut for Windows/Linux       |
-|------------------------------|--------------------------------|----------------------------------|
-| Revert Inline Editor changes | `ESCAPE`                       | `ESCAPE`                         |
-| Add a new Row                | `OPTION + R`                   | `ALT + R`                        |
-| Duplicate row                | `SHIFT + OPTION + R`           | `SHIFT + ALT + R`                |
-| Delete row                   | `CMD + SHIFT + ⌫`              | `CTRL + SHIFT + DELETE`          |
-| Save                         | `CMD + SHIFT + S`              | `CTRL + SHIFT + S`               |
-| Cancel                       | `CMD + .`                      | `CTRL + .`                       |
-| Undo                         | `CMD + Z`                      | `CTRL + Z`                       |
-| Redo                         | `CMD + Y` or `SHIFT + CMD + Z` | `CTRL + Y` or `SHIFT + CTRL + Z` |
+| Action                                  | Shortcut for macOS             | Shortcut for Windows/Linux       |
+|-----------------------------------------|--------------------------------|----------------------------------|
+| Open context menu for the selected cell | `CMD + /`                      | `CTRL + /`                       |
+| Revert Inline Editor changes            | `ESCAPE`                       | `ESCAPE`                         |
+| Add a new row                           | `OPTION + R`                   | `ALT + R`                        |
+| Duplicate row                           | `SHIFT + OPTION + R`           | `SHIFT + ALT + R`                |
+| Delete row                              | `CMD + SHIFT + ⌫`              | `CTRL + SHIFT + DELETE`          |
+| Find                                    | `CMD + F`                      | `CTRL + F`                       |
+| Save                                    | `CMD + SHIFT + S`              | `CTRL + SHIFT + S`               |
+| Cancel                                  | `CMD + .`                      | `CTRL + .`                       |
+| Undo                                    | `CMD + Z`                      | `CTRL + Z`                       |
+| Redo                                    | `CMD + Y` or `SHIFT + CMD + Z` | `CTRL + Y` or `SHIFT + CTRL + Z` |
 
 ## SQL Editor
 

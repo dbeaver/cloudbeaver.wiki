@@ -16,7 +16,8 @@
 <!-- END doctoc -->
 
 The default grid view of query results may look unremarkable. Use CloudBeaver's Charts feature to quickly explore
-patterns and trends without exporting data. You can visualize data in **Bar**, **Line**, **Pie**, or **Area** formats.
+patterns and trends without exporting data. You can visualize data in **Column**, **Bar**, **Line**,
+**Pie**, or **Area** formats.
 
 ## Creating Charts in the SQL Editor
 
@@ -99,7 +100,7 @@ You can also set the following chart options:
 
 | **Setting**              | **Description**                                                                                               |
 |--------------------------|---------------------------------------------------------------------------------------------------------------|
-| **Chart type**           | Select visualization type: **Bar**, **Pie**, **Line**, or **Area**                                            |
+| **Chart type**           | Select visualization type: **Column**, **Bar**, **Pie**, **Line**, or **Area**                                |
 | **Field**                | Choose a column for the `X` or `Y` axis                                                                       |
 | **Axis title**           | Enter a custom label for the axis                                                                             |
 | **Breakdown by**         | Group data by an additional column (creates separate series for each value; not available for **Pie** charts) |
