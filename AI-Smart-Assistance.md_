@@ -32,6 +32,11 @@ assistance is achieved through the public APIs. To use AI Assistant, register wi
 
 - [AI Chat](AI-chat). Chat naturally with AI to ask questions and get queries.
 
+### Use tools
+<!-- version 26.1 -->
+
+- [AI tools](AI-Tools-&-MCP). Let AI open tools, launch wizards, and perform guided actions inside CloudBeaver.
+
 ### Work with SQL
 
 - [Explain query](AI-query-explanation). Run AI to explain what a query does in plain

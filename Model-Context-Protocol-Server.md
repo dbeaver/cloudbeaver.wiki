@@ -5,26 +5,14 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Enable MCP server](#enable-mcp-server)
+- [Supported tools](#supported-tools)
 - [Configure an MCP client](#configure-an-mcp-client)
 <!-- END doctoc -->
 
 CloudBeaver can run as a Model Context Protocol (MCP) server. This allows external AI clients to execute database
 operations through CloudBeaver.
 
-> **What is MCP**
->
-> Model Context Protocol (MCP) is an open standard that enables AI applications to interact with external systems in a
-> consistent way. Through MCP, AI agents can execute database operations and retrieve results through a standardized
-> interface.
->
-> For general information about the protocol, see
-> the [official documentation](https://modelcontextprotocol.io/docs/getting-started/intro).
-
-The MCP server in CloudBeaver exposes a limited set of database tools. It allows the AI agent to:
-
-- inspect database structure - catalogs, schemas, tables
-- retrieve table metadata
-- execute SQL and receive results
+> You can find more information about Model Context Protocol (MCP) [here](https://modelcontextprotocol.io/docs/getting-started/intro).
 
 ## Enable MCP server
 
@@ -71,6 +59,17 @@ To activate the MCP server:
 
 5. If you use API token authentication, [generate an API access token](Generate-API-access-token#how-to-generate-api-token)
    and replace `${token}` with the generated token.
+
+## Supported tools
+
+| Tool                | What it does                                                                  |
+|---------------------|-------------------------------------------------------------------------------|
+| `getDatasourceInfo` | Returns DB type, version, and connection details.                             |
+| `listCatalogNames`  | Lists all catalogs/databases.                                                 |
+| `listSchemaNames`   | Lists schemas in a catalog.                                                   |
+| `listSchemaNames`   | Lists tables in a schema/catalog.                                             |
+| `getTableDetails`   | Returns DDL for one or more tables (columns, constraints, indexes, comments). |
+| `executeSQL`        | Runs a SQL query and returns results as CSV (default `10` rows).              |
 
 ## Configure an MCP client
 

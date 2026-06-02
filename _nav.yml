@@ -74,6 +74,10 @@ nav:
     - Data privacy: AI-Assistance-and-Data-Privacy.md
     - Features:
       - AI Chat: AI-chat.md
+      - AI tools & MCP:
+        - AI tools & MCP: AI-Tools-&-MCP.md
+        - Data read actions: Data-Read-Actions.md
+        - View and editor actions: View-and-Editor-Actions.md
       - Work with SQL:
         - Explain query: AI-query-explanation.md
         - Fix SQL errors: AI-error-explanation.md
@@ -186,6 +190,7 @@ nav:
           - AWS AMI: CloudBeaver-Enterprise-deployment-in-AWS.md
           - Google Cloud: CloudBeaver-Enterprise-deployment-in-Google-Cloud.md
           - Microsoft Azure: CloudBeaver-Enterprise-deployment-in-Microsoft-Azure.md
+          - Oracle Cloud: CloudBeaver-Enterprise-deployment-on-Oracle-Marketplace.md
           - AWS ECS: https://github.com/dbeaver/cloudbeaver-deploy/tree/main/AWS/ecs-fargate
           - Kubernetes: https://github.com/dbeaver/cloudbeaver-deploy/tree/main/k8s
       - CloudBeaver AWS:

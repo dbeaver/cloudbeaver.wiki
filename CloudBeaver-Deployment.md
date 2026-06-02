@@ -41,6 +41,10 @@ CloudBeaver supports deployment on major cloud platforms:
 
 - [Azure image](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure)
 
+### Oracle Cloud
+
+- [Oracle Marketplace](CloudBeaver-Enterprise-deployment-on-Oracle-Marketplace)
+
 
 -->
 <!-- PRO versions: [EE] end -->

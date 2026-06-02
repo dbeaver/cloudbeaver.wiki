@@ -2,7 +2,9 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Accessing the database](#accessing-the-database)
+- [Supported databases](#supported-databases)
+- [Accessing the internal database](#accessing-the-internal-database)
+  - [Connect to the database](#connect-to-the-database)
 - [Changing the database password](#changing-the-database-password)
 - [Automated migration from H2 to PostgreSQL](#automated-migration-from-h2-to-postgresql)
   - [Migration conditions](#migration-conditions)
@@ -12,7 +14,14 @@
 <!-- END doctoc -->
 
 
-CloudBeaver supports the following internal databases: 
+This article describes supported database engines, how to access the internal database in different deployment types,
+and how to perform common operational tasks such as password changes and migration.
+
+CloudBeaver stores core system data, including users, access control data, and query history.
+
+## Supported databases
+
+CloudBeaver supports the following database engines:
 
 - PostgreSQL (default) ![](images/commercial.png 'Available only in PRO')
 - MariaDB ![](images/commercial.png 'Available only in PRO')
@@ -26,7 +35,12 @@ CloudBeaver supports the following internal databases:
 > If you have previously used the H2 database and are transitioning to new Docker Compose setup, an [automatic
 > migration](#automated-migration-from-h2-to-postgresql) to PostgreSQL will be triggered.
 
-## Accessing the database
+## Accessing the internal database
+
+To access internal database data for administrative or diagnostic purposes, you may need temporary direct access to the
+database service.
+
+### Connect to the database
 
 1. Identify database connection parameters used by the server
 

@@ -165,6 +165,7 @@ Out-of-the-box CloudBeaver offers:
     - [AWS AMI](CloudBeaver-Enterprise-deployment-in-AWS) ![](images/commercial.png 'Available only in PRO')
     - [Google Cloud](CloudBeaver-Enterprise-deployment-in-Google-Cloud) ![](images/commercial.png 'Available only in PRO')
     - [Microsoft Azure](CloudBeaver-Enterprise-deployment-in-Microsoft-Azure) ![](images/commercial.png 'Available only in PRO')
+    - [Oracle Cloud](CloudBeaver-Enterprise-deployment-on-Oracle-Marketplace) ![](images/commercial.png 'Available only in PRO')
     - [AWS ECS](https://github.com/dbeaver/cloudbeaver-deploy/tree/main/AWS/ecs-fargate)
     - [Kubernetes](https://github.com/dbeaver/cloudbeaver-deploy/tree/main/k8s)
   - ### CloudBeaver AWS
