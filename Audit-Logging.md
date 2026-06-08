@@ -16,7 +16,8 @@ When enabled, the panel logs authentication events, project and connection chang
 storage activity, license and server configuration updates, preference changes, user and team management actions, and
 other system-level activities.
 
-![](images/logs/audit-logging-cloudbeaver.png)
+![](images/logs/audit-logging-cloudbeaver.png#generic-only)
+<!--![](images/logs/audit-logging-team-edition.png#team-edition-only)-->
 
 ## Enable audit logging
 

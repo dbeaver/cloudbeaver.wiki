@@ -76,7 +76,9 @@ Where:
 
 #### Driver class name
 
-Use the following driver class name - `com.dbeaver.jdbc.upd.driver.UPDDriver`.
+Use the following driver class name - `com.dbeaver.jdbc.upd.driver.cloud.CloudProxyDriver`.
+
+> **Note** In versions before 26.0 class name was `com.dbeaver.jdbc.upd.driver.UPDDriver`.
 
 ## Limitations
 

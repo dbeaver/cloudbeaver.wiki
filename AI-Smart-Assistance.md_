@@ -41,6 +41,8 @@ assistance is achieved through the public APIs. To use AI Assistant, register wi
 
 - [Explain query](AI-query-explanation). Run AI to explain what a query does in plain
   language.
+- [Explain SQL execution plan](Query-Execution-Plan). Use AI to analyze query performance, identify bottlenecks, and get
+  optimization hints.
 - [Fix SQL errors](AI-error-explanation). See what went
   wrong and how to fix a failed query.
 - [AI command](AI-command). Run AI command directly in the SQL Editor. Type command like  

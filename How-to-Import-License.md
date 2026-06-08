@@ -78,7 +78,8 @@ To install the license:
 
 3. Click **Import** to apply the license.
 
-![license](images/license/cloudbeaver-license-import.png)
+![license](images/license/cloudbeaver-license-import.png#generic-only)
+<!--![license](../images/te-license-import.png#team-edition-only)-->
 
 ### Install license using environment variable
 

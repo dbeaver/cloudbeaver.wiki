@@ -86,6 +86,7 @@ with different systems and business needs.
 | GBase 8s                      |                       |
 | GaussDB                       |           ✓           |
 | Gemfire XD                    |                       |
+| GizmoSQL                      |                       |
 | Google AlloyDB                |           ✓           |
 | Google BigQuery               |           ✓           |
 | Google Cloud Bigtable         |           ✓           |
@@ -113,6 +114,7 @@ with different systems and business needs.
 | Machbase                      |                       |
 | Materialize                   |           ✓           |
 | MaxDB                         |           ✓           |
+| Microsoft Fabric              |                       |
 | Mimer SQL                     |                       |
 | MonetDB                       |                       |
 | MongoDB                       |           ✓           |

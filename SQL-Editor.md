@@ -118,7 +118,7 @@ left toolbar or use the [shortcut](#shortcuts) to execute the script. The summar
 
 ### Execution plan
 
-Click **Explain execution plan** button (![](images/Execution-plan-button.png)) or use the [shortcut](#shortcuts) to
+Click **Explain execution plan** button (![](images/execution-plan/execution-plan-button.png)) or use the [shortcut](#shortcuts) to
 view the query plan if supported by the driver.
 
 > See [Query execution plan](Query-Execution-Plan) for details.
