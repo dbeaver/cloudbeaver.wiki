@@ -36,7 +36,7 @@ The Enterprise Edition provides powerful tools designed for professional databas
     - **User provisioning**: Import users from systems like AzureAD, Okta, or Google to pre-configure
       access. [Learn more](Administration-Users-Provisioning)
     - **Connection sharing**: Save and share credentials for all users with
-      access. [Learn more](Create-Connection#credential-saving-options)
+      access. [Learn more](Create-Connection#private-and-shared-connections)
     - **Multi-user collaboration**: Enable teams to work together securely with customized
       permissions. [Learn more](Teams)
 

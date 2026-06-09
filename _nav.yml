@@ -75,7 +75,7 @@ nav:
     - Features:
       - AI Chat: AI-chat.md
       - AI tools & MCP:
-        - AI tools & MCP: AI-Tools-&-MCP.md
+        - AI tools & MCP: AI-Tools-and-MCP.md
         - Data read actions: Data-Read-Actions.md
         - View and editor actions: View-and-Editor-Actions.md
       - Work with SQL:

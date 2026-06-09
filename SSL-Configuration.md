@@ -40,7 +40,7 @@ CloudBeaver supports the ability to establish connections using Secure Socket La
 
 > **Tip**: To avoid entering credentials every time, enable the **Save credentials for the current user** option.
 > Depending on the connection type, the checkbox name may vary. For more details,
-> see [Credential saving options](Create-Connection#credential-saving-options).
+> see [Credential saving options](Create-Connection#private-and-shared-connections).
 
 ## Setting up SSL configuration via Driver properties
 

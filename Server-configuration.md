@@ -13,9 +13,9 @@
   - [Navigator settings](#navigator-settings)
   - [Initial data](#initial-data)
   - [Password policy](#password-policy)
-  - [Datasource configuration](#datasource-configuration)
   - [Query manager database configuration](#query-manager-database-configuration)
 - [Automatic server configuration](#automatic-server-configuration)
+  - [Pre-configuring connections](#pre-configuring-connections)
 <!-- END doctoc -->
 
 
@@ -298,11 +298,6 @@ For details on configuring initial data, see the [Initial data configuration gui
 
 To configure password policies, refer to the [Password policy guide](Password-policy).
 
-### Datasource configuration
-
-For information on configuring server datasources, visit
-the [Datasource configuration guide](Configuring-server-datasources).
-
 ### Query manager database configuration
 
 To learn about configuring the query manager database, see
@@ -328,3 +323,9 @@ To set up the server automatically, specify the following parameters:
 - **OS environment variables:** Set these variables directly in your system’s environment settings.
 - **Configuration file:** Add them to a `.cloudbeaver.auto.conf` file, located in the same directory as the
   `cloudbeaver.conf` file.
+
+### Pre-configuring connections
+
+You can pre-configure database connections (datasources) in `data-sources.json` before the server starts - useful when
+you deploy the server repeatedly and don't want to create connections manually in the UI each time. For details,
+see [Configuring server datasources](Configuring-server-datasources).

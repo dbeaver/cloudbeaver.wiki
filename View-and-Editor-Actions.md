@@ -16,7 +16,7 @@ To use the actions:
 1. Open [AI chat](AI-chat) on the connection you want to work with
 2. Write a prompt that describes the view, editor, or panel you want to open or close
 
-    > **Note**: To use an action, make sure it’s turned on in the [Tools & MCP settings](AI-Tools-&-MCP#enable-ai-tools).
+    > **Note**: To use an action, make sure it’s turned on in the [Tools & MCP settings](AI-Tools-and-MCP#enable-ai-tools).
 
 3. AI reads your request and opens the matching editor or view in the workspace
 

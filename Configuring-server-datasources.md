@@ -3,50 +3,98 @@
 <!-- START doctoc -->
 #### Table of contents
 - [Datasources configuration file](#datasources-configuration-file)
-- [Example configuration](#example-configuration)
+  - [Pre-configuring credentials](#pre-configuring-credentials)
+    - [SSH tunnel credentials](#ssh-tunnel-credentials)
+- [Managing access to connections](#managing-access-to-connections)
 <!-- END doctoc -->
 
 
-This article explains how to set up and manage pre-configured database connections for the CloudBeaver server. These
-connections are defined by the administrator and stored on the server, making them unmodifiable by end users. Users can
-choose from these pre-configured connections directly through the main CloudBeaver toolbar and only need to provide
-their username and password to access the datasource, no other parameters are necessary.
-
-> For information about server and workspace configuration, see [Server configuration](Server-configuration).
+As an administrator, you can pre-configure database connections for your CloudBeaver server. Users just pick a
+connection from the toolbar and enter their credentials - no other setup needed on their side.
 
 ## Datasources configuration file
 
-All project-level configurations are located in the `${WORKSPACE}/workspace/GlobalConfiguration/.dbeaver` folder. The
-datasources themselves are defined within the `data-sources.json` file (see [Workspace location](Workspace-Location) for details).
+Connections are defined in `data-sources.json`, located in `${WORKSPACE}/workspace/GlobalConfiguration/.dbeaver`.
 
-This file contains the settings for each pre-configured connection, allowing the CloudBeaver server to manage and
-display these connections.
+> **Tip**: To find your workspace, see [Workspace location](Workspace-Location).
 
-## Example configuration
+### Pre-configuring credentials
 
-```json
-{
-  "folders": {
-  },
-  "connections": {
-    "dbeaver-sample-database-sqlite-1": {
-      "provider": "sqlite",
-      "driver": "sqlite_jdbc",
-      "name": "DBeaver Sample Database (SQLite)",
-      "save-password": true,
-      "show-system-objects": true,
-      "configuration": {
-        "database": "/Users/user/Library/DBeaverData/workspace6/.metadata/sample-database-sqlite-1/Chinook.db",
-        "url": "jdbc:sqlite:/Users/user/Library/DBeaverData/workspace6/.metadata/sample-database-sqlite-1/Chinook.db",
-        "configurationType": "MANUAL",
-        "type": "dev",
-        "closeIdleConnection": true
-      }
-    }
-  }
-}
-```
+If you deploy the server repeatedly, you can include credentials directly in `data-sources.json` instead of setting them
+up in the UI each time.
 
-> **Tip**: This file follows the same format as
+> **Warning**: Credentials in `data-sources.json` are stored in plain text until the first connection. Make sure no
+> unauthorized users have access to the server config files during this time.
+
+To pre-configure credentials:
+
+1. Add `auth-properties` with your credentials to `data-sources.json`. The `auth-properties` field names depend on the
+   auth model.
+2. Start the server.
+3. Open the connection in the UI for the first time.
+4. CloudBeaver encrypts the credentials, removes them from `data-sources.json`, and users can connect from now on
+   without entering credentials.
+
+> **Example**:
+>
+> ```json
+> {
+>   "folders": {},
+>   "connections": {
+>     "postgres-jdbc-test": {
+>       "provider": "postgresql",
+>       "driver": "postgres-jdbc",
+>       "name": "PostgreSQL_test",
+>       "configuration": {
+>         "host": "localhost",
+>         "port": "5432",
+>         "database": "postgres",
+>         "url": "jdbc:postgresql://localhost:5432/postgres",
+>         "configurationType": "MANUAL",
+>         "type": "dev",
+>         "closeIdleConnection": true,
+>         "auth-model": "native",
+>         "auth-properties": {
+>           "name": "postgres",
+>           "password": "postgres"
+>         },
+>         "bootstrap": {
+>           "autocommit": true
+>         }
+>       }
+>     }
+>   }
+> }
+> ```
+>
+> This file follows the same format as
 > the [DBeaver](https://dbeaver.com/docs/dbeaver/Configuration-files-in-DBeaver/#other-configuration-files) datasources
-> configuration file. You can create this configuration in DBeaver and then copy it to your CloudBeaver server. 
+> configuration file. You can create this configuration in DBeaver and then copy it to your CloudBeaver server.
+
+#### SSH tunnel credentials
+
+To pre-configure SSH tunnel credentials, add them to the `handlers.ssh_tunnel` block inside the connection configuration.
+
+> **Example**:
+>
+> ```json
+> "handlers": {
+>   "ssh_tunnel": {
+>     "type": "TUNNEL",
+>     "enabled": true,
+>     "save-password": true,
+>     "properties": {
+>       "host": "your-ssh-host",
+>       "port": 22,
+>       "authType": "PASSWORD",
+>       "keyValue": "your-ssh-key",
+>       "user": "your-ssh-username"
+>     }
+>   }
+> }
+> ```
+
+## Managing access to connections
+
+You can control which users and teams have access to each pre-configured connection. For details,
+see [Pre-configured permissions for connections](Pre-configured-permissions-for-connections).

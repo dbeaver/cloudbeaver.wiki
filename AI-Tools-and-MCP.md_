@@ -30,7 +30,7 @@ AI tools are available only with providers that support tool calling:
 - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
 - [Google Gemini](AI-integration-with-Google-Gemini)
 - [Anthropic Claude](AI-integration-with-Anthropic-Claude)
-- [Ollama](AI-integration-with-Ollama)
+- [Amazon Bedrock](AI-integration-with-Amazon-Bedrock)
 
 > If your provider doesn’t support tool calling, AI Assistant will continue to respond with text or SQL
 > suggestions as usual. Make sure the model you select supports tool calling.

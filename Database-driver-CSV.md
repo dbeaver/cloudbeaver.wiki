@@ -39,7 +39,7 @@ and double-click it to create a connection. The connection will appear in the **
 
 ### Create a connection
 
-To create a connection in CloudBeaver, [use the new connection wizard](Create-Connection#creating-a-new-database-connection), select the **CSV** driver, and fill the following fields:
+To create a connection in CloudBeaver, [use the new connection wizard](Create-Connection#create-a-new-connection), select the **CSV** driver, and fill the following fields:
 
 ![](images/database/csv/csv-connection-page.png)
 

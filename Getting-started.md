@@ -66,7 +66,7 @@ The easiest way to run CloudBeaver is with Docker Compose:
 2. Choose a driver.
 3. Fill in connection details.
 
-    > See [configuring connection settings](Create-Connection#configuring-connection-settings) for help.
+    > See [configuring connection settings](Create-Connection#configure-connection-settings) for help.
 
 4. Click **Test** to check the connection (optional).
 5. Click **Create**.

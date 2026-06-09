@@ -2,25 +2,21 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Creating a new database connection](#creating-a-new-database-connection)
-  - [Use the new connection wizard](#use-the-new-connection-wizard)
-  - [Use the pre-configured connections](#use-the-pre-configured-connections)
-- [Configuring connection settings](#configuring-connection-settings)
-  - [Credential saving options](#credential-saving-options)
+- [Create a new connection](#create-a-new-connection)
+  - [Access and modify connection](#access-and-modify-connection)
+- [Configure connection settings](#configure-connection-settings)
+  - [Private and shared connections](#private-and-shared-connections)
   - [Expert settings](#expert-settings)
   - [Additional settings](#additional-settings)
   - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
   - [Manage access permissions](#manage-access-permissions)
+  - [Use pre-configured connections](#use-pre-configured-connections)
 <!-- END doctoc -->
 
 
-## Creating a new database connection
-
 CloudBeaver provides multiple methods to set up a connection. To create a connection, do one of the following:
 
-### Use the new connection wizard
-
-To establish a new connection, follow these steps:
+## Create a new connection
 
 1. Initiate new connection:
     - Click the `+` button in the top menu.
@@ -35,7 +31,7 @@ To establish a new connection, follow these steps:
     > If a driver is missing, you’ll see a warning message.
 
 3. Enter all necessary details in the form fields provided. For detailed steps on filling out these fields, refer to
-   the [section below](#configuring-connection-settings).
+   the [section below](#configure-connection-settings).
 
     ![](images/connection_management/enter-details.png)
 
@@ -44,35 +40,28 @@ To establish a new connection, follow these steps:
 
 5. After confirming all details, click the **Create** button.
 
-6. Access and modify connection:
-    - The new connection will appear in the connection navigator menu.
-    - To edit the connection details, click the context button next to the connection name and choose
-     **Edit Connection**.
+### Access and modify connection
 
-    ![](images/connection_management/access-and-modify-connection.png)
+To edit the connection details, click the context button next to the connection name and choose **Manage -> Edit Connection**.
 
-### Use the pre-configured connections
-
-Access these connections through `${WORKSPACE}/workspace/GlobalConfiguration/.dbeaver/data-sources.json`. They are always visible
-in the [Database Navigator](Database-Navigator) and are not editable, as they are managed by administrators.
-
-> For details, see [Pre-configured database connections](Configuring-server-datasources).
+![](images/connection_management/access-and-modify-connection.png)
 
 <!-- PRO versions: [EE, AWS] start -->
 <!--
 
 
-### Use the Cloud Explorer
+## Use the Cloud Explorer
 
 Cloud connections are set up through your cloud service provider and automatically populated in your navigator tree,
-based on configurations managed by the server administrator. For a comprehensive guide on configuring and managing cloud
-connections, please refer to the [Cloud Explorer](Cloud-Explorer) article.
+based on configurations managed by the server administrator. 
+
+> For details on configuring and managing cloud connections, see the [Cloud Explorer](Cloud-Explorer).
 
 
 -->
 <!-- PRO versions: [EE, AWS] end -->
 
-## Configuring connection settings
+## Configure connection settings
 
 In the **New connection** wizard, on the Main tab, you need to set all primary connection settings.
 
@@ -80,24 +69,27 @@ In the **New connection** wizard, on the Main tab, you need to set all primary c
 
 Here's what you typically need to configure:
 
-| Setting                                   | Description                                                                                |
-|-------------------------------------------|--------------------------------------------------------------------------------------------|
-| **Host**                                  | The address of your database server.                                                       |
-| **Port**                                  | The port number used to connect.                                                           |
-| **Database**                              | The name of the database you want to connect to.                                           |
-| **Connection name**                       | A name you choose for this connection. It shows up in the Database Navigator.              |
-| **Project**                               | Links the connection to a specific Project. You can choose between "Shared" and "Private". |
-| **Description**                           | A short description of the connection.                                                     |
-| **Authentication**                        | Choose the type of authentication the database requires.                                   |
+| Setting                                   | Description                                                                                                                                              |
+|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Host**                                  | The address of your database server ![](images/connection_management/enter-details.png#generic) ![](images/connection_management/enter-details.png#te).  |
+| **Port**                                  | The port number used to connect.                                                                                                                         |
+| **Database**                              | The name of the database you want to connect to.                                                                                                         |
+| **Connection name**                       | A name you choose for this connection. It shows up in the Database Navigator.                                                                            |
+| **Project**                               | Links the connection to a specific Project. You can choose between "Shared" and "Private".                                                               |
+| **Description**                           | A short description of the connection.                                                                                                                   |
+| **Authentication**                        | Choose the type of authentication the database requires.                                                                                                 |
 
-### Credential saving options
+### Private and shared connections
 
-This table describes how credential options vary based on the project type:
+Each connection belongs to a project - either **Private** or **Shared**. Private connections are only visible to you.
+Shared connections are managed by the administrator and accessible to multiple users or teams.
 
-| Project      | Option | Description                                                                 |
-|--------------|--------|-----------------------------------------------------------------------------|
-| **Private**  | Save credentials for the current user.              | These credentials will be used to make automatic connection. |
-| **Shared**   | Save credentials for all users with access.         | These credentials will be used to make automatic connection for all users having access. For more details, see [Users](Users#connection-access) and [Teams](Teams#connection-management).       |
+The project type also affects how credentials are saved:
+
+| Project      | Option                                         | Description                                                                                                                                                                                     |
+|--------------|------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Private**  | Save credentials for the current user.         | These credentials will be used to make automatic connection.                                                                                                                                    |
+| **Shared**   | Save credentials for all users with access.    | These credentials will be used to make automatic connection for all users having access. For more details, see [Users](Users#connection-access) and [Teams](Teams#connection-management). |
 
 > **Note**: **Save credentials** checkbox ignored when using [Secret Providers](Secret-Providers).
 
@@ -108,7 +100,7 @@ This table describes how credential options vary based on the project type:
 | **Keep alive (in seconds)** | Sets the interval in seconds for sending signals to keep the connection active. Set to `0` to disable.                                               |
 | **Auto commit**             | Automatically commits changes during a transaction if enabled. For more information, see [Auto and Manual commit](Auto-and-Manual-commit-modes)   |
 
-> **Note**: The number and type of connection properties are very dependent on the driver.
+> **Note**: The number and type of connection properties depend on the driver.
 
 ### Additional settings
 
@@ -119,10 +111,6 @@ When setting up a new connection, you may need to configure additional options:
 | **Driver Properties**                  | Each driver has its own set of additional properties.                  |
 | **[SSH Tunnel](SSH-Configuration)** | Configure an SSH tunnel if your database requires a secure connection. |
 | **[SSL](SSL-Configuration)**        | Enable and configure SSL if your connection requires encryption.       |
-
-> **Tip**: For secure database connections, store your SSH credentials in `data-sources.json` as follows:
-> - **SSH Key**: Assign your SSH key to `connections.configuration.handlers.ssh_tunnel.properties.keyValue`.
-> - **SSH Username**: Store your SSH username under `connections.configuration.handlers.ssh_tunnel.user`.
 
 ### Secure Storage with Secret Providers
 
@@ -152,3 +140,11 @@ in the **Server configuration** settings:
 > **Note**: For Private projects, credentials saved during connection creating or database login are stored permanently
 > for the current user. For Shared projects, credentials saved while creating a connection are available to all users
 > with access, but if saved during login, they are retained only for the current session.
+
+
+### Use pre-configured connections
+
+You can pre-configure database connections (datasources) in `data-sources.json` before the server starts - useful when
+you deploy the server repeatedly and don't want to create connections manually in the UI each time. 
+
+> For details, see [Configuring server datasources](Configuring-server-datasources).

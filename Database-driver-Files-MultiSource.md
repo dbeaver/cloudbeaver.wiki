@@ -45,7 +45,7 @@ and double-click it to create a connection. The connection will appear in the **
 ### Create a connection
 
 To create a connection
-in CloudBeaver, [use the new connection wizard](Create-Connection#creating-a-new-database-connection),
+in CloudBeaver, [use the new connection wizard](Create-Connection#create-a-new-connection),
 select the **Files - Multi Source** driver, and fill the following fields:
 
 ![](images/database/multi-source/multi-source-connection-page.png)

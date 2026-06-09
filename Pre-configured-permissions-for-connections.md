@@ -1,5 +1,5 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [CE, EE, AWS] -->
+<!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Example configuration](#example-configuration)
@@ -9,11 +9,15 @@
 You can control access to [pre-configured connections](Configuring-server-datasources) for specific users and teams
 using a permissions configuration file.
 
-The configuration is located in ${WORKSPACE}/workspace/GlobalConfiguration/.dbeaver/data-sources-permissions.json` (
+The configuration is located in `${WORKSPACE}/workspace/GlobalConfiguration/.dbeaver/data-sources-permissions.json` (
 see [Workspace location](Workspace-Location) for details).
 
-> **Important**: The permissions configuration is applied on the first server start and on each restart.  
-> Make sure the required [users](Users) and [teams](Teams) already exist before assigning permissions.  
+> **Important**: The permissions configuration is applied on the first server start and on each restart.
+> Make sure the required users and teams already exist before assigning permissions:
+>
+> - [Users](Users)
+> - [Teams](Teams)
+>
 > For details on creating predefined teams, see [Initial data configuration](Initial-data-configuration).
 
 ## Example configuration
