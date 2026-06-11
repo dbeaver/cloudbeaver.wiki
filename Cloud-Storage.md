@@ -66,6 +66,7 @@ the [SQL editor](SQL-Editor), where you can:
 - view and edit the script
 - execute SQL statements
 - save changes directly back to **Cloud storage**
+- download the script directly to **Cloud storage** [Learn more](SQL-Editor#download-sql-scripts)
 
 ### Work with data files
 

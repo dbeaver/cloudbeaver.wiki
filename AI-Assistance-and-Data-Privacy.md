@@ -2,6 +2,8 @@
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Privacy policy](#privacy-policy)
 <!-- END doctoc -->
 
 We prioritize data safety and user privacy. In this section, we outline how data is managed and the measures taken to

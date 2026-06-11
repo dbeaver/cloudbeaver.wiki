@@ -2,6 +2,8 @@
 <!-- META products: [LE, EE, UE, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Describe an object](#describe-an-object)
 <!-- END doctoc -->
 
 The **Describe Object with AI** command helps you quickly understand the purpose of a table, view, or another object.

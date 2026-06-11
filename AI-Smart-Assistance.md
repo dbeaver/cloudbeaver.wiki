@@ -2,6 +2,16 @@
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Supported providers](#supported-providers)
+- [AI Assistant features](#ai-assistant-features)
+  - [Chat](#chat)
+  - [Use tools](#use-tools)
+  - [Work with SQL](#work-with-sql)
+  - [Work with objects](#work-with-objects)
+  - [Best practices for prompt formulation](#best-practices-for-prompt-formulation)
+- [Disable AI Assistant](#disable-ai-assistant)
+- [Data privacy](#data-privacy)
 <!-- END doctoc -->
 
 CloudBeaver provides AI powered features for working with databases in natural language, using popular providers. It can 

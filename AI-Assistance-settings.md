@@ -2,6 +2,10 @@
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [AI Assistant setup](#ai-assistant-setup)
+  - [Language](#language)
+- [Disable AI Assistant](#disable-ai-assistant)
 <!-- END doctoc -->
 
 Use this page to configure the general behavior of AI in CloudBeaver.

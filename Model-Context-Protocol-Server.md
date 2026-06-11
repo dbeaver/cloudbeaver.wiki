@@ -3,6 +3,10 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- version 26.0 -->
 <!-- START doctoc -->
+#### Table of contents
+- [Enable MCP server](#enable-mcp-server)
+- [Supported tools](#supported-tools)
+- [Configure an MCP client](#configure-an-mcp-client)
 <!-- END doctoc -->
 
 CloudBeaver can run as a Model Context Protocol (MCP) server. This allows external AI clients to execute database

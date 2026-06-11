@@ -2,6 +2,8 @@
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Using AI command](#using-ai-command)
 <!-- END doctoc -->
 
 The AI command lets you run natural language requests directly in the SQL Editor. Just type `@ai` with your question,

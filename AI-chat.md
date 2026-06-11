@@ -2,6 +2,13 @@
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [AI Chat configuration](#ai-chat-configuration)
+  - [Connection field](#connection-field)
+  - [Multiple conversations](#multiple-conversations)
+  - [Resetting query context](#resetting-query-context)
+  - [Defining the scope](#defining-the-scope)
+  - [Token usage](#token-usage)
 <!-- END doctoc -->
 
 To use the **AI Chat**:

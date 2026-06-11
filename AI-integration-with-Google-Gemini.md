@@ -2,6 +2,8 @@
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Model settings](#model-settings)
 <!-- END doctoc -->
 
 To use Gemini as an AI provider in CloudBeaver, configure it as follows:

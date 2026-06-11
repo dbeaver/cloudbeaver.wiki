@@ -1,5 +1,13 @@
 <!-- frontmatter client=Web search.boost=2 status=new -->
 <!-- META products: [EE, AWS, TE] -->
+<!-- START doctoc -->
+#### Table of contents
+- [Enable AI tools](#enable-ai-tools)
+- [Supported providers](#supported-providers)
+- [Internal tools](#internal-tools)
+- [MCP servers](#mcp-servers)
+<!-- END doctoc -->
+
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- version 26.1 -->
 

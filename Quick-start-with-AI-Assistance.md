@@ -2,6 +2,12 @@
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Start in the SQL Editor](#start-in-the-sql-editor)
+- [Generate directly in the editor with @ai](#generate-directly-in-the-editor-with-@ai)
+- [Understand what the query is doing](#understand-what-the-query-is-doing)
+- [Fix an error when the query fails](#fix-an-error-when-the-query-fails)
+- [Describe a database object when you need context](#describe-a-database-object-when-you-need-context)
 <!-- END doctoc -->
 
 Work through a typical flow in the SQL editor using AI assistant - from writing a query, to fixing an error, to

@@ -2,6 +2,8 @@
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
+#### Table of contents
+- [Using AI error explanation](#using-ai-error-explanation)
 <!-- END doctoc -->
 
 AI error explanation helps you understand and fix SQL errors using AI.
