@@ -4,6 +4,7 @@
 #### Table of contents
 - [Theme settings](#theme-settings)
 - [Shortcuts](#shortcuts)
+- [Skip navigation](#skip-navigation)
 - [Screen readers support](#screen-readers-support)
   - [Structure and navigation](#structure-and-navigation)
 - [CloudBeaver Views and wizards](#cloudbeaver-views-and-wizards)
@@ -32,6 +33,20 @@ see [Preferences](Local-Preferences).
 
 Use keyboard shortcuts to improve your efficiency in CloudBeaver. For a detailed list of shortcuts, see 
 [Shortcuts](Shortcuts).
+
+## Skip navigation
+
+When the page loads, press <kbd>Tab</kbd> once to show a skip navigation panel. It lets you jump to a main section
+without tabbing through menus and other controls.
+
+Three destinations are available:
+
+- **Skip to Navigator** - moves focus to the [Database Navigator](Database-Navigator).
+- **Skip to Main Content** - moves focus to the editor area, or to the Welcome screen if no tabs are open.
+- **Shortcuts** - opens the keyboard shortcuts dialog.
+
+Use <kbd>Tab</kbd> to switch between links, and press <kbd>Enter</kbd> to jump to the selected section. After the last
+link, <kbd>Tab</kbd> returns focus to the CloudBeaver header.
 
 ## Screen readers support
 

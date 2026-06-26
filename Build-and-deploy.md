@@ -28,7 +28,7 @@ This build process is relatively complicated (and also consists of two parts).
 ## Prerequisites
 
 - [Java 21](https://adoptium.net/).
-- [Apache Maven (3.9.9+)](https://maven.apache.org/download.cgi).
+- [Apache Maven (3.9.16+)](https://maven.apache.org/download.cgi).
 - [Node.js (LTS 22.15.0)](https://nodejs.org/en/).
 - [Yarn (4.x)](https://yarnpkg.com/getting-started/install).
 - [NPM](https://www.npmjs.com/get-npm).

@@ -86,6 +86,8 @@ database service.
 
 ## Automated migration from H2 to PostgreSQL
 
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
+
 > **Warning:** Update only the database login and password. Any other changes will break the migration.
 
 To ensure the automated migration from H2 to PostgreSQL occurs, you need to use the version `24.2.0` or later. This
@@ -138,3 +140,10 @@ However, it is advisable to change the PostgreSQL username and password for secu
 - Once migration is successful, the old databases are backed up and are not directly accessible; they will be stored
   with new names in their original locations.
 - Reverting to the old configuration is possible only through manual intervention.
+
+<!-- PRO versions: [CE] start -->
+> **Note**: The Community Edition image doesn't include PostgreSQL client tools (`pg_dump`). If you configure PostgreSQL as the
+> management database, automatic pre-migration backup will fail and the container won't start. Set
+`CLOUDBEAVER_DB_BACKUP_ENABLED=false` and back up the database manually before upgrading.
+> See [Workspace backup](CloudBeaver-Workspace-Backup#automatic-postgresql-backup-fails-during-upgrade) for details.
+<!-- PRO versions: [CE] end -->

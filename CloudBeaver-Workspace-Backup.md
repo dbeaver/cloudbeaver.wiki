@@ -8,6 +8,8 @@
   - [Copy workspace files from the container](#copy-workspace-files-from-the-container)
   - [Restore the database](#restore-the-database)
   - [Restore the workspace](#restore-the-workspace)
+- [Troubleshooting](#troubleshooting)
+  - [Automatic PostgreSQL backup fails during upgrade](#automatic-postgresql-backup-fails-during-upgrade)
 <!-- END doctoc -->
 
 
@@ -133,3 +135,40 @@ To restore the workspace data:
     ```bash
     docker-compose exec <service_name> tar -xvf /var/backups/backup.tgz -C /opt/cloudbeaver/workspace/
     ```
+
+<!-- PRO versions: [CE] start -->
+## Troubleshooting
+
+### Automatic PostgreSQL backup fails during upgrade
+
+If you're upgrading CloudBeaver CE and using PostgreSQL as the management database, the container may fail to start
+after the upgrade. The log will show that `pg_dump` was called but failed, and the schema migration was rolled back.
+
+This happens because CloudBeaver automatically runs `pg_dump` before applying management database schema changes, but
+the Community Edition image doesn't include the PostgreSQL client packages required to run it. Depending on the
+environment, you may see one of these errors:
+
+```
+Cannot run program "pg_dump": error=2, No such file or directory
+```
+
+```
+Can't locate PgCommon.pm in @INC
+```
+
+You have two options:
+
+- **Install PostgreSQL client tools in the container** - build a custom image on top of the CE image:
+
+    ```dockerfile
+    FROM dbeaver/cloudbeaver:<version>
+    RUN apt-get update && \
+        apt-get install -y postgresql-common postgresql-client
+    ```
+
+    Replace `<version>` with the exact version you're upgrading to.
+
+- **Disable automatic backup** - set the `CLOUDBEAVER_DB_BACKUP_ENABLED=false` environment variable, or set
+  `backupEnabled: false` in the `database` section of `cloudbeaver.conf`. Back up the database manually before
+  every upgrade instead. For manual backup commands, see [Backup the database](#backup-the-database).
+<!-- PRO versions: [CE] end -->

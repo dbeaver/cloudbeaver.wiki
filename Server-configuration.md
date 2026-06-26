@@ -210,8 +210,8 @@ Configures the database for storing users, credentials, and permissions in `serv
 | `backupEnabled`            | `CLOUDBEAVER_DB_BACKUP_ENABLED` | `true`                                        | boolean   | Enables or disables backups of the database.                                                                                                                                                                                                                                      |
 
 <!-- PRO versions: [CE] start -->
-> **Tip**: If you use PostgreSQL instead of H2 and a backup fails during an upgrade with a `pg_dump` error like
-`Can't locate PgCommon.pm`, disable backups by setting `CLOUDBEAVER_DB_BACKUP_ENABLED=false`.
+> **Tip**: If you use PostgreSQL instead of H2 and a backup fails during an upgrade with a `pg_dump` error, see
+> [Automatic PostgreSQL backup fails during upgrade](CloudBeaver-Workspace-Backup#automatic-postgresql-backup-fails-during-upgrade).
 <!-- PRO versions: [CE] end -->
 
 > For more information on CloudBeaver's database, see [Server Database](Server-Database)
