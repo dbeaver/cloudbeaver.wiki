@@ -114,6 +114,10 @@ following options:
 | **Download**            | Available for `XML` and `JSON` cell data types. Downloads the cell content as a file.        |
 | **Download and Upload** | Available for `BLOB` cell data types. Allows downloading and uploading cell content.         |
 
+> CloudBeaver keeps your filters, sort order, and pinned columns for the current browser session. To
+> reset this state, clear your browser cookies, open the table in a different browser, or remove the filters, sorting,
+> and pinned columns manually.
+
 ## View column information
 
 By default, CloudBeaver shows column descriptions (comments or metadata) in the data grid. If defined in the

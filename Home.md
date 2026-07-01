@@ -192,6 +192,7 @@ Out-of-the-box CloudBeaver offers:
     - [Run GraphQL requests from CLI](Run-GraphQL-requests-from-CLI)
     - [GraphQL examples](https://github.com/dbeaver/cloudbeaver-graphql-examples)
   - ### [Model Context Protocol (MCP) server](Model-Context-Protocol-Server) ![](images/commercial.png 'Available only in PRO')
+  - ### [n8n Integration](n8n-Integration)
   - ### [DBeaver Proxy driver](DBeaver-Proxy-driver) ![](images/commercial.png 'Available only in PRO')
     - [Connect Tableau to a database using DBeaver Proxy Driver](Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver) ![](images/commercial.png 'Available only in PRO')
 - ## Licenses

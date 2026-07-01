@@ -9,6 +9,7 @@
   - [Microsoft Entra ID configuration](#microsoft-entra-id-configuration)
   - [Optional configuration](#optional-configuration)
   - [Add an Identity Provider](#add-an-identity-provider)
+  - [Configure Microsoft My Apps](#configure-microsoft-my-apps)
   - [Login](#login)
 <!-- END doctoc -->
 
@@ -54,17 +55,15 @@ exist, create and configure it as follows:
 
 ### Optional configuration
 
-To enhance functionality, CloudBeaver can read and display the user's first and last name from the OpenID token. To
-enable this, add the **family_name** and **given_name** fields to the response token.
-
-Follow the steps in
-the [official Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims?tabs=appui#configuring-optional-claims)
-to configure optional claims.
+CloudBeaver can also read and display the user's first and last name from the OpenID token. To enable this, add
+the **family_name** and **given_name** fields to the response token. Adding these fields shows the user's full name in
+CloudBeaver instead of just their email address.
 
 ![](images/authentication/entra/aad-token-configuration.png)
 
-> **Tip**: Adding these fields ensures a more personalized user experience by displaying the full name in the
-> application.
+> Follow the steps in
+> the [official Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims?tabs=appui#configuring-optional-claims)
+> to configure optional claims.
 
 ### Add an Identity Provider
 
@@ -105,6 +104,19 @@ to configure optional claims.
     2. Add a redirect link to the application in Microsoft Entra (select **Web** as platform) - [official Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app?tabs=certificate#add-a-redirect-uri)
 
     ![](images/authentication/entra/entra-redirect-link.png)
+
+### Configure Microsoft My Apps
+
+If users open CloudBeaver through the Microsoft My Apps portal (myapps.microsoft.com) instead of going to it
+directly, set the **Sign on URL** in the application's configuration on the Azure side. Without it, My Apps sends
+users to an incorrect URL and authentication fails.
+
+1. In CloudBeaver, open the identity provider configuration and copy the **Sign in** link from the **LINKS** section.
+2. In Microsoft Entra, open the application's **Single sign-on** settings, select **Linked** as the sign-on mode,
+   and paste the link into the **Sign-on URL** field.
+
+> For more details, see
+> the [Microsoft Entra ID documentation](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/end-user-experiences).
 
 ### Login
 
