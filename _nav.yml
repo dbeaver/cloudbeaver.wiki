@@ -36,9 +36,9 @@ nav:
       - Drivers management: Drivers-Management.md
   - Navigation:
       - Database Navigator: Database-Navigator.md
-      - Toolbar: DB-Navigator-toolbar.md
-      - Settings menu: DB-Navigator-Settings-menu.md
-      - Folders: DB-Navigator-folders.md
+      - Database Navigator toolbar: DB-Navigator-toolbar.md
+      - Database Navigator settings menu: DB-Navigator-Settings-menu.md
+      - Database Navigator folders: DB-Navigator-folders.md
       - Simple and Advanced view: Simple-and-Advanced-View.md
   - Properties Editor: Properties-Editor.md
   - Data Editor:

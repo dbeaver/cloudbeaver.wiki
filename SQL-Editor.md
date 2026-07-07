@@ -43,6 +43,12 @@ To start working with the SQL Editor, you have two options:
 > **Note**: A connection is created when you open the first SQL editor tab. Additional tabs for the same database reuse
 > that connection.
 
+<div></div>
+
+> **Tip**: Unsaved scripts use a different tab
+> icon (![](images/sql_editor/sql_script_temp.png)) than saved scripts (![](images/sql_editor/sql_script.png)). If you see
+> the console icon on a tab, the script hasn't been saved to the Resource Manager yet.
+
 ## SQL Editor overview
 
 The SQL Editor contains the Script panel, the Result panel, and the Toolbar.
@@ -51,14 +57,13 @@ The SQL Editor contains the Script panel, the Result panel, and the Toolbar.
 
 ### Script panel
 
-The Script Panel is the primary area where you can write, edit, and manage your SQL scripts. It provides basic text
-editing features with the added benefits of specialized functionalities tailored for SQL development:
+The script panel is where you write, edit, and manage your SQL scripts. It includes standard text editing plus
+SQL-specific features:
 
 ### Results Panel
 
-The results panel displays tabs with results in various formats. The tabs resulting from script execution represent
-instances of the [Data Editor](Data-editor). You can create, edit and execute SQL scripts in the script panel and
-then see the results in the result tabs.
+The results panel shows query output in tabs. Each result tab is a [Data Editor](Data-editor) instance where you can
+view and edit the returned data.
 
 ### Toolbar
 

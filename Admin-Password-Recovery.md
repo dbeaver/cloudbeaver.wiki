@@ -27,14 +27,17 @@ If you’ve forgotten the admin password for CloudBeaver, follow these steps to 
 
 
 3. Delete this line completely
+
+    > **Note**: If `"serverName"` is the last property in the file (no comma at the end of that line), also remove the
+    trailing comma from the line above it to keep the JSON valid.
+
 4. Save and close the file
 
 ## Restart CloudBeaver
 
 Run these commands:  
 ```bash
-docker-compose stop
-docker-compose start
+docker compose restart
 ```
 
 > **Tip**: For more details on Docker Compose commands, see
@@ -42,9 +45,9 @@ docker-compose start
 
 ## Reset the admin password
 
-1. Access the CloudBeaver setup wizard in your browser at `http://<server-ip>:8978`
-2. The initial server setup wizard will open, allowing you to configure the admin password along with other settings
+1. Access the CloudBeaver setup wizard in your browser using your server's domain.
+2. The setup wizard opens. Set a new admin password and adjust any other settings.
 
     > Your license, configured connections, and other settings will remain unchanged.
 
-3. Once complete, the admin password is reset and your server will be ready for use
+3. Once complete, the admin password is reset and your server is ready.
