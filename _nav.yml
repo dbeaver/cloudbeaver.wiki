@@ -48,6 +48,7 @@ nav:
       - Panels:
         - Value Panel: Value-Panel.md
         - Grouping Panel: Grouping-Panel.md
+        - References Panel: References-Panel.md
         - Result details Panel: Result-Details-Panel.md
       - Managing charts: Managing-Charts.md
       - JSON and Document view: JSON-and-Document-View.md

@@ -64,6 +64,7 @@ Out-of-the-box CloudBeaver offers:
   - ### Panels
     - [Value Panel](Value-Panel)
     - [Grouping Panel](Grouping-Panel)
+    - [References Panel](References-Panel)
     - [Result details Panel](Result-Details-Panel) ![](images/commercial.png 'Available only in PRO')
   - [Managing Charts](Managing-Charts) ![](images/commercial.png 'Available only in PRO')
   - [JSON and Document View](JSON-and-Document-View) ![](images/commercial.png 'Available only in PRO')

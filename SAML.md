@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web -->
+<!-- frontmatter client=Web description="Set up SAML authentication. Connect your identity provider, configure AWS SSO, and let users sign in through federated SSO." -->
 <!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
@@ -70,6 +70,10 @@ Attributes explanation:
 Role is the most important attribute, it defines which IAM role will be used for user federation session. Role format: roleARN, idpARN. You can get role ARN in AWS IAM section <https://console.aws.amazon.com/iamv2/home#/roles>. Role ARN looks like this: _arn:aws:iam::123678087624:role/RoleForSAMLAccess_.
 
 You can get IDP ARN in AWS identity providers page <https://console.aws.amazon.com/iamv2/home#/identity_providers>. IDP ARN looks like this: _arn:aws:iam::123678087624:saml-provider/GSuiteSAML_.
+
+> **Tip**: If login fails with a confusing authorization error and you use AWS session tags, the role may be missing the
+`sts:TagSession` permission.
+> See [SAML login fails with an authorization error](AWS-SAML-database-access-via-Okta#saml-login-fails-with-an-authorization-error).
 
 ## Testing SAML authentication
 

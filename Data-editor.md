@@ -54,12 +54,13 @@ The left sidebar contains the following tabs:
 
 The right sidebar contains the following tabs:
 
-| Button                                                                  | Name                                   | Description                                                                                                                                     |
-|-------------------------------------------------------------------------|----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](images/data_editor/buttons/right_sidebar/value-panel-button.png)    | **Value**                              | Opens [Value panel](Value-Panel).                                                                                                            |
-| ![](images/data_editor/buttons/right_sidebar/grouping-button.png)       | **Grouping**                           | Opens [Grouping panel](Grouping-Panel) window tools.                                                                                         |
-| ![](images/data_editor/buttons/right_sidebar/result-details-button.png) | **Result Details**                     | Opens the [Result Details panel](Result-Details-Panel). The **Result Details** panel is compatible with specific databases such as BigQuery. |
-| ![](images/data_editor/buttons/right_sidebar/sub-collection-button.png) | **Sub Collections** ![](images/commercial.png 'Available only in PRO')  | Enables a hierarchical structure for data organization with specific databases such as Firestore.                                               |
+| Button                                                                  | Name                                  | Description                                                                                                                                     |
+|-------------------------------------------------------------------------|---------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](images/data_editor/buttons/right_sidebar/value-panel-button.png)    | **Value**                             | Opens [Value panel](Value-Panel).                                                                                                            |
+| ![](images/data_editor/buttons/right_sidebar/grouping-button.png)       | **Grouping**                          | Opens [Grouping panel](Grouping-Panel) window tools.                                                                                         |
+| ![](images/panels/references/references-panel-button.png)               | **References**                        | Opens the [References panel](References-Panel) with records related by foreign keys.                                                         |
+| ![](images/data_editor/buttons/right_sidebar/result-details-button.png) | **Result Details**                    | Opens the [Result Details panel](Result-Details-Panel). The **Result Details** panel is compatible with specific databases such as BigQuery. |
+| ![](images/data_editor/buttons/right_sidebar/sub-collection-button.png) | **Sub Collections** ![](images/commercial.png 'Available only in PRO') | Enables a hierarchical structure for data organization with specific databases such as Firestore.                                               |
 
 > **Tip**: For more details on working with GIS data in right sidebar, see [Spatial data](Working-with-spatial-GIS-data)
 
