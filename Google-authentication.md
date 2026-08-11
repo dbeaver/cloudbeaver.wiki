@@ -53,7 +53,6 @@ Make sure you have:
    | **Disabled**                  | (Optional) Leave unchecked to enable this identity provider.                                                                                               |
    | **Client ID**                 | Enter the client ID from your Google OAuth 2.0 application.                                                                                                |
    | **Client secret**             | Enter the client secret from your Google OAuth 2.0 application.                                                                                            |
-   | **Add custom scopes**         | (Optional) Enable to specify additional OAuth scopes. Required for Google Cloud integration.                                                               |
    | **Read user info**            | (Optional) Retrieves user profile data using the `userinfo` endpoint.                                                                                      |
    | **Custom scopes**             | (Optional) Additional OAuth scopes. Use `;` as a delimiter. Required for Google Cloud integration. [See supported scopes](#configure-google-cloud-scopes)  | 
    | **Name of an AWS role claim** | (Optional) The name of the AWS role claim used for AWS authorization.                                                                                      |
@@ -76,8 +75,7 @@ Make sure you have:
 
 To enable Google Cloud integration:
 
-1. Enable the **Add custom scopes** checkbox.
-2. Add the following scopes, separated by `;`:
+1. Add the following scopes, separated by `;`:
 
     ```
        https://www.googleapis.com/auth/spanner.admin;https://www.googleapis.com/auth/bigquery;https://www.googleapis.com/auth/cloud-platform;https://www.googleapis.com/auth/devstorage.full_control
@@ -94,8 +92,8 @@ To enable Google Cloud integration:
     > model. Using them may require your Google Cloud project to go through Google's verification process before they work
     > in production. For details, see [Google's OAuth API verification FAQ](https://support.google.com/cloud/answer/9110914).
 
-3. Save the configuration and re-login to apply the new scopes.
-4. Verify the integration:
+2. Save the configuration and re-login to apply the new scopes.
+3. Verify the integration:
 
     - Open [Cloud Explorer](Cloud-Explorer) in the connection creation menu - you should see your GCP project and its databases.
     - Open [Cloud Storage](Cloud-Storage) - you should see your Cloud Storage buckets.
