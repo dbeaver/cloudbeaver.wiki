@@ -1,4 +1,4 @@
-<!-- frontmatter client=Web description="Explore CloudBeaver's web interface with toolbar, database navigator, SQL editor, and workspace views for browser-based management." -->
+<!-- frontmatter client=Web description="Explore CloudBeaver's web interface with toolbar, Connections, SQL editor, and workspace views for browser-based management." -->
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
@@ -42,13 +42,13 @@ Server Configuration** tab.
 The **Views** in the main area are designed to display data and provide navigation and may contain the following
 buttons:
 
-- **[Database Navigator](Database-Navigator)**: Provides a tree structure view of all the databases you have access to,
+- **[Connections](Database-Navigator)**: Provides a tree structure view of all the databases you have access to,
   allowing you to navigate through schemas, tables, and other database objects.
 - **[Query History](Query-History)**: Records the queries you have executed and allows you to revisit and analyze them.
 - **[Scripts viewer](Resource-Manager)**: Manages and organizes your SQL scripts.
 - **[Cloud Storage](Cloud-Storage)**: Enables you to interact with files stored in cloud services.
 - **Log viewer**: Displays the CloudBeaver logs.
-Except for the Database Navigator, to access these views, click on the **Tools** button and choose the necessary **View**
+Except for the Connections, to access these views, click on the **Tools** button and choose the necessary **View**
 from the list.
 
 > **Note**: The availability of these buttons depends on the version of CloudBeaver you are using.
@@ -60,7 +60,7 @@ The **Editors** within the main area are interactive windows that allow you to d
 - **[Data Editor](Data-editor)**: An interface for modifying and browsing table data.
 - **[SQL Editor](SQL-Editor)**: An interface for writing, editing, and running SQL queries.
 
-To open these **Editors**, navigate through the Database Navigator to the desired database object or use **SQL Editor** 
+To open these **Editors**, navigate through the Connections to the desired database object or use **SQL Editor** 
 button in the **Toolbar**.
 
 ## Managing Views and Editors

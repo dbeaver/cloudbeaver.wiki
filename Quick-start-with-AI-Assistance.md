@@ -76,7 +76,7 @@ For the flow, see [AI error explanation](AI-error-explanation).
 
 Ask AI to describe a table, view, or other object in plain language. The result opens in AI chat.
 
-1. Open [Database Navigator](Database-Navigator) or [Properties editor](Properties-Editor)
+1. Open [Connections](Database-Navigator) or [Properties editor](Properties-Editor)
 2. Click the cell context menu (three-bar icon)
 3. Select **Describe object with AI** from the context menu.
 4. Review the description in AI chat, and ask follow-ups

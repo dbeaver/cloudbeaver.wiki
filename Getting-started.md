@@ -75,7 +75,7 @@ The easiest way to run CloudBeaver is with Docker Compose:
 
 - **[Interface overview](CloudBeaver-overview)** <br>Overview of CloudBeaver's web interface.
 
-- **[Database Navigator](Database-Navigator)** <br>Navigation through database schemas and objects.
+- **[Connections](Database-Navigator)** <br>Navigation through database schemas and objects.
 
 - **[Database objects](Database-Object-Editor)** <br>Managing database objects.
 

@@ -52,7 +52,7 @@ To edit the connection details, click the context button next to the connection 
 
 ## Use the Cloud Explorer
 
-Cloud connections are set up through your cloud service provider and automatically populated in your navigator tree,
+Cloud connections are set up through your cloud service provider and automatically populated in your Connections tree,
 based on configurations managed by the server administrator. 
 
 > For details on configuring and managing cloud connections, see the [Cloud Explorer](Cloud-Explorer).
@@ -74,7 +74,7 @@ Here's what you typically need to configure:
 | **Host**                                  | The address of your database server ![](images/connection_management/enter-details.png#generic) ![](images/connection_management/enter-details.png#te).  |
 | **Port**                                  | The port number used to connect.                                                                                                                         |
 | **Database**                              | The name of the database you want to connect to.                                                                                                         |
-| **Connection name**                       | A name you choose for this connection. It shows up in the Database Navigator.                                                                            |
+| **Connection name**                       | A name you choose for this connection. It shows up in the Connections.                                                                            |
 | **Project**                               | Links the connection to a specific Project. You can choose between "Shared" and "Private".                                                               |
 | **Description**                           | A short description of the connection.                                                                                                                   |
 | **Authentication**                        | Choose the type of authentication the database requires.                                                                                                 |

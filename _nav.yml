@@ -35,10 +35,10 @@ nav:
           - File based driver properties: File-based-driver-properties.md
       - Drivers management: Drivers-Management.md
   - Navigation:
-      - Database Navigator: Database-Navigator.md
-      - Database Navigator toolbar: DB-Navigator-toolbar.md
-      - Database Navigator settings menu: DB-Navigator-Settings-menu.md
-      - Database Navigator folders: DB-Navigator-folders.md
+      - Connections: Database-Navigator.md
+      - Connections toolbar: DB-Navigator-toolbar.md
+      - Connections settings menu: DB-Navigator-Settings-menu.md
+      - Connections folders: DB-Navigator-folders.md
       - Simple and Advanced view: Simple-and-Advanced-View.md
   - Properties Editor: Properties-Editor.md
   - Data Editor:

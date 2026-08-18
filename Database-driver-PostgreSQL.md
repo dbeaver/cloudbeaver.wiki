@@ -75,8 +75,8 @@ The connection dialog is organized into tabs. Here's what each one covers:
 
 | Option                  | Description                                                            |
 |-------------------------|------------------------------------------------------------------------|
-| **Simple / Advanced**   | Sets the default view for this connection in the database navigator.   |
-| **Show system objects** | Shows system objects in the database navigator.                        |
+| **Simple / Advanced**   | Sets the default view for this connection in the Connections.   |
+| **Show system objects** | Shows system objects in the Connections.                        |
 
 > For more details on connection view, see [Simple and Advanced View](Simple-and-Advanced-View)
 
@@ -105,7 +105,7 @@ Server Configuration**. [Learn more](Configure-Secret-Providers)
 
 | Option                           | Description                                                                                                                                                                   |
 |----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Show all databases**           | Displays all databases in the [Database Navigator](Database-Navigator).                                                                                                    |
+| **Show all databases**           | Displays all databases in the [Connections](Database-Navigator).                                                                                                    |
 | **Show template databases**      | Displays template databases. This option is available when **Show all databases** is checked.                                                                                 |
 | **Show unavailable databases**   | Show databases not available for connection in database list. This option is available when **Show all databases** is checked.                                                |
 | **Read all data types**          | Reads all data types from the server.                                                                                                                                         |
@@ -223,8 +223,8 @@ CloudBeaver lets you view and manage a wide range of PostgreSQL objects:
 - Administer
     - Jobs
 
-> **Note**: Table elements like columns, indexes, and constraints appear in the Database Navigator tree only if this
-> option is enabled in [Database navigator settings](DB-Navigator-Settings-menu)
+> **Note**: Table elements like columns, indexes, and constraints appear in the Connections tree only if this
+> option is enabled in [Connections settings](DB-Navigator-Settings-menu)
 
 ## Additional features
 

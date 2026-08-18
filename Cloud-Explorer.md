@@ -103,7 +103,7 @@ To use Cloud Explorer with Azure, configure **Microsoft Entra ID** as an Identit
 ## Cloud Explorer
 
 Once you have configured your identity provider, open the **Cloud Explorer** window to add database connections to
-your [Database Navigator](Database-Navigator).
+your [Connections](Database-Navigator).
 
 1. Navigate to **Connection** -> **Cloud Explorer**. 
 
@@ -127,11 +127,11 @@ your [Database Navigator](Database-Navigator).
     > **Tip**: If you have a large number of databases in your cloud, you can search for them using the search bar located above the **Cloud Explorer**.
 
 5. Click on the **Create** button located in the bottom right corner of the **Cloud Explorer** dialog. Your database
-   will then appear in the Database Navigator.
+   will then appear in the Connections.
 
 ### Database cloud information
 
-You can access your cloud database configuration directly from the Database Navigator. To do this, click on the menu
+You can access your cloud database configuration directly from the Connections. To do this, click on the menu
 button next to the database you are interested in and select **Edit Connection**. This action opens a special tab in the
 connection settings dialog. The information displayed in this tab is specific to the cloud and database type of the
 selected database.

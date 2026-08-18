@@ -154,4 +154,4 @@ See also:
 
 | Setting                      | Description                                                                                                             | Admin only |
 |------------------------------|-------------------------------------------------------------------------------------------------------------------------|------------|
-| **Amount of nodes to load**  | Loads this number of child items in the database navigator, scripts, and datasets. Default is `100`, maximum is `1000`. | No         |
+| **Amount of nodes to load**  | Loads this number of child items in the Connections, scripts, and datasets. Default is `100`, maximum is `1000`. | No         |

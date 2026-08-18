@@ -29,7 +29,7 @@ Gather the necessary details before you build your workflow.
 - Create a CloudBeaver [access token](Generate-API-access-token) or use [local credentials](Local-Access-Authentication).
 - Find your database connection ID.
 
-    > **Tip**: To find your connection ID, right-click the database in the CloudBeaver [Database Navigator](Database-Navigator), select Open, and
+    > **Tip**: To find your connection ID, right-click the database in the CloudBeaver [Connections](Database-Navigator), select Open, and
     > copy the ID from the connection window.
 
 ## Connect CloudBeaver to n8n

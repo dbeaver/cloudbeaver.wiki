@@ -58,7 +58,7 @@ Where:
 | `<project>`      | The project name. In CloudBeaver, the only available project is `Shared`.                    |
 | `<connection>`       | The connection ID or the name of the database connection in CloudBeaver.               |
 
-> To find the connection ID or name, right-click your database in [**Database Navigator**](Database-Navigator),
+> To find the connection ID or name, right-click your database in [**Connections**](Database-Navigator),
 > select **Open**, and view the **ID** and **Name** in the opened window.
 
 #### Properties  

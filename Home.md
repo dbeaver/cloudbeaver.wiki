@@ -52,7 +52,7 @@ Out-of-the-box CloudBeaver offers:
     - [File based driver properties](File-based-driver-properties) ![](images/commercial.png 'Available only in PRO')
   - [Drivers Management](Drivers-Management) ![](images/commercial.png 'Available only in PRO')
 - ## Navigation
-  - [Database Navigator](Database-Navigator)
+  - [Connections](Database-Navigator)
   - [Toolbar](DB-Navigator-toolbar)
   - [Settings menu](DB-Navigator-Settings-menu)
   - [Folders](DB-Navigator-folders)

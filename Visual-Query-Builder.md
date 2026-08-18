@@ -28,7 +28,7 @@ To open the Visual Query Builder, click the Query Builder tab in the SQL Editor 
 
 ## Creating a Visual Query
 
-1. Select tables in the Navigator tree and drag-and-drop them into the Visual Query Builder area. The existing connections between the tables will automatically be displayed. The tables will also be added to the SQL expression which can be found in the field to the right of the diagram.
+1. Select tables in the Connections tree and drag-and-drop them into the Visual Query Builder area. The existing connections between the tables will automatically be displayed. The tables will also be added to the SQL expression which can be found in the field to the right of the diagram.
 
     ![vqb dnd](images/vqb/dnd.png)
 

@@ -4,7 +4,7 @@
 #### Table of contents
 - [Data Editor](#data-editor)
 - [SQL Editor](#sql-editor)
-- [Database Navigator](#database-navigator)
+- [Connections](#connections)
 <!-- END doctoc -->
 
 
@@ -46,7 +46,7 @@ the detailed list provided in this article below.
 | Accept autocompletion                       | `TAB` or `ENTER`                   | `TAB` or `ENTER`                     |
 | Escape editor                               | `ESC` or `TAB`                     | `ESC` or `TAB`                       |
 
-## Database Navigator
+## Connections
 
 | Action           | Shortcut for macOS | Shortcut for Windows/Linux |
 |------------------|--------------------|----------------------------|

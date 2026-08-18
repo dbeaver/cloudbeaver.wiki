@@ -8,7 +8,7 @@
 - [Screen readers support](#screen-readers-support)
   - [Structure and navigation](#structure-and-navigation)
 - [CloudBeaver Views and wizards](#cloudbeaver-views-and-wizards)
-  - [Database Navigator](#database-navigator)
+  - [Connections](#connections)
   - [New connection](#new-connection)
   - [Properties Editor](#properties-editor)
   - [SQL Editor](#sql-editor)
@@ -41,7 +41,7 @@ without tabbing through menus and other controls.
 
 Three destinations are available:
 
-- **Skip to Navigator** - moves focus to the [Database Navigator](Database-Navigator).
+- **Skip to Navigator** - moves focus to the [Connections](Database-Navigator).
 - **Skip to Main Content** - moves focus to the editor area, or to the Welcome screen if no tabs are open.
 - **Shortcuts** - opens the keyboard shortcuts dialog.
 
@@ -61,7 +61,7 @@ Shift + Tab</kbd> to move the focus backward.
 ### Structure and navigation
 
 CloudBeaver is structured into several components, referred to as Views, such as the
-[**Database Navigator**](Database-Navigator), [**SQL Editor**](SQL-Editor), and [**Data Editor**](Data-editor).
+[**Connections**](Database-Navigator), [**SQL Editor**](SQL-Editor), and [**Data Editor**](Data-editor).
 Each View contains a [**Toolbar**](CloudBeaver-overview#toolbar) with multiple buttons and features horizontal and
 vertical tabs for navigating between and within these Views.
 
@@ -81,12 +81,12 @@ typed text. To navigate out of the text area, press <kbd>Tab</kbd> + <kbd>Esc</k
 Learn how to use the most popular Views in CloudBeaver, focusing on navigation and operation with keyboard shortcuts and
 screen readers.
 
-### Database Navigator
+### Connections
 
-The **Database Navigator** lets you see and manage your database connections and their objects. Use the arrow keys to
+**Connections** lets you see and manage your database connections and their objects. Use the arrow keys to
 move between items and press <kbd>Enter</kbd> to open or close them.
 
-See [Database Navigator shortcuts](Shortcuts#database-navigator).
+See [Connections shortcuts](Shortcuts#database-navigator).
 
 ### New connection
 

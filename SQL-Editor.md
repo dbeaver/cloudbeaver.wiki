@@ -97,7 +97,7 @@ the [main toolbar](CloudBeaver-overview#toolbar), without losing your SQL query.
     ![](images/sql_editor/Active-Schema-Change.png)
 
 > **Tip**: To quickly link the SQL editor to the connection currently in focus in
-> the [Database Navigator](Database-Navigator) (any object in the connection-table, folder, etc.), click **Link with
+> the [Connections](Database-Navigator) (any object in the connection-table, folder, etc.), click **Link with
 > editor** ![](images/database-navigator/navigator_toolbar/link-with-editor-button.png) or press <kbd>CTRL + SHIFT + ,</kbd> 
 > (<kbd>CMD + SHIFT + ,</kbd> for macOS).
 

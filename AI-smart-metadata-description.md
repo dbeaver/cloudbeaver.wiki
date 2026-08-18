@@ -16,7 +16,7 @@ It uses AI to generate a short, human-readable description based on object metad
 To use the Metadata description:
 
 1. [Activate](AI-Assistance-settings#ai-assistant-setup) the AI assistant.
-2. Open the [Database Navigator](Database-Navigator) or [Properties Editor](Properties-Editor).
+2. Open the [Connections](Database-Navigator) or [Properties Editor](Properties-Editor).
 3. Click the cell context menu (three-bar icon) next to a supported object:
 
       - Schemas

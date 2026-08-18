@@ -3,7 +3,7 @@
 <!-- START doctoc -->
 #### Table of contents
 - [First access](#first-access)
-- [Database navigator](#database-navigator)
+- [Connections](#connections)
 - [Object editor](#object-editor)
 - [Basic operations](#basic-operations)
   - [How to create the first connection](#how-to-create-the-first-connection)
@@ -25,9 +25,9 @@ in, you can start working with your databases right away.
 > **Tip**: For a detailed understanding of CloudBeaver interface, refer to
 > the [Application Window Overview](CloudBeaver-overview) article.
 
-## Database navigator
+## Connections
 
-After logging in, you’ll see the [Database Navigator](Database-Navigator). It’s your main panel for accessing and
+After logging in, you’ll see the [Connections](Database-Navigator). It’s your main panel for accessing and
 managing databases.
 
 ![](images/database-navigator/navigator-view.png)
@@ -39,7 +39,7 @@ metadata objects.
 
 ## Object editor
 
-From the Database Navigator, you can open the [Object Editor](Database-Object-Editor) to explore and manage database
+From the Connections, you can open the [Object Editor](Database-Object-Editor) to explore and manage database
 objects.
 
 Double-click a table or other object to open it. The Object Editor provides detailed tabs for working with your data.
@@ -83,7 +83,7 @@ After logging in, create your first database connection:
 
 Create new objects like tables, views, or schemas using SQL scripts.
 
-1. In the **Database Navigator**, locate your database.
+1. In the **Connections**, locate your database.
 
 2. Click **Open SQL Editor** button in the top toolbar.
 
@@ -111,7 +111,7 @@ Create new objects like tables, views, or schemas using SQL scripts.
 
 1. **View and edit data**:
 
-     - Double-click a table in the **Database Navigator**, or right-click it and select **Open**.
+     - Double-click a table in the **Connections**, or right-click it and select **Open**.
      - Edit data directly in the grid and click **Save**.
 
      ![](images/data_editor/data-editor.png)
@@ -129,7 +129,7 @@ Create new objects like tables, views, or schemas using SQL scripts.
 > **Tip**: See more information on [Data Editor](Data-editor).
 
 ### Execute SQL queries
-1. In the **Database Navigator**, locate your database.
+1. In the **Connections**, locate your database.
 
 2. Click **Open SQL Editor** button in the top toolbar.
 

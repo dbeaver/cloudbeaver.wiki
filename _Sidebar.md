@@ -21,7 +21,7 @@
   - [Oracle wallet](Authentication-Oracle-Wallet) ![](images/commercial.png 'Available only in PRO')
   - [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
   - [Salesforce](Authentication-Salesforce) ![](images/commercial.png 'Available only in PRO')
-- [Database navigator](Database-Navigator)
+- [Connections](Database-Navigator)
   - [Toolbar](DB-Navigator-toolbar)
   - [Settings menu](DB-Navigator-Settings-menu)
   - [Folders](DB-Navigator-folders)

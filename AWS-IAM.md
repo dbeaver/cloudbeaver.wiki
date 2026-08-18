@@ -81,8 +81,7 @@ the [official AWS IAM documentation](https://docs.aws.amazon.com/iam/).
     ![](images/authentication/aws_iam/aws-iam-authentication.png)
 
 > **Note**: To make databases available for users who log in via AWS IAM, the administrator must first add the desired
-> databases. This is done by navigating to **Connections -> Cloud Connections** and including them in the Database
-> Navigator.
+> databases. This is done by navigating to **Connections -> Cloud Connections** and including them in the Connections.
 
 
 ### For CloudBeaver AWS Edition

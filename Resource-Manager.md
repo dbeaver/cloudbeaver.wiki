@@ -72,7 +72,7 @@ Once a script is saved in the Resource Manager, all future changes will automati
 Specifying  a connection for a script
 If necessary, when you want to specify a connection, just select a connection and a schema in the SQL Editor top toolbar for the script. The script will use this connection the next time the user opens it.
 To change the connection, select another one in the SQL Editor top toolbar. The changes will be saved automatically.
-To remove the connection, disconnect from the database in the Navigator tree and do not restore the connection for the script.
+To remove the connection, disconnect from the database in the Connections tree and do not restore the connection for the script.
 
 ## Opening a script
 To open a saved script, double click the script name in the Resource Manager panel or select Open in the script context menu.  

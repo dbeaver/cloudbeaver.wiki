@@ -19,7 +19,7 @@
 
 
 CloudBeaver supports exporting data from database tables in various formats. Users can initiate data exports from the
-[Database Navigator](Database-Navigator), Metadata Editor, [Data Editor](Data-editor), or directly from 
+[Connections](Database-Navigator), Metadata Editor, [Data Editor](Data-editor), or directly from 
 the [SQL Editor's ResultSet](SQL-Editor).
 
 ## Supported formats
@@ -46,7 +46,7 @@ To export data from CloudBeaver, follow these steps:
 
     ![](images/export/choose-the-table-you-want-to-export.png)
    
-    > You can initiate an export also from the Database Navigator, Data Editor after querying data, or directly
+    > You can initiate an export also from the Connections, Data Editor after querying data, or directly
     > from the ResultSet in the SQL Editor.
 
 2. Select your desired format from the available options. 

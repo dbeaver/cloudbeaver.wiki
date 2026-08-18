@@ -10,7 +10,7 @@
   - [Database connection pool configuration](#database-connection-pool-configuration)
   - [Application parameters](#application-parameters)
   - [Resource quotas](#resource-quotas)
-  - [Navigator settings](#navigator-settings)
+  - [Connections settings](#connections-settings)
   - [Initial data](#initial-data)
   - [Password policy](#password-policy)
   - [Query manager database configuration](#query-manager-database-configuration)
@@ -248,7 +248,7 @@ In the section `app`:
 | `enabledAuthProviders`                  | Not available                                                | `["local"]`                                                                                                        | list of strings | List of allowed authorization providers. If absent, all providers are allowed. For more information on providers, see [Identity providers](Authentication-methods). |
 | `enabledDrivers`                        | Not available                                                | `[]`                                                                                                               | list of strings | List of allowed drivers. If the list is empty, all drivers are allowed. For more details on drivers, see [Driver management](Drivers-Management).                   |
 | `disabledDrivers`                       | Not available                                                | `["h2:h2_embedded","h2:h2_embedded_v2","clickhouse:yandex_clickhouse","generic:duckdb_jdbc","sqlite:sqlite_jdbc"]` | list of strings | List of prohibited drivers. If the list is empty, all drivers are allowed.                                                                                             |
-| `defaultNavigatorSettings`              | Not available                                                | `showOnlyEntities: true, hideFolders: true, hideVirtualModel: true`                                                | object          | Default database navigator settings. For more information, see [Navigator settings](#navigator-settings).                                                              |
+| `defaultNavigatorSettings`              | Not available                                                | `showOnlyEntities: true, hideFolders: true, hideVirtualModel: true`                                                | object          | Default Connections settings. For more information, see [Connections settings](#connections-settings).                                                              |
 | `apiCallLoggingEnabled`                 | `CLOUDBEAVER_API_CALL_LOGGING_ENABLED`                       | `false`                                                                                                            | boolean         | Enables writing API call logs into the internal QM database (`qm_api_call_log` table). For details, see [Logger settings](Managing-Preferences#logger).             |
 
 ### Resource quotas
@@ -265,7 +265,7 @@ Configure the following resource quotas in the `app.resourceQuotas` section:
 
 > For more information on Resource Manager, see [our documentation](Resource-Manager).
 
-### Navigator settings
+### Connections settings
 
 Configure the following properties in the `app.defaultNavigatorSettings` section:
 
@@ -288,7 +288,7 @@ Configure the following properties in the `app.defaultNavigatorSettings` section
     }
 ```
 
-> For more information on Database Navigator, see [our documentation](Database-Navigator).
+> For more information on Connections, see [our documentation](Database-Navigator).
 
 ### Initial data
 

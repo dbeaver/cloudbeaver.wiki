@@ -18,7 +18,7 @@
 
 The easiest way to check your driver version:
 
-1. In [Database Navigator](Database-Navigator), right-click your connection
+1. In [Connections](Database-Navigator), right-click your connection
 2. Click **Edit Connection**
 3. In the window that opens, click **Test**
 4. In the summary pop-up, check the **Client version**-that’s your driver

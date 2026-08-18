@@ -33,7 +33,7 @@ the wizard.
 ### Open a file from Cloud Storage
 
 You can open files directly from your [Cloud Storage](Cloud-Storage). Open **Cloud Storage**, find the file you need,
-and double-click it to create a connection. The connection will appear in the **File databases** folder in [Database Navigator](Database-Navigator).
+and double-click it to create a connection. The connection will appear in the **File databases** folder in [Connections](Database-Navigator).
 > You'll need to be logged in using the [Identity Provider](Authentication-methods) associated with your Cloud
 > Storage.
 
