@@ -28,6 +28,7 @@ Out-of-the-box CloudBeaver offers:
   - [Demo Server](Demo-Server)
 - ## Configure connection
   - [Create Connection](Create-Connection)
+  - [Connection types](Connection-Types)
   - ### Connection network options
     - [SSH configuration](SSH-Configuration)
     - [SSL configuration](SSL-Configuration)
@@ -145,6 +146,13 @@ Out-of-the-box CloudBeaver offers:
       - [Secret requirements](Secret-Requirements) ![](images/commercial.png 'Available only in PRO')
       - [Configure secret providers](Configure-Secret-Providers) ![](images/commercial.png 'Available only in PRO')
       - [Secret provider setup example](Secret-Provider-Setup-Example) ![](images/commercial.png 'Available only in PRO')
+    - #### [data-sources.json reference](Data-Sources-Json-Reference)
+      - [Auth model reference](Auth-Model-Reference)
+      - [Network handlers reference](Network-Handlers-Reference)
+      - [Connection types reference](Connection-Types-Reference)
+      - [Bootstrap settings reference](Bootstrap-Settings-Reference)
+      - [Pre-configure credentials](Pre-Configure-Credentials)
+    - [Configuring server datasources](Configuring-server-datasources)
     - [Pre-configured permissions for connections](Pre-configured-permissions-for-connections)
   - ### Logs
     - [Log viewer](Log-Viewer)
@@ -156,7 +164,6 @@ Out-of-the-box CloudBeaver offers:
     - [Workspace location](Workspace-Location)
     - [AWS and S3-compatible workspace configuration](Workspace-on-AWS-and-S3-Storage) ![](images/commercial.png 'Available only in PRO')
     - [Workspace migration guide](How-to-Migrate-your-CloudBeaver-Enterprise-Workspace) ![](images/commercial.png 'Available only in PRO')
-  - [Configuring server datasources](Configuring-server-datasources)
   - [Command line parameters](Command-line-parameters)
   - [Session manager](Session-Manager) ![](images/commercial.png 'Available only in PRO')
 - ## Deployment

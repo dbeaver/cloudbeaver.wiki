@@ -69,15 +69,16 @@ In the **New connection** wizard, on the Main tab, you need to set all primary c
 
 Here's what you typically need to configure:
 
-| Setting                                   | Description                                                                                                                                              |
-|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Host**                                  | The address of your database server ![](images/connection_management/enter-details.png#generic) ![](images/connection_management/enter-details.png#te).  |
-| **Port**                                  | The port number used to connect.                                                                                                                         |
-| **Database**                              | The name of the database you want to connect to.                                                                                                         |
-| **Connection name**                       | A name you choose for this connection. It shows up in the Connections.                                                                            |
-| **Project**                               | Links the connection to a specific Project. You can choose between "Shared" and "Private".                                                               |
-| **Description**                           | A short description of the connection.                                                                                                                   |
-| **Authentication**                        | Choose the type of authentication the database requires.                                                                                                 |
+| Setting                     | Description                                                                                                                                             |
+|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Host**                    | The address of your database server ![](images/connection_management/enter-details.png#generic) ![](images/connection_management/enter-details.png#te). |
+| **Port**                    | The port number used to connect.                                                                                                                        |
+| **Database**                | The name of the database you want to connect to.                                                                                                        |
+| **Connection name**         | A name you choose for this connection. It shows up in the Connections.                                                                                  |
+| **Project**                 | Links the connection to a specific Project. You can choose between "Shared" and "Private".                                                              |
+| **Description**             | A short description of the connection.                                                                                                                  |
+| **Connection type**         | Assigns environment-specific behavior and a color to the connection. For details, see [Connection types](Connection-Types).                          |
+| **Authentication**          | Choose the type of authentication the database requires.                                                                                                |
 
 ### Private and shared connections
 

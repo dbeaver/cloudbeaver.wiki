@@ -11,6 +11,8 @@
 By default, the SQL Editor uses **Auto-commit** mode, automatically saving changes after each SQL statement. Switch to 
 **Manual commit** for more control over transactions.
 
+> **Tip**: You can set the default commit behavior for a connection through its [connection type](Connection-Types).
+
 ## Manual commit mode
 
 In **Manual commit** mode, you can commit or rollback transactions manually. Use it for multiple queries or to review

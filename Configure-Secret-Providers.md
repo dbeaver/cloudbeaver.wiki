@@ -7,6 +7,7 @@
 - [Add a secret provider](#add-a-secret-provider)
   - [AWS secrets](#aws-secrets)
   - [AWS Integrated Cloud Secrets](#aws-integrated-cloud-secrets)
+  - [Google Cloud Secret Manager](#google-cloud-secret-manager)
   - [Vault secrets](#vault-secrets)
     - [Authentication types](#authentication-types)
       - [Username/password authentication](#username/password-authentication)
@@ -49,6 +50,7 @@ Once enabled, a new **Secret Management** tab appears in the interface.
     | **ID**                     | Enter a unique identifier for the configuration.                   |
     | **Configuration name**     | Enter a descriptive name for this configuration.                   |
     | **Description** (Optional) | Provide a brief description of this secret provider configuration. |
+    | **Region**                 | AWS region where the secrets are stored.                           |
     | **Credentials**            | Method used to authenticate with AWS.                              |
 
 2. Click **Create** to save the configuration.
@@ -61,11 +63,30 @@ Once enabled, a new **Secret Management** tab appears in the interface.
 
     | Field                      | Description                                                                                                                    |
     |----------------------------|--------------------------------------------------------------------------------------------------------------------------------|
-    | **ID**                     | nter a unique identifier for the configuration.                                                                                |
+    | **ID**                     | Enter a unique identifier for the configuration.                                                                               |
     | **Configuration name**     | Enter a descriptive name for this configuration.                                                                               |
     | **Description** (Optional) | Provide a brief description of this secret provider configuration.                                                             |
     | **Region**                 | AWS region where secrets are stored.                                                                                           |
     | **CloudId**                | AWS configuration settings. This field populates automatically if you have configured the [Cloud Explorer](Cloud-Explorer). |
+
+### Google Cloud Secret Manager
+
+1. Fill in the required fields.
+
+    ![](images/network/configuring-gcp-secret-provider.png)
+
+    | Field                      | Description                                                                                                                    |
+    |----------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+    | **ID**                     | Enter a unique identifier for the configuration.                                                                               |
+    | **Configuration name**     | Enter a descriptive name for this configuration.                                                                               |
+    | **Description** (Optional) | Provide a brief description of this secret provider configuration.                                                             |
+    | **Project**                | Google Cloud project ID where the secrets are stored.                                                                          |
+    | **Credentials**            | Method used to authenticate with Google Cloud.                                                                                 |
+
+    > **Tip**: When **Credentials** is set to `Cloud Integration`, the **Cloud ID** field appears. It’s populated
+    > automatically if you have configured the [Cloud Explorer](Cloud-Explorer).
+
+2. Click **Create** to save the configuration.
 
 ### Vault secrets
 

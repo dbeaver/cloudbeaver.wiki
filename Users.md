@@ -11,10 +11,16 @@
   - [Auth methods](#auth-methods)
   - [Enabled and disabled users](#enabled-and-disabled-users)
   - [Deleting a user](#deleting-a-user)
+- [Export the user list](#export-the-user-list)
 <!-- END doctoc -->
 
 
-This article gives you an overview of how to create user in CloudBeaver.
+This article covers how to create and manage users in CloudBeaver. As an administrator, you can add local users,
+edit their profiles, control access, and disable or delete accounts.
+
+You'll find the user list under **Settings -> Administration -> Users and Teams -> Users**.
+
+![](images/administration/access_management/users.png)
 
 ## Creating user
 
@@ -149,3 +155,32 @@ attempt to delete a user, a confirmation dialog will appear to ensure that this 
 
     > **Tip**: If you prefer to keep the user but prevent their access, consider using the **Disable** option in the
     dialog. Alternatively, you can disable a user by selecting the checkbox in the **Info** section of the user profile.
+
+## Export the user list
+
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
+<!-- version 26.2 -->
+
+You can export the user list to a CSV file straight from the administration area.
+
+1. Go to **Settings -> Administration -> Users and Teams -> Users**.
+2. Click the **Export to CSV** button (![](images/administration/access_management/users-export-csv.png)) above the user
+   list.
+3. In the confirmation dialog, check which filters apply. The export includes only users matching the filters set above
+   the list - username, status, and role. If no filters are set, all users are exported.
+4. Click to confirm and download the file.
+
+The CSV includes these columns:
+
+| Column             | Description                                       |
+|--------------------|---------------------------------------------------|
+| **user**           | User ID                                           |
+| **teams**          | Teams the user belongs to                         |
+| **enabled**        | Whether the account is enabled                    |
+| **auth methods**   | Linked authentication methods                     |
+| **last login**     | Date and time of the last successful login        |
+| **disable date**   | When the user was disabled                        |
+| **disabled by**    | Who disabled the user                             |
+| **disable reason** | Reason the user was disabled                      |
+
+> **Tip**: The export isn't limited by size - it includes every user that matches the filters.

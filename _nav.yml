@@ -6,11 +6,12 @@ nav:
       - Basic operations: Basic-operations.md
       - Demo server: Demo-Server.md
   - Configure connection:
-      - Create connection: Create-Connection.md
-      - Network configuration settings:
-        - SSH configuration: SSH-Configuration.md
-        - SSL configuration: SSL-Configuration.md
-      - Database authentication methods:
+       - Create connection: Create-Connection.md
+       - Connection types: Connection-Types.md
+       - Network configuration settings:
+          - SSH configuration: SSH-Configuration.md
+          - SSL configuration: SSL-Configuration.md
+       - Database authentication methods:
           - Database username/password authentication: Authentication-Database-Native.md
           - MongoDB authentication: Authentication-MongoDB.md
           - Microsoft Entra ID authentication: Authentication-Microsoft-Entra-ID.md
@@ -167,6 +168,10 @@ nav:
           - Secret requirements: Secret-Requirements.md
           - Configure secret providers: Configure-Secret-Providers.md
           - Secret provider setup example: Secret-Provider-Setup-Example.md
+        - data-sources.json reference:
+            - data-sources.json reference: Data-Sources-Json-Reference.md
+            - Auth model reference: Auth-Model-Reference.md
+            - Network handlers reference: Network-Handlers-Reference.md
         - Pre-configured database connections:
           - Pre-configured database connections: Configuring-server-datasources.md
           - Pre-configured permissions for connections: Pre-configured-permissions-for-connections.md

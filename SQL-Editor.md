@@ -157,6 +157,10 @@ By default, all database connections in the SQL Editor operate in **Auto-commit*
 
 > See more information on [Auto and Manual commit modes](Auto-and-Manual-commit-modes).
 
+<div></div>
+
+> To set the default mode for a connection, see [Connection types](Connection-Types).
+
 ## Dynamic parameters
 
 You can use dynamic placeholders in SQL scripts:

@@ -86,7 +86,7 @@ screen readers.
 **Connections** lets you see and manage your database connections and their objects. Use the arrow keys to
 move between items and press <kbd>Enter</kbd> to open or close them.
 
-See [Connections shortcuts](Shortcuts#database-navigator).
+See [Connections shortcuts](Shortcuts#connections).
 
 ### New connection
 
