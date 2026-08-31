@@ -13,6 +13,7 @@
   - [AWS OpenID](#aws-openid)
   - [Okta OpenID](#okta-openid)
   - [Cognito OpenID](#cognito-openid)
+  - [Keycloak OpenID](#keycloak-openid)
   - [Microsoft Entra ID](#microsoft-entra-id)
   - [Google](#google)
   - [JWT](#jwt)
@@ -94,6 +95,12 @@ multiple passwords. For more information, refer to the [Okta OpenID Authenticati
 Cognito OpenID is a feature of Amazon Cognito that allows you to use Cognito as an OpenID Connect (OIDC) identity
 provider. By configuring Cognito as an OIDC provider, users can sign in to CloudBeaver using their existing accounts with OIDC
 identity providers. For more information, refer to the [Cognito OpenID Authentication](Cognito-OpenID-Authentication) article.
+
+### Keycloak OpenID
+
+Keycloak OpenID authentication uses Keycloak as an OpenID Connect (OIDC) identity provider. You point CloudBeaver at
+your Keycloak server and realm, and users sign in with their existing Keycloak accounts. For more information, refer to
+the [Keycloak OpenID Authentication](Keycloak-OpenID-Authentication) article.
 
 ### Microsoft Entra ID
 

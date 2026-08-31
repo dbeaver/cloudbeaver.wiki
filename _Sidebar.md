@@ -42,6 +42,7 @@
   - [Auto and manual commit modes](Auto-and-Manual-commit-modes)
   - [Resource manager](Resource-Manager)
   - [Server output](Server-Output)
+- [AI Assistant](AI-Smart-Assistance)
 - [Entity relation diagrams](Entity-Diagrams) ![](images/commercial.png 'Available only in PRO')
 - Cloud services
   - [Cloud Explorer](Cloud-Explorer) ![](images/commercial.png 'Available only in PRO')

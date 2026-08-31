@@ -1,11 +1,10 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Use single sign-on](#use-single-sign-on)
 <!-- END doctoc -->
-
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 
 CloudBeaver supports Single Sign-On (SSO), allowing users to access the application with a single set of
 credentials. 

@@ -11,6 +11,7 @@ nav:
        - Network configuration settings:
           - SSH configuration: SSH-Configuration.md
           - SSL configuration: SSL-Configuration.md
+          - Network profiles: Network-profiles.md
        - Database authentication methods:
           - Database username/password authentication: Authentication-Database-Native.md
           - MongoDB authentication: Authentication-MongoDB.md
@@ -98,6 +99,7 @@ nav:
         - Ollama: AI-integration-with-Ollama.md
         - Anthropic Claude: AI-integration-with-Anthropic-Claude.md
         - Amazon Bedrock: AI-integration-with-Amazon-Bedrock.md
+        - Grok: AI-integration-with-Grok.md
   - Data transfer:
       - Data export: Data-export.md
       - Data import: Data-import.md
@@ -145,6 +147,7 @@ nav:
           - Snowflake OpenID database access via Okta: Snowflake-OpenID-database-access-via-Okta.md
           - Okta OpenID authentication: Okta-OpenID-Authentication.md
           - Cognito OpenID authentication: Cognito-OpenID-Authentication.md
+          - Keycloak OpenID authentication: Keycloak-OpenID-Authentication.md
           - JWT authentication: JWT-authentication.md
           - NTLM user authentication: NTLM-User-Authentication.md
           - Microsoft Entra ID authentication: Microsoft-Entra-ID-authentication.md

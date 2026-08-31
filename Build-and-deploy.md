@@ -27,7 +27,7 @@ This build process is relatively complicated (and also consists of two parts).
 
 ## Prerequisites
 
-- [Java 21](https://adoptium.net/).
+- [Java 25](https://adoptium.net/).
 - [Apache Maven (3.9.16+)](https://maven.apache.org/download.cgi).
 - [Node.js (LTS 22.15.0)](https://nodejs.org/en/).
 - [Yarn (4.x)](https://yarnpkg.com/getting-started/install).
@@ -55,7 +55,7 @@ sudo apt install openjdk-21-jdk maven yarn nodejs npm
 
 ### Install prerequisites on Windows
 
-- Install [Java 21](https://adoptium.net/).
+- Install [Java 25](https://adoptium.net/).
 - Download and extract [Maven](https://maven.apache.org/download.cgi), then add its `bin` folder to the system PATH.
 - Install [Node.js LTS 22.15.0](https://nodejs.org/en/) (includes NPM).
 - Install [Yarn 4.x](https://yarnpkg.com/getting-started/install).

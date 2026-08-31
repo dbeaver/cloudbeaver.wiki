@@ -1,6 +1,5 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
+<!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Supported providers](#supported-providers)
@@ -23,11 +22,12 @@ AI Assistant in CloudBeaver works with several AI providers.
 
 - [OpenAI](AI-integration-with-OpenAI)
 - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
-- [Azure OpenAI](AI-integration-with-Azure-OpenAI)
-- [Google Gemini](AI-integration-with-Google-Gemini)
-- [Ollama](AI-integration-with-Ollama)
-- [Anthropic Claude](AI-integration-with-Anthropic-Claude)
-- [Amazon Bedrock](AI-integration-with-Amazon-Bedrock)
+- [Azure OpenAI](AI-integration-with-Azure-OpenAI) ![](images/commercial.png 'Available only in PRO')
+- [Google Gemini](AI-integration-with-Google-Gemini) ![](images/commercial.png 'Available only in PRO')
+- [Ollama](AI-integration-with-Ollama) ![](images/commercial.png 'Available only in PRO')
+- [Anthropic Claude](AI-integration-with-Anthropic-Claude) ![](images/commercial.png 'Available only in PRO')
+- [Amazon Bedrock](AI-integration-with-Amazon-Bedrock) ![](images/commercial.png 'Available only in PRO')
+- [Grok](AI-integration-with-Grok) ![](images/commercial.png 'Available only in PRO')
 
 CloudBeaver isn’t affiliated with these providers. Integration with AI
 assistance is achieved through the public APIs. To use AI Assistant, register with the respective service provider and

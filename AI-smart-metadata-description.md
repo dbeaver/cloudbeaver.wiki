@@ -1,5 +1,5 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [LE, EE, UE, TE] -->
+<!-- META products: [EE, AWS, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents

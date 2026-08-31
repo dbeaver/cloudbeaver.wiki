@@ -1,13 +1,8 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
+<!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Start in the SQL Editor](#start-in-the-sql-editor)
-- [Generate directly in the editor with @ai](#generate-directly-in-the-editor-with-@ai)
-- [Understand what the query is doing](#understand-what-the-query-is-doing)
-- [Fix an error when the query fails](#fix-an-error-when-the-query-fails)
-- [Describe a database object when you need context](#describe-a-database-object-when-you-need-context)
 <!-- END doctoc -->
 
 Work through a typical flow in the SQL editor using AI assistant - from writing a query, to fixing an error, to
@@ -35,6 +30,10 @@ a [provider](AI-Smart-Assistance#supported-providers), and paste your API token.
 5. Execute or refine.
 
 For details, see [AI chat](AI-chat).
+
+<!-- PRO versions: [EE, AWS, TE] start -->
+<!--
+
 
 ## Generate directly in the editor with @ai
 
@@ -84,3 +83,7 @@ Ask AI to describe a table, view, or other object in plain language. The result 
     ![](images/ai/ai-describe-db-object.png)
 
 For supported objects and flow, see [Describe database object](AI-smart-metadata-description).
+
+
+-->
+<!-- PRO versions: [EE, AWS, TE] end -->

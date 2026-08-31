@@ -54,6 +54,16 @@ CloudBeaver supports the following SSH authentication methods:
 > Depending on the connection type, the checkbox name may vary. For more details,
 > see [Credential saving options](Create-Connection#private-and-shared-connections).
 
+<div></div>
+
+<!-- PRO versions: [EE, AWS, TE] start -->
+<!--
+
+> **Tip**: Use [network profiles](Network-profiles) to save and reuse your SSH settings across multiple connections.
+
+-->
+<!-- PRO versions: [EE, AWS, TE] end -->
+
 ## Advanced settings
 
 | Setting                   | Description                                                                                                                                |

@@ -1,12 +1,11 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
+<!-- version 26.1 -->
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Available actions](#available-actions)
 <!-- END doctoc -->
-
-<!-- version 26.1 -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 
 Data read actions let you quickly inspect parts of your database. These actions are read-only and safe to use in any
 environment.

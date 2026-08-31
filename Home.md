@@ -32,6 +32,7 @@ Out-of-the-box CloudBeaver offers:
   - ### Connection network options
     - [SSH configuration](SSH-Configuration)
     - [SSL configuration](SSL-Configuration)
+    - [Network profiles](Network-profiles) ![](images/commercial.png 'Available only in PRO')
   - ### Database authentication methods
     - [Username/Password](Authentication-Database-Native)
     - [MongoDB](Authentication-MongoDB) ![](images/commercial.png 'Available only in PRO')
@@ -79,6 +80,18 @@ Out-of-the-box CloudBeaver offers:
   - [Auto and Manual commit modes](Auto-and-Manual-commit-modes)
   - [Resource Manager](Resource-Manager)
   - [Server Output](Server-Output)
+- ## AI
+  - [AI Assistant](AI-Smart-Assistance)
+  - [Data privacy](AI-Assistance-and-Data-Privacy)
+  - ### Features
+    - [AI Chat](AI-chat)
+  - ### Tutorials
+    - [Quick start with AI](Quick-start-with-AI-Assistance)
+  - ### Settings
+    - [AI Assistant settings](AI-Assistance-settings)
+    - ### Providers
+      - [OpenAI](AI-integration-with-OpenAI)
+      - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
 - ## [Entity relation diagrams](Entity-Diagrams) ![](images/commercial.png 'Available only in PRO')
 - ## Cloud services
   - [Cloud Explorer](Cloud-Explorer) ![](images/commercial.png 'Available only in PRO')

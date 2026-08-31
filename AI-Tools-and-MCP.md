@@ -1,5 +1,6 @@
-<!-- frontmatter client=Web search.boost=2 status=new -->
+<!-- frontmatter client=Web search.boost=2 -->
 <!-- META products: [EE, AWS, TE] -->
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Enable AI tools](#enable-ai-tools)
@@ -8,12 +9,13 @@
 - [MCP servers](#mcp-servers)
 <!-- END doctoc -->
 
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
-<!-- version 26.1 -->
+CloudBeaver comes with a set of built-in AI tools and can connect to external MCP servers, allowing the
+[AI Assistant](AI-Smart-Assistance) to act on your databases instead of only answering with text. Describe what you
+need in [AI chat](AI-chat) or an [ai command](AI-command), and the assistant reads the metadata or opens the
+editor for you.
 
-CloudBeaver ships with a set of AI tools that the [AI Assistant](AI-Smart-Assistance) can call directly. You
-get built-in tools for tasks like data transfer, metadata reads, and editor control, and you can connect external MCP
-servers.
+[Built-in tools](#internal-tools) ship with CloudBeaver. To add more, connect an [MCP server](#mcp-servers) - its
+tools appear in the same list.
 
 ![](images/ai/ai-tools-settings.png)
 

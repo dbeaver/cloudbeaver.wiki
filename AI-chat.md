@@ -1,6 +1,5 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
+<!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [AI Chat configuration](#ai-chat-configuration)
@@ -8,13 +7,15 @@
   - [Multiple conversations](#multiple-conversations)
   - [Resetting query context](#resetting-query-context)
   - [Defining the scope](#defining-the-scope)
+  - [Active configuration](#active-configuration)
   - [Token usage](#token-usage)
 <!-- END doctoc -->
+
 
 To use the **AI Chat**:
 
 1. [Activate](AI-Assistance-settings#ai-assistant-setup) the AI assistant.
-2. Select **Tools -> AI Chat** from the top [toolbar](CloudBeaver-overview#toolbar).
+2. Select **AI Chat** from the top [toolbar](CloudBeaver-overview#toolbar).
 
     - Alternatively, click on the **AI assistant** icon ![](images/ai/ai-smart-completion-button.png) located in the left toolbar
     of the [SQL Editor](SQL-Editor).
@@ -70,7 +71,7 @@ it and all messages below it.
 To improve accuracy, especially in databases with large schemas, you can use the **Scope** field to limit the context to
 specific database objects.
 
-1. In the **AI Chat** toolbar, click the **Change scope** icon ![](images/ai/change-scope-button.png) to open the context menu.
+1. In the **AI Chat** toolbar, click the **Configure AI context** icon ![](images/ai/change-scope-button.png) to open the context menu.
 2. Choose the desired context level:
    
     | Scope option          | Description                                                                         |
@@ -79,6 +80,19 @@ specific database objects.
     | **Current Database**  | AI is limited to the currently selected database                                    |
     | **Current Schema**    | AI focuses only on the schema you’re currently using                                |
     | **Custom**            | Lets you define a more specific scope, such as a particular table or set of objects |
+
+### Active configuration
+
+<!-- version 26.2 -->
+
+Each conversation uses the [default AI profile](AI-Assistance-settings#ai-profiles) unless you switch it. To use a
+different provider or model just for the current chat:
+
+1. In the **AI Chat** toolbar, click the **Configure AI context** icon ![](images/ai/change-scope-button.png) to open
+   the context menu.
+2. Under **Active configuration**, pick a profile from the list.
+
+> The switch only applies to the current conversation - it doesn't change the default profile in **AI Settings**.
 
 ### Token usage
 

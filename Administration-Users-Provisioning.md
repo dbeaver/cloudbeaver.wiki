@@ -14,6 +14,7 @@ This feature supports the following identity providers:
 - **[Okta OpenID](Okta-OpenID-Authentication)**
 - **[Google](Google-authentication)**
 - **[LDAP](LDAP-Authentication)**
+- **[Keycloak OpenID](Keycloak-OpenID-Authentication)**
 
 > **Tip**: Make sure at least one provider is configured before importing users.
 
