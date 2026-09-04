@@ -33,6 +33,8 @@ To use the **AI Chat**:
 
      ![](images/ai/ai-chat-demo.png)
 
+> **Tip**: To stop response generation, select the **Stop** button next to the input field.
+
 ## AI Chat configuration
 
 ### Connection field

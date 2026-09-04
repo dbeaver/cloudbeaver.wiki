@@ -3,7 +3,7 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Multi Source driver connection](#multi-source-driver-connection)
+- [Multi Format driver connection](#multi-format-driver-connection)
   - [Open a file from Cloud Storage](#open-a-file-from-cloud-storage)
   - [Create a connection](#create-a-connection)
 - [Features and capabilities](#features-and-capabilities)
@@ -13,7 +13,7 @@
   - [Additional features](#additional-features)
 <!-- END doctoc -->
 
-This guide explains how to set up and use the **Multi Source** driver in CloudBeaver. This driver allows
+This guide explains how to set up and use the **Multi Format** driver in CloudBeaver. This driver allows
 you to work with multiple files of different formats within a single connection, including:
 
 - [CSV](Database-driver-CSV)
@@ -24,10 +24,10 @@ you to work with multiple files of different formats within a single connection,
 
 You can query data from different sources simultaneously, apply filters and sorting, and even join data across files.
 
-> **Important:** When using the **Multi Source** driver, all connected files are read-only. To make changes,
+> **Important:** When using the **Multi Format** driver, all connected files are read-only. To make changes,
 > update the original files outside CloudBeaver.
 
-## Multi Source driver connection
+## Multi Format driver connection
 
 This section describes two ways to set up a connection: opening a file from Cloud Storage or creating a connection using
 the wizard.
@@ -46,7 +46,7 @@ and double-click it to create a connection. The connection will appear in the **
 
 To create a connection
 in CloudBeaver, [use the new connection wizard](Create-Connection#create-a-new-connection),
-select the **Files - Multi Source** driver, and fill the following fields:
+select the **Files - Multi Format** driver, and fill the following fields:
 
 ![](images/database/multi-source/multi-source-connection-page.png)
 
@@ -54,7 +54,7 @@ select the **Files - Multi Source** driver, and fill the following fields:
 |-----------------------------|-----------------------------------------------|----------------------------------------------------------------------------------------------------|
 | **Configuration**           | Choose how to specify the connection details. | - **Manual**: Enter the database path manually. <br> - **URL**: Provide a connection URL.          |
 | **Database**                | Enter the file/folder path.                   | Use the appropriate format for your cloud provider. For instance: `s3://AWS/files/path/example/`   |
-| **Connection name**         | Enter a custom name for your connection.      | Defaults to `Files - Multi Source@localhost`.                                                      |
+| **Connection name**         | Enter a custom name for your connection.      | Defaults to `Files - Multi Format@localhost`.                                                      |
 | **Project**                 | Select the [project](Create-Connection#manage-access-permissions) where this connection belongs.  | Default: **Private**.                                                                     |
 | **Description**             | (Optional) Add details about this connection.                                                                                 |                                                                                           |
 | **Keep alive (in seconds)** | Set how long the connection stays active.                                                                                     | Default: `0` (no timeout).                                                                |
@@ -69,7 +69,7 @@ select the **Files - Multi Source** driver, and fill the following fields:
 
 ### Advanced SQL query capabilities
 
-The **Multi Source** driver supports the full range of SQL queries:  
+The **Multi Format** driver supports the full range of SQL queries:  
 
 - **Simple queries** (e.g., `SELECT * FROM table`): Data is read directly from the files.
 - **Complex queries** (e.g., using `WHERE`, `JOIN`, `ORDER BY`, `GROUP BY`): When a complex query is executed for the
@@ -112,13 +112,13 @@ CloudBeaver will create:
 ### Internal database
 
 When you execute a complex query (such as `WHERE`, `JOIN`, `GROUP BY`, or `ORDER BY`.) on multiple files for the first
-time, the **Multi Source** driver processes the data by importing it into a temporary internal SQLite database.
+time, the **Multi Format** driver processes the data by importing it into a temporary internal SQLite database.
 
 This internal database stores data temporarily on the server during your session and is cleared when session ends.
 
 ### Additional features
 
-CloudBeaver provides additional features compatible with **Multi Source** driver, but not exclusive to it:
+CloudBeaver provides additional features compatible with the **Multi Format** driver, but not exclusive to it:
 
 | Category           | Feature                                         |
 |--------------------|-------------------------------------------------|

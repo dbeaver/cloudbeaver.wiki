@@ -11,12 +11,16 @@
   - [Add an Identity Provider](#add-an-identity-provider)
   - [Configure Microsoft My Apps](#configure-microsoft-my-apps)
   - [Login](#login)
+- [Use Azure Key Vault](#use-azure-key-vault)
 <!-- END doctoc -->
 
-Microsoft Entra ID (formerly Azure AD) is a cloud-based identity and access management solution. It secures user
-authentication, enforces access policies, and enables single sign-on (SSO) for CloudBeaver.
+CloudBeaver supports Microsoft Entra ID (formerly Azure AD) authentication.
 
-> For details, see the [Microsoft Entra ID documentation](https://learn.microsoft.com/en-us/entra/fundamentals/whatis).
+Use it to sign in to CloudBeaver, [authenticate database connections](Authentication-Microsoft-Entra-ID),
+access Azure resources through [Cloud Explorer](Cloud-Explorer), manage Azure Key Vault secrets in
+[secret providers](Configure-Secret-Providers), and [provision users](Administration-Users-Provisioning).
+
+> The official [Entra documentation](https://learn.microsoft.com/en-us/entra/).
 
 ## Prerequisites
 
@@ -132,3 +136,12 @@ users to an incorrect URL and authentication fails.
        successfully completed, and CloudBeaver has access to the necessary credentials.
 
     ![](images/authentication/entra/verify-Integration-entra-id.png)
+
+## Use Azure Key Vault
+
+Configure Microsoft Entra ID before creating an Azure Key Vault. The identity provider supplies the
+active Entra ID session required for this authentication method.
+
+![](images/network/configuring-azure-key-vault-provider.png)
+
+> For information on configuring Azure Key Vault, see [Configure secret providers](Configure-Secret-Providers#azure-key-vault).

@@ -33,12 +33,13 @@ The sections within the Server Configuration include:
 
 ## Server information
 
-| Setting name            | Description                                                                                                                  |
-|-------------------------|------------------------------------------------------------------------------------------------------------------------------|
-| **Server Name**         | The name assigned to the server for identification purposes.                                                                 |
-| **Allowed Server URLs** | The URLs through which the server can be accessed. You can specify multiple server URLs separated by a new line.             |
-| **Session lifetime**    | Specify the duration, in minutes, for which a session remains active before expiring.                                        |
-| **Force HTTPS mode**    | Force HTTPS enforces secure connections across the entire application. [Learn more](Proxy-Configuration#force-https-mode) |
+| Setting name                         | Description                                                                                                                    |
+|--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| **Server Name**                      | The name assigned to the server for identification purposes.                                                                   |
+| **Allowed Server URLs**              | The URLs through which the server can be accessed. You can specify multiple server URLs separated by a new line.               |
+| **Session lifetime**                 | Specify the duration, in minutes, for which a session remains active before expiring.                                          |
+| **Force HTTPS mode**                 | Force HTTPS enforces secure connections across the entire application. [Learn more](Proxy-Configuration#force-https-mode)   |
+| **Maximum API token lifetime, days** | Sets the maximum lifetime, in days, for user API tokens. [Learn more](Generate-API-access-token)                            |
 
 ## Configuration
 

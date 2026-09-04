@@ -1,6 +1,9 @@
 nav:
   - Getting started:
       - Guides & Tutorials: index.md
+      - Editions:
+        - CloudBeaver Enterprise: CloudBeaver-Enterprise.md
+        - CloudBeaver AWS: AWS-Overview.md
       - First steps: Getting-started.md
       - Application window overview: CloudBeaver-overview.md
       - Basic operations: Basic-operations.md
@@ -28,7 +31,7 @@ nav:
         - Snowflake: Database-driver-Snowflake.md
         - Snowflake OAuth authentication: Authentication-Snowflake.md
       - File drivers:
-          - Multi Source: Database-driver-Files-MultiSource.md
+          - Multi format: Database-driver-Files-MultiSource.md
           - CSV: Database-driver-CSV.md
           - JSON: Database-driver-JSON.md
           - Parquet: Database-driver-Parquet.md
@@ -101,8 +104,10 @@ nav:
         - Amazon Bedrock: AI-integration-with-Amazon-Bedrock.md
         - Grok: AI-integration-with-Grok.md
   - Data transfer:
-      - Data export: Data-export.md
+    - Data export: Data-export.md
+    - Data import:
       - Data import: Data-import.md
+      - Data import and replace: Data-Import-and-Replace.md
   - General user guide:
       - Database Object Editor: Database-Object-Editor.md
       - Managing preferences:
@@ -235,10 +240,6 @@ nav:
     - License types:
       - License types: Differences-between-license-types.md
       - Multi server license: Multi-server-license.md
-  - About CloudBeaver:
-      - Editions:
-        - CloudBeaver Enterprise: CloudBeaver-Enterprise.md
-        - CloudBeaver AWS: AWS-Overview.md
-      - Release cycles: CloudBeaver-release-cycles.md
-      - Customer technical support: CloudBeaver-customer-technical-support-information.md
+  - Release cycles: CloudBeaver-release-cycles.md
+  - Customer technical support: CloudBeaver-customer-technical-support-information.md
   - FAQ: FAQ.md

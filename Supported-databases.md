@@ -38,6 +38,7 @@ with different systems and business needs.
 | Altibase                      |           ✓           |
 | Apache Arrow                  |                       |
 | Apache Calcite Avatica        |                       |
+| Apache Doris                  |                       |
 | Apache Drill                  |                       |
 | Apache Hive 2                 |                       |
 | Apache Hive 4+                |                       |
@@ -78,9 +79,10 @@ with different systems and business needs.
 | DynamoDB                      |           ✓           |
 | EDB                           |           ✓           |
 | Elasticsearch                 |           ✓           |
+| etcd                          |                       |
 | Exasol                        |                       |
 | FerretDB                      |           ✓           |
-| Files - Multi Source          |           ✓           |
+| Files - Multi Format          |           ✓           |
 | Firestore                     |           ✓           |
 | Fujitsu Enterprise Postgres   |           ✓           |
 | GBase 8s                      |                       |
@@ -161,6 +163,9 @@ with different systems and business needs.
 | TiDB                          |                       |
 | TimescaleDB                   |           ✓           |
 | Timestream                    |           ✓           |
+| TimechoDB                     |           ✓           |
+| Timeplus                      |                       |
+| Timeplus Proton               |                       |
 | Valkey                        |           ✓           |
 | Vertica                       |           ✓           |
 | Virtuoso                      |                       |

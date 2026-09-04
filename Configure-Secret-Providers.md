@@ -7,6 +7,7 @@
 - [Add a secret provider](#add-a-secret-provider)
   - [AWS secrets](#aws-secrets)
   - [AWS Integrated Cloud Secrets](#aws-integrated-cloud-secrets)
+  - [Azure Key Vault](#azure-key-vault)
   - [Google Cloud Secret Manager](#google-cloud-secret-manager)
   - [Vault secrets](#vault-secrets)
     - [Authentication types](#authentication-types)
@@ -68,6 +69,27 @@ Once enabled, a new **Secret Management** tab appears in the interface.
     | **Description** (Optional) | Provide a brief description of this secret provider configuration.                                                             |
     | **Region**                 | AWS region where secrets are stored.                                                                                           |
     | **CloudId**                | AWS configuration settings. This field populates automatically if you have configured the [Cloud Explorer](Cloud-Explorer). |
+
+### Azure Key Vault
+
+<!-- version 26.2 -->
+
+1. Fill in the required fields.
+
+    ![](images/network/configuring-azure-key-vault-provider.png)
+
+    | Field                              | Description                                                                                                                                                                                    |
+    |------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | **ID**                             | Enter a unique identifier for the configuration                                                                                                                                                |
+    | **Configuration name**             | Enter a descriptive name for this configuration                                                                                                                                                |
+    | **Description** (Optional)         | Provide a brief description of this secret provider configuration                                                                                                                              |
+    | **Key Vault name**                 | Name of the Azure Key Vault that stores the secrets                                                                                                                                            |
+    | **Credentials**                    | Type used to authenticate with Azure. <br><br>Available authentication types:<br>- **Default credentials**<br>- **Session credentials**<br>- **Client certificate**<br>- **Cloud integration** |
+
+2. Click **Create** to save the configuration.
+
+> **Tip**: When **Credentials** is set to `Cloud Integration`, the **Cloud ID** field appears. It’s populated
+> automatically if you have configured the [Cloud Explorer](Cloud-Explorer).
 
 ### Google Cloud Secret Manager
 

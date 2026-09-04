@@ -75,7 +75,7 @@ You can also open and query data files stored in your cloud buckets, such as `.c
 
 For details, see:
 
-- [Multi Source](Database-driver-Files-MultiSource)
+- [Multi Format](Database-driver-Files-MultiSource)
 - [CSV](Database-driver-CSV)
 - [JSON](Database-driver-JSON)
 - [Parquet](Database-driver-Parquet)
@@ -83,7 +83,7 @@ For details, see:
 - [XML](Database-driver-XML)
 
 > **Tip**: Files like `.csv`, `.json`, `.xlsx`, `.xml`, and `.parquet` opened from Cloud storage using the **Open**
-> button create **temporary Multi Source connections**. These connections disappear after you log out.
+> button create **temporary Multi Format connections**. These connections disappear after you log out.
 
 To create a permanent connection:
 

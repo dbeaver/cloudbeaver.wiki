@@ -45,7 +45,7 @@ Out-of-the-box CloudBeaver offers:
   - ### [Snowflake](Database-driver-Snowflake) ![](images/commercial.png 'Available only in PRO')
     - [Snowflake OAuth authentication](Authentication-Snowflake) ![](images/commercial.png 'Available only in PRO')
   - ### File drivers
-    - [Multi Source](Database-driver-Files-MultiSource) ![](images/commercial.png 'Available only in PRO')
+    - [Multi format](Database-driver-Files-MultiSource) ![](images/commercial.png 'Available only in PRO')
     - [CSV](Database-driver-CSV) ![](images/commercial.png 'Available only in PRO')
     - [JSON](Database-driver-JSON) ![](images/commercial.png 'Available only in PRO')
     - [Parquet](Database-driver-Parquet) ![](images/commercial.png 'Available only in PRO')
@@ -98,9 +98,10 @@ Out-of-the-box CloudBeaver offers:
   - [Cloud Storage](Cloud-Storage) ![](images/commercial.png 'Available only in PRO')
   - [AWS Settings](AWS-Settings) ![](images/commercial.png 'Available only in PRO')
   - [Azure Permissions](Azure-Permissions) ![](images/commercial.png 'Available only in PRO')
-- ## Data transfer
-  - [Data export](Data-export)
-  - [Data import](Data-import)
+ - ## Data transfer
+   - [Data export](Data-export)
+   - ### [Data import](Data-import)
+    - [Data import and replace](Data-Import-and-Replace)
 - ## General user guide
   - [Database Object Editor](Database-Object-Editor)
   - [Preferences](Local-Preferences)

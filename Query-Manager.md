@@ -19,9 +19,10 @@
 - [Cleanup old records](#cleanup-old-records)
 <!-- END doctoc -->
 
-The Query Manager in CloudBeaver allows administrators to monitor and manage all queries executed within the
-system. It shows query details, including SQL text, execution time, affected rows, connection details, and execution
-results.
+The Query Manager in CloudBeaver shows only queries executed from CloudBeaver. It shows query details,
+including SQL text, execution time, affected rows, connection details, and execution results.
+
+> Queries executed through the CloudBeaver [MCP server](Model-Context-Protocol-Server) also appear in Query Manager.
 
 To access the **Query Manager**, navigate as administrator to **Settings -> Administration** and select the **Query
 Manager** tab.
