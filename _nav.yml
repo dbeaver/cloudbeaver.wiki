@@ -1,9 +1,10 @@
 nav:
   - Getting started:
       - Guides & Tutorials: index.md
-      - Editions:
+      - CloudBeaver editions:
         - CloudBeaver Enterprise: CloudBeaver-Enterprise.md
         - CloudBeaver AWS: AWS-Overview.md
+        - CloudBeaver GCP: CloudBeaver-GCP.md
       - First steps: Getting-started.md
       - Application window overview: CloudBeaver-overview.md
       - Basic operations: Basic-operations.md

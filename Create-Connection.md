@@ -1,5 +1,5 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [CE, EE, AWS, TE] -->
+<!-- META products: [CE, EE, AWS, GCP, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Create a new connection](#create-a-new-connection)

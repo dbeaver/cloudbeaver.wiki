@@ -30,19 +30,23 @@ Before you begin, ensure you have a **Microsoft Azure account** for accessing Az
 ### Configure the virtual machine
 
 1. **Project details**:
-   - **Subscription**: Choose your Azure subscription.
-   - **Resource group**: Create a new group or select an existing one.
+
+    - **Subscription**: Choose your Azure subscription.
+    - **Resource group**: Create a new group or select an existing one.
    
 2. **Instance details**:
-   - **Virtual machine name**: Set a unique name for the VM.
-   - **Size**: Choose a VM with at least 2 vCPUs and 4 GiB RAM.
+
+    - **Virtual machine name**: Set a unique name for the VM.
+    - **Size**: Choose a VM with at least 2 vCPUs and 4 GiB RAM.
 
 3. **Administrator account**:
-   - **Username**: Set to `ubuntu`.
-   - **SSH public key source**: Generate a new key pair or use an existing one.
+
+    - **Username**: Set to `ubuntu`.
+    - **SSH public key source**: Generate a new key pair or use an existing one.
 
 4. **Inbound port rules**:
-   - **Select inbound ports**: Enable ports **SSH (22), HTTP (80), and HTTPS (443)**.
+
+    - **Select inbound ports**: Enable ports **SSH (22), HTTP (80), and HTTPS (443)**.
 
 5. Double-check your configuration and click **Review + Create** to finalize.
 

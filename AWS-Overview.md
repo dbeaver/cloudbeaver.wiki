@@ -3,13 +3,12 @@
 <!-- START doctoc -->
 #### Table of contents
 - [CloudBeaver AWS key features](#cloudbeaver-aws-key-features)
-- [Integrated database drivers](#integrated-database-drivers)
 - [Supported databases](#supported-databases)
 - [Subscription and licensing](#subscription-and-licensing)
   - [Initial setup](#initial-setup)
   - [CloudBeaver AWS updates](#cloudbeaver-aws-updates)
-- [Support](#support)
-  - [Troubleshooting](#troubleshooting)
+- [Technical support](#technical-support)
+- [Troubleshooting](#troubleshooting)
 <!-- END doctoc -->
 
 
@@ -65,15 +64,12 @@ ecosystem. These features focus on seamless integration with AWS services, scala
     - **Visual query builder**: Provides a graphical interface to construct SQL queries without writing
       code. [Learn more](Visual-Query-Builder).
 
-## Integrated database drivers
+## Supported databases
 
 CloudBeaver AWS has a comprehensive set of JDBC drivers, offering connectivity to various databases without needing
 separate downloads and configurations.
 
-## Supported databases
-
-The CloudBeaver AWS provides support for a wide range of databases. For a full list of supported databases, refer
-to [Supported databases](Supported-databases).
+> For a full list of supported databases, refer to [Supported databases](Supported-databases).
 
 ## Subscription and licensing
 
@@ -84,6 +80,10 @@ size you choose. A bigger instance allows more users to work with the applicatio
 You get a one-month free trial with access to all CloudBeaver features. After the trial, billing is managed based on the
 AWS pricing plan for the chosen instance size. You don’t need an extra license, as everything is handled through the AWS
 Marketplace subscription.
+
+> Learn more about [license types](Differences-between-license-types).
+
+<div></div>
 
 > In rare cases, CloudBeaver AWS may request a license if access to the EC2 metadata service is restricted. This is
 > often due to enforced IMDSv2 policies by AWS. Since CloudBeaver runs inside a Docker container with a different network
@@ -112,6 +112,8 @@ via SSH or the instance console, and pull the desired Docker image.
 > **Important**: CloudBeaver AWS uses Docker Compose to manage containers and volumes. Use Docker Compose for all update
 > operations.
 
+<div></div>
+
 > Refer to the following documentation for additional guidance:
 > 
 > - [CloudBeaver AWS images and tags on Docker Hub](https://hub.docker.com/r/dbeaver/cloudbeaver-aws/tags)
@@ -119,28 +121,12 @@ via SSH or the instance console, and pull the desired Docker image.
 > - [AWS key pairs](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html)
 > - [Docker compose documentation](https://docs.docker.com/compose/)
 
-## Support
+## Technical support
 
-For technical support with CloudBeaver AWS, submit a ticket through the DBeaver customer portal
-on [dbeaver.com](https://dbeaver.com).
+For information on technical support,
+see [CloudBeaver customer technical support](CloudBeaver-customer-technical-support-information).
 
-An administrator can click the **Tech Support** button in the CloudBeaver interface. This opens the ticket creation page
-in the DBeaver customer portal.
-
-In the ticket form:
-
-1. Select **Technical support** as the ticket type
-2. The **License** field will be populated automatically with your Agreement ID
-3. Describe the issue and submit the request.
-
-Alternatively, log into your account on the [DBeaver website](https://dbeaver.com/), navigate to **Profile -> Tickets**,
-and create a new support ticket manually. If creating the ticket manually, make sure the Agreement ID is specified in
-the License field.
-
-> **Tip**: If you need assistance on how to find your Agreement ID, refer
-> to [the official AWS documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/marketplace-manage-subscriptions.html).
-
-### Troubleshooting
+## Troubleshooting
 
 CloudBeaver AWS installations from the AWS Marketplace may prompt for a license due to issues with EC2 metadata service
 availability. This can happen when AWS policies enforce the use of IMDSv2 and restrict access to IMDSv1.

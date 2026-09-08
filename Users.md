@@ -158,7 +158,7 @@ attempt to delete a user, a confirmation dialog will appear to ensure that this 
 
 ## Export the user list
 
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
 <!-- version 26.2 -->
 
 You can export the user list to a CSV file straight from the administration area.

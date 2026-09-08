@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web te_description="Configure Snowflake OpenID authentication with Okta in Team Edition. Set up secure SSO access to your Snowflake databases via web interface." -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Prerequisites](#prerequisites)

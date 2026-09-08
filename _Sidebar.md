@@ -82,6 +82,7 @@
 - CloudBeaver Editions
   - [Enterprise edition](CloudBeaver-Enterprise) ![](images/commercial.png 'Available only in PRO')
   - [AWS edition](AWS-Overview) ![](images/commercial.png 'Available only in PRO')
+  - [GCP edition](CloudBeaver-GCP) ![](images/commercial.png 'Available only in PRO')
 - [FAQ](FAQ)
 - Development
   - [Build and deploy from sources](Build-and-deploy)

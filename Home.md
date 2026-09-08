@@ -23,6 +23,10 @@ Out-of-the-box CloudBeaver offers:
 
 # Table of contents
 - ## [Getting started](Getting-started)
+  - ### CloudBeaver editions
+    - [Enterprise edition](CloudBeaver-Enterprise) ![](images/commercial.png 'Available only in PRO')
+    - [AWS edition](AWS-Overview) ![](images/commercial.png 'Available only in PRO')
+    - [GCP edition](CloudBeaver-GCP) ![](images/commercial.png 'Available only in PRO')
   - [CloudBeaver overview](CloudBeaver-overview)
   - [Basic operations](Basic-operations)
   - [Demo Server](Demo-Server)
@@ -224,12 +228,8 @@ Out-of-the-box CloudBeaver offers:
   - ### License types:
     - [License types](Differences-between-license-types) ![](images/commercial.png 'Available only in PRO')
     - [Multi server license](Multi-server-license) ![](images/commercial.png 'Available only in PRO')
-- ## About CloudBeaver
-  - ### Editions
-    - [Enterprise edition](CloudBeaver-Enterprise) ![](images/commercial.png 'Available only in PRO')
-    - [AWS edition](AWS-Overview) ![](images/commercial.png 'Available only in PRO')
-  - [Release cycles](CloudBeaver-release-cycles)
-  - [Customer technical support](CloudBeaver-customer-technical-support-information)
+- [Release cycles](CloudBeaver-release-cycles)
+- [Customer technical support](CloudBeaver-customer-technical-support-information)
 - [FAQ](FAQ)
 - ## Development 
   - [Build and deploy from sources](Build-and-deploy)

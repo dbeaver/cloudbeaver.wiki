@@ -1,5 +1,5 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [EE, TE] -->
+<!-- META products: [EE, GCP, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) edition only.
 <!-- START doctoc -->
 #### Table of contents

@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web description="Configure AWS Cognito OpenID authentication in CloudBeaver. Set up secure user authentication for your web-based database management." -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Configuration steps](#configuration-steps)

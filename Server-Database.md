@@ -86,7 +86,7 @@ database service.
 
 ## Automated migration from H2 to PostgreSQL
 
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
 
 > **Warning:** Update only the database login and password. Any other changes will break the migration.
 

@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web description="View database query history like Postgres, SQL Server, and more in CloudBeaver. Access, search, and filter all your executed SQL queries." keywords="dbeaver query history, query log" -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise) and [AWS](AWS-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Search query history](#search-query-history)
