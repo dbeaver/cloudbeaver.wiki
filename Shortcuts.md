@@ -9,7 +9,7 @@
 
 
 CloudBeaver offers keyboard shortcuts to help you work more efficiently. You can find these shortcuts within the web
-application by clicking on the Shortcuts icon ![](images/Shortcuts-icon.png) in the top toolbar. You can also refer to
+application by clicking on the Shortcuts icon ![](images/icons/shortcuts-icon.png) in the top toolbar. You can also refer to
 the detailed list provided in this article below.
 
 ## Data Editor

@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Configure workspace storage on AWS](#configure-workspace-storage-on-aws)

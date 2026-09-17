@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Supported databases](#supported-databases)
@@ -36,7 +36,7 @@ To open the **Session Manager**:
 
 Once you have opened the **Session Manager**, you will have an ability to view all active database sessions.
 
-To terminate a session, click the **Terminate Session** button ![](images/session_manager/terminate-session-button.png)
+To terminate a session, click the **Terminate Session** button ![](images/icons/terminate-session-button.png)
 at the bottom of the **Session Manager** window.
 
 ### Session details

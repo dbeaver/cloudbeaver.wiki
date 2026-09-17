@@ -49,7 +49,7 @@ The table below describes each tool within the Resource Manager:
 | Group by Project | Omits project names from the Resource Manager tree view, simplifying the display of scripts and folders.                                                                                                                        |
 
 ## Saving a script
-To save an SQL script to the Resource Manager, press the Save button ![Resource Manager Save button](images/resource_manager/rm_save.png) on the left SQL Editor toolbar:
+To save an SQL script to the Resource Manager, press the Save button ![Resource Manager Save button](images/icons/save.png) on the left SQL Editor toolbar:
 
 
 For users: the script will be saved to the Private project in the CloudBeaver server.

@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web te_description="Configure NTLM authentication for Team Edition by enabling server settings, adding identity providers, and setting Windows domain." -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Configuration steps](#configuration-steps)

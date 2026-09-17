@@ -25,9 +25,9 @@ following tools:
 
 | Button                                                    | Description                                                  |
 |-----------------------------------------------------------|--------------------------------------------------------------|
-| ![](images/properties_editor/delete-db-object.png)        | Deletes the item currently in focus.                         |
-| ![](images/sql_editor/toolbar_buttons/save-as-script.png) | Saves the DDL script locally.                                |
-| ![](images/properties_editor/sql-editor-button.png)       | Opens the DDL script in the [**SQL Editor**](SQL-Editor). |
+| ![](images/icons/delete.png)        | Deletes the item currently in focus.                         |
+| ![](images/icons/save.png) | Saves the DDL script locally.                                |
+| ![](images/icons/open-sql-script-button.png)       | Opens the DDL script in the [**SQL Editor**](SQL-Editor). |
 
 ## Context menu
 

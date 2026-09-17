@@ -10,7 +10,7 @@ To format SQL text:
 
 1. Select the SQL text you wish to format.
 2. Press <kbd>Ctrl+Shift+F</kbd> or click on the **Format SQL Script**
-   button ![](images/sql_editor/toolbar_buttons/format-sql-script.png) located on the left toolbar.
+   button ![](images/icons/format-sql-script.png) located on the left toolbar.
 
     ![](images/sql_editor/formatting/sql-formatting.png)
 

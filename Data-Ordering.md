@@ -11,7 +11,7 @@ You can order data in a column by clicking the header or using the context menu.
 
 ## Order data using the column header
 
-Click the ordering icon (![](images/Order-unknown.png)) in a column header.
+Click the ordering icon (![](images/icons/order-unknown.png)) in a column header.
 
 ![](images/Order-states.png)
 
@@ -21,9 +21,9 @@ Each click changes the sort state:
 
 | State      | Icon                                |
 |------------|-------------------------------------|
-| Ascending  | ![](images/Order-ascending.png)     |
-| Descending | ![](images/Order-descending.png)    |
-| None       | ![](images/Order-unknown.png)       |
+| Ascending  | ![](images/icons/order-ascending.png)     |
+| Descending | ![](images/icons/order-descending.png)    |
+| None       | ![](images/icons/order-unknown.png)       |
 
 > **Tip**: To order by multiple columns, hold <kbd>Ctrl</kbd> (Windows) or <kbd>Cmd</kbd> (Mac) and click columns in the
 > order you want to apply sorting.
@@ -32,7 +32,7 @@ Each click changes the sort state:
 
 To reset data ordering:
 
-- click the ordering icon (![](images/Order-unknown.png)) until all sorting is removed
+- click the ordering icon (![](images/icons/order-unknown.png)) until all sorting is removed
 - open the cell context menu (three-bar icon), then select **Sorting -> Disabled**
 - if multiple sortings are applied, select **Sorting -> Disable all** in the cell context menu.
 

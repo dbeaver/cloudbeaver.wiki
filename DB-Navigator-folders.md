@@ -15,7 +15,7 @@ the Private project. Administrators can create them in the Shared project.
 
 ## Add folder
 
-1. Click **New folder** (![](images/database-navigator/navigator_toolbar/new-folder.png)) on
+1. Click **New folder** (![](images/icons/new-folder.png)) on
    the [Navigator toolbar](DB-Navigator-toolbar), or right-click in the Connections and select **Create ->
    Folder**.
 

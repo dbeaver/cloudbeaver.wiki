@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web description="Learn how to configure Oracle Wallet authentication with CloudBeaver, enabling secure connections to your databases." keywords="dbeaver oracle wallet" headline="DBeaver Documentation | Authentication Oracle Waller" -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Settings](#settings)

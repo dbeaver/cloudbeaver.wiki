@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web description="Manage files with CloudBeaver Cloud Storage. Upload, download, and organize files in AWS S3 and Google Cloud via web interface." -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Cloud configuration](#cloud-configuration)
@@ -55,7 +55,7 @@ context menu and access options such as:
 - delete or rename files
 - drag and drop files between buckets or file systems
 
-> **Tip**: Use the **Settings** button ![](images/settings-button.png) for additional configuration options. For more
+> **Tip**: Use the **Settings** button ![](images/icons/settings-button.png) for additional configuration options. For more
 > details, see the [Settings menu](DB-Navigator-Settings-menu).
 
 ### Work with SQL scripts

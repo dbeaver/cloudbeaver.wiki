@@ -46,7 +46,7 @@ To start working with the SQL Editor, you have two options:
 <div></div>
 
 > **Tip**: Unsaved scripts use a different tab
-> icon (![](images/sql_editor/sql_script_temp.png)) than saved scripts (![](images/sql_editor/sql_script.png)). If you see
+> icon (![](images/icons/sql-script-temp.png)) than saved scripts (![](images/icons/sql-script.png)). If you see
 > the console icon on a tab, the script hasn't been saved to the Resource Manager yet.
 
 ## SQL Editor overview
@@ -71,17 +71,17 @@ The Toolbar in the SQL Editor is equipped with various buttons:
 
 | Button name                                 | Icon                                                                        | Description                                                           | Additional resource                                   |
 |---------------------------------------------|-----------------------------------------------------------------------------|-----------------------------------------------------------------------|-------------------------------------------------------|
-| **Execute SQL statement**                   | ![](images/sql_editor/toolbar_buttons/execute-sql-statement.png)            | Executes the SQL statement.                                           |                                                       |
-| **Execute SQL statement in new tab**        | ![](images/sql_editor/toolbar_buttons/execute-sql-statement-in-new-tab.png) | Executes the SQL statement in a new tab.                              |                                                       |
-| **Execute SQL script**                      | ![](images/sql_editor/toolbar_buttons/execute-sql-script.png)               | Executes all SQL statements in the script panel.                      |                                                       |
-| **Explain execution plan**                  | ![](images/sql_editor/toolbar_buttons/explain-execution-plan.png)           | Provides a detailed explanation of the SQL execution plan.            | [Query Execution Plan](Query-Execution-Plan)       |
-| **Show server output**                      | ![](images/sql_editor/toolbar_buttons/show-server-output.png)               | Displays the server-side output, specific to the database being used. | [Server Output](Server-Output)                     |
-| **AI assistant** ![](images/commercial.png 'Available only in PRO')          | ![](images/ai/ai-smart-completion-button.png)                               | Generates SQL code based on natural language prompts.                 | [AI Smart Assistance](AI-Smart-Assistance)         |
-| **Explain query with ai** ![](images/commercial.png 'Available only in PRO') | ![](images/ai/explain-query-using-ai.png)                                   | Translates your SQL into plain language.                              | [AI query explanation](AI-query-explanation)       |
-| **Save**                                    | ![](images/sql_editor/toolbar_buttons/save-as-script.png)                   | Saves the current SQL script to a file.                               | [Saving Scripts](Resource-Manager#saving-a-script) |
-| **Format SQL script**                       | ![](images/sql_editor/toolbar_buttons/format-sql-script.png)                | Formats the SQL script.                                               | [Formatting Guide](SQL-Formatting)                 |
-| **Download SQL script**                     | ![](images/sql_editor/toolbar_buttons/download-sql-script.png)              | Downloads the SQL script.                                             | [Download SQL scripts](#download-sql-scripts)         |
-| **Upload SQL script**                       | ![](images/sql_editor/toolbar_buttons/upload-sql-script.png)                | Uploads a SQL script from your local machine to the SQL Editor.       |                                                       |
+| **Execute SQL statement**                   | ![](images/icons/execute-statement.png)                | Executes the SQL statement.                                           |                                                       |
+| **Execute SQL statement in new tab**        | ![](images/icons/execute-in-new-tab.png)              | Executes the SQL statement in a new tab.                              |                                                       |
+| **Execute SQL script**                      | ![](images/icons/execute-sql-script.png)               | Executes all SQL statements in the script panel.                      |                                                       |
+| **Explain execution plan**                  | ![](images/icons/execution-plan.png)                  | Provides a detailed explanation of the SQL execution plan.            | [Query Execution Plan](Query-Execution-Plan)       |
+| **Show server output**                      | ![](images/icons/show-server-output.png)               | Displays the server-side output, specific to the database being used. | [Server Output](Server-Output)                     |
+| **AI assistant** ![](images/commercial.png 'Available only in PRO')          | ![](images/icons/ai-smart-completion-button.png)                               | Generates SQL code based on natural language prompts.                 | [AI Smart Assistance](AI-Smart-Assistance)         |
+| **Explain query with ai** ![](images/commercial.png 'Available only in PRO') | ![](images/icons/explain-query-using-ai.png)                                   | Translates your SQL into plain language.                              | [AI query explanation](AI-query-explanation)       |
+| **Save**                                    | ![](images/icons/save.png)                             | Saves the current SQL script to a file.                               | [Saving Scripts](Resource-Manager#saving-a-script) |
+| **Format SQL script**                       | ![](images/icons/format-sql-script.png)                | Formats the SQL script.                                               | [Formatting Guide](SQL-Formatting)                 |
+| **Download SQL script**                     | ![](images/icons/download-sql-script.png)              | Downloads the SQL script.                                             | [Download SQL scripts](#download-sql-scripts)         |
+| **Upload SQL script**                       | ![](images/icons/upload-sql-script.png)                | Uploads a SQL script from your local machine to the SQL Editor.       |                                                       |
 
 ### Active database
 You can change the connection linked to the current SQL editor or switch the active database/schema from
@@ -98,7 +98,7 @@ the [main toolbar](CloudBeaver-overview#toolbar), without losing your SQL query.
 
 > **Tip**: To quickly link the SQL editor to the connection currently in focus in
 > the [Connections](Database-Navigator) (any object in the connection-table, folder, etc.), click **Link with
-> editor** ![](images/database-navigator/navigator_toolbar/link-with-editor-button.png) or press <kbd>CTRL + SHIFT + ,</kbd> 
+> editor** ![](images/icons/link-with-editor-button.png) or press <kbd>CTRL + SHIFT + ,</kbd> 
 > (<kbd>CMD + SHIFT + ,</kbd> for macOS).
 
 ## Query execution
@@ -106,18 +106,18 @@ the [main toolbar](CloudBeaver-overview#toolbar), without losing your SQL query.
 ### Statement execution
 
 Place the cursor on the line with the statement or select part of the script to execute the statement. Click on the
-**Execute SQL statement** button (![](images/sql_editor/toolbar_buttons/execute-sql-statement.png)) in the left toolbar or use the [shortcut](#shortcuts). The result of the statement execution will be
+**Execute SQL statement** button (![](images/icons/execute-statement.png)) in the left toolbar or use the [shortcut](#shortcuts). The result of the statement execution will be
 shown under the script editor area. Results will be grouped (`Result - 1 <1>`, `Result - 1 <2>`) if statement execution
 is finished with more than one result.
 
 ![](images/sql_editor/sql-editor-script-results.png)
 
 > **Tip**: To view results in a separate tab, click **Execute SQL statement in a new tab**
-> (![](images/sql_editor/toolbar_buttons/execute-sql-statement-in-new-tab.png)) instead. This opens the result in a new tab below the editor.
+> (![](images/icons/execute-in-new-tab.png)) instead. This opens the result in a new tab below the editor.
 
 ### Script execution
 
-Click on the **Execute SQL script** button (![](images/sql_editor/toolbar_buttons/execute-sql-script.png)) in the
+Click on the **Execute SQL script** button (![](images/icons/execute-sql-script.png)) in the
 left toolbar or use the [shortcut](#shortcuts) to execute the script. The summary result will be shown in the
 **Statistics** tab, and results will be shown in separate **Result** tabs.
 
@@ -125,7 +125,7 @@ left toolbar or use the [shortcut](#shortcuts) to execute the script. The summar
 
 ### Execution plan
 
-Click **Explain execution plan** button (![](images/execution-plan/execution-plan-button.png)) or use the [shortcut](#shortcuts) to
+Click **Explain execution plan** button (![](images/icons/execution-plan.png)) or use the [shortcut](#shortcuts) to
 view the query plan if supported by the driver.
 
 > See [Query execution plan](Query-Execution-Plan) for details.
@@ -173,7 +173,7 @@ You can use dynamic placeholders in SQL scripts:
 
 ## Download SQL scripts
 
-Click **Download SQL script** (![](images/sql_editor/toolbar_buttons/download-sql-script.png)) to save the current
+Click **Download SQL script** (![](images/icons/download-sql-script.png)) to save the current
 script to your local machine.
 
 <!-- PRO versions: [EE, AWS] start -->

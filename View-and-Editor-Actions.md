@@ -1,7 +1,7 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
 <!-- version 26.1 -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Available actions](#available-actions)

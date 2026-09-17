@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Search query history](#search-query-history)
@@ -47,9 +47,9 @@ Use the search field above the table to find queries by SQL text.
 
 Configure how Query Manager is displayed:
 
-- Open **Query Manager options** (![](images/query_manager/query-manager-options-button.png)) to change behavior and
+- Open **Query Manager options** (![](images/icons/filter.png)) to change behavior and
   filtering settings.
-- Use **Column Manager** (![](images/query_manager/column-manager-button.png)) to show or hide columns.
+- Use **Column Manager** (![](images/icons/column-settings-button.png)) to show or hide columns.
 
 > For more details, see [query Manager options](#query-manager-options).
 
@@ -57,15 +57,15 @@ Configure how Query Manager is displayed:
 
 Update query data manually or automatically:
 
-- Click **Refresh** (![](images/query_manager/refresh-button.png)) to reload the query list.
-- Toggle **Auto-Refresh** (![](images/query_manager/auto-refresh-button.png)) to enable or disable automatic updates.
+- Click **Refresh** (![](images/icons/refresh.png)) to reload the query list.
+- Toggle **Auto-Refresh** (![](images/icons/auto-refresh-button.png)) to enable or disable automatic updates.
 
 > For information on configuring refresh behavior, see [auto refresh](#auto-refresh).
 
 ## Export query history
 
 Save query history to a `CSV` file for analysis or sharing. Click 
-**Export** (![](images/query_manager/export-button.png)) and confirm to start the download.
+**Export** (![](images/icons/export.png)) and confirm to start the download.
 
 > **Tip**: Exports respect the filters you've applied. Without data filters, you'll get the last 30 days.
 
@@ -73,7 +73,7 @@ Save query history to a `CSV` file for analysis or sharing. Click
 
 The Query Manager offers a range of customizable settings that allow administrators to tailor the view and behavior
 according to their specific needs. To access these settings, click the **Query Manager Options**
-button ![](images/query_manager/query-manager-options-button.png).
+ button ![](images/icons/filter.png).
 
 > **Tip**: For more information on how to adjust Query Manager settings through the configuration file,
 > see [Query Manager configuration](Query-manager-database-configuration).

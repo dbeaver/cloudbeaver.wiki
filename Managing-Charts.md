@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Creating Charts in the SQL Editor](#creating-charts-in-the-sql-editor)
@@ -24,7 +24,7 @@ patterns and trends without exporting data. You can visualize data in **Column**
 To create a chart in the **SQL Editor**:
 
 1. Run your query.
-2. Click the **Charts** button (![](images/charts/charts-button.png)) on the left toolbar in the result area.
+2. Click the **Charts** button (![](images/icons/charts-button.png)) on the left toolbar in the result area.
 3. Your data will appear as a chart.
 
 ![](images/charts/line-chart.png)
@@ -34,7 +34,7 @@ To create a chart in the **SQL Editor**:
 To visualize data from Data Editor:
 
 1. (Optional) Sort and filter your data using the [filters](Data-Filters).
-2. Click the **Charts** button (![](images/charts/charts-button.png)) in the **Data Editor**'s left toolbar.
+2. Click the **Charts** button (![](images/icons/charts-button.png)) in the **Data Editor**'s left toolbar.
 3. Your data will appear as a chart.
 
 ![](images/charts/bar-chart.png)
@@ -46,7 +46,7 @@ To visualize data from Data Editor:
 To create charts from grouped data:
 
 1. Group your data in the **Grouping Panel**.
-2. Click the **Charts** button (![](images/charts/charts-button.png)).
+2. Click the **Charts** button (![](images/icons/charts-button.png)).
 3. Your data will appear as a chart.
 
 ![](images/charts/pie-chart.png)
@@ -121,7 +121,7 @@ You can also set the following chart options:
 
 You can export your chart as an image file.
 
-1. In the **Charts** window, click **Export** button (![](images/charts/export-chart-button.png))
+1. In the **Charts** window, click **Export** button (![](images/icons/export-chart-button.png))
 2. In the **Export image** dialog, enter a name for your file
 3. Choose a **File format** (**SVG** or **PNG**)
 4. (Optional) Enable **Transparent background** if you don’t want a white background

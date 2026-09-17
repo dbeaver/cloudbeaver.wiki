@@ -45,7 +45,7 @@ The execution plan view helps you:
 
 1. Open the [SQL Editor](SQL-Editor).
 2. Write a query.
-3. Click **Explain Execution Plan** (![](images/execution-plan/execution-plan-button.png)) in the editor toolbar.
+3. Click **Explain Execution Plan** (![](images/icons/execution-plan.png)) in the editor toolbar.
 
 <!-- PRO versions: [EE, AWS] start -->
 <!--
@@ -65,13 +65,13 @@ Select a node to view [detailed execution information](#detailed-execution-infor
 
 | Button                                                                         | Action                          | Description                                                                                                                            |
 |--------------------------------------------------------------------------------|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| ![](images/ai/ai-smart-completion-button.png)                                  | Ask AI                          | Explains the execution plan and provides optimization tips using AI. For more information, see [AI Assistant](AI-Smart-Assistance). |
-| ![](images/execution-plan/toggle-direction.png)                                | Toggle direction                | Switches the diagram layout between horizontal and vertical modes.                                                                     |
-| ![](images/execution-plan/switch-view.png)                                     | Toggle layout                   | Switches between compact and tree diagram layouts.                                                                                     |
-| ![](images/execution-plan/expand-all.png)                                      | Expand all                      | Expands all nodes in the diagram.                                                                                                      |
-| ![](images/execution-plan/expand-light.png)                                    | Collapse all except heavy route | Collapse nodes except the heaviest execution path.                                                                                     |
-| ![](images/buttons/zoom-in-button.png) ![](images/buttons/zoom-out-button.png) | Zoom In / Zoom Out              | Zooms in or out of the diagram.                                                                                                        |
-| ![](images/buttons/search-button.png)                                          | Fit to screen                   | Fits the entire diagram into the available space.                                                                                      |
+| ![](images/icons/ai-smart-completion-button.png)                                  | Ask AI                          | Explains the execution plan and provides optimization tips using AI. For more information, see [AI Assistant](AI-Smart-Assistance). |
+| ![](images/icons/toggle-direction.png)                                | Toggle direction                | Switches the diagram layout between horizontal and vertical modes.                                                                     |
+| ![](images/icons/switch-view.png)                                     | Toggle layout                   | Switches between compact and tree diagram layouts.                                                                                     |
+| ![](images/icons/expand-all.png)                                      | Expand all                      | Expands all nodes in the diagram.                                                                                                      |
+| ![](images/icons/expand-light.png)                                    | Collapse all except heavy route | Collapse nodes except the heaviest execution path.                                                                                     |
+| ![](images/icons/zoom-in-button.png) ![](images/icons/zoom-out-button.png) | Zoom In / Zoom Out              | Zooms in or out of the diagram.                                                                                                        |
+| ![](images/icons/search.png)                                          | Fit to screen                   | Fits the entire diagram into the available space.                                                                                      |
 
 ### Analyze the graph
 

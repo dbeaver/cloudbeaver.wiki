@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web te_description="Build SQL queries visually with Team Edition's drag-and-drop UI. Create joins, filters, and complex queries without writing code." -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Creating a Visual Query](#creating-a-visual-query)
@@ -65,7 +65,7 @@ You can sort numbers, texts, dates, time and other values.
  ![vqb sorting](images/vqb/vqb_sorting.png)
 
 ## Executing a Visual Query
-Use the Execute SQL statement button  ![vqb Execute SQL statement button](images/vqb/execute_statement.png) on the left pane to execute a query and get the results in the same tab. If you want to see the result in a new tab, press the Execute SQL statement in a new tab button ![vqb Execute SQL statement in a new tab button](images/vqb/execute_in_new_tab.png).
+Use the Execute SQL statement button  ![vqb Execute SQL statement button](images/icons/execute-statement.png) on the left pane to execute a query and get the results in the same tab. If you want to see the result in a new tab, press the Execute SQL statement in a new tab button ![vqb Execute SQL statement in a new tab button](images/icons/execute-in-new-tab.png).
 
 ## Shortcuts
 You can use the same shortcuts as in the SQL Editor to execute the Visual Query.
@@ -94,14 +94,14 @@ Available Join types are described in the table below. The Visual Query Builder 
 
 | Symbol | Description      |
 |--------|------------------|
-|![vqb Inner Join ](images/vqb/inner_join.png)        | Inner Join       |
-|![vqb Left Join](images/vqb/left_join.png)        | Left Join        |
-|![vqb Left Outer Join](images/vqb/left_outer_join.png)        | Left Outer Join  |
-|![vqb Right Join](images/vqb/right_join.png)        | Right Join       |
-|![vqb Right Outer Join](images/vqb/right_outer_join.png)        | Right Outer Join |
-|![vqb Full Join](images/vqb/full_join.png)        | Full Join        |
-|![vqb Full Outer Join](images/vqb/full_outer_join.png)        | Full Outer Join  |
-|![vqb Cross Join](images/vqb/cross_join.png)        | Cross Join       |
+|![vqb Inner Join ](images/icons/inner-join.png)        | Inner Join       |
+|![vqb Left Join](images/icons/left-join.png)        | Left Join        |
+|![vqb Left Outer Join](images/icons/left-outer-join.png)        | Left Outer Join  |
+|![vqb Right Join](images/icons/right-join.png)        | Right Join       |
+|![vqb Right Outer Join](images/icons/right-outer-join.png)        | Right Outer Join |
+|![vqb Full Join](images/icons/full-join.png)        | Full Join        |
+|![vqb Full Outer Join](images/icons/full-outer-join.png)        | Full Outer Join  |
+|![vqb Cross Join](images/icons/cross-join.png)        | Cross Join       |
 
 
 ## Settings

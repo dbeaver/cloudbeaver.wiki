@@ -49,9 +49,9 @@ For details, see [AI command](AI-command).
 Need a clear explanation, risks, or edge cases?
 
 1. Select the SQL
-2. Click **Explain Query with AI** icon (![](images/ai/explain-query-using-ai.png)) located in the left toolbar of the SQL Editor.
+2. Click **Explain Query with AI** icon (![](images/icons/explain-query-using-ai.png)) located in the left toolbar of the SQL Editor.
 
-    ![](images/ai/explain-query-using-ai.png)
+    ![](images/icons/explain-query-using-ai.png)
 
 3. Read the explanation in AI chat, and ask follow-ups
 

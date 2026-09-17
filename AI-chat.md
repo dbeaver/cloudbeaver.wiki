@@ -17,19 +17,19 @@ To use the **AI Chat**:
 1. [Activate](AI-Assistance-settings#ai-assistant-setup) the AI assistant.
 2. Select **AI Chat** from the top [toolbar](CloudBeaver-overview#toolbar).
 
-    - Alternatively, click on the **AI assistant** icon ![](images/ai/ai-smart-completion-button.png) located in the left toolbar
+    - Alternatively, click on the **AI assistant** icon ![](images/icons/ai-smart-completion-button.png) located in the left toolbar
     of the [SQL Editor](SQL-Editor).
 
 3. In the chat window that opens, select a [connection](#connection-field) and, optionally, a [scope](#defining-the-scope).
 4. Enter your request in natural language.
-5. Press the **Send** icon (![](images/ai/send-icon.png)) to get the SQL translation. You can then choose from the following options:
+5. Press the **Send** icon (![](images/icons/send-icon.png)) to get the SQL translation. You can then choose from the following options:
 
      | Option         | Icon                                                             | Description                                                            |
      |----------------|------------------------------------------------------------------|------------------------------------------------------------------------|
-     | **Execute**    | ![](images/sql_editor/toolbar_buttons/execute-sql-statement.png) | Run the generated SQL query                                            |
-     | **Insert**     | ![](images/ai/insert-icon.png)                                   | Open the query in the SQL Editor and continue working with it directly |
-     | **Copy query** | ![](images/ai/copy-query-icon.png)                               | Copy the query to your clipboard                                       |
-     | **Copy**       | ![](images/ai/copy-icon.png)                                     | Copy the entire AI Chat response to your clipboard                     |
+     | **Execute**    | ![](images/icons/execute-statement.png) | Run the generated SQL query                                            |
+     | **Insert**     | ![](images/icons/insert-icon.png)                                   | Open the query in the SQL Editor and continue working with it directly |
+     | **Copy query** | ![](images/icons/copy.png)                               | Copy the query to your clipboard                                       |
+     | **Copy**       | ![](images/icons/copy.png)                                     | Copy the entire AI Chat response to your clipboard                     |
 
      ![](images/ai/ai-chat-demo.png)
 
@@ -55,9 +55,9 @@ Messages related to the same query or object in the same connection are kept tog
 
 | Action               | Icon                                           | How to do it                                                                           |
 |----------------------|------------------------------------------------|----------------------------------------------------------------------------------------|
-| New conversation     | ![](images/ai/new-conversation-button.png)     | Click the icon to start a new conversation                                             |
-| Conversation history | ![](images/ai/conversation-history-button.png) | Use the dropdown menu to switch between existing chats                                 |
-| Delete a chat        | ![](images/ai/delete-conversation-button.png)  | Select the chat from the **Conversation history** dropdown, then click the delete icon |
+| New conversation     | ![](images/icons/new-conversation-button.png)     | Click the icon to start a new conversation                                             |
+| Conversation history | ![](images/icons/conversation-history-button.png) | Use the dropdown menu to switch between existing chats                                 |
+| Delete a chat        | ![](images/icons/delete.png)  | Select the chat from the **Conversation history** dropdown, then click the delete icon |
 
 > **Important**: Deleted conversations can’t be restored.
 
@@ -65,7 +65,7 @@ Messages related to the same query or object in the same connection are kept tog
 
 The AI Chat logs your query history, enabling you to reference and expand on prior inputs. Each new or edited entry
 prompts the AI to generate a revised SQL query. To change the query context in **AI Chat** or clear history up to a
-specific message, click the Delete message icon (![](images/ai/delete-message.png)) next to the desired message. Deleting a message also removes
+ specific message, click the Delete message icon (![](images/icons/delete.png)) next to the desired message. Deleting a message also removes
 it and all messages below it.
 
 ### Defining the scope
@@ -73,7 +73,7 @@ it and all messages below it.
 To improve accuracy, especially in databases with large schemas, you can use the **Scope** field to limit the context to
 specific database objects.
 
-1. In the **AI Chat** toolbar, click the **Configure AI context** icon ![](images/ai/change-scope-button.png) to open the context menu.
+1. In the **AI Chat** toolbar, click the **Configure AI context** icon ![](images/icons/change-scope-button.png) to open the context menu.
 2. Choose the desired context level:
    
     | Scope option          | Description                                                                         |
@@ -90,7 +90,7 @@ specific database objects.
 Each conversation uses the [default AI profile](AI-Assistance-settings#ai-profiles) unless you switch it. To use a
 different provider or model just for the current chat:
 
-1. In the **AI Chat** toolbar, click the **Configure AI context** icon ![](images/ai/change-scope-button.png) to open
+1. In the **AI Chat** toolbar, click the **Configure AI context** icon ![](images/icons/change-scope-button.png) to open
    the context menu.
 2. Under **Active configuration**, pick a profile from the list.
 
@@ -102,7 +102,7 @@ different provider or model just for the current chat:
 
 When enabled, **AI Chat** shows the total input and output token count for the current conversation.
 
-1. In the **AI Chat** toolbar, click the **Chat settings** button (![](images/settings-button.png)) to open the dropdown menu.
+1. In the **AI Chat** toolbar, click the **Chat settings** button (![](images/icons/settings-button.png)) to open the dropdown menu.
 2. Click **Enable metrics**
 
 Token usage appears as `0↑/0↓ Tokens` (input`↑`/output`↓`) below the chat header, and updates after each response.

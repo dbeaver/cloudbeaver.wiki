@@ -102,7 +102,7 @@ Create new objects like tables, views, or schemas using SQL scripts.
 
 4. Run the script:
 
-    - Click the **Execute SQL Statement** button ![](images/sql_editor/toolbar_buttons/execute-sql-statement.png) or press
+    - Click the **Execute SQL Statement** button ![](images/icons/execute-statement.png) or press
       <kbd>Ctrl+Enter</kbd> to run it and create the object.
 
 > **Tip**: See more information on [SQL Editor](SQL-Editor).
@@ -118,12 +118,12 @@ Create new objects like tables, views, or schemas using SQL scripts.
 
 2. **Insert new data**:
 
-     - Click the **Add** button ![](images/data_editor/buttons/bottom_toolbar/add-button.png) to add new records.
+     - Click the **Add** button ![](images/icons/add-button.png) to add new records.
      - Fill out the row and click **Save**.
 
 3. **Delete data**:
 
-     - Select rows and click the **Delete selected** button ![](images/data_editor/buttons/bottom_toolbar/delete-selected-button.png).
+     - Select rows and click the **Delete selected** button ![](images/icons/delete.png).
      - Confirm and save changes.
 
 > **Tip**: See more information on [Data Editor](Data-editor).

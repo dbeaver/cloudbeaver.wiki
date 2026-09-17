@@ -23,7 +23,7 @@ CloudBeaver supports the following formats for data import:
 
 To import data to the CloudBeaver, follow these steps:
 
-1. Select the table where you want to import data and click **Import** (![](images/import/data-import-button.png)) in the bottom toolbar.
+1. Select the table where you want to import data and click **Import** (![](images/icons/import-button.png)) in the bottom toolbar.
 2. Pick the format you need from the list of available options.
 
     ![](images/import/data-import-type-selection.png)

@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- version 26.2 -->
 <!-- START doctoc -->
 #### Table of contents
@@ -72,4 +72,4 @@ From here you can create, clone, and delete global profiles the same way as loca
 ![](images/network/network-profiles/connection-network-profile-selector.png)
 
 The list shows global and local profiles together. Global profiles are marked with a **Global profile** icon
-(![](images/network/network-profiles/global-profile-icon.png)).
+(![](images/icons/global-profile-icon.png)).

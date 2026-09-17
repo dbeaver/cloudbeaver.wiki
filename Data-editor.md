@@ -37,8 +37,8 @@ The top toolbar contains the following buttons:
 
 | Button                                                           | Name                          | Description                                                                |
 |------------------------------------------------------------------|-------------------------------|----------------------------------------------------------------------------|
-| ![](images/data_editor/buttons/filters/apply-changes-button.png) | **Apply**                     | Applies filters/sorting from filter field.                                 |
-| ![](images/data_editor/buttons/filters/reset-filters-button.png) | **Reset all filters/sorting** | Removes all filters and orderings applied to the data in the filter field. |
+| ![](images/icons/apply.png) | **Apply**                     | Applies filters/sorting from filter field.                                 |
+| ![](images/icons/reset-filters-button.png) | **Reset all filters/sorting** | Removes all filters and orderings applied to the data in the filter field. |
 
 ### Left sidebar
 
@@ -46,9 +46,9 @@ The left sidebar contains the following tabs:
 
 | Button                                                        | Name                        | Description                                             |
 |---------------------------------------------------------------|-----------------------------|---------------------------------------------------------|
-| ![](images/data_editor/buttons/left_sidebar/table-button.png) | **Table**                   | Switches to the grid view of data.                      |
-| ![](images/data_editor/buttons/left_sidebar/chart-button.png) | **Chart** ![](images/commercial.png 'Available only in PRO') | Switches to the [Chart view](Managing-Charts).       |
-| ![](images/data_editor/buttons/left_sidebar/json-button.png)  | **JSON** ![](images/commercial.png 'Available only in PRO')  | Switches to the [JSON view](JSON-and-Document-View). |
+| ![](images/icons/table-button.png) | **Table**                   | Switches to the grid view of data.                      |
+| ![](images/icons/charts-button.png) | **Chart** ![](images/commercial.png 'Available only in PRO') | Switches to the [Chart view](Managing-Charts).       |
+| ![](images/icons/json-button.png)  | **JSON** ![](images/commercial.png 'Available only in PRO')  | Switches to the [JSON view](JSON-and-Document-View). |
 
 ### Right sidebar
 
@@ -56,11 +56,11 @@ The right sidebar contains the following tabs:
 
 | Button                                                                  | Name                                  | Description                                                                                                                                     |
 |-------------------------------------------------------------------------|---------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](images/data_editor/buttons/right_sidebar/value-panel-button.png)    | **Value**                             | Opens [Value panel](Value-Panel).                                                                                                            |
-| ![](images/data_editor/buttons/right_sidebar/grouping-button.png)       | **Grouping**                          | Opens [Grouping panel](Grouping-Panel) window tools.                                                                                         |
-| ![](images/panels/references/references-panel-button.png)               | **References**                        | Opens the [References panel](References-Panel) with records related by foreign keys.                                                         |
-| ![](images/data_editor/buttons/right_sidebar/result-details-button.png) | **Result Details**                    | Opens the [Result Details panel](Result-Details-Panel). The **Result Details** panel is compatible with specific databases such as BigQuery. |
-| ![](images/data_editor/buttons/right_sidebar/sub-collection-button.png) | **Sub Collections** ![](images/commercial.png 'Available only in PRO') | Enables a hierarchical structure for data organization with specific databases such as Firestore.                                               |
+| ![](images/icons/value-panel-button.png)    | **Value**                             | Opens [Value panel](Value-Panel).                                                                                                            |
+| ![](images/icons/grouping-button.png)       | **Grouping**                          | Opens [Grouping panel](Grouping-Panel) window tools.                                                                                         |
+| ![](images/icons/references-button.png)               | **References**                        | Opens the [References panel](References-Panel) with records related by foreign keys.                                                         |
+| ![](images/icons/result-details-button.png) | **Result Details**                    | Opens the [Result Details panel](Result-Details-Panel). The **Result Details** panel is compatible with specific databases such as BigQuery. |
+| ![](images/icons/sub-collections-button.png) | **Sub Collections** ![](images/commercial.png 'Available only in PRO') | Enables a hierarchical structure for data organization with specific databases such as Firestore.                                               |
 
 > **Tip**: For more details on working with GIS data in right sidebar, see [Spatial data](Working-with-spatial-GIS-data)
 
@@ -70,18 +70,18 @@ The bottom toolbar provides the following buttons:
 
 | Button                                                                          | Name                          | Description                                                                                                                                                                          |
 |---------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](images/data_editor/buttons/bottom_toolbar/refresh-button.png)               | **Refresh**                   | Refreshes the whole results set, including all items that are not visible on the screen, while its dropdown option allows to customize the refresh frequency over a specific period. |
-| ![](images/data_editor/buttons/bottom_toolbar/fetch-size-window.png)            | **Result-set fetch size**     | Displays the initial fetch number of rows in the result set on loading or refreshing.                                                                                                |
-| ![](images/data_editor/buttons/bottom_toolbar/get-total-count.png)              | **Calculate total row count** | Calculates the total number of rows in the table.                                                                                                                                    |
-| ![](images/data_editor/buttons/bottom_toolbar/add-button.png)                   | **Add new row**               | Adds a new empty row below the current row.                                                                                                                                          |
-| ![](images/data_editor/buttons/bottom_toolbar/duplicate-button.png)             | **Duplicate current row**     | Copies the current rows and pastes the copy below the current row.                                                                                                                   |
-| ![](images/data_editor/buttons/bottom_toolbar/delete-selected-button.png)       | **Delete current row**        | Colors the rows in focus in red to mark them for deletion.                                                                                                                           |
-| ![](images/data_editor/buttons/bottom_toolbar/cancel-selected-button.png)       | **Cancel selected**           | Discards selected changes to the data.                                                                                                                                               |
-| ![](images/data_editor/buttons/bottom_toolbar/save-button.png)                  | **Save**                      | Saves all unsaved changes to the data such as adding, duplicating, deleting rows, inline editing of values.                                                                          |
-| ![](images/data_editor/buttons/bottom_toolbar/cancel-usaved-changes-button.png) | **Cancel**                    | Discards all unsaved changes to the data.                                                                                                                                            |
-| ![](images/data_editor/buttons/bottom_toolbar/script-button.png)                | **Script**                    | Opens a window with the **Preview Changes** script.                                                                                                                                  |
-| ![](images/data_editor/buttons/bottom_toolbar/export-button.png)                | **Export**                    | Opens the [Export](Data-export) wizard.                                                                                                                                           |
-| ![](images/data_editor/buttons/bottom_toolbar/import-button.png)                | **Import**                    | Opens the [Import](Data-import) wizard.                                                                                                                                           |
+| ![](images/icons/refresh-dropdown-button.png)               | **Refresh**                   | Refreshes the whole results set, including all items that are not visible on the screen, while its dropdown option allows to customize the refresh frequency over a specific period. |
+| ![](images/icons/fetch-size-window.png)            | **Result-set fetch size**     | Displays the initial fetch number of rows in the result set on loading or refreshing.                                                                                                |
+| ![](images/icons/get-total-count.png)              | **Calculate total row count** | Calculates the total number of rows in the table.                                                                                                                                    |
+| ![](images/icons/add-button.png)                   | **Add new row**               | Adds a new empty row below the current row.                                                                                                                                          |
+| ![](images/icons/duplicate-button.png)             | **Duplicate current row**     | Copies the current rows and pastes the copy below the current row.                                                                                                                   |
+| ![](images/icons/delete.png)       | **Delete current row**        | Colors the rows in focus in red to mark them for deletion.                                                                                                                           |
+| ![](images/icons/cancel-selected-button.png)       | **Cancel selected**           | Discards selected changes to the data.                                                                                                                                               |
+| ![](images/icons/save-button.png)                  | **Save**                      | Saves all unsaved changes to the data such as adding, duplicating, deleting rows, inline editing of values.                                                                          |
+| ![](images/icons/cancel-unsaved-changes-button.png) | **Cancel**                    | Discards all unsaved changes to the data.                                                                                                                                            |
+| ![](images/icons/script-button.png)                | **Script**                    | Opens a window with the **Preview Changes** script.                                                                                                                                  |
+| ![](images/icons/export-button.png)                | **Export**                    | Opens the [Export](Data-export) wizard.                                                                                                                                           |
+| ![](images/icons/import-button.png)                | **Import**                    | Opens the [Import](Data-import) wizard.                                                                                                                                           |
 
 > **Note**: Some of these buttons may be disabled if you are using a read-only connection, connecting to a read-only
 > database, viewing the result of a complex query (such as a join on multiple tables), or working with a table that
@@ -94,9 +94,9 @@ structural or connection-level constraints that affect data modification.
 
 | Icon                                                 | Indicator                                                   | Description                                                                                                               |
 |------------------------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
-| ![](images/data_editor/no-unique-key-found.png)      | No unique key was found. Data modification is not possible. | The table lacks a unique key, restricting editing.                                                                        |
-| ![](images/data_editor/unique-key-found.png)         | PRIMARY KEY `column_name`                                   | A unique key enables editing of the table.                                                                                |
-| ![](images/data_editor/read-only-connection.png)     | Read-only connection.                                       | A read-only connection prevents any edits.                                                                                |
+| ![](images/icons/no-unique-key-found.png)      | No unique key was found. Data modification is not possible. | The table lacks a unique key, restricting editing.                                                                        |
+| ![](images/icons/unique-key-found.png)         | PRIMARY KEY `column_name`                                   | A unique key enables editing of the table.                                                                                |
+| ![](images/icons/read-only-connection.png)     | Read-only connection.                                       | A read-only connection prevents any edits.                                                                                |
 
 ## Sort, filter, and edit cells
 

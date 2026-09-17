@@ -96,7 +96,7 @@ temporarily blocked and must wait before trying again.
 
 ## Connection brute force protection
 
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 
 This policy tracks failed attempts to connect to a database through CloudBeaver.
 

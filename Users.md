@@ -158,13 +158,13 @@ attempt to delete a user, a confirmation dialog will appear to ensure that this 
 
 ## Export the user list
 
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- version 26.2 -->
 
 You can export the user list to a CSV file straight from the administration area.
 
 1. Go to **Settings -> Administration -> Users and Teams -> Users**.
-2. Click the **Export to CSV** button (![](images/administration/access_management/users-export-csv.png)) above the user
+2. Click the **Export to CSV** button (![](images/icons/export.png)) above the user
    list.
 3. In the confirmation dialog, check which filters apply. The export includes only users matching the filters set above
    the list - username, status, and role. If no filters are set, all users are exported.

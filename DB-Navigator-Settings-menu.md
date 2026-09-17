@@ -7,7 +7,7 @@
 
 
 The Connections Settings menu lets you customize and improve your navigation. To open it, click
-**Settings** button (![](images/settings-button.png)) in the upper-left corner of the [Connections](Database-Navigator).
+**Settings** button (![](images/icons/settings-button.png)) in the upper-left corner of the [Connections](Database-Navigator).
 
 ![navigator_settings_button](images/database-navigator/navigator_settings_menu/navigator_settings_button.png)
 

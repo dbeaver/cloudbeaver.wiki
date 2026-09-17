@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web description="View database query history like Postgres, SQL Server, and more in CloudBeaver. Access, search, and filter all your executed SQL queries." keywords="dbeaver query history, query log" -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Search query history](#search-query-history)
@@ -38,21 +38,21 @@ Use the search field above the table to find queries by SQL text.
 
 Configure how Query History is displayed:
 
-- Open **Query History Options** (![](images/query_manager/query-manager-options-button.png)) to change behavior and
+- Open **Query History Options** (![](images/icons/filter.png)) to change behavior and
   filtering settings.
-- Use **Column Manager** (![](images/query_manager/column-manager-button.png)) to show or hide columns.
+- Use **Column Manager** (![](images/icons/column-settings-button.png)) to show or hide columns.
 
 ## Refresh query history
 
 Update query history manually or automatically:
 
-- Click **Refresh** (![](images/query_manager/refresh-button.png)) to reload the query list.
-- Toggle **Auto-Refresh** (![](images/query_manager/auto-refresh-button.png)) to enable or disable automatic updates.
+- Click **Refresh** (![](images/icons/refresh.png)) to reload the query list.
+- Toggle **Auto-Refresh** (![](images/icons/auto-refresh-button.png)) to enable or disable automatic updates.
 
 ## Export query history
 
 Save query history to a `CSV` file for analysis or sharing. Click 
-**Export** (![](images/query_manager/export-button.png)) and confirm to start the download.
+**Export** (![](images/icons/export.png)) and confirm to start the download.
 
 > **Tip**: Exports respect the filters you've applied. Without data filters, you'll get the last 30 days.
 

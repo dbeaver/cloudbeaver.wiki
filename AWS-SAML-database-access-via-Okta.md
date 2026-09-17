@@ -1,6 +1,6 @@
 <!-- frontmatter client=Web te_description="Configure AWS SAML authentication with Okta for secure database access in Team Edition. Set up federated SSO for your database connections." description="Configure AWS SAML authentication with Okta in CloudBeaver. Set up federated SSO for secure database access in your web-based environment." -->
 <!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
 - [Prerequisites](#prerequisites)

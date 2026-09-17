@@ -25,7 +25,7 @@ CloudBeaver includes a built-in reverse proxy for secure access and load balanci
 > the [cloudbeaver-deploy](https://github.com/dbeaver/cloudbeaver-deploy) repository.
 
 ## Configure proxy server
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 
 Starting in version `25.1`, CloudBeaver supports two proxy types: **Nginx** and **HAProxy**. Set the proxy type in
 your `.env` file:

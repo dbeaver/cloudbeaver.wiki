@@ -43,7 +43,7 @@ By default, the `COUNT` function is used. You can add other functions as well.
 
 To add a function, follow these steps:
 
-1. Click the **Configure** button ![](images/panels/grouping_panel/Configure-button.png) on the Grouping panel's
+1. Click the **Configure** button ![](images/icons/configure-button.png) on the Grouping panel's
    toolbar.
 
 2. In the **Grouping Configuration** window, locate the **Functions** area and enter the function into the row.
@@ -67,7 +67,7 @@ You can also manage columns in the same **Grouping Configuration** window.
 
 To add a column:
 
-1. Click the **Configure** button ![](images/panels/grouping_panel/Configure-button.png) on the Grouping panel's
+1. Click the **Configure** button ![](images/icons/configure-button.png) on the Grouping panel's
    toolbar.
 
 2. In the **Grouping Configuration** window, go to the **Columns** area and enter the column name into the row.
@@ -84,11 +84,11 @@ To add a column:
 - To remove a column, in the same **Grouping Configuration** window, click the cross (`X`) icon and then click **Apply**.
 
 - Alternatively, you can remove a column by clicking the column name and then clicking the **Remove**
-  button ![](images/panels/grouping_panel/Delete_button.png) in the Grouping panel's toolbar.
+  button ![](images/icons/delete-button.png) in the Grouping panel's toolbar.
 - You can also remove a column by dragging and dropping it outside the Grouping panel.
 
 To clear all results from the **Grouping Panel**, click the **Clear**
-button ![](images/panels/grouping_panel/Clear-columns-button.png).
+button ![](images/icons/clear-columns-button.png).
 
 ## Filtering
 
@@ -96,23 +96,23 @@ You can filter data in the **Grouping Panel**. For more information, refer to th
 
 ## Default sorting
 
-Click the **Sort by Column** button ![](images/panels/grouping_panel/Default-sorting-button.png) to switch sorting
+Click the **Sort by Column** button ![](images/icons/default-sorting-button.png) to switch sorting
 options for the grouped data:
 
 | Option         | Icon                                                            | Description                                 |
 |----------------|-----------------------------------------------------------------|---------------------------------------------|
-| **Unsorted**   | ![](images/panels/grouping_panel/Default-sorting-button.png)    | Leaves the data in its original order.      |
-| **Ascending**  | ![](images/panels/grouping_panel/Descending-sorting-button.png) | Sorts the grouped data in ascending order.  |
-| **Descending** | ![](images/panels/grouping_panel/Ascending-sorting-button.png)  | Sorts the grouped data in descending order. |
+| **Unsorted**   | ![](images/icons/default-sorting-button.png)    | Leaves the data in its original order.      |
+| **Ascending**  | ![](images/icons/descending-sorting-button.png) | Sorts the grouped data in ascending order.  |
+| **Descending** | ![](images/icons/ascending-sorting-button.png)  | Sorts the grouped data in descending order. |
 
 ## Show duplicates only
 
-Click the **Show Duplicates** button ![](images/panels/grouping_panel/Show-duplicates-only-button.png) to filter the
+Click the **Show Duplicates** button ![](images/icons/show-duplicates-only-button.png) to filter the
 results and display only those rows where the `COUNT` is greater than `1`.
 
 ## Charts
 
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](GCP-Overview) editions only.
+> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 
 You can create and manage various charts directly within the **Grouping Panel**. For details, see [Charts](Managing-Charts).
 
@@ -120,5 +120,5 @@ You can create and manage various charts directly within the **Grouping Panel**.
 
 ## Export grouped data
 
-You can export grouped data using the Export button ![](images/Export-button.png) in the **Grouping Panel**. For more
+You can export grouped data using the Export button ![](images/icons/export-button.png) in the **Grouping Panel**. For more
 details on exporting data, refer to the [Data Export](Data-export) article.

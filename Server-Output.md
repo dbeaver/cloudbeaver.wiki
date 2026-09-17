@@ -18,7 +18,7 @@ This feature helps debug queries, monitor script execution, and track informatio
 Before executing scripts, enable the **Server output** log:
 
 1. In the [SQL Editor toolbar](SQL-Editor#toolbar), click **Show server output**
-   button (![](images/sql_editor/toolbar_buttons/show-server-output.png)).
+   button (![](images/icons/show-server-output.png)).
 
 2. Run your SQL queries or procedural scripts.
 
@@ -43,7 +43,7 @@ logs appear instantly.
 
 To simplify viewing specific message types, filter logs:
 
-1. In the **Output** tab toolbar, click **Filter** button (![](images/query_manager/query-manager-options-button.png)).
+1. In the **Output** tab toolbar, click **Filter** button (![](images/icons/filter.png)).
 2. Select the log message types you want to display:
    - Debug
    - Log
@@ -58,5 +58,5 @@ To simplify viewing specific message types, filter logs:
 
 To wrap long log messages in the **Output** tab:
 
-1. In the **Output** tab toolbar, click the settings button (![](images/settings-button.png)).
+1. In the **Output** tab toolbar, click the settings button (![](images/icons/settings-button.png)).
 2. Select the **Wrap mode** checkbox.

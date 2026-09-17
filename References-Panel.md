@@ -11,7 +11,7 @@
 The **References** panel shows related records from other tables connected by foreign keys.
 It helps you explore table relationships directly in the [Data editor](Data-editor).
 
-To open the panel, click the **References** button (![](images/panels/references/references-panel-button.png)) on the
+To open the panel, click the **References** button (![](images/icons/references-button.png)) on the
 right-hand side of the **Data tab**.
 
 > **Tip**: Select several rows to see the related records for all of them at once.

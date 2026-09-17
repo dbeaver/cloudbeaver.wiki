@@ -20,11 +20,11 @@ changes before saving.
 
 | Action                      | Icon                                                                   | Description                                                                               |
 |-----------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| **Switch to manual commit** | ![](images/sql_editor/transactions/switch-to-manual-commit-button.png) | Enables manual transaction control. You must **Commit** or **Rollback** changes manually. |
-| **Commit**                  | ![](images/sql_editor/transactions/commit-button.png)                  | Saves changes to the database.                                                            |
-| **Rollback**                | ![](images/sql_editor/transactions/rollback-button.png)                | Reverts changes in the current transaction.                                               |
-| **Switch to auto-commit**   | ![](images/sql_editor/transactions/switch-to-auto-commit-button.png)   | Restores **Auto-commit** mode, where changes are saved automatically.                     |
-| **Transaction log**         | ![](images/sql_editor/transactions/transaction-log-button.png)         | Opens the [Transaction Log](#transaction-log).                                            |
+| **Switch to manual commit** | ![](images/icons/switch-to-manual-commit-button.png) | Enables manual transaction control. You must **Commit** or **Rollback** changes manually. |
+| **Commit**                  | ![](images/icons/commit-button.png)                  | Saves changes to the database.                                                            |
+| **Rollback**                | ![](images/icons/rollback-button.png)                | Reverts changes in the current transaction.                                               |
+| **Switch to auto-commit**   | ![](images/icons/switch-to-auto-commit-button.png)   | Restores **Auto-commit** mode, where changes are saved automatically.                     |
+| **Transaction log**         | ![](images/icons/transaction-log-button.png)         | Opens the [Transaction Log](#transaction-log).                                            |
 
 > After committing in **Manual commit** mode, click **Refresh** to update the Result tab.
 
