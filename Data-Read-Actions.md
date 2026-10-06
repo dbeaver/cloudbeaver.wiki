@@ -20,7 +20,7 @@ To use the actions:
 1. Open [AI chat](AI-chat) on the connection you want to explore
 2. Write a prompt that describes what you want to inspect
 
-    > **Note**: To use an action, make sure it’s turned on in the [Tools & MCP settings](AI-Tools-and-MCP#enable-ai-tools).
+    > **Note**: To use an action, make sure it’s turned on in the [Tools & MCP settings](AI-Tools-and-MCP#enable-ai-tools-and-mcp).
 
 3. AI reads your request and uses a small sample of rows to better understand the table structure and return a more accurate answer.
 

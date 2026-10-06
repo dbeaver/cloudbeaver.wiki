@@ -81,10 +81,12 @@ nav:
     - Data privacy: AI-Assistance-and-Data-Privacy.md
     - Features:
       - AI Chat: AI-chat.md
+      - MCP Server: Model-Context-Protocol-Server.md
       - AI tools & MCP:
         - AI tools & MCP: AI-Tools-and-MCP.md
-        - Data read actions: Data-Read-Actions.md
-        - View and editor actions: View-and-Editor-Actions.md
+        - Internal tools:
+          - Data read actions: Data-Read-Actions.md
+          - View and editor actions: View-and-Editor-Actions.md
       - Work with SQL:
         - Explain query: AI-query-explanation.md
         - Fix SQL errors: AI-error-explanation.md
@@ -229,7 +231,6 @@ nav:
         - GraphQL console: Server-API-explorer.md
         - Run GraphQL requests from CLI: Run-GraphQL-requests-from-CLI.md
         - GraphQL examples: https://github.com/dbeaver/cloudbeaver-graphql-examples
-      - Model Context Protocol Server (MCP): Model-Context-Protocol-Server.md
       - n8n integration: n8n-Integration.md
       - DBeaver Proxy driver:
           - Proxy Driver: DBeaver-Proxy-driver.md

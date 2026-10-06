@@ -60,6 +60,7 @@ most `JSON` parsers to handle.
         serviceURI: "/api/",
         expireSessionAfterPeriod: "${CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD:1800000}",
         bindSessionToIp: "${CLOUDBEAVER_BIND_SESSION_TO_IP:dbeaverDomains}",
+        certServiceUrl: "${CLOUDBEAVER_DMSVC_URL:http://web-proxy:11000}",
         develMode: "${CLOUDBEAVER_DEVEL_MODE:false}",
         productSettings: {
             "core.localization.language": "${CLOUDBEAVER_CORE_LOCALIZATION:en}",
@@ -169,20 +170,22 @@ most `JSON` parsers to handle.
 
 Configure main server settings directly in the file or using environment variables (when available). 
 
-| Name                       | Environment variable                      | Default value                    | Units        | Description                                                                                                                                                |
-|----------------------------|-------------------------------------------|----------------------------------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `serverPort`               | `CLOUDBEAVER_WEB_SERVER_PORT`             | `8978`                           | port number  | Port CloudBeaver server listens on.                                                                                                                   |
-| `workspaceLocation`        | `CLOUDBEAVER_WORKSPACE_LOCATION`          | `workspace`                      | URL          | Root folder for projects.                                                                                                                                  |
-| `contentRoot`              | Not available                             | `web`                            | path         | Path to directory with static content.                                                                                                                     |
-| `driversLocation`          | Not available                             | `drivers`                        | path         | Optional path for driver `.jar` files.                                                                                                                     |
-| `rootURI`                  | `CLOUDBEAVER_ROOT_URI`                    | `/`                              | URI path     | Web application URI prefix. `/` by default.                                                                                                                |
-| `serviceURI`               | Not available                             | `/api/`                          | URI path     | Services API URI prefix (relative to rootURI). `/api/` by default. For more information on Server API, see [API explorer](Server-API-explorer).         |
-| `productConfiguration`     | Not available                             | -                                | file path    | Path to product (web interface) configuration file (`JSON`).                                                                                               |
-| `sslConfigurationPath`     | `CLOUDBEAVER_SSL_CONF_PATH`               | `workspace/.data/ssl-config.xml` | file path    | Path to the SSL configuration file for HTTPS connections.                                                                                                  |
-| `develMode`                | `CLOUDBEAVER_DEVEL_MODE`                  | `false`                          | boolean      | When set to true, extra debug information is printed in logs, and the GraphQL console is enabled on the server.                                            |
-| `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD` | `1800000`                        | milliseconds | Maximum idle time after which the user's session will be closed.                                                                                           |
-| `forceHttps`               | `CLOUDBEAVER_FORCE_HTTPS`                 | `false`                          | boolean      | Enforces secure connections. For details, see [Force HTTPS mode](Proxy-Configuration#force-https-mode).                                                 |
-| `bindSessionToIp`          | `CLOUDBEAVER_BIND_SESSION_TO_IP`          | `dbeaverDomains`                 | string       | Bind user sessions to client IP addresses. For details, see [Bind session IDs to IP addresses](Server-configuration-administration#bind-session-to-ip). |
+| Name                       | Environment variable                                | Default value                    | Units        | Description                                                                                                                                                |
+|----------------------------|-----------------------------------------------------|----------------------------------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `serverPort`               | `CLOUDBEAVER_WEB_SERVER_PORT`                       | `8978`                           | port number  | Port CloudBeaver server listens on.                                                                                                                   |
+| `workspaceLocation`        | `CLOUDBEAVER_WORKSPACE_LOCATION`                    | `workspace`                      | URL          | Root folder for projects.                                                                                                                                  |
+| `contentRoot`              | Not available                                       | `web`                            | path         | Path to directory with static content.                                                                                                                     |
+| `driversLocation`          | Not available                                       | `drivers`                        | path         | Optional path for driver `.jar` files.                                                                                                                     |
+| `rootURI`                  | `CLOUDBEAVER_ROOT_URI`                              | `/`                              | URI path     | Web application URI prefix. `/` by default.                                                                                                                |
+| `serviceURI`               | Not available                                       | `/api/`                          | URI path     | Services API URI prefix (relative to rootURI). `/api/` by default. For more information on Server API, see [API explorer](Server-API-explorer).         |
+| `productConfiguration`     | Not available                                       | -                                | file path    | Path to product (web interface) configuration file (`JSON`).                                                                                               |
+| `sslConfigurationPath`     | `CLOUDBEAVER_SSL_CONF_PATH`                         | `workspace/.data/ssl-config.xml` | file path    | Path to the SSL configuration file for HTTPS connections.                                                                                                  |
+| `develMode`                | `CLOUDBEAVER_DEVEL_MODE`                            | `false`                          | boolean      | When set to true, extra debug information is printed in logs, and the GraphQL console is enabled on the server.                                            |
+| `expireSessionAfterPeriod` | `CLOUDBEAVER_EXPIRE_SESSION_AFTER_PERIOD`           | `1800000`                        | milliseconds | Maximum idle time after which the user's session will be closed.                                                                                           |
+| `forceHttps`               | `CLOUDBEAVER_FORCE_HTTPS`                           | `false`                          | boolean      | Enforces secure connections. For details, see [Force HTTPS mode](Proxy-Configuration#force-https-mode).                                                 |
+| `bindSessionToIp`          | `CLOUDBEAVER_BIND_SESSION_TO_IP`                    | `dbeaverDomains`                 | string       | Bind user sessions to client IP addresses. For details, see [Bind session IDs to IP addresses](Server-configuration-administration#bind-session-to-ip). |
+| `certServiceUrl`           | `CLOUDBEAVER_DMSVC_URL`                             | `http://web-proxy:11000`         | URL          | URL of the DMSVC certificate service                                                                                                                       |
+| -                          | `CLOUDBEAVER_RESTRICT_EXTERNAL_SERVICES_INVOCATION` | `false`                          | boolean      | When `true`, skips public license validation; marketplace license validation still runs                                                                    |
 
 ### WebSockets
 
@@ -299,6 +302,18 @@ For details on configuring initial data, see the [Initial data configuration gui
 To configure password policies, refer to the [Password policy guide](Password-policy).
 
 ### Query manager database configuration
+
+<!-- PRO versions: [EE] start -->
+<!--
+
+
+| Name | Environment variable                  | Default value | Units       | Description                                                                                                                                                                               |
+|------|---------------------------------------|---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| -    | `CLOUDBEAVER_QM_SAVE_TO_FILE_FOLDER` | -             | folder path | Folder used by query manager file storage; absolute paths are used directly, relative paths resolve under servlet application home, and an unset value uses the workspace metadata folder |
+
+
+-->
+<!-- PRO versions: [EE] end -->
 
 To learn about configuring the query manager database, see
 the [Query manager database configuration documentation](Query-manager-database-configuration).

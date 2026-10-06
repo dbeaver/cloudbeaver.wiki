@@ -3,10 +3,10 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
-- [Enable AI tools](#enable-ai-tools)
+- [Enable AI Tools and MCP](#enable-ai-tools-and-mcp)
 - [Supported providers](#supported-providers)
-- [Internal tools](#internal-tools)
-- [MCP servers](#mcp-servers)
+- [Supported tools](#supported-tools)
+- [External MCP servers](#external-mcp-servers)
 <!-- END doctoc -->
 
 CloudBeaver comes with a set of built-in AI tools and can connect to external MCP servers, allowing the
@@ -14,14 +14,14 @@ CloudBeaver comes with a set of built-in AI tools and can connect to external MC
 need in [AI chat](AI-chat) or an [ai command](AI-command), and the assistant reads the metadata or opens the
 editor for you.
 
-[Built-in tools](#internal-tools) ship with CloudBeaver. To add more, connect an [MCP server](#mcp-servers) - its
+[Built-in tools](#supported-tools) ship with CloudBeaver. To add more, connect an [MCP server](#external-mcp-servers) - its
 tools appear in the same list.
 
 ![](images/ai/ai-tools-settings.png)
 
 > You can find more information about Model Context Protocol (MCP) [here](https://modelcontextprotocol.io/docs/getting-started/intro).
 
-## Enable AI tools
+## Enable AI Tools and MCP
 
 1. Navigate to **Settings -> Administration -> Server Configuration**
 2. Enable the **AI Integration** option
@@ -39,20 +39,21 @@ AI tools are available only with providers that support tool calling:
 - [OpenAI](AI-integration-with-OpenAI)
 - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
 - [Google Gemini](AI-integration-with-Google-Gemini)
+- [Ollama](AI-integration-with-Ollama)
 - [Anthropic Claude](AI-integration-with-Anthropic-Claude)
 - [Amazon Bedrock](AI-integration-with-Amazon-Bedrock)
 
 > If your provider doesn’t support tool calling, AI Assistant will continue to respond with text or SQL
 > suggestions as usual. Make sure the model you select supports tool calling.
 
-## Internal tools
+## Supported tools
 
 | Category                                              | Description                                                                               |
 |-------------------------------------------------------|-------------------------------------------------------------------------------------------|
 | [Data read actions](Data-Read-Actions)             | Read sample data or metadata for improved context and more accurate suggestions.          |
 | [View and editor actions](View-and-Editor-Actions) | Open [Database object editor](Database-Object-Editor) and [SQL Editor](SQL-Editor). |
 
-## MCP servers
+## External MCP servers
 
 To add an MCP server:
 

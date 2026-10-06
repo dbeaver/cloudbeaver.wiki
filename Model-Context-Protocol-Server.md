@@ -15,6 +15,8 @@ operations through CloudBeaver.
 
 ## Enable MCP server
 
+> **Note**: Only an administrator can enable the MCP server and enable MCP for a connection.
+
 To activate the MCP server:
 
 1. Navigate to **Settings -> Administration -> Server Configuration**
@@ -66,7 +68,7 @@ To activate the MCP server:
 | `getDatasourceInfo` | Returns DB type, version, and connection details.                             |
 | `listCatalogNames`  | Lists all catalogs/databases.                                                 |
 | `listSchemaNames`   | Lists schemas in a catalog.                                                   |
-| `listSchemaNames`   | Lists tables in a schema/catalog.                                             |
+| `listTableNames`    | Lists tables in a schema/catalog.                                             |
 | `getTableDetails`   | Returns DDL for one or more tables (columns, constraints, indexes, comments). |
 | `executeSQL`        | Runs a SQL query and returns results as CSV (default `10` rows).              |
 

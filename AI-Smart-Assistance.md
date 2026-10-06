@@ -5,7 +5,7 @@
 - [Supported providers](#supported-providers)
 - [AI Assistant features](#ai-assistant-features)
   - [Chat](#chat)
-  - [Use tools](#use-tools)
+  - [Use tools and MCP](#use-tools-and-mcp)
   - [Work with SQL](#work-with-sql)
   - [Work with objects](#work-with-objects)
   - [Best practices for prompt formulation](#best-practices-for-prompt-formulation)
@@ -42,10 +42,12 @@ assistance is achieved through the public APIs. To use AI Assistant, register wi
 
 - [AI Chat](AI-chat). Chat naturally with AI to ask questions and get queries.
 
-### Use tools
+### Use tools and MCP
 <!-- version 26.1 -->
 
 - [AI tools](AI-Tools-and-MCP). Let AI open tools, launch wizards, and perform guided actions inside CloudBeaver.
+- [Model Context Protocol server](Model-Context-Protocol-Server). Let external AI clients use database tools through
+  CloudBeaver.
 
 ### Work with SQL
 
