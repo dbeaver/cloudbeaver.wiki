@@ -9,6 +9,7 @@
   - [In Docker](#in-docker)
   - [In Kubernetes](#in-kubernetes)
   - [In CloudBeaver AWS](#in-cloudbeaver-aws)
+- [Why application-level access restrictions are not implemented](#why-application-level-access-restrictions-are-not-implemented)
 - [UI freeze or SSO stuck](#ui-freeze-or-sso-stuck)
 - [UI doesn’t load or render correctly](#ui-doesn’t-load-or-render-correctly)
 <!-- END doctoc -->
@@ -89,6 +90,19 @@ If you deployed CloudBeaver on AWS, you can access logs through the AWS Console:
 
     > **Tip**: When you run `docker logs >> logs.txt`, the file is saved inside the instance, in the directory where the
     command was run.
+
+## Why application-level access restrictions are not implemented
+
+Database permissions control which databases, schemas, tables, views, and other objects a user can see or change. They
+also control which SQL statements the user can run.
+
+Application restrictions can broadly limit actions such as editing data or structure or [executing SQL
+scripts](SQL-Editor#script-execution), but they don't grant, replace, or bypass database permissions.
+
+To restrict access to specific objects or operations, configure permissions for the database account used by the
+connection.
+
+> For information on broad application restrictions, see [Global permissions](Global-Permissions#available-permissions).
 
 ## UI freeze or SSO stuck
 
