@@ -14,6 +14,7 @@
     - [Connection name and description](#connection-name-and-description)
   - [Driver properties](#driver-properties)
   - [Secure connections](#secure-connections)
+  - [AI](#ai)
   - [Access](#access)
 - [Supported objects](#supported-objects)
 - [Additional features](#additional-features)
@@ -37,14 +38,14 @@ CloudBeaver also supports PostgreSQL extensions such as **EDB**, **Google Cloud 
 
 The connection dialog is organized into tabs. Here's what each one covers:
 
-| Tab                      | Description                                                                                 |
-|--------------------------|---------------------------------------------------------------------------------------------|
-| **Main**                 | Core connection settings: host, authentication, database list options, and expert settings. |
-| **Driver properties**    | PostgreSQL JDBC driver settings.                                                            |
-| **SSH tunnel**           | SSH tunnel configuration.                                                                   |
-| **SSL**                  | SSL certificate and encryption settings.                                                    |
-| **Access**               | User and team access control for this connection.                                           |
-| **AI** ![](images/commercial.png 'Available only in PRO') | AI assistant and MCP server settings.                                                       |
+| Tab                   | Description                                                                                 |
+|-----------------------|---------------------------------------------------------------------------------------------|
+| **Main**              | Core connection settings: host, authentication, database list options, and expert settings. |
+| **Driver properties** | PostgreSQL JDBC driver settings.                                                            |
+| **SSH tunnel**        | SSH tunnel configuration.                                                                   |
+| **SSL**               | SSL certificate and encryption settings.                                                    |
+| **Access**            | User and team access control for this connection.                                           |
+| **AI**                | AI assistant and MCP server settings.                                                       |
 
 ### Main
 
@@ -156,10 +157,6 @@ CloudBeaver supports SSH and SSL connections to PostgreSQL. For setup details, s
 
 ![](images/database/postgresql/postgresql-secure-connections.png)
 
-<!-- PRO versions: [EE, AWS] start -->
-<!--
-
-
 ### AI
 
 Enable **Transfer information to AI vendor** to let the AI assistant use this connection's schema and data when
@@ -171,14 +168,14 @@ generating SQL suggestions.
 Configuration**. For information on setting up AI integration,
 > see [AI assistant setup](AI-Assistance-settings#ai-assistant-setup).
 
-<div></div>
+<!-- PRO versions: [EE, AWS, GCP] start -->
+<!--
 
-> **Tip**: You can also expose this connection as an MCP server for external AI clients. For setup details,
-> see [MCP server](Model-Context-Protocol-Server).
-
+You can also expose this connection as an MCP server for external AI clients. For setup details,
+see [MCP server](Model-Context-Protocol-Server).
 
 -->
-<!-- PRO versions: [EE, AWS] end -->
+<!-- PRO versions: [EE, AWS, GCP] end -->
 
 ### Access
 

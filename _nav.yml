@@ -20,11 +20,14 @@ nav:
           - Database username/password authentication: Authentication-Database-Native.md
           - MongoDB authentication: Authentication-MongoDB.md
           - Microsoft Entra ID authentication: Authentication-Microsoft-Entra-ID.md
-          - Oracle wallet authentication: Authentication-Oracle-Wallet.md
           - Salesforce authentication: Authentication-Salesforce.md
           - Kerberos authentication: Kerberos-Authentication.md
+       - Change database password: Change-Database-Password.md
   - Databases support:
       - Supported databases: Supported-databases.md
+      - Oracle:
+        - Oracle: Database-driver-Oracle.md
+        - Oracle wallet authentication: Authentication-Oracle-Wallet.md
       - PostgreSQL:
         - PostgreSQL: Database-driver-PostgreSQL.md
         - PgPass authentication: Authentication-PostgreSQL-Pgpass.md

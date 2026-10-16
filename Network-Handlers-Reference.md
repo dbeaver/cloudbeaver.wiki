@@ -28,15 +28,15 @@ All handlers share these top-level fields:
 
 Handler ID: `ssh_tunnel`, type: `TUNNEL`
 
+> **Note**: Configure the SSH target user name and password in the [SSH settings](SSH-Configuration).
+> SSH target credentials are stored separately from the connection settings in `data-sources.json`.
+
 | Property                 | Type    | Default | Description                                                            |
 |--------------------------|---------|---------|------------------------------------------------------------------------|
 | `host`                   | string  | -       | SSH server hostname or IP                                              |
 | `port`                   | integer | `22`    | SSH server port                                                        |
 | `authType`               | string  | -       | Auth method: `PASSWORD`, `PUBLIC_KEY`                                  |
-| `user`                   | string  | -       | SSH username                                                           |
-| `password`               | string  | -       | SSH password. Used when `authType` is `PASSWORD`                       |
 | `keyPath`                | string  | -       | Path to the private key file. Used when `authType` is `PUBLIC_KEY`     |
-| `keyValue`               | string  | -       | Private key content as a string. Used when `authType` is `PUBLIC_KEY`  |
 | `localHost`              | string  | -       | Local host for port forwarding                                         |
 | `localPort`              | integer | -       | Local port for port forwarding                                         |
 | `remoteHost`             | string  | -       | Remote host to forward traffic to                                      |
@@ -57,7 +57,6 @@ Handler ID: `ssh_tunnel`, type: `TUNNEL`
 >         "host": "db.internal.example.com",
 >         "port": 22,
 >         "authType": "PUBLIC_KEY",
->         "user": "sshuser",
 >         "keyPath": "${project.path}/Keys/id_rsa"
 >       }
 >     }

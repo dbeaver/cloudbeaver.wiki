@@ -78,11 +78,12 @@ can later be configured in the **Identity Provider** tab.
 
 ## Security
 
-| Setting name                | Description                                                                                        |
-|-----------------------------|----------------------------------------------------------------------------------------------------|
-| **Save credentials**        | Allows saving credentials for pre-configured databases.                                            |
-| **Save users credentials**  | Allows saving credentials for non-admin users.                                                     |
-| **Bind session to IP**      | Binds user sessions to client IP addresses. For details, see [section below](#bind-session-to-ip). |
+| Setting name                             | Description                                                                                                                                                                               |
+|------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Save credentials**                     | Allows saving credentials for pre-configured databases.                                                                                                                                   |
+| **Save users credentials**               | Allows saving credentials for non-admin users.                                                                                                                                            |
+| **Enable database user password change** | Allows users to change database user passwords. This setting is disabled by default. For information on changing a password, see [Change database password](Change-Database-Password). |
+| **Bind session to IP**                   | Binds user sessions to client IP addresses. For details, see [section below](#bind-session-to-ip).                                                                                        |
 
 ### Bind session to IP
 

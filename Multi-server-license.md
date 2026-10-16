@@ -24,6 +24,7 @@ Multi-server licenses are designed for teams that need to run CloudBeaver on mor
 A multi-server license covers a fixed number of servers and named users under one subscription. All users must be listed
 in the license, even if only some of them connect to multiple servers.
 
+
 ### Setup
 
 To run a multi-server license, follow these steps:
@@ -84,6 +85,10 @@ Multi-server subscriptions use **named user licensing**. The complete user list 
 License Manager, and this list applies to all servers that use the same license key.
 
 You manage the list on dbeaver.com: add or remove users, [assign license managers](License-Management-in-the-User-Portal#license-manager), or [import users from CSV](License-Management-in-the-User-Portal#import-users-from-csv).
+
+> An administrator can change user roles on [dbeaver.com](https://dbeaver.com) or in the CloudBeaver UI. For SSO
+> users, role mapping in **Identity Providers** can also determine roles. In the UI, go to
+> **Administration** > **Users**, click a user ID, change the user's role, and save your changes.
 
 Users can also join the system in several ways:
 

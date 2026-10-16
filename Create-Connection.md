@@ -46,6 +46,9 @@ To edit the connection details, click the context button next to the connection 
 
 ![](images/connection_management/access-and-modify-connection.png)
 
+> For information on changing the password for the database account used by an active connection,
+> see [Change database account password](Change-Database-Password).
+
 <!-- PRO versions: [EE, AWS] start -->
 <!--
 

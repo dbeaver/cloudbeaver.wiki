@@ -22,31 +22,40 @@ Out-of-the-box CloudBeaver offers:
 - Customizable user interface options
 
 # Table of contents
-- ## [Getting started](Getting-started)
+- ## Getting started
+  - [Guides & Tutorials](index)
   - ### CloudBeaver editions
-    - [Enterprise edition](CloudBeaver-Enterprise) ![](images/commercial.png 'Available only in PRO')
-    - [AWS edition](AWS-Overview) ![](images/commercial.png 'Available only in PRO')
-    - [GCP edition](CloudBeaver-GCP) ![](images/commercial.png 'Available only in PRO')
-  - [CloudBeaver overview](CloudBeaver-overview)
+    - [CloudBeaver Enterprise](CloudBeaver-Enterprise) ![](images/commercial.png 'Available only in PRO')
+    - [CloudBeaver AWS](AWS-Overview) ![](images/commercial.png 'Available only in PRO')
+    - [CloudBeaver GCP](CloudBeaver-GCP) ![](images/commercial.png 'Available only in PRO')
+  - [First steps](Getting-started)
+  - [Application window overview](CloudBeaver-overview)
   - [Basic operations](Basic-operations)
-  - [Demo Server](Demo-Server)
+  - [Demo server](Demo-Server)
 - ## Configure connection
-  - [Create Connection](Create-Connection)
+  - [Create connection](Create-Connection)
   - [Connection types](Connection-Types)
-  - ### Connection network options
+  - ### Network configuration settings
     - [SSH configuration](SSH-Configuration)
     - [SSL configuration](SSL-Configuration)
     - [Network profiles](Network-profiles) ![](images/commercial.png 'Available only in PRO')
   - ### Database authentication methods
-    - [Username/Password](Authentication-Database-Native)
-    - [MongoDB](Authentication-MongoDB) ![](images/commercial.png 'Available only in PRO')
-    - [Microsoft Entra ID](Authentication-Microsoft-Entra-ID) ![](images/commercial.png 'Available only in PRO')
-    - [Oracle wallet](Authentication-Oracle-Wallet) ![](images/commercial.png 'Available only in PRO')
-    - [Salesforce](Authentication-Salesforce) ![](images/commercial.png 'Available only in PRO')
-- ## [Supported databases](Supported-databases)
-  - ### [PostgreSQL](Database-driver-PostgreSQL)
-    - [PostgreSQL Pgpass](Authentication-PostgreSQL-Pgpass)
-  - ### [Snowflake](Database-driver-Snowflake) ![](images/commercial.png 'Available only in PRO')
+    - [Database username/password authentication](Authentication-Database-Native)
+    - [MongoDB authentication](Authentication-MongoDB) ![](images/commercial.png 'Available only in PRO')
+    - [Microsoft Entra ID authentication](Authentication-Microsoft-Entra-ID) ![](images/commercial.png 'Available only in PRO')
+    - [Salesforce authentication](Authentication-Salesforce) ![](images/commercial.png 'Available only in PRO')
+    - [Kerberos authentication](Kerberos-Authentication) ![](images/commercial.png 'Available only in PRO')
+  - [Change database account password](Change-Database-Password)
+- ## Databases support
+  - [Supported databases](Supported-databases)
+  - ### Oracle
+    - [Oracle](Database-driver-Oracle)
+    - [Oracle wallet authentication](Authentication-Oracle-Wallet) ![](images/commercial.png 'Available only in PRO')
+  - ### PostgreSQL
+    - [PostgreSQL](Database-driver-PostgreSQL)
+    - [PgPass authentication](Authentication-PostgreSQL-Pgpass)
+  - ### Snowflake
+    - [Snowflake](Database-driver-Snowflake) ![](images/commercial.png 'Available only in PRO')
     - [Snowflake OAuth authentication](Authentication-Snowflake) ![](images/commercial.png 'Available only in PRO')
   - ### File drivers
     - [Multi format](Database-driver-Files-MultiSource) ![](images/commercial.png 'Available only in PRO')
@@ -56,39 +65,60 @@ Out-of-the-box CloudBeaver offers:
     - [XLSX](Database-driver-XLSX) ![](images/commercial.png 'Available only in PRO')
     - [XML](Database-driver-XML) ![](images/commercial.png 'Available only in PRO')
     - [File based driver properties](File-based-driver-properties) ![](images/commercial.png 'Available only in PRO')
-  - [Drivers Management](Drivers-Management) ![](images/commercial.png 'Available only in PRO')
+  - [Drivers management](Drivers-Management) ![](images/commercial.png 'Available only in PRO')
 - ## Navigation
   - [Connections](Database-Navigator)
-  - [Toolbar](DB-Navigator-toolbar)
-  - [Settings menu](DB-Navigator-Settings-menu)
-  - [Folders](DB-Navigator-folders)
-  - [Simple and Advanced View](Simple-and-Advanced-View)
+  - [Connections toolbar](DB-Navigator-toolbar)
+  - [Connections settings menu](DB-Navigator-Settings-menu)
+  - [Connections folders](DB-Navigator-folders)
+  - [Simple and Advanced view](Simple-and-Advanced-View)
 - ## [Properties Editor](Properties-Editor)
-- ## [Data Editor](Data-editor)
-  - [Data Filters](Data-Filters)
-  - [Data Ordering](Data-Ordering)
+- ## Data Editor
+  - [Data Editor](Data-editor)
+  - [Data filters](Data-Filters)
+  - [Data ordering](Data-Ordering)
   - ### Panels
     - [Value Panel](Value-Panel)
     - [Grouping Panel](Grouping-Panel)
     - [References Panel](References-Panel)
     - [Result details Panel](Result-Details-Panel) ![](images/commercial.png 'Available only in PRO')
-  - [Managing Charts](Managing-Charts) ![](images/commercial.png 'Available only in PRO')
-  - [JSON and Document View](JSON-and-Document-View) ![](images/commercial.png 'Available only in PRO')
-  - [Working with Spatial Geographic Information System (GIS) data](Working-with-spatial-GIS-data)
-- ## [SQL Editor](SQL-Editor)
-  - [SQL Formatting](SQL-Formatting)
+  - [Managing charts](Managing-Charts) ![](images/commercial.png 'Available only in PRO')
+  - [JSON and Document view](JSON-and-Document-View) ![](images/commercial.png 'Available only in PRO')
+  - [Spatial GIS data](Working-with-spatial-GIS-data)
+- ## SQL Editor
+  - [SQL Editor](SQL-Editor)
+  - [SQL formatting](SQL-Formatting)
   - [SQL assist and auto complete](SQL-Assist-and-Auto-Complete)
   - [Query Execution Plan](Query-Execution-Plan)
   - [Visual Query Builder](Visual-Query-Builder) ![](images/commercial.png 'Available only in PRO')
-  - [Client Side Commands](Client-Side-Scripting)
-  - [Auto and Manual commit modes](Auto-and-Manual-commit-modes)
+  - [Client-side commands](Client-Side-Scripting)
+  - [Transaction mode](Auto-and-Manual-commit-modes)
   - [Resource Manager](Resource-Manager)
   - [Server Output](Server-Output)
+- ## [Entity relation diagrams](Entity-Diagrams) ![](images/commercial.png 'Available only in PRO')
+- ## Cloud services
+  - [Cloud Explorer](Cloud-Explorer) ![](images/commercial.png 'Available only in PRO')
+  - [Cloud Storage](Cloud-Storage) ![](images/commercial.png 'Available only in PRO')
+  - ### Settings
+    - [AWS settings](AWS-Settings) ![](images/commercial.png 'Available only in PRO')
+    - [Azure permissions](Azure-Permissions) ![](images/commercial.png 'Available only in PRO')
 - ## AI
   - [AI Assistant](AI-Smart-Assistance)
   - [Data privacy](AI-Assistance-and-Data-Privacy)
   - ### Features
     - [AI Chat](AI-chat)
+    - [MCP Server](Model-Context-Protocol-Server) ![](images/commercial.png 'Available only in PRO')
+    - ### AI tools & MCP
+      - [AI tools & MCP](AI-Tools-and-MCP) ![](images/commercial.png 'Available only in PRO')
+      - ### Internal tools
+        - [Data read actions](Data-Read-Actions) ![](images/commercial.png 'Available only in PRO')
+        - [View and editor actions](View-and-Editor-Actions) ![](images/commercial.png 'Available only in PRO')
+    - ### Work with SQL
+      - [Explain query](AI-query-explanation) ![](images/commercial.png 'Available only in PRO')
+      - [Fix SQL errors](AI-error-explanation) ![](images/commercial.png 'Available only in PRO')
+      - [AI command](AI-command) ![](images/commercial.png 'Available only in PRO')
+    - ### Work with objects
+      - [Describe object with AI](AI-smart-metadata-description) ![](images/commercial.png 'Available only in PRO')
   - ### Tutorials
     - [Quick start with AI](Quick-start-with-AI-Assistance)
   - ### Settings
@@ -96,30 +126,36 @@ Out-of-the-box CloudBeaver offers:
     - ### Providers
       - [OpenAI](AI-integration-with-OpenAI)
       - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
-- ## [Entity relation diagrams](Entity-Diagrams) ![](images/commercial.png 'Available only in PRO')
-- ## Cloud services
-  - [Cloud Explorer](Cloud-Explorer) ![](images/commercial.png 'Available only in PRO')
-  - [Cloud Storage](Cloud-Storage) ![](images/commercial.png 'Available only in PRO')
-  - [AWS Settings](AWS-Settings) ![](images/commercial.png 'Available only in PRO')
-  - [Azure Permissions](Azure-Permissions) ![](images/commercial.png 'Available only in PRO')
- - ## Data transfer
-   - [Data export](Data-export)
-   - ### [Data import](Data-import)
+      - [Azure OpenAI](AI-integration-with-Azure-OpenAI) ![](images/commercial.png 'Available only in PRO')
+      - [Google Gemini](AI-integration-with-Google-Gemini) ![](images/commercial.png 'Available only in PRO')
+      - [Ollama](AI-integration-with-Ollama) ![](images/commercial.png 'Available only in PRO')
+      - [Anthropic Claude](AI-integration-with-Anthropic-Claude) ![](images/commercial.png 'Available only in PRO')
+      - [Amazon Bedrock](AI-integration-with-Amazon-Bedrock) ![](images/commercial.png 'Available only in PRO')
+      - [Grok](AI-integration-with-Grok) ![](images/commercial.png 'Available only in PRO')
+- ## Data transfer
+  - [Data export](Data-export)
+  - ### Data import
+    - [Data import](Data-import)
     - [Data import and replace](Data-Import-and-Replace)
 - ## General user guide
   - [Database Object Editor](Database-Object-Editor)
-  - [Preferences](Local-Preferences)
-  - [Accessibility](Accessibility-Guide)
-  - [Keyboard Shortcuts](Shortcuts)
+  - ### Managing preferences
+    - [Managing preferences](Managing-Preferences)
+    - [Preferences](Local-Preferences)
+    - [Settings](Settings)
+  - [Accessibility guide](Accessibility-Guide)
+  - [Keyboard shortcuts](Shortcuts)
   - [Search](Find-and-Replace)
 - ## Administration
-  - ### [Server configuration](Server-configuration)
+  - ### Server configuration
+    - [Server configuration](Server-configuration)
     - [Web server configuration](Server-configuration-administration)
-    - [First launch guide](Administration)
+    - [How to start](Administration)
     - [Server architecture](Server-Architecture)
     - [Server database](Server-Database)
     - [Domain manager](Domain-Manager) ![](images/commercial.png 'Available only in PRO')
-    - ### [Product configuration parameters](Product-configuration-parameters)
+    - ### Product configuration parameters
+      - [Product configuration parameters](Product-configuration-parameters)
       - [Authentication settings](Product-settings-authentication)
       - [Navigation tree settings](Product-settings-navigation-tree)
       - [Data spreadsheet settings](Product-settings-data-spreadsheet)
@@ -127,8 +163,10 @@ Out-of-the-box CloudBeaver offers:
       - [ERD settings](Product-settings-erd)
       - [Connection settings](Product-settings-connections)
       - [Query manager database configuration](Query-manager-database-configuration)
-  - ### [Server security and access configuration](Security-in-CloudBeaver)
-    - #### [Authentication methods](Authentication-methods)
+  - ### Security and access configuration
+    - [Server security and access configuration](Security-in-CloudBeaver)
+    - #### Authentication
+      - [Authentication methods](Authentication-methods)
       - [Anonymous access](Anonymous-Access-Configuration)
       - [Local access authentication](Local-Access-Authentication) ![](images/commercial.png 'Available only in PRO')
       - [Reverse proxy header authentication](Reverse-proxy-header-authentication)
@@ -143,40 +181,44 @@ Out-of-the-box CloudBeaver offers:
       - [Snowflake OpenID database access via Okta](Snowflake-OpenID-database-access-via-Okta) ![](images/commercial.png 'Available only in PRO')
       - [Okta OpenID authentication](Okta-OpenID-Authentication) ![](images/commercial.png 'Available only in PRO')
       - [Cognito OpenID authentication](Cognito-OpenID-Authentication) ![](images/commercial.png 'Available only in PRO')
+      - [Keycloak OpenID authentication](Keycloak-OpenID-Authentication) ![](images/commercial.png 'Available only in PRO')
       - [JWT authentication](JWT-authentication) ![](images/commercial.png 'Available only in PRO')
-      - [Kerberos authentication](Kerberos-Authentication) ![](images/commercial.png 'Available only in PRO')
       - [NTLM user authentication](NTLM-User-Authentication) ![](images/commercial.png 'Available only in PRO')
       - [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication) ![](images/commercial.png 'Available only in PRO')
       - [Google authentication](Google-authentication) ![](images/commercial.png 'Available only in PRO')
     - [Pass-through authentication](Pass-Through-Authentication) ![](images/commercial.png 'Available only in PRO')
     - #### Access management
-      - [Users](Users)
-      - [Provisioning users](Administration-Users-Provisioning) ![](images/commercial.png 'Available only in PRO')
-      - [Password policy](Password-policy)
+      - ### Users
+        - [Users](Users)
+        - [Provisioning users](Administration-Users-Provisioning) ![](images/commercial.png 'Available only in PRO')
+        - [Password policy](Password-policy)
+        - [User credentials storage](User-credentials-storage)
       - [Teams](Teams)
-      - [User credentials storage](User-credentials-storage)
       - [Admin password recovery](Admin-Password-Recovery)
       - [Initial data configuration](Initial-data-configuration)
+      - [Global Permissions](Global-Permissions) ![](images/commercial.png 'Available only in PRO')
     - [Proxy configuration](Proxy-Configuration)
     - [WebSockets](WebSockets)
     - [Multiple Server URLs](Multiple-Server-URLs)
-    - #### [Secret management](Secret-Providers) ![](images/commercial.png 'Available only in PRO')
+    - #### Secret management
+      - [Secret providers](Secret-Providers) ![](images/commercial.png 'Available only in PRO')
       - [Secret requirements](Secret-Requirements) ![](images/commercial.png 'Available only in PRO')
       - [Configure secret providers](Configure-Secret-Providers) ![](images/commercial.png 'Available only in PRO')
       - [Secret provider setup example](Secret-Provider-Setup-Example) ![](images/commercial.png 'Available only in PRO')
-    - #### [data-sources.json reference](Data-Sources-Json-Reference)
+    - #### data-sources.json reference
+      - [data-sources.json reference](Data-Sources-Json-Reference)
       - [Auth model reference](Auth-Model-Reference)
       - [Network handlers reference](Network-Handlers-Reference)
-      - [Connection types reference](Connection-Types-Reference)
-      - [Bootstrap settings reference](Bootstrap-Settings-Reference)
-      - [Pre-configure credentials](Pre-Configure-Credentials)
-    - [Configuring server datasources](Configuring-server-datasources)
-    - [Pre-configured permissions for connections](Pre-configured-permissions-for-connections)
+    - #### Pre-configured database connections
+      - [Pre-configured database connections](Configuring-server-datasources)
+      - [Pre-configured permissions for connections](Pre-configured-permissions-for-connections)
+    - [Supported browsers](Frontend-technical-overview)
   - ### Logs
     - [Log viewer](Log-Viewer)
     - [Audit logging](Audit-Logging) ![](images/commercial.png 'Available only in PRO')
     - [Log customization](Log-customization)
-  - ### [Query manager](Query-Manager) ![](images/commercial.png 'Available only in PRO')
+  - ### Query manager
+    - [Query manager](Query-Manager) ![](images/commercial.png 'Available only in PRO')
     - [Query history](Query-History) ![](images/commercial.png 'Available only in PRO')
   - ### Workspace
     - [Workspace location](Workspace-Location)
@@ -196,20 +238,18 @@ Out-of-the-box CloudBeaver offers:
     - [Kubernetes](https://github.com/dbeaver/cloudbeaver-deploy/tree/main/k8s)
   - ### CloudBeaver AWS
     - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) ![](images/commercial.png 'Available only in PRO')
-  - ### CloudBeaver Community
-    - [Docker image](CloudBeaver-Community-deployment-from-docker-image)
-    - [Google Cloud](CloudBeaver-Community-deployment-in-Google-Cloud)
-    - [Microsoft Azure](CloudBeaver-Community-deployment-in-Microsoft-Azure)
-    - [AWS Marketplace](CloudBeaver-Community-deployment-on-the-AWS-Marketplace)
   - ### Additional setup and management
-    - [Version update](CloudBeaver-Enterprise-Update) ![](images/commercial.png 'Available only in PRO')
+    - ### Version update
+      - [CloudBeaver Enterprise version update](CloudBeaver-Enterprise-Update) ![](images/commercial.png 'Available only in PRO')
+      - [CloudBeaver AWS version update](CloudBeaver-AWS-Update) ![](images/commercial.png 'Available only in PRO')
     - [Workspace backup](CloudBeaver-Workspace-Backup)
     - [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration)
     - [How to change Java security properties](How-to-change-Java-security-properties)
     - [How to connect CloudBeaver to a database on a separate machine in Azure](How-to-connect-DBeaver-or-CloudBeaver-to-PostgreSQL-on-a-separate-VM-in-Azure)
     - [Configuring HTTPS for Jetty server](Configuring-HTTPS-for-Jetty-server)
     - [Managing cloud deployed services](Managing-cloud-deployed-services)
-- ## [API and Integration](API-and-integration)
+- ## API and Integration
+  - [API and Integration overview](API-and-integration)
   - ### GraphQL API
     - [GraphQL API overview](GraphQL-API-overview)
     - [GraphQL API documentation](https://dbeaver.com/docs/cloudbeaver/graphql-api-reference/)
@@ -217,15 +257,15 @@ Out-of-the-box CloudBeaver offers:
     - [GraphQL console](Server-API-explorer)
     - [Run GraphQL requests from CLI](Run-GraphQL-requests-from-CLI)
     - [GraphQL examples](https://github.com/dbeaver/cloudbeaver-graphql-examples)
-  - ### [Model Context Protocol (MCP) server](Model-Context-Protocol-Server) ![](images/commercial.png 'Available only in PRO')
-  - ### [n8n Integration](n8n-Integration)
-  - ### [DBeaver Proxy driver](DBeaver-Proxy-driver) ![](images/commercial.png 'Available only in PRO')
+  - [n8n integration](n8n-Integration)
+  - ### DBeaver Proxy driver
+    - [Proxy Driver](DBeaver-Proxy-driver) ![](images/commercial.png 'Available only in PRO')
     - [Connect Tableau to a database using DBeaver Proxy Driver](Connect-Tableau-to-a-database-using-DBeaver-Proxy-Driver) ![](images/commercial.png 'Available only in PRO')
 - ## Licenses
   - [Import license](How-to-Import-License)
   - [Update license](How-to-Update-License) ![](images/commercial.png 'Available only in PRO')
   - [License management in the user portal](License-Management-in-the-User-Portal)
-  - ### License types:
+  - ### License types
     - [License types](Differences-between-license-types) ![](images/commercial.png 'Available only in PRO')
     - [Multi server license](Multi-server-license) ![](images/commercial.png 'Available only in PRO')
 - [Release cycles](CloudBeaver-release-cycles)

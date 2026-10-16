@@ -33,13 +33,13 @@ details, see [Creating a connection](Create-Connection).
 
 The connection dialog is organized into tabs. Here's what each one covers:
 
-| Tab                      | Description                                                                                 |
-|--------------------------|---------------------------------------------------------------------------------------------|
-| **Main**                 | Core connection settings: host, authentication, database list options, and expert settings. |
-| **Driver properties**    | Snowflake JDBC driver settings.                                                             |
-| **SSH tunnel**           | SSH tunnel configuration.                                                                   |
-| **Access**               | User and team access control for this connection.                                           |
-| **AI** ![](images/commercial.png 'Available only in PRO') | AI assistant and MCP server settings.                                                       |
+| Tab                   | Description                                                                                 |
+|-----------------------|---------------------------------------------------------------------------------------------|
+| **Main**              | Core connection settings: host, authentication, database list options, and expert settings. |
+| **Driver properties** | Snowflake JDBC driver settings.                                                             |
+| **SSH tunnel**        | SSH tunnel configuration.                                                                   |
+| **Access**            | User and team access control for this connection.                                           |
+| **AI**                | AI assistant and MCP server settings.                                                       |
 
 ### Main
 
@@ -149,10 +149,14 @@ generating SQL suggestions.
 Configuration**. For information on setting up AI integration,
 > see [AI assistant setup](AI-Assistance-settings#ai-assistant-setup).
 
-<div></div>
+<!-- PRO versions: [EE, AWS, GCP] start -->
+<!--
 
-> **Tip**: You can also expose this connection as an MCP server for external AI clients. For setup details,
-> see [MCP server](Model-Context-Protocol-Server).
+You can also expose this connection as an MCP server for external AI clients. For setup details,
+see [MCP server](Model-Context-Protocol-Server).
+
+-->
+<!-- PRO versions: [EE, AWS, GCP] end -->
 
 ## Supported objects
 
