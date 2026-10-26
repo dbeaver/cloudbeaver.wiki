@@ -45,8 +45,6 @@ To activate the MCP server:
         > }
         > ```
 
-        <div></div>
-
         > **Important**: The MCP endpoint is connection-specific. Each connection has its own endpoint and must be configured
         separately in the client.
 

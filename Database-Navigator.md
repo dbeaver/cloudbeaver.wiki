@@ -28,8 +28,6 @@ Connections displays a hierarchical tree that includes the following types of ob
 > **Tip**: You can store Database connections in folders. For more information,
 > see [Connections folders](DB-Navigator-folders).
 
-<div></div>
-
 > Connection types add environment-specific colors to connections in the tree. For more information,
 > see [Connection types](Connection-Types).
 

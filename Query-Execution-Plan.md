@@ -23,6 +23,7 @@ The execution plan view helps you:
 - MySQL
 - [PostgreSQL](Database-driver-PostgreSQL)
 - Greenplum
+- Apache Hive
 - Microsoft SQL Server
 - Oracle
 - DB2 LUW

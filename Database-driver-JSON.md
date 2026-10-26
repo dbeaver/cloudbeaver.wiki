@@ -1,5 +1,5 @@
-<!-- frontmatter client=Web -->
-<!-- META products: [EE, AWS, TE] -->
+<!-- frontmatter client=Web description="Connect to JSON files to query, filter, sort, and combine data with read-only access." -->
+<!-- META products: [EE, AWS, GCP, TE] -->
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
@@ -31,8 +31,10 @@ the wizard.
 
 ### Open a file from Cloud Storage
 
-You can open files directly from your [Cloud Storage](Cloud-Storage). Open **Cloud Storage**, find the file you need,
-and double-click it to create a connection. The connection will appear in the **File databases** folder in [Connections](Database-Navigator).
+1. Open [**Cloud Storage**](Cloud-Storage), find the file you need, and double-click it.
+2. In the dialog, select **Open as Database**.
+
+The connection appears in the **File databases** folder in [Connections](Database-Navigator).
 
 > You'll need to be logged in using the [Identity Provider](Authentication-methods) associated with your Cloud
 > Storage.
@@ -105,8 +107,6 @@ WITH (firstRow = 2, rowCount = 100)
 
 > **Tip**: You can also set `firstRow` and `rowCount` in the [connection properties](File-based-driver-properties).
 > DDL file settings take priority.
-
-<div></div>
 
 > **Important**: If the DDL file contains errors, CloudBeaver will ignore it.
 

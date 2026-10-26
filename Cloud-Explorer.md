@@ -27,8 +27,6 @@ credentials, availability zones for database search, and other cloud-specific se
 > additional credentials are needed to access cloud databases. For more details, see
 > [Pass-Through Authentication](Pass-Through-Authentication).
 
-<div></div>
-
 > **Tip**: Use [Cloud Storage](Cloud-Storage) to manage files and work with `.sql` scripts in your cloud provider.
 
 ## Supported databases

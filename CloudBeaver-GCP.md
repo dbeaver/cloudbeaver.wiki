@@ -111,8 +111,6 @@ instance through the Google Cloud Console or SSH, and pull the desired Docker im
 > **Important**: CloudBeaver GCP uses Docker Compose to manage containers and volumes. Use Docker Compose for all update
 > operations.
 
-<div></div>
-
 > Refer to the following documentation for additional guidance:
 >
 > - [CloudBeaver GCP images and tags on Docker Hub](https://hub.docker.com/r/dbeaver/cloudbeaver-gcp/tags)

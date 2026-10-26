@@ -58,8 +58,6 @@ Files with different extracted names are shown as separate tables.
 > | `data_01.csv`, `data_02.csv`           | `data`        |
 > | `events-2023.json`, `events-2024.json` | `events`      |
 
-<div></div>
-
 > **Note**: Files with different formats aren’t combined into the same table. For example, `data_01.csv` and
 > `data_02.parquet` aren’t grouped together, even if the regex returns the same logical table name.
 

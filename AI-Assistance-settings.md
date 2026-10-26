@@ -4,6 +4,7 @@
 #### Table of contents
 - [AI Assistant setup](#ai-assistant-setup)
 - [AI profiles](#ai-profiles)
+  - [Manage credentials for a user profile](#manage-credentials-for-a-user-profile)
   - [Default profile](#default-profile)
 - [Language](#language)
 - [Disable AI Assistant](#disable-ai-assistant)
@@ -42,18 +43,35 @@ To activate the AI features in CloudBeaver:
 <!-- version 26.2 -->
 
 The **AI Settings -> Profiles** tab manages AI configurations as **profiles**. Each profile pairs a name with one
-provider and its own settings, so you can keep several configurations side by side - for example, two OpenAI profiles
-with different models or keys.
+provider and its own settings.
 
-> **Note**: Only administrators can create, edit, or delete profiles. Regular users can only pick which profile
-> [responds in a conversation](AI-chat#active-configuration).
+> **Note**: Only administrators can create, edit, or delete profiles. Users can select a profile and manage their own
+> API token for user profiles.
 
 ![](images/ai/ai-profiles.png)
 
-- Click **Create new profile** to add one: pick an **Engine**, then set its **Profile name** and, once you pick an
-  engine, its **Model** and any provider-specific properties.
-- Click **Refresh** to reload the profiles list.
-- Select one or more profiles and click **Delete** to remove them.
+- Select **Create new profile** to add one. Select an **Engine**, enter a **Profile name**, and choose a **Profile scope**:
+
+    - **Global** is the default. Enter the administrator-managed API token and select a model. All users share the
+      profile credentials.
+    - **User**. The administrator defines the engine, model, and shared settings but doesn't add the API token. Each user
+      adds their own.
+
+### Manage credentials for a user profile
+
+<!-- version 26.3 -->
+
+Saved credentials are accessible only to the current user. Users can add, replace, or reset their API token from either
+location:
+
+- Open **User Profile -> AI profiles**, select a user profile, and enter or reset the token.
+
+    ![](images/ai/ai-user-profile.png)
+
+- In **AI Chat**, open **Configure AI context** ![](images/icons/change-scope-button.png), then select a user profile or its edit action. For information on
+  selecting profiles in AI Chat, see [Active configuration](AI-chat#active-configuration).
+
+> **Note**: The model is set by the administrator and can't be changed by users.
 
 > The default profile is marked with a badge in the list. To change it, see [Default profile](#default-profile).
 

@@ -71,7 +71,10 @@ most `JSON` parsers to handle.
             "plugin.sql-editor.autoSave": "${CLOUDBEAVER_SQL_EDITOR_AUTOSAVE:true}",
             "plugin.sql-editor.disabled": "${CLOUDBEAVER_SQL_EDITOR_DISABLED:false}",
             "plugin.sql-editor.maxFileSize": "${CLOUDBEAVER_SQL_EDITOR_MAX_FILE_SIZE:10240}",
-            "sql.proposals.insert.table.alias": "${CLOUDBEAVER_SQL_PROPOSALS_INSERT_TABLE_ALIAS:PLAIN}"
+            "sql.proposals.insert.table.alias": "${CLOUDBEAVER_SQL_PROPOSALS_INSERT_TABLE_ALIAS:PLAIN}",
+            "qmdb.fileRotation.enabled": "${CLOUDBEAVER_QMDB_FILE_ROTATION_ENABLED:false}",
+            "qmdb.fileRotation.maxSizeBytes": "${CLOUDBEAVER_QMDB_FILE_ROTATION_MAX_SIZE_BYTES:10000000}",
+            "qmdb.fileRotation.periodHours": "${CLOUDBEAVER_QMDB_FILE_ROTATION_PERIOD_HOURS:24}"
         },
         database: {
             driver: "${CLOUDBEAVER_DB_DRIVER:postgres-jdbc}",
@@ -303,18 +306,6 @@ For details on configuring initial data, see the [Initial data configuration gui
 To configure password policies, refer to the [Password policy guide](Password-policy).
 
 ### Query manager database configuration
-
-<!-- PRO versions: [EE] start -->
-<!--
-
-
-| Name | Environment variable                  | Default value | Units       | Description                                                                                                                                                                               |
-|------|---------------------------------------|---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| -    | `CLOUDBEAVER_QM_SAVE_TO_FILE_FOLDER` | -             | folder path | Folder used by query manager file storage; absolute paths are used directly, relative paths resolve under servlet application home, and an unset value uses the workspace metadata folder |
-
-
--->
-<!-- PRO versions: [EE] end -->
 
 To learn about configuring the query manager database, see
 the [Query manager database configuration documentation](Query-manager-database-configuration).

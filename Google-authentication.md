@@ -33,8 +33,6 @@ Make sure you have:
 > **Tip**: For more information on Server Configuration,
 > see [Server configuration administration](Server-configuration-administration#configuration).
 
-<div></div>
-
 > **Note**: To use cloud-hosted databases or Google Cloud Storage, also enable the **Cloud (Google)** and **Cloud Storage** checkboxes.
 
 ### Add an identity provider

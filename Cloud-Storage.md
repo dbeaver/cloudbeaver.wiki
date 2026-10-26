@@ -60,8 +60,7 @@ context menu and access options such as:
 
 ### Work with SQL scripts
 
-**Cloud storage** allows you to work with `.sql` files. Double-click a file to open it in
-the [SQL editor](SQL-Editor), where you can:
+Double-click a `.sql` or `.ddl` file to open its contents in a new [SQL Editor](SQL-Editor) tab. There, you can:
 
 - view and edit the script
 - execute SQL statements
@@ -70,8 +69,10 @@ the [SQL editor](SQL-Editor), where you can:
 
 ### Work with data files
 
-You can also open and query data files stored in your cloud buckets, such as `.csv`, `.json`, `.xlsx`, `.xml`, and
-`.parquet`. These files can be connected as data sources directly in CloudBeaver.
+Double-click a `.csv`, `.json`, `.parquet`, `.xlsx`, or `.xml` file to choose how to open it:
+
+- **Open as Database** creates a temporary file-based database connection and opens the file as a data source.
+- **Open in SQL Editor** opens the file contents in a new SQL Editor tab.
 
 For details, see:
 
@@ -81,9 +82,6 @@ For details, see:
 - [Parquet](Database-driver-Parquet)
 - [XLSX](Database-driver-XLSX)
 - [XML](Database-driver-XML)
-
-> **Tip**: Files like `.csv`, `.json`, `.xlsx`, `.xml`, and `.parquet` opened from Cloud storage using the **Open**
-> button create **temporary Multi Format connections**. These connections disappear after you log out.
 
 To create a permanent connection:
 

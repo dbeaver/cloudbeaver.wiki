@@ -43,6 +43,11 @@ project, the private profiles open. If you select a shared project, the shared p
 3. Configure the [SSH](SSH-Configuration) settings.
 4. Save the profile.
 
+> Alternatively, open the project's context menu in **Connections** tree, then select **Create -> New profile**.
+> The form opens for the selected project. The profile is private in a private project and shared in a shared project.
+> 
+> ![](images/network/network-profiles/new-profile.png)
+
 ### Manage existing profiles
 
 ![](images/network/network-profiles/edit-project-profile.png)

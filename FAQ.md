@@ -120,8 +120,6 @@ If the UI looks normal but never updates, or SSO/login hangs, check if WebSocket
 
 > For details, see [WebSockets](WebSockets).
 
-<div></div>
-
 > **Note**: If WebSockets are blocked, CloudBeaver may switch to Long-Polling mode. In this case, the UI usually
 > loads and works, but updates, task progress, and metadata changes may be delivered with a short delay compared to
 > WebSockets.

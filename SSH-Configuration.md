@@ -28,8 +28,6 @@ CloudBeaver supports the following SSH authentication methods:
     > **Tip**: This step ensures CloudBeaver connects to the database on the remote machine through the SSH tunnel,
     > treating the remote database as if it were running locally.
     
-    <div></div>
-
     > If the database server listens on port `3306`, the SSH tunnel forwards this port to your server machine.
     > In CloudBeaver, set the hostname to `localhost` and the port to `3306` to use the local end of the tunnel. Ensure
     > that the local port specified in the SSH tunnel configuration matches the port set in CloudBeaver's connection
@@ -54,15 +52,8 @@ CloudBeaver supports the following SSH authentication methods:
 > Depending on the connection type, the checkbox name may vary. For more details,
 > see [Credential saving options](Create-Connection#private-and-shared-connections).
 
-<div></div>
-
-<!-- PRO versions: [EE, AWS, TE] start -->
-<!--
-
+<!-- PRO versions: [EE, AWS] -->
 > **Tip**: Use [network profiles](Network-profiles) to save and reuse your SSH settings across multiple connections.
-
--->
-<!-- PRO versions: [EE, AWS, TE] end -->
 
 ## Advanced settings
 

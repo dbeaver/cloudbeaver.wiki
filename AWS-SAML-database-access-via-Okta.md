@@ -149,9 +149,6 @@ This method doesn't use proxy access keys or secret keys, so you don't need to g
     > **Note**: In the **Value** for the **Role** attribute, ensure the ARNs are correctly copied from AWS IAM.
     > The `roleArn` is the ARN for the role created for SAML integration, and `identityProviderArn` is the ARN for the
     > identity provider (Okta) configured in AWS IAM.
-    
-    <div></div>
-    
     > Set a default role and AWS session lifetime in the SAML configuration for consistent permissions, or customize via
     > attribute mapping for user-specific roles.
     > See [documentation](https://support.okta.com/help/s/article/How-to-define-and-configure-a-custom-SAML-attribute-statement?language=en_US)

@@ -83,8 +83,6 @@ Marketplace subscription.
 
 > Learn more about [license types](Differences-between-license-types).
 
-<div></div>
-
 > In rare cases, CloudBeaver AWS may request a license if access to the EC2 metadata service is restricted. This is
 > often due to enforced IMDSv2 policies by AWS. Since CloudBeaver runs inside a Docker container with a different network
 > interface, it might be unable to communicate with the EC2 instance metadata. Refer to
@@ -111,8 +109,6 @@ via SSH or the instance console, and pull the desired Docker image.
 
 > **Important**: CloudBeaver AWS uses Docker Compose to manage containers and volumes. Use Docker Compose for all update
 > operations.
-
-<div></div>
 
 > Refer to the following documentation for additional guidance:
 > 

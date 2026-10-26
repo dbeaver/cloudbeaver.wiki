@@ -43,8 +43,6 @@ To start working with the SQL Editor, you have two options:
 > **Note**: A connection is created when you open the first SQL editor tab. Additional tabs for the same database reuse
 > that connection.
 
-<div></div>
-
 > **Tip**: Unsaved scripts use a different tab
 > icon (![](images/icons/sql-script-temp.png)) than saved scripts (![](images/icons/sql-script.png)). If you see
 > the console icon on a tab, the script hasn't been saved to the Resource Manager yet.
@@ -156,8 +154,6 @@ To manage SQL scripts on the server file system, use the [Resource Manager](Reso
 By default, all database connections in the SQL Editor operate in **Auto-commit** mode.
 
 > See more information on [Auto and Manual commit modes](Auto-and-Manual-commit-modes).
-
-<div></div>
 
 > To set the default mode for a connection, see [Connection types](Connection-Types).
 

@@ -4,6 +4,8 @@
 #### Table of contents
 - [Manage connection types](#manage-connection-types)
   - [Change connection type](#change-connection-type)
+  - [Create, edit, and delete connection types](#create-edit-and-delete-connection-types)
+    - [Connection type settings](#connection-type-settings)
   - [Default connection types](#default-connection-types)
     - [Comparison of default types](#comparison-of-default-types)
 <!-- END doctoc -->
@@ -18,13 +20,8 @@ environment-specific behavior, such as:
 You can assign a connection type when creating or editing a connection. Connection type colors appear in
 the [Connections](Database-Navigator).
 
-<!-- PRO versions: [EE, AWS] start -->
-<!--
-
+<!-- PRO versions: [EE, AWS] -->
 > Administrators can also define custom types with their own settings and colors. 
-
--->
-<!-- PRO versions: [EE, AWS] end -->
 
 ![](images/connection_management/connection_types/colored-connections.png)
 
@@ -49,9 +46,7 @@ the [Connections](Database-Navigator).
 
 3. Save the connection.
 
-<!-- PRO versions: [EE, AWS] start -->
-<!--
-
+<!-- PRO versions: [EE, AWS] -->
 > **Note**: To edit a connection created from [Cloud Explorer](Cloud-Explorer), first sign in with the authentication
 > provider required by that connection.
 
@@ -62,7 +57,8 @@ the [Connections](Database-Navigator).
 
     - **Create**: Select **Add**, enter a name and description, configure
       the [connection type settings](#connection-type-settings), and save.
-    - **Edit**: Select a connection type, update its [settings](#connection-type-settings), and save.
+    - **Edit**: Select a connection type, update its [settings](#connection-type-settings), and save. While editing
+      **Development**, **Test**, or **Production**, select **Reset to default** to restore that type's default settings.
     - **Delete**: Select a custom connection type, select **Delete**, and confirm.
  
     ![](images/connection_management/connection_types/create-connection-type.png)
@@ -80,11 +76,10 @@ settings:
 | **Dark theme color**  | Visual indicator used for connections of this type in the dark theme                                                                                      |
 | **Auto-commit**       | Enable autocommit mode as the default behavior. For information on transaction modes, see [Auto and manual commit modes](Auto-and-Manual-commit-modes) |
 
+> **Note**: **Auto-commit** changes apply to a connection after you reconnect it.
+
 > For information on pre-configured connections, see [Configuring server data sources](Configuring-server-datasources).
 
-
--->
-<!-- PRO versions: [EE, AWS] end -->
 ### Default connection types
 
 CloudBeaver includes three built-in connection types:

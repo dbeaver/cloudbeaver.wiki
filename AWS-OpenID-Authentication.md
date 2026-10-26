@@ -23,9 +23,6 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
 3. Save the changes.
 
 > For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#aws-partitions-and-regions).
-
-<div></div>
-
 > **Note**: To use cloud-hosted databases or Amazon S3, also enable the **Cloud (AWS)** and **Cloud Storage** checkboxes.
 > In CloudBeaver AWS Edition, the **Cloud (AWS)** option is enabled by default.
 
@@ -61,8 +58,6 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
     > administrator role at this step. It is recommended to use a role with minimum privileges during provider setup.
     > </br></br> After the provider is configured, you will see an **AWS Role ARN** field for each user, where
     > you can specify a role with higher privileges, if necessary.
-
-    <div></div>
 
     > **Note**: The values for the **Client ID**, **Client Secret**, **IDP auth endpoint URL**, and **IDP token endpoint URL**
     > depend on the specific OpenID Connect provider being used.
