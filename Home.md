@@ -31,7 +31,8 @@ Out-of-the-box CloudBeaver offers:
   - [First steps](Getting-started)
   - [Application window overview](CloudBeaver-overview)
   - [Basic operations](Basic-operations)
-  - [Demo server](Demo-Server)
+  - [Demo Server](Demo-Server)
+- ## [Glossary](Glossary)
 - ## Configure connection
   - [Create connection](Create-Connection)
   - [Connection types](Connection-Types)

@@ -8,6 +8,7 @@
   - [Application overview](CloudBeaver-overview)
   - [Basic operations](Basic-operations)
   - [Demo Server](Demo-Server)
+  - [Glossary](Glossary)
 - [Create connection](Create-Connection)
 - Connection network options
   - [SSH configuration](SSH-Configuration)

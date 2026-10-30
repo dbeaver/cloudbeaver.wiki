@@ -9,6 +9,7 @@ nav:
       - Application window overview: CloudBeaver-overview.md
       - Basic operations: Basic-operations.md
       - Demo server: Demo-Server.md
+      - Glossary: Glossary.md
   - Configure connection:
        - Create connection: Create-Connection.md
        - Connection types: Connection-Types.md

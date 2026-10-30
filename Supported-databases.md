@@ -26,7 +26,6 @@ with different systems and business needs.
 | SQL Server         |           ✓           |
 | SQLite             |           ✓           |
 | Trino              |           ✓           |
-| Databend           |           ✓           |
 | LibSQL             |           ✓           |
 
 <!-- PRO versions: [EE, AWS] start -->
@@ -70,6 +69,7 @@ with different systems and business needs.
 | CSV                           |           ✓           |
 | CUBRID                        |           ✓           |
 | Dameng                        |           ✓           |
+| Databend                      |                       |
 | Databricks                    |           ✓           |
 | Db2 for z/OS                  |           ✓           |
 | Denodo                        |                       |

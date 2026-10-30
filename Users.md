@@ -20,7 +20,22 @@ edit their profiles, control access, and disable or delete accounts.
 
 You'll find the user list under **Settings -> Administration -> Users and Teams -> Users**.
 
-![](images/administration/access_management/users.png)
+![](images/administration/access_management/users.png#generic-only)
+<!--![](images/administration/access_management/users-team-edition.png#team-edition-only)-->
+
+<!-- PRO versions: [EE, AWS, GCP] start -->
+<!--
+
+## View license usage
+
+The **License usage** section is collapsed by default. The summary shows the number of enabled users, the seat limit,
+and any available seats.
+
+Expand the section to view **Total users**, **Enabled users**, **Disabled users**, **License limit**, and
+**Available seats**. The **All users** row summarizes all accounts.
+
+-->
+<!-- PRO versions: [EE, AWS, GCP] end -->
 
 ## Creating user
 
@@ -55,7 +70,7 @@ To create a new local user, follow these steps:
 
 4. To complete the process, click on the **Create** button. Once created, the user can be authenticated using local authentication methods. The user's permissions will be determined by their assigned profile.
 
-<!-- PRO versions: [EE, AWS] start -->
+<!-- PRO versions: [EE, AWS, GCP] start -->
 <!--
 
 
@@ -68,8 +83,8 @@ Global permissions are configured by administrators under **Settings -> Administ
 
 
 -->
-<!-- PRO versions: [EE, AWS] end -->
-<!-- PRO versions: [CE, EE] start -->
+<!-- PRO versions: [EE, AWS, GCP] end -->
+<!-- PRO versions: [CE, EE, GCP] start -->
 
 ### Connection access
 
@@ -81,7 +96,7 @@ the **Connection Access** tab. See the additional information on [Connection man
 > **Important**: User management is an important aspect of maintaining system security. Always ensure that users are granted
 > only the access and permissions necessary for their tasks.
 
-<!-- PRO versions: [CE, EE] end -->
+<!-- PRO versions: [CE, EE, GCP] end -->
 
 
 ### Enabling Federated authentication for local users
@@ -92,7 +107,7 @@ authentication process to succeed.
 
 > **Note**: This step is crucial during user creation as the username cannot be changed later.
 
-<!-- PRO versions: [EE, AWS] start -->
+<!-- PRO versions: [EE, AWS, GCP] start -->
 <!--
 
 
@@ -107,7 +122,7 @@ as necessary.
 
 
 -->
-<!-- PRO versions: [EE, AWS] end -->
+<!-- PRO versions: [EE, AWS, GCP] end -->
 ### Managing users in CloudBeaver AWS Edition
 
 CloudBeaver AWS Edition is designed to support only [AWS and Federated users](#aws-and-federated-users), excluding
