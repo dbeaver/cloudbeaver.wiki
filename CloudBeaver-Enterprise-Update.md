@@ -8,14 +8,18 @@
 
 Keep your CloudBeaver Enterprise server up to date to access the latest features, improvements, and security patches.
 
+This guide applies only to Docker deployments.
+
 > **Tip**: For detailed instructions, see
 > the [Docker CLI Documentation](https://docs.docker.com/reference/cli/docker/)
 > and [Docker Compose Documentation](https://docs.docker.com/reference/cli/docker/compose/).
 
 ## Update steps
 
-> **Warning:** Always [backup your workspace](CloudBeaver-Workspace-Backup) before updating. Downgrades are not
-> supported.
+> **Important**: Back up the server database, workspace, and related deployment data before updating. Changing only the
+> image or version tag against upgraded data isn't a supported rollback. To return to a previous version, restore a
+> matching pre-update backup before starting that server version. For information on preparing the backup and restoring
+> it, see [Back up and restore the server](Server-Backup-and-Rollback).
 
 To update a cluster, managed with Docker Compose:
 

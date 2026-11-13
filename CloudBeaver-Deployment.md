@@ -2,6 +2,7 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
+- [CloudBeaver AWS deployment options](#cloudbeaver-aws-deployment-options)
 - [Community deployment options](#community-deployment-options)
 <!-- END doctoc -->
 
@@ -32,6 +33,8 @@ CloudBeaver supports deployment on major cloud platforms:
 - [AMI](CloudBeaver-Enterprise-deployment-in-AWS) - deploy using Amazon Machine Image.
 - [ECS](https://github.com/dbeaver/cloudbeaver-deploy/tree/main/AWS/ecs-fargate) - create and deploy a
   scalable ECS cluster for containerized applications.
+- [EKS](https://github.com/dbeaver/cloudbeaver-deploy/tree/main/AWS/aws-eks) - deploy CloudBeaver EE on an existing EKS
+  cluster.
 
 ### Google Cloud
 
@@ -48,16 +51,11 @@ CloudBeaver supports deployment on major cloud platforms:
 
 -->
 <!-- PRO versions: [EE] end -->
-<!-- PRO versions: [AWS] start -->
-<!--
-
-## AWS deployment options
+## CloudBeaver AWS deployment options
 
 - [AWS Marketplace](CloudBeaver-AWS-deployment-on-the-AWS-Marketplace) - use the AWS Marketplace.
 
-
--->
-<!-- PRO versions: [AWS] end -->
+<!-- PRO versions: [CE] start -->
 ## Community deployment options
 
 CloudBeaver Community Edition can be deployed on various platforms and environments:
@@ -66,3 +64,4 @@ CloudBeaver Community Edition can be deployed on various platforms and environme
 - [AWS Marketplace](https://github.com/dbeaver/cloudbeaver/wiki/CloudBeaver-Community-deployment-on-the-AWS-Marketplace)
 - [Google Cloud](https://github.com/dbeaver/cloudbeaver/wiki/CloudBeaver-Community-deployment-in-Google-Cloud)
 - [Microsoft Azure](https://github.com/dbeaver/cloudbeaver/wiki/CloudBeaver-Community-deployment-in-Microsoft-Azure)
+<!-- PRO versions: [CE] end -->

@@ -18,7 +18,7 @@ handles rows that contain a primary key or unique key value already present in t
 
 ## Select a duplicate key method
 
-Follow the steps in [Data import](Data-import). On the settings step, select a method from the **On duplicate key** list,
+Follow the steps in [Data import](Data-import). On the database settings step, select a method from the **On duplicate key** list,
 then select **Import**.
 
 ![](images/import/data-import-settings.png)

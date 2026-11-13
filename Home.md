@@ -243,6 +243,7 @@ Out-of-the-box CloudBeaver offers:
     - ### Version update
       - [CloudBeaver Enterprise version update](CloudBeaver-Enterprise-Update) ![](images/commercial.png 'Available only in PRO')
       - [CloudBeaver AWS version update](CloudBeaver-AWS-Update) ![](images/commercial.png 'Available only in PRO')
+    - [Back up and restore the server](Server-Backup-and-Rollback) ![](images/commercial.png 'Available only in PRO')
     - [Workspace backup](CloudBeaver-Workspace-Backup)
     - [SSL certificate configuration](CloudBeaver-SSL-certificate-configuration)
     - [How to change Java security properties](How-to-change-Java-security-properties)

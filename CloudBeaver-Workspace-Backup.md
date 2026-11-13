@@ -2,141 +2,82 @@
 <!-- META products: [CE, EE, AWS] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Backup and restore data](#backup-and-restore-data)
-  - [Access a running container](#access-a-running-container)
-  - [Backup the database](#backup-the-database)
-  - [Copy workspace files from the container](#copy-workspace-files-from-the-container)
-  - [Restore the database](#restore-the-database)
-  - [Restore the workspace](#restore-the-workspace)
-- [Troubleshooting](#troubleshooting)
-  - [Automatic PostgreSQL backup fails during upgrade](#automatic-postgresql-backup-fails-during-upgrade)
+- [Back up the database](#back-up-the-database)
+- [Back up the workspace](#back-up-the-workspace)
+- [Restore the database](#restore-the-database)
+- [Restore the workspace](#restore-the-workspace)
 <!-- END doctoc -->
 
 
-## Backup and restore data
+This article covers the CloudBeaver workspace and the `cloudbeaver` PostgreSQL database. The workspace is stored in the
+`/opt/cloudbeaver/workspace` directory, which is typically mounted to a folder on the host machine
+(`/var/cloudbeaver/workspace` or `/var/cloudbeaver-ee/workspace`).
 
-CloudBeaver stores all data on disk in the `/opt/cloudbeaver/workspace` directory, which is typically mounted to a
-folder on the host machine (`/var/cloudbeaver/workspace` or `/var/cloudbeaver-ee/workspace`).
+A complete server recovery may also require PostgreSQL roles and memberships, deployment configuration, certificates,
+keys, proxy data, and other active mounts.
 
-For additional information on these commands, see the
-official [Docker CLI Documentation](https://docs.docker.com/reference/cli/docker/).
+<!-- PRO versions: [EE] -->
+> For the complete recovery workflow, see [Server backup and restore](Server-Backup-and-Rollback).
 
-To back up this data, follow these Docker commands for common tasks:
+### Back up the database
 
-### Access a running container
+> **Important**: A complete recovery set requires a consistent database and workspace state. Stop CloudBeaver, the
+> proxy, jobs, integrations, and all other writers. Keep PostgreSQL running only while creating the logical dump, then
+> stop PostgreSQL before finalizing the recovery set. Before creating either artifact, select a new, empty host backup
+> directory for this recovery point. Don't reuse artifacts from an earlier recovery set.
 
-List services:
+1. Identify the configured PostgreSQL database and its owner. The CloudBeaver database is named `cloudbeaver` by
+   default.
+2. Create a logical backup of the `cloudbeaver` database before stopping PostgreSQL.
 
-```bash
-docker-compose config --services
-```
+    > This workflow uses a logical dump to restore the individual application database into a fresh PostgreSQL cluster.
+    > Physical backups capture the entire cluster. For information on these backup methods, see the PostgreSQL documentation
+    > on [SQL dumps](https://www.postgresql.org/docs/current/backup-dump.html) and
+    > [file system backups](https://www.postgresql.org/docs/current/backup-file.html).
 
-- This command lists all services defined in your `docker-compose.yml` file.  
-- Find the name of the CloudBeaver service from the output.
-
-Access the CloudBeaver container's shell:
-
-```bash
-docker-compose exec -it <service_name> /bin/bash
-```
-
-- Replace `<service_name>` with the exact name of your CloudBeaver service from the previous command.  
-- If your container uses a different shell (like `sh` instead of `bash`), adjust the command accordingly:
-
-  ```bash
-  docker-compose exec -it <service_name> sh
-  ```
-
-### Backup the database
-
-If CloudBeaver uses a PostgreSQL database, back up the database to a dump file before stopping the container.
+3. Preserve PostgreSQL roles and memberships separately as part of a complete recovery set.
+4. Store the database backup in the current recovery-point directory, and verify that the artifact is readable.
 
 > For more details on an internal database, see [Server Database](Server-Database).
 
-To create a backup of all PostgreSQL databases:
+### Back up the workspace
 
-```bash
-docker-compose exec <service_name> pg_dump -C -d cloudbeaver -U postgres > postgres_backup.sql
-```
+1. Identify whether `/opt/cloudbeaver/workspace` maps to a host path or a named volume.
+2. Stop CloudBeaver and all other writers. Stop PostgreSQL after the logical backup completes.
+3. Archive the workspace from a read-only source. Preserve file ownership, permissions, and symbolic links.
+4. Store the archive with the database backup in the current recovery-point directory, and verify that it is readable.
 
-### Copy workspace files from the container
+> For information on backing up and restoring Docker volumes, see
+> [Back up, restore, or migrate data volumes](https://docs.docker.com/engine/storage/volumes/#back-up-restore-or-migrate-data-volumes).
 
-First, create a backup of the workspace inside the running container:
-
-```bash
-docker-compose exec cloudbeaver tar -czvf /var/backups/backup.tgz -C /opt/cloudbeaver/workspace .
-```
-
-- This command compresses the `workspace` directory into `backup.tgz`.
-
-To copy the backup file (`backup.tgz`) from the container to your local machine:
-
-```bash
-docker cp $(docker-compose ps -q <service_name>):/opt/cloudbeaver/backup.tgz /path/to/backup/location/
-```
-
-- Replace `/path/to/backup/location/` with the desired local destination.
-
-> If you're using CloudBeaver AWS, copy the backup from your EC2 instance to your local machine:
-> 
-> ```sh
-> scp -i your-key.pem ec2-user@your-instance-ip:/path/to/backup.tgz ./local-destination/
-> ```
+If you're using CloudBeaver AWS, transfer the recovery-point artifacts from the EC2 instance to protected storage
+outside the instance. Verify the transferred artifacts before relying on them for recovery.
 
 ### Restore the database
 
-> **Important**: Ensure you have a PostgreSQL cluster running. If PostgreSQL isn't running, start it with:
->
-> ```bash
-> docker-compose up -d postgres
-> ```
->
-> If this is a new installation, clone the deployment repository and navigate to the directory:
->
-> ```bash
-> git clone https://github.com/dbeaver/cloudbeaver-deploy.git
-> cd cloudbeaver-deploy
-> ```
+> **Important**: Restore the database and workspace into fresh, isolated targets. Keep the application stopped, and
+> don't import the dump into the active production database or combine it with old PostgreSQL data files.
 
-To restore the PostgreSQL database:
-
-1. Copy the database dump file back to the PostgreSQL container:
-
-    ```bash
-    docker cp ./postgres_backup.sql $(docker-compose ps -q postgres):/postgres_backup.sql
-    ```
-
-2. Restore the database inside the PostgreSQL container:
-
-    ```bash
-    docker-compose exec postgres psql -U postgres -f /postgres_backup.sql
-    ```
-
-3. Optionally, delete the dump file from the PostgreSQL container to free up space:
-
-    ```bash
-    docker-compose exec postgres rm /postgres_backup.sql
-    ```
+1. Prepare a fresh, isolated PostgreSQL target, and keep CloudBeaver stopped.
+2. Restore roles and memberships first.
+3. Restore the database with its recorded name and owner.
+4. Verify that the database is ready, then authenticate with the database account configured for CloudBeaver.
 
 ### Restore the workspace
 
-To restore the workspace data:
+To restore the workspace data safely:
 
-1. Copy the workspace backup file back to the container:
+1. Prepare a fresh workspace target that isn't attached to a running CloudBeaver service.
+2. Restore the workspace archive before CloudBeaver attaches to the target. Preserve ownership, permissions, and
+   symbolic links.
+3. Update the CloudBeaver service mapping to mount the fresh target at `/opt/cloudbeaver/workspace`.
+4. Start CloudBeaver, and verify the service and restored workspace.
 
-    ```bash
-    docker cp /path/to/backup/location/backup.tgz $(docker-compose ps -q <service_name>)":/opt/cloudbeaver/backup.tgz"
-    ```
-
-    - Replace `/path/to/backup/location/` with the desired local destination.
-
-2. Extract the backup in the container:
-
-    ```bash
-    docker-compose exec <service_name> tar -xvf /var/backups/backup.tgz -C /opt/cloudbeaver/workspace/
-    ```
+Don't extract the archive into active workspace storage while CloudBeaver is running.
 
 <!-- PRO versions: [CE] start -->
+<!--
+
 ## Troubleshooting
 
 ### Automatic PostgreSQL backup fails during upgrade
@@ -158,17 +99,15 @@ Can't locate PgCommon.pm in @INC
 
 You have two options:
 
-- **Install PostgreSQL client tools in the container** - build a custom image on top of the CE image:
+- **Include PostgreSQL client tools** - build a custom image based on the CE image that includes the PostgreSQL client
+  tools required for automatic backup.
 
-    ```dockerfile
-    FROM dbeaver/cloudbeaver:<version>
-    RUN apt-get update && \
-        apt-get install -y postgresql-common postgresql-client
-    ```
+> **Important**: Disable automatic backup only after you establish a tested manual backup process. Create, verify, and
+> retain a complete backup before every upgrade.
 
-    Replace `<version>` with the exact version you're upgrading to.
+- **Disable automatic backup** - disable automatic database backup in the server configuration, and back up the database
+  manually before every upgrade. For the manual process, see [Back up the database](#back-up-the-database) and
+  [Server Database](Server-Database).
 
-- **Disable automatic backup** - set the `CLOUDBEAVER_DB_BACKUP_ENABLED=false` environment variable, or set
-  `backupEnabled: false` in the `database` section of `cloudbeaver.conf`. Back up the database manually before
-  every upgrade instead. For manual backup commands, see [Backup the database](#backup-the-database).
+-->
 <!-- PRO versions: [CE] end -->

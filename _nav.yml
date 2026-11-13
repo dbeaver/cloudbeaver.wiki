@@ -220,6 +220,7 @@ nav:
           - Version update:
             - CloudBeaver Enterprise version update: CloudBeaver-Enterprise-Update.md
             - CloudBeaver AWS version update: CloudBeaver-AWS-Update.md
+          - Back up and restore the server: Server-Backup-and-Rollback.md
           - Workspace backup: CloudBeaver-Workspace-Backup.md
           - SSL certificate configuration: CloudBeaver-SSL-certificate-configuration.md
           - How to change Java security properties: How-to-change-Java-security-properties.md

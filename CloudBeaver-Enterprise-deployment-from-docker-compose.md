@@ -22,8 +22,7 @@
   - [CloudBeaver configuration variables](#cloudbeaver-configuration-variables)
 <!-- END doctoc -->
 
-CloudBeaver Enterprise can be easily deployed using Docker Compose. This guide provides step-by-step instructions for
-setting up CloudBeaver Enterprise on Ubuntu, macOS, and Windows.
+Use Docker Compose to deploy CloudBeaver Enterprise on Ubuntu, macOS, or Windows.
 
 > For advanced configurations, such as system requirements, ssl configuration, or podman requirements, refer to
 > the [Advanced settings guide](https://github.com/dbeaver/cloudbeaver-deploy).
@@ -77,7 +76,7 @@ docker exec -it <cloudbeaver_container_id> bash
 ping hub.docker.com
 curl -I https://dbeaver.com
 
-# Check HTTPS certificate retrieval (useful if using a Domain Manager.
+# Check HTTPS certificate retrieval (useful if using a Domain Manager)
 openssl s_client -connect <your-domain>:443 -servername <your-domain>
 ```
 
@@ -141,7 +140,7 @@ interface), use `docker-compose-host.yml`.
 
 3. Set up the `.env` file as described [here](#environment-file-configuration).
 
-    > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
+    > **Important**: You **must** change the default password in the `.env` file before starting the cluster.
     > Set `CLOUDBEAVER_DB_PASSWORD` to a strong password of your choice.
 
 4. Start the cluster:
@@ -153,6 +152,11 @@ interface), use `docker-compose-host.yml`.
 
     > **Tip**: Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
     > setup. For more details, see [Domain Manager](Domain-Manager).
+
+6. Wait for PostgreSQL and CloudBeaver to become ready. The proxy may briefly return a startup error, such as HTTP 502,
+   while the services initialize. Inspect the service logs if readiness doesn't complete within your operational
+   timeout.
+7. Complete initial administrator setup and license activation in the administration interface.
 
 ## Installation on macOS
 
@@ -196,7 +200,7 @@ interface), use `docker-compose-host.yml`.
 
 3. Set up the `.env` file as described [here](#environment-file-configuration).
 
-    > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
+    > **Important**: You **must** change the default password in the `.env` file before starting the cluster.
     > Set `CLOUDBEAVER_DB_PASSWORD` to a strong password of your choice.
 
 4. Start the cluster:
@@ -209,6 +213,11 @@ interface), use `docker-compose-host.yml`.
 
     > **Tip**: Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
     > setup. For more details, see [Domain Manager](Domain-Manager).
+
+6. Wait for PostgreSQL and CloudBeaver to become ready. The proxy may briefly return a startup error, such as HTTP 502,
+   while the services initialize. Inspect the service logs if readiness doesn't complete within your operational
+   timeout.
+7. Complete initial administrator setup and license activation in the administration interface.
 
 ## Installation on Windows
 
@@ -233,14 +242,11 @@ interface), use `docker-compose-host.yml`.
     cd cloudbeaver-deploy
     ```
 
-3. Copy the example file to create your `.env` file:  
-  
-    ```bash  
-    cp .env.example .env    ```  
+3. Use `.env.example` as the template for the active `.env` file.
 
-4. Set up the `.env` file as described [here](#environment-file-configuration).
+4. Set up the active `.env` file as described [here](#environment-file-configuration).
 
-    > **Important:** You **must** change the default password in the `.env` file before starting the cluster.
+    > **Important**: You **must** change the default password in the `.env` file before starting the cluster.
     > Set `CLOUDBEAVER_DB_PASSWORD` to a strong password of your choice.
 
 5. Start the cluster:
@@ -254,13 +260,28 @@ interface), use `docker-compose-host.yml`.
     > **Tip**: Replace `<server-ip>` with your server’s actual IP address. You can configure the domain during the initial
     > setup. For more details, see [Domain Manager](Domain-Manager).
 
+7. Wait for PostgreSQL and CloudBeaver to become ready. The proxy may briefly return a startup error, such as HTTP 502,
+   while the services initialize. Inspect the service logs if readiness doesn't complete within your operational
+   timeout.
+8. Complete initial administrator setup and license activation in the administration interface.
+
 ## Update CloudBeaver Enterprise
 
 For detailed update instructions, see [Update version](CloudBeaver-Enterprise-Update#update-steps).
 
 ## Environment file configuration
 
-The `.env` file provides configuration settings for CloudBeaver Enterprise. Below are key variables:
+The checked-in `.env.example` file is the template. Copy it to `.env`, then edit the active `.env` file used by Compose.
+Set `CLOUDBEAVER_DB_PASSWORD` to a strong, non-empty value before starting the deployment.
+
+Use the exact `CLOUDBEAVER_VERSION_TAG` supplied in the checked-in template for this deployment package. That value is
+authoritative even if surrounding documentation mentions another version.
+
+The provided Compose configuration doesn't automate administrator setup or mount a license file. Complete initial setup
+and license activation in the administration interface before relying on functional backup and restore checks.
+
+After the endpoint responds over HTTPS, manually verify hostname and trust-chain validation from a production-equivalent
+client.
 
 ### Docker Compose variables
 
@@ -269,9 +290,9 @@ The `.env` file provides configuration settings for CloudBeaver Enterprise. Belo
 | `IMAGE_SOURCE`            | Defines the primary source of the Docker image.                                                                                                                               | `dbeaver`           |
 | `PODMAN_IMAGE_SOURCE`     | Sets the Podman image source.                                                                                                                                                 | `docker.io/dbeaver` |
 | `COMPOSE_PROJECT_NAME`    | Defines the project name for Docker Compose.                                                                                                                                  | `dbeaver`           |
-| `CLOUDBEAVER_VERSION_TAG` | Specifies the CloudBeaver version to use. See [Docker tags](CloudBeaver-release-cycles#docker-tags).                                                                       | `24.3.0`            |
+| `CLOUDBEAVER_VERSION_TAG` | Specifies the exact CloudBeaver image tag supplied by the deployment template. See [Docker tags](CloudBeaver-release-cycles#docker-tags).                                  | Template value      |
 | `REPLICA_COUNT_EE`        | Specifies the number of replicas for Enterprise Edition. See [Docker Service Scale Documentation](https://docs.docker.com/engine/reference/commandline/service_scale/).       | `1`                 |
-| `PROXY_TYPE`              | Specifies the proxy server to use. Supported values: `nginx`, `haproxy`. For more details on configuring proxy server, see the [Proxy configuration](Proxy-Configuration). | `nginx`           |
+| `PROXY_TYPE`              | Specifies the proxy server to use. Supported values: `nginx`, `haproxy`. For more details on configuring proxy server, see the [Proxy configuration](Proxy-Configuration). | `nginx`             |
 
 ### CloudBeaver configuration variables
 
