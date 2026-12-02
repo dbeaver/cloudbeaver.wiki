@@ -26,7 +26,11 @@ The easiest way to check your driver version:
 
 ## How to update driver version
 
-To update a driver version:
+<!-- PRO versions: [EE, AWS, GCP] -->
+> For Maven libraries, choose a different version from the main library's version dropdown, then select **Download and apply**.
+> For detailed instructions, see [Driver Management](Drivers-Management#download-binary-files).
+
+To update a driver version by manually uploading a JAR file:
 
 1. As an administrator, go to **Administration -> Driver Management**
 2. Open the driver
@@ -41,8 +45,12 @@ To update a driver version:
 
 5. Delete the old file, then click **Save**
 <!-- PRO versions: [CE] start -->
+<!--
+
 > **Note**: In the Community edition, you can update drivers only on the server.  
 > For details, see [Driver Management](Drivers-Management#adding-a-new-driver-through-server-configuration).
+
+-->
 <!-- PRO versions: [CE] end -->
 
 ## How to get logs

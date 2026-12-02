@@ -10,6 +10,7 @@
   - [Additional settings](#additional-settings)
   - [Secure Storage with Secret Providers](#secure-storage-with-secret-providers)
   - [Manage access permissions](#manage-access-permissions)
+  - [AI](#ai)
   - [Use pre-configured connections](#use-pre-configured-connections)
 <!-- END doctoc -->
 
@@ -145,6 +146,15 @@ in the **Server configuration** settings:
 > for the current user. For Shared projects, credentials saved while creating a connection are available to all users
 > with access, but if saved during login, they are retained only for the current session.
 
+### AI
+
+To use the connection with the AI assistant, enable **Transfer information to AI Vendor** on the **AI** tab.
+
+![](images/database/postgresql/postgresql-ai-integration.png)
+
+> **Note**: This tab is only available if **AI Integration** is enabled in **Settings -> Administration -> Server
+Configuration**. For information on setting up AI integration,
+> see [AI assistant setup](AI-Assistance-settings#ai-assistant-setup).
 
 ### Use pre-configured connections
 

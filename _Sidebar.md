@@ -14,7 +14,7 @@
   - [SSH configuration](SSH-Configuration)
   - [SSL configuration](SSL-Configuration)
 - [Supported databases](Supported-databases)
-- [Drivers management](Drivers-Management) ![](images/commercial.png 'Available only in PRO')
+- [Drivers management](Drivers-Management)
 - Database authentication methods
   - [Username/Password](Authentication-Database-Native)
   - [MongoDB](Authentication-MongoDB) ![](images/commercial.png 'Available only in PRO')

@@ -19,10 +19,12 @@
 ## Cloud configuration
 
 
-1. As an administrator, go to **Settings -> Administration -> Server Configuration**
-2. In the **Configuration** section, enable the cloud providers you need: **Cloud (AWS)** or **Cloud (Google)**
-3. Enable **Cloud storage** to allow file management
-4. Save the changes.
+As an administrator, create AWS or Google Cloud configurations in **Settings -> Administration -> Clouds**.
+You can create multiple configurations for the same provider. For information on creating and managing them, see [Cloud configurations](Cloud-Configurations).
+
+1. Go to **Settings -> Administration -> Server Configuration**.
+2. Enable **Cloud storage** to allow file management.
+3. Save the changes.
 
 > **Tip**: Cloud storage supports Pass-Through Authentication - once you log in with your identity provider, no
 > additional credentials are needed to access cloud databases. For more details, see
@@ -31,20 +33,22 @@
 
 ### Amazon Web Services
 
-To use Cloud storage with AWS, make sure:
+Create an AWS cloud configuration and select its partition and regions.
+For information on these settings, see [Configure AWS partitions and regions](Cloud-Configurations#configure-aws-partitions-and-regions).
 
-- An AWS-compatible Identity Provider is configured. For available options, see [Authentication Methods](Authentication-methods).
-- the AWS regions where your databases are located are selected [AWS Settings](AWS-Settings)
+For **Session Credentials**, configure an AWS-compatible identity provider.
+
+For information on available providers, see [Authentication Methods](Authentication-methods).
 
 ### Google Cloud Platform
 
-To use Cloud storage with GCP, configure **Google** as an Identity Provider. 
+Create a Google Cloud configuration. If you use **Session Credentials**, configure **Google** as an identity provider.
 
 > For setup instructions, see [Google authentication](Google-authentication).
 
 ## Cloud storage
 
-Once you have configured your identity provider, you can work with the data files. Navigate to **Tools -> Cloud storage** to
+Once an administrator has created a cloud configuration and enabled Cloud storage, navigate to **Tools -> Cloud storage** to
 access it.
 
 In the **Cloud storage** you can manage files like in a regular file system. Right-click a file or folder to open the

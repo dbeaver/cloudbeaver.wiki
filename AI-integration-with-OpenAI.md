@@ -2,6 +2,7 @@
 <!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
+- [Use a ChatGPT account subscription](#use-a-chatgpt-account-subscription)
 - [Model settings](#model-settings)
 <!-- END doctoc -->
 
@@ -16,6 +17,14 @@ To use OpenAI as an AI provider in CloudBeaver, configure it as follows:
 6. Save changes.
 
 > **Note**: OpenAI services are available in specific countries. Consult the [supported countries](https://platform.openai.com/docs/supported-countries) list to verify availability in your location.
+
+## Use a ChatGPT account subscription
+
+1. As an administrator, [create an AI profile](AI-Assistance-settings#ai-profiles) for OpenAI with **User** scope,
+   choose the model, and save it.
+2. As a user, open **User Profile -> AI profiles** and select this profile.
+3. Select **ChatGPT account** as the login method and click **Connect account**.
+4. Open the provider verification link shown in the dialog and enter the displayed code to authorize your account.
 
 ## Model settings
 

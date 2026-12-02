@@ -66,7 +66,7 @@ Out-of-the-box CloudBeaver offers:
     - [XLSX](Database-driver-XLSX) ![](images/commercial.png 'Available only in PRO')
     - [XML](Database-driver-XML) ![](images/commercial.png 'Available only in PRO')
     - [File based driver properties](File-based-driver-properties) ![](images/commercial.png 'Available only in PRO')
-  - [Drivers management](Drivers-Management) ![](images/commercial.png 'Available only in PRO')
+  - [Drivers management](Drivers-Management)
 - ## Navigation
   - [Connections](Database-Navigator)
   - [Connections toolbar](DB-Navigator-toolbar)
@@ -101,6 +101,7 @@ Out-of-the-box CloudBeaver offers:
   - [Cloud Explorer](Cloud-Explorer) ![](images/commercial.png 'Available only in PRO')
   - [Cloud Storage](Cloud-Storage) ![](images/commercial.png 'Available only in PRO')
   - ### Settings
+    - [Clouds](Cloud-Configurations) ![](images/commercial.png 'Available only in PRO')
     - [AWS settings](AWS-Settings) ![](images/commercial.png 'Available only in PRO')
     - [Azure permissions](Azure-Permissions) ![](images/commercial.png 'Available only in PRO')
 - ## AI
@@ -114,6 +115,7 @@ Out-of-the-box CloudBeaver offers:
       - ### Internal tools
         - [Data read actions](Data-Read-Actions) ![](images/commercial.png 'Available only in PRO')
         - [View and editor actions](View-and-Editor-Actions) ![](images/commercial.png 'Available only in PRO')
+        - [User interaction](User-Interaction-Actions) ![](images/commercial.png 'Available only in PRO')
     - ### Work with SQL
       - [Explain query](AI-query-explanation) ![](images/commercial.png 'Available only in PRO')
       - [Fix SQL errors](AI-error-explanation) ![](images/commercial.png 'Available only in PRO')
@@ -129,10 +131,11 @@ Out-of-the-box CloudBeaver offers:
       - [GitHub Copilot](AI-integration-with-GitHub-Copilot)
       - [Azure OpenAI](AI-integration-with-Azure-OpenAI) ![](images/commercial.png 'Available only in PRO')
       - [Google Gemini](AI-integration-with-Google-Gemini) ![](images/commercial.png 'Available only in PRO')
-      - [Ollama](AI-integration-with-Ollama) ![](images/commercial.png 'Available only in PRO')
+      - [Ollama](AI-integration-with-Ollama)
       - [Anthropic Claude](AI-integration-with-Anthropic-Claude) ![](images/commercial.png 'Available only in PRO')
       - [Amazon Bedrock](AI-integration-with-Amazon-Bedrock) ![](images/commercial.png 'Available only in PRO')
       - [Grok](AI-integration-with-Grok) ![](images/commercial.png 'Available only in PRO')
+      - [DeepSeek](AI-integration-with-DeepSeek) ![](images/commercial.png 'Available only in PRO')
 - ## Data transfer
   - [Data export](Data-export)
   - ### Data import

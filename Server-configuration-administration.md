@@ -18,6 +18,8 @@ The panel is structured into distinct sections, each dedicated to specific aspec
 
 To access the Server Configuration, navigate as administrator to **Settings -> Administration -> Server Configuration**.
 
+> **Tip**: To return to the main application, click **Connections** (the back arrow) in the Administration header.
+
 ![](images/server-configuration.png)
 
 The sections within the Server Configuration include:
@@ -48,7 +50,7 @@ The sections within the Server Configuration include:
 | **Enable private connections** | Allows users to create private connections that are not visible to other users. | [Anonymous access configuration](Anonymous-Access-Configuration) |
 | **Connections simple view**      | Shows only basic information in new connections within the navigation tree.     | [Simple and advanced view](Simple-and-Advanced-View)             |
 | **AI Integration** ![](images/commercial.png 'Available only in PRO')             | Enables AI-powered features throughout the application, including AI Chat, database object descriptions, intelligent SQL query optimization, and error correction. | [AI smart assistance](AI-Smart-Assistance)         |
-| **AI MCP Server** ![](images/commercial.png 'Available only in PRO')             | Enables retrieving information from data sources via MCP endpoints. | [MCP](Model-Context-Protocol-Server)         |
+| **AI MCP Server** ![](images/commercial.png 'Available only in PRO')             | Allows external AI clients to access database connections through CloudBeaver via MCP endpoints | [MCP](Model-Context-Protocol-Server); add servers for AI Chat: [External MCP servers](AI-Tools-and-MCP#external-mcp-servers) |
 | **Allow drivers downloading** ![](images/commercial.png 'Available only in PRO')  | Enables downloading JDBC drivers from external sources (Maven, GitHub).                                                                                            |                                                       |
 | **Cloud (AWS)** ![](images/commercial.png 'Available only in PRO')                | Enables AWS cloud services.                                                                                                                                        | [AWS Settings](AWS-Settings)                       |
 | **Cloud (Azure)** ![](images/commercial.png 'Available only in PRO')              | Enables Microsoft Azure cloud services.                                                                                                                            | [Cloud Explorer](Cloud-Explorer)                   |

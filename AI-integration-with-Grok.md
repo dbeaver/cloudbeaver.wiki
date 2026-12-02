@@ -3,6 +3,7 @@
 > **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
 <!-- START doctoc -->
 #### Table of contents
+- [Use an xAI account subscription](#use-an-xai-account-subscription)
 - [Model settings](#model-settings)
 <!-- END doctoc -->
 
@@ -13,6 +14,14 @@ To use Grok as an AI provider in CloudBeaver, configure it as follows:
 3. Insert this key into CloudBeaver's **Model Settings**.
 4. Choose the model.
 5. Save changes.
+
+## Use an xAI account subscription
+
+1. As an administrator, [create an AI profile](AI-Assistance-settings#ai-profiles) for Grok with **User** scope,
+   choose the model, and save it.
+2. As a user, open **User Profile -> AI profiles** and select this profile.
+3. Select **xAI account** as the login method and click **Connect account**.
+4. Open the provider verification link shown in the dialog and enter the displayed code to authorize your account.
 
 ## Model settings
 

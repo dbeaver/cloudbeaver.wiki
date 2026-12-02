@@ -5,9 +5,6 @@
 #### Table of contents
 - [Supported databases](#supported-databases)
 - [Cloud configuration](#cloud-configuration)
-  - [Amazon Web Services](#amazon-web-services)
-  - [Google Cloud Platform](#google-cloud-platform)
-  - [Microsoft Azure](#microsoft-azure)
 - [Cloud Explorer](#cloud-explorer)
   - [Database cloud information](#database-cloud-information)
 <!-- END doctoc -->
@@ -18,14 +15,6 @@ Amazon Web Services (AWS), Google Cloud Platform (GCP), and Microsoft Entra ID (
 With **Cloud Explorer**, you can set up your cloud access once and then browse, connect, and manage your cloud
 databases. It saves you from manually configuring each database connection, as it reads all database endpoint
 information directly from the cloud provider.
-
-Authentication is centralized. You can use your cloud account to access your cloud databases. Before you start using
-**Cloud Explorer**, you need to [set up your identity provider](#cloud-configuration) access. This setup includes access
-credentials, availability zones for database search, and other cloud-specific settings.
-
-> **Tip**: Cloud Explorer supports Pass-Through Authentication - once you log in with your identity provider, no
-> additional credentials are needed to access cloud databases. For more details, see
-> [Pass-Through Authentication](Pass-Through-Authentication).
 
 > **Tip**: Use [Cloud Storage](Cloud-Storage) to manage files and work with `.sql` scripts in your cloud provider.
 
@@ -63,44 +52,17 @@ The **Cloud Explorer** allows you to connect with and manage various databases:
 
 ## Cloud configuration
 
-1. As an administrator, go to **Settings -> Administration -> Server Configuration**.  
-2. In the **Configuration** section, enable the cloud providers you need: **Cloud (AWS)**, **Cloud (Azure)**, or **Cloud (Google)**.
-3. Save the changes.
+Before using **Cloud Explorer**, ask an administrator to [create a cloud configuration](Cloud-Configurations)
+in **Settings -> Administration -> Clouds**. Each configuration stores provider settings and authentication options.
+You can create multiple configurations for the same provider.
 
-<!-- PRO versions: [AWS] start -->
-<!--
-
-> In the CloudBeaver AWS Edition, the **Cloud (AWS)** option is enabled by default. The **Cloud (Google)** and
-> **Cloud (Azure)** configurations are not available.
-
--->
-<!-- PRO versions: [AWS] end -->
-
-### Amazon Web Services
-
-To use Cloud Explorer with AWS, make sure:
-
-- An AWS-compatible Identity Provider is configured. For available options, see [Authentication Methods](Authentication-methods).
-- The AWS regions where your databases are located are selected [AWS Settings](AWS-Settings).
-
-> **Tip**: Cloud Explorer only discovers databases in the regions you've enabled. If a database isn't showing up, check
-your region list in **AWS Settings**.
-
-### Google Cloud Platform
-
-To use Cloud Explorer with GCP, configure **Google** as an Identity Provider. 
-
-> For setup instructions, see [Google authentication](Google-authentication).
-
-### Microsoft Azure
-
-To use Cloud Explorer with Azure, configure **Microsoft Entra ID** as an Identity Provider.
-
-> For setup instructions, see [Microsoft Entra ID authentication](Microsoft-Entra-ID-authentication).
+> **Tip**: To let users access cloud resources with their federated sign-in, select **Session Credentials** when
+> creating the cloud configuration. For information on how this works,
+> see [Pass-Through Authentication](Pass-Through-Authentication).
 
 ## Cloud Explorer
 
-Once you have configured your identity provider, open the **Cloud Explorer** window to add database connections to
+Once an administrator has created a cloud configuration, open the **Cloud Explorer** window to add database connections to
 your [Connections](Database-Navigator).
 
 1. Navigate to **Connection** -> **Cloud Explorer**. 
@@ -122,7 +84,8 @@ your [Connections](Database-Navigator).
 
     ![](images/cloud-explorer/Select-the-database-in-Cloud-Explorer.png)
 
-    > **Tip**: If you have a large number of databases in your cloud, you can search for them using the search bar located above the **Cloud Explorer**.
+    > **Tip**: If you have a large number of databases in your cloud, you can search for them using the search bar
+    located above the **Cloud Explorer**.
 
 5. Click on the **Create** button located in the bottom right corner of the **Cloud Explorer** dialog. Your database
    will then appear in the Connections.

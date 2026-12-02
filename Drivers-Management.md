@@ -1,6 +1,5 @@
 <!-- frontmatter client=Web -->
-<!-- META products: [EE, AWS, TE] -->
-> **Note**: This feature is available in [Enterprise](CloudBeaver-Enterprise), [AWS](AWS-Overview), and [GCP](CloudBeaver-GCP) editions only.
+<!-- META products: [CE, EE, AWS, TE] -->
 <!-- START doctoc -->
 #### Table of contents
 - [Driver Manager](#driver-manager)
@@ -20,7 +19,15 @@
     - [Configuration lines](#configuration-lines)
 <!-- END doctoc -->
 
-CloudBeaver includes a selection of built-in drivers, but not all are preloaded with `.jar` files. This keeps the installation lightweight while allowing you to manage drivers as needed.  
+<!-- PRO versions: [CE] start -->
+> **Note**: In Community Edition, configure drivers manually on the server. For instructions,
+> see [Adding a new driver through server configuration](#adding-a-new-driver-through-server-configuration).
+<!-- PRO versions: [CE] end -->
+
+CloudBeaver includes a selection of built-in drivers, but not all are preloaded with `.jar` files. This keeps the
+installation lightweight while allowing you to manage drivers as needed.
+
+![](images/drivers_management/administration-drivers-management.png)
 
 You can:
 
@@ -35,7 +42,7 @@ To begin adding a new driver, navigate to **Administration -> Driver Management*
 
 ### Create a custom driver
 
-1. Click **Add** to start adding a new driver.
+1. Click **Create driver** to start adding a new driver.
 2. In the form, select a driver from the **Driver Type** dropdown menu.
 3. Fill in the necessary fields. For more details, see [Driver parameters](#driver-parameters).
 4. Click **Create** to save the driver.
@@ -46,7 +53,7 @@ After creating the driver, upload binary files:
 
 1. Find your driver in the **Driver Management** list and select it.
 2. Open the **Libraries** tab.
-3. Click **Add File** to upload the required `.jar` files.
+3. Select **Add file** to upload the required `.jar` files.
 4. Confirm that the files appear in the table.
 5. Click **Save**.
 
@@ -75,17 +82,27 @@ format `jdbc:vendor:host:port/database`.
 If the required driver exists in the **Driver Management** list but its libraries haven’t been installed, you can
 download them.
 
-1. Go to **Settings -> Administration -> Server Configuration**.
-2. Enable **Allow drivers downloading**.
+1. Go to **Settings -> Administration -> Server Configuration** and open the **Features** tab.
+2. In the **Connections** group, enable **Allow drivers downloading** and select **Save**.
 3. Open the **Libraries** tab of the required driver in **Administration -> Driver Management**.
-4. Click **Download** to fetch `.jar` files from an official Maven or Git repository.
-5. Confirm that the files appear in the table.
-6. Click **Save**.
-7. [Create a connection](Create-Connection).
+4. Select a version from the main library's version dropdown. The installed version option includes **(installed)**
+   after the version number.
+
+   > **Tip**: Expand the chevron beside the main library to review its nested dependencies.
+
+5. Select a package name to open its details popover with **Coordinates**, **Installed version**, and **Status**.
+6. Check the **Already downloaded** and **To download** counts under **Package details**.
+7. If you selected a different version, select **Download and apply**. To download the unchanged installed version
+   again, select **Redownload**.
+
+8. [Create a connection](Create-Connection).
 
 ### Edit an existing driver
 
 1. Open the required driver in **Administration -> Driver Management**.
+
+    ![](images/drivers_management/driver-editing.png)
+
 2. Update the necessary fields. For more details, see [Driver parameters](#driver-parameters).
 
     > **Warning:** Changing the driver class will delete the existing driver.  
@@ -95,8 +112,6 @@ download them.
     - Upload new ones.
 
 4. Click **Save**.
-
-![](images/drivers_management/driver-editing.png)
 
 #### Restore default driver settings
 

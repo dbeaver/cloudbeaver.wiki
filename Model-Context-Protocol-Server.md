@@ -6,6 +6,7 @@
 - [Enable MCP server](#enable-mcp-server)
 - [Supported tools](#supported-tools)
 - [Configure an MCP client](#configure-an-mcp-client)
+  - [Authenticate a connection without saved credentials](#authenticate-a-connection-without-saved-credentials)
 <!-- END doctoc -->
 
 CloudBeaver can run as a Model Context Protocol (MCP) server. This allows external AI clients to execute database
@@ -93,3 +94,16 @@ adding an MCP server.
 
 > **Tip**: For other MCP clients, use the generated endpoint URL and adapt the configuration according to the client’s
 > documentation.
+
+### Authenticate a connection without saved credentials
+
+You can use MCP with connections that don't have saved database credentials. This workflow applies to both OAuth and
+API token authentication.
+
+> **Important**: Use the latest available version of your MCP client. The client must support URL elicitation to complete
+> database authentication. Older versions may not display the authentication link or complete the flow.
+
+1. Send a request for the connection from your MCP client.
+2. When database authentication is needed, open the authentication link provided by the MCP client.
+3. Sign in to CloudBeaver if prompted, then enter the database credentials to authenticate the connection.
+4. Return to your MCP client and retry the request.

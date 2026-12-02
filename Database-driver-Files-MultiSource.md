@@ -48,7 +48,7 @@ To create a connection
 in CloudBeaver, [use the new connection wizard](Create-Connection#create-a-new-connection),
 select the **Files - Multi Format** driver, and fill the following fields:
 
-![](images/database/multi-source/multi-source-connection-page.png)
+![](images/database/multi-format/multi-source-connection-page.png)
 
 | **Field**                   | **Description**                               | **Options**                                                                                        |
 |-----------------------------|-----------------------------------------------|----------------------------------------------------------------------------------------------------|

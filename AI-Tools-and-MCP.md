@@ -23,14 +23,15 @@ tools appear in the same list.
 
 ## Enable AI Tools and MCP
 
-1. Navigate to **Settings -> Administration -> Server Configuration**
-2. Enable the **AI Integration** option
-3. Navigate to **AI Settings -> Tools & MCP**
-4. Select **Enable Tools and MCP**.
+1. Navigate to **Settings -> Administration -> Server Configuration**.
+2. Enable the **AI Integration** option.
+3. Navigate to **AI Settings -> Tools & MCP**.
+4. Turn on the switch next to **Tools & MCP** so it shows **Enabled**, and confirm the change in the dialog.
 
 Tools work in [AI chat](AI-chat) and through the [ai command](AI-command).
 
-> **Note**: If tools are disabled, the assistant falls back to standard text responses.
+The separate **AI MCP Server** option lets external AI clients access databases through CloudBeaver.
+For information on enabling it, see [Enable MCP server](Model-Context-Protocol-Server#enable-mcp-server).
 
 ## Supported providers
 
@@ -52,26 +53,31 @@ AI tools are available only with providers that support tool calling:
 |-------------------------------------------------------|-------------------------------------------------------------------------------------------|
 | [Data read actions](Data-Read-Actions)             | Read sample data or metadata for improved context and more accurate suggestions.          |
 | [View and editor actions](View-and-Editor-Actions) | Open [Database object editor](Database-Object-Editor) and [SQL Editor](SQL-Editor). |
+| [User interaction](User-Interaction-Actions)       | Ask you to clarify an ambiguous request by choosing from a list of options.               |
 
 ## External MCP servers
 
 To add an MCP server:
 
-1. Open **Settings -> Administration -> AI Settings -> Tools & MCP**
-2. Click **+ Add**
-3. Fill in the connection settings
+1. Open **Settings -> Administration -> AI Settings -> Tools & MCP**.
+2. Select **Create MCP server** to open **New MCP Server**.
+3. On the **Options** tab, use **Fields** mode to enter the required **Name** and **Configuration URL**.
+4. Select or clear the **Enabled** box as needed.
 
     ![](images/ai/add-mcp-connection-settings.png)
 
-4. Fill in the headers and click **Create**
+5. Optionally, open the **Headers** tab and add key-value headers.
 
     ![](images/ai/add-mcp-headers.png)
 
-| Setting               | Description                                                                                 |
-|-----------------------|---------------------------------------------------------------------------------------------|
-| **Mode**              | **Fields** - fill in settings using form fields. **JSON** - paste a raw JSON configuration. |
-| **Name**              | A display name for the server.                                                              |
-| **Configuration URL** | The server endpoint.                                                                        |
-| **Headers**           | Optional key-value headers to include in requests.                                          |
+6. Select **Create**.
+
+| Setting               | Description                                                                                |
+|-----------------------|--------------------------------------------------------------------------------------------|
+| **Mode**              | **Fields** - fill in settings using form fields. **JSON** - paste a raw JSON configuration |
+| **Name**              | Required server name                                                                       |
+| **Configuration URL** | Required server endpoint URL                                                               |
+| **Enabled**           | Enable or disable the server                                                               |
+| **Headers**           | Optional key-value headers to include in requests                                          |
 
 Each server shows its connection status, enabled state, and the number of available tools.

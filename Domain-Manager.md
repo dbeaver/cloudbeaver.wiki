@@ -81,12 +81,12 @@ If you prefer to set up the domain manually, using a custom SSL certificate, fol
 
 3. Fill in the necessary fields.
 
-   | Field                            | Description                                                       |
-   |----------------------------------|-------------------------------------------------------------------|
-   | **Domain Name**                  | Enter your custom domain name.                                    |
-   | **Certificate**                  | Upload the SSL certificate file.                                  |
-   | **Private Key**                  | Upload the private key file associated with your SSL certificate. |
-   | **Certificate Chain** (optional) | Upload the SSL certificate chain if applicable.                   |
+    | Field                            | Description                                                       |
+    |----------------------------------|-------------------------------------------------------------------|
+    | **Domain Name**                  | Enter your custom domain name.                                    |
+    | **Certificate**                  | Upload the SSL certificate file.                                  |
+    | **Private Key**                  | Upload the private key file associated with your SSL certificate. |
+    | **Certificate Chain** (optional) | Upload the SSL certificate chain if applicable.                   |
 
      > **Tip**: After uploading a valid certificate and key, enable [Force HTTPS](Proxy-Configuration#force-https-mode) to ensure all connections are encrypted.
 

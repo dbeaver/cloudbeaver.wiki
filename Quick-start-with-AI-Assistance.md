@@ -24,7 +24,7 @@ a [provider](AI-Smart-Assistance#supported-providers), and paste your API token.
 
     ![](images/ai/ai-connection-field.png)
 
-    > Optionally set a [scope](AI-chat#defining-the-scope) to improve accuracy on large instances.
+    > Optionally set an [access scope](AI-chat#defining-the-scope) to limit which database objects AI can access.
 
 4. Type what you need in AI chat. 
 5. Execute or refine.

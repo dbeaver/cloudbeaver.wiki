@@ -40,7 +40,7 @@ This method doesn't use proxy access keys or secret keys, so you don't need to g
        links. You'll complete the rest later.
      - After filling in the fields, click on the **Create** button to complete the blank identity provider configuration.
 
-     > For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#aws-partitions-and-regions).
+     > For instructions on configuring AWS Regions, see [Clouds](Cloud-Configurations#configure-aws-partitions-and-regions).
 
 4. **Copy links**:
     1. Enter the newly created identity provider.

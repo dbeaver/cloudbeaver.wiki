@@ -26,6 +26,7 @@ nav:
        - Change database password: Change-Database-Password.md
   - Databases support:
       - Supported databases: Supported-databases.md
+      - Multi source database driver: Multi-Source-Database-Driver.md
       - Oracle:
         - Oracle: Database-driver-Oracle.md
         - Oracle wallet authentication: Authentication-Oracle-Wallet.md
@@ -78,6 +79,7 @@ nav:
       - Cloud Explorer: Cloud-Explorer.md
       - Cloud Storage: Cloud-Storage.md
       - Settings:
+        - Clouds: Cloud-Configurations.md
         - AWS settings: AWS-Settings.md
         - Azure permissions: Azure-Permissions.md
   - AI:
@@ -91,6 +93,7 @@ nav:
         - Internal tools:
           - Data read actions: Data-Read-Actions.md
           - View and editor actions: View-and-Editor-Actions.md
+          - User interaction: User-Interaction-Actions.md
       - Work with SQL:
         - Explain query: AI-query-explanation.md
         - Fix SQL errors: AI-error-explanation.md
@@ -110,6 +113,7 @@ nav:
         - Anthropic Claude: AI-integration-with-Anthropic-Claude.md
         - Amazon Bedrock: AI-integration-with-Amazon-Bedrock.md
         - Grok: AI-integration-with-Grok.md
+        - DeepSeek: AI-integration-with-DeepSeek.md
   - Data transfer:
     - Data export: Data-export.md
     - Data import:

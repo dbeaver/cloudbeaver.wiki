@@ -22,7 +22,7 @@ the [official AWS OpenID documentation](https://docs.aws.amazon.com/IAM/latest/U
 2. Find and activate the **AWS OpenID** option in the Authentication section.
 3. Save the changes.
 
-> For instructions on configuring AWS Regions, see [AWS Settings](AWS-Settings#aws-partitions-and-regions).
+> For instructions on configuring AWS Regions, see [Clouds](Cloud-Configurations#configure-aws-partitions-and-regions).
 > **Note**: To use cloud-hosted databases or Amazon S3, also enable the **Cloud (AWS)** and **Cloud Storage** checkboxes.
 > In CloudBeaver AWS Edition, the **Cloud (AWS)** option is enabled by default.
 
