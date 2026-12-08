@@ -321,7 +321,6 @@ To set up the server automatically, specify the following parameters:
 | Name                | Description                  | Example                                 |
 |---------------------|------------------------------|-----------------------------------------|
 | `CB_SERVER_NAME`    | The server’s name.           | `Test Server`                           |
-| `CB_SERVER_URL`     | The base URL for the server. | `https://cloudbeaver.domain.com:10000/` |
 | `CB_ADMIN_NAME`     | Administrator username.      | `administrator`                         |
 | `CB_ADMIN_PASSWORD` | Administrator password.      | `S0mePazzworD`                          |
 
@@ -330,6 +329,12 @@ To set up the server automatically, specify the following parameters:
 - **OS environment variables:** Set these variables directly in your system’s environment settings.
 - **Configuration file:** Add them to a `.cloudbeaver.auto.conf` file, located in the same directory as the
   `cloudbeaver.conf` file.
+
+<!-- version 26.0 -->
+> **Note**: `CB_SERVER_URL` no longer configures or displays the server URL. The `serverURL` API field
+> remains for backward compatibility: `POST /api/gql` with `{ serverConfig { serverURL } }` returns an empty string. This
+> is separate from **Allowed Server URLs**, which is available in the **Server Information** section of the configuration
+> wizard and the **Server configuration** page.
 
 ### Pre-configuring connections
 

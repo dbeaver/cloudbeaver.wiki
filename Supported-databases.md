@@ -28,7 +28,7 @@ with different systems and business needs.
 | Trino              |           ✓           |
 | LibSQL             |           ✓           |
 
-<!-- PRO versions: [EE, AWS] start -->
+<!-- PRO versions: [EE, AWS, GCP] start -->
 <!--
 
 
@@ -58,6 +58,7 @@ with different systems and business needs.
 | Cassandra                     |           ✓           |
 | ClickHouse (Legacy)           |                       |
 | Cloudberry                    |           ✓           |
+| Cloudflare D1                 |                       |
 | CloudSQL - MySQL              |                       |
 | CloudSQL - PostgreSQL         |           ✓           |
 | CloudSQL - SQL Server         |           ✓           |
@@ -93,6 +94,7 @@ with different systems and business needs.
 | Google BigQuery               |           ✓           |
 | Google Cloud Bigtable         |           ✓           |
 | Google Cloud Spanner          |           ✓           |
+| Google Sheets                 |                       |
 | Greengage                     |           ✓           |
 | Greenplum                     |           ✓           |
 | H2 Embedded V.2               |           ✓           |
@@ -114,6 +116,7 @@ with different systems and business needs.
 | Keyspaces                     |           ✓           |
 | Kingbase                      |                       |
 | Machbase                      |                       |
+| Manticore Search              |                       |
 | Materialize                   |           ✓           |
 | MaxDB                         |           ✓           |
 | Microsoft Fabric              |                       |
@@ -161,20 +164,23 @@ with different systems and business needs.
 | Teiid                         |                       |
 | Teradata                      |           ✓           |
 | TiDB                          |                       |
+| TiDB Cloud Lake               |                       |
 | TimescaleDB                   |           ✓           |
 | Timestream                    |           ✓           |
 | TimechoDB                     |           ✓           |
 | Timeplus                      |                       |
 | Timeplus Proton               |                       |
 | Valkey                        |           ✓           |
+| VeloDB                        |                       |
 | Vertica                       |           ✓           |
 | Virtuoso                      |                       |
 | XML                           |           ✓           |
 | XLSX                          |           ✓           |
+| YashanDB                      |                       |
 | Yellowbrick                   |           ✓           |
 | Yugabyte CQL                  |           ✓           |
 | YugabyteDB                    |           ✓           |
 
 
 -->
-<!-- PRO versions: [EE, AWS] end -->
+<!-- PRO versions: [EE, AWS, GCP] end -->

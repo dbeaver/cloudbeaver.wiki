@@ -33,7 +33,7 @@ Security -> Enable database user password change**.
 ## Change a database account password
 
 1. Connect to the database.
-2. Open the connection context menu and select **Change database password**.
+2. Open the connection context menu and select **Security -> Change current database password**.
 3. In the dialog, enter the password in the **Current password** box, then enter the new password in the
    **New password** and **Confirm password** boxes.
 4. Submit the dialog.
