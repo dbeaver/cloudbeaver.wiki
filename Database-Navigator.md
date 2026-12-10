@@ -4,6 +4,7 @@
 #### Table of contents
 - [Object tree](#object-tree)
 - [Context menu](#context-menu)
+- [Delete multiple nodes](#delete-multiple-nodes)
 - [Configuring Connections in the configuration file](#configuring-connections-in-the-configuration-file)
 <!-- END doctoc -->
 
@@ -56,6 +57,14 @@ The table below lists available actions per object type. Actions vary by databas
 | **Generate SQL**              | Opens a submenu on which you can select the type of SQL query to generate: `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `MERGE`, DDL. Clicking one of the items (e.g., `INSERT`) generates a relevant query in a separate window. |
 | **Export**                    | Opens the Export window for table data export. For more information, see [Data Export](Data-export).                                                                                                                      |
 | **Describe object with AI**   | Describe a selected table, view, or other object using AI. For more information, see [Describe database object](AI-smart-metadata-description).                                                                           |
+
+## Delete multiple nodes
+
+Hold down **Ctrl** on Windows or **Command** on macOS while selecting the nodes you want to delete in the same navigator. Right-click the selection, then select **Manage -> Delete**.
+
+This action works for nodes in the database, scripts, datasets, and cloud storage navigators.
+
+CloudBeaver marks objects that can't be deleted in the confirmation dialog. Review the selection, then click **Delete**.
 
 > **Tip** You can use keyboard shortcuts to speed up your work in the Connections. See the [Shortcuts](Shortcuts#connections).
 

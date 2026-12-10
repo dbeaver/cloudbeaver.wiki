@@ -98,6 +98,10 @@ In the tables below you can see all available settings.
 | **Enable variables**                        | Enables variables like `${VAR_NAME}` in SQL scripts to specify dynamic values at execution time. | No         |
 | **Autosave script files**                   | Automatically saves the script file one second after any changes.                                | No         |
 | **Highlight white space characters**        | Highlight spaces, tabs, and other whitespace characters in the SQL Editor.                       | No         |
+| **Blank line is statement delimiter**       | Defines how blank lines separate SQL statements. <br/>Options:                                  | No         |
+|                                             | - **Always**: Blank lines separate SQL statements.                                               |            |
+|                                             | - **Never**: Blank lines do not separate SQL statements.                                         |            |
+|                                             | - **Smart**: The editor analyzes the following lines to determine whether a blank line separates statements. |            |
 | **Import limit (KB)**                       | Sets the maximum file size that can be imported (in `KB`).                                       | No         |
 | **Request dangerous queries confirmation**  | Warn before running `UPDATE` or `DELETE` queries without a `WHERE` clause.                       | No         |
 | **Request DROP TABLE queries confirmation** | Warn before running any `DROP TABLE` query.                                                      | No         |
