@@ -121,6 +121,20 @@ left toolbar or use the [shortcut](#shortcuts) to execute the script. The summar
 
 ![](images/sql_editor/sql-editor-script-executing.png)
 
+If a statement fails during script execution, choose how to continue:
+
+| Action       | Description                                                                               |
+|--------------|-------------------------------------------------------------------------------------------|
+| **Stop**     | Stops the entire script execution                                                         |
+| **Retry**    | Runs the failed statement again                                                           |
+| **Skip**     | Skips the failed statement and continues with the next statement                          |
+| **Skip all** | Skips the current and any subsequent failed statements and continues executing the script |
+
+> **Note**: **Skip all** applies only to the current script run and resets when you run the script again. Cancelling the
+> currently running query stops the entire script. Failed and skipped statements are marked in the SQL Editor.
+
+![](images/sql_editor/sql-editor-script-error.png)
+
 ### Execution plan
 
 Click **Explain execution plan** button (![](images/icons/execution-plan.png)) or use the [shortcut](#shortcuts) to

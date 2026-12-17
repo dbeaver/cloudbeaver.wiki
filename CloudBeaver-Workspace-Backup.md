@@ -19,7 +19,7 @@ keys, proxy data, and other active mounts.
 <!-- PRO versions: [EE] -->
 > For the complete recovery workflow, see [Server backup and restore](Server-Backup-and-Rollback).
 
-### Back up the database
+## Back up the database
 
 > **Important**: A complete recovery set requires a consistent database and workspace state. Stop CloudBeaver, the
 > proxy, jobs, integrations, and all other writers. Keep PostgreSQL running only while creating the logical dump, then
@@ -40,7 +40,7 @@ keys, proxy data, and other active mounts.
 
 > For more details on an internal database, see [Server Database](Server-Database).
 
-### Back up the workspace
+## Back up the workspace
 
 1. Identify whether `/opt/cloudbeaver/workspace` maps to a host path or a named volume.
 2. Stop CloudBeaver and all other writers. Stop PostgreSQL after the logical backup completes.
@@ -53,7 +53,7 @@ keys, proxy data, and other active mounts.
 If you're using CloudBeaver AWS, transfer the recovery-point artifacts from the EC2 instance to protected storage
 outside the instance. Verify the transferred artifacts before relying on them for recovery.
 
-### Restore the database
+## Restore the database
 
 > **Important**: Restore the database and workspace into fresh, isolated targets. Keep the application stopped, and
 > don't import the dump into the active production database or combine it with old PostgreSQL data files.
@@ -63,7 +63,7 @@ outside the instance. Verify the transferred artifacts before relying on them fo
 3. Restore the database with its recorded name and owner.
 4. Verify that the database is ready, then authenticate with the database account configured for CloudBeaver.
 
-### Restore the workspace
+## Restore the workspace
 
 To restore the workspace data safely:
 

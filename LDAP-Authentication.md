@@ -63,8 +63,8 @@ and policy settings.
     | **Enable SSL**                         | (Optional) Enables LDAPS (LDAP over SSL/TLS). Set to `true` to enable SSL encryption for LDAP communication.                                                                                                                                                                               | `ldap-enable-ssl`: true                                        |
     | **Certificate (PEM format)**           | (Optional) Provide the SSL certificate in `base64` format to trust the LDAP server.                                                                                                                                                                                                        | `ldap-ssl-cert`: ""                                            |
     | **Referral handling**                  | (Optional) Define how LDAP referrals to other servers are handled, for example when part of your directory (e.g., `dc=us`) is stored on another domain controller. Use `follow` to follow referrals to other domains, or `ignore` to skip them. Default is `ignore`.                        | "ldap-referral": "ignore"                                      |
-    | **First name field** ![](images/commercial.png 'Available only in PRO') | (Optional) Enter the name of the LDAP attribute used for the user's first name (e.g., `fn`). This attribute will be automatically detected during user provisioning.                                                                                                                        |                                                                |
-    | **Last name field** ![](images/commercial.png 'Available only in PRO')  | (Optional) Enter the name of the LDAP attribute used for the user's last name (e.g., `ln`). This attribute will be automatically detected during user provisioning.                                                                                                                         |                                                                |
+    | **First name field** ![](images/commercial.png 'Available only in PRO') | (Optional) Enter the name of the LDAP attribute used for the user's first name (e.g., `fn`). This attribute will be automatically detected during user provisioning.                                                                                                                        | `ldap-first-name-field`: "" |
+    | **Last name field** ![](images/commercial.png 'Available only in PRO')  | (Optional) Enter the name of the LDAP attribute used for the user's last name (e.g., `ln`). This attribute will be automatically detected during user provisioning.                                                                                                                         | `ldap-last-name-field`: ""  |
 
 4. Click on the **Create** button.
 
@@ -111,7 +111,14 @@ Instead, settings must be configured directly within the workspace configuration
    the [server configuration guide](Server-configuration).
 3. Open the file with a text editor to modify or add LDAP configurations.
 4. Insert the following configuration snippet into your configuration file under the `app.authConfigurations` section.
-   Adjust the parameters according to your LDAP server details.
+    Adjust the parameters according to your LDAP server details.
+
+    The `ldap-first-name-field` and `ldap-last-name-field` parameters identify the LDAP attributes that contain the
+    user's first and last names. Replace `givenName` and `sn` with the attribute names used by your directory. These
+    parameters correspond to the **First name field** and **Last name field** controls in the commercial-edition UI.
+    CloudBeaver reads these attributes when the user logs in for the first time and stores the names in the user profile.
+    Users can see the names in the **User Info** tab. Administrators can see them in **Administration -> Users**, in the
+    user's **Info** tab under **User meta parameters**.
 
     ```json
     "authConfigurations": [
@@ -123,18 +130,19 @@ Instead, settings must be configured directly within the workspace configuration
             "iconURL": "",
             "description": "",
             "parameters": {
-              "ldap-host": "ldap.example.com",
-              "ldap-port": "1389",
-              "ldap-login": "AttributeName"
-              "ldap-dn": "ou=users,dc=company,dc=com",
-              "ldap-enable-ssl": true,
-              "ldap-ssl-cert": "your_cert_in_base64_format",
-              "ldap-referral": "ignore",
-              "ldap-identifier-attr": "cn",
-              "ldap-bind-user": "cn=serviceAccount1,ou=serviceAccounts,dc=company,dc=com",
-              "ldap-bind-user-pwd": "serviceAccount1password",
-              "ldap-filter": "(givenName=*)"
-            }
+            "ldap-host": "ldap.example.com",
+            "ldap-port": "1389",
+            "ldap-login": "AttributeName",
+            "ldap-dn": "ou=users,dc=company,dc=com",
+            "ldap-enable-ssl": true,
+            "ldap-ssl-cert": "your_cert_in_base64_format",
+            "ldap-referral": "ignore",
+            "ldap-identifier-attr": "cn",
+            "ldap-bind-user": "cn=serviceAccount1,ou=serviceAccounts,dc=company,dc=com",
+            "ldap-bind-user-pwd": "serviceAccount1password",
+            "ldap-filter": "(givenName=*)",
+            "ldap-first-name-field": "givenName",
+            "ldap-last-name-field": "sn"
           }
         ]
     ```
