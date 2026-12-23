@@ -8,6 +8,7 @@
   - [Enabling Federated authentication for local users](#enabling-federated-authentication-for-local-users)
   - [Managing users in CloudBeaver AWS Edition](#managing-users-in-cloudbeaver-aws-edition)
 - [Editing user](#editing-user)
+  - [Check a user's team memberships](#check-a-user's-team-memberships)
   - [Auth methods](#auth-methods)
   - [Enabled and disabled users](#enabled-and-disabled-users)
   - [Deleting a user](#deleting-a-user)
@@ -114,8 +115,7 @@ authentication process to succeed.
 ### AWS and Federated users
 
 When a user logs in using AWS or Federated authentication for the first time, CloudBeaver
-automatically creates a user profile assigned to the default team. Administrators can later change this team assignment
-as necessary.
+automatically creates a user profile. The server assigns the default team from its settings.
 
 > **Note**: Administrators cannot create AWS or Federated users directly in the application. CloudBeaver
 > only works with existing AWS and Federated users. 
@@ -135,6 +135,21 @@ into the system.
 The process of editing a user is similar to [creating](#creating-user) one, except you need to access an existing user.
 
 When editing an existing user, you also have additional options:
+
+### Check a user's team memberships
+
+As an administrator, go to **Settings -> Administration -> Users and Teams -> Users**. Select a user and open
+**Info**. In the **User team** section, check the caption next to each assigned team.
+
+![](images/administration/access_management/user-team-membership.png#generic-only)
+<!--![](images/administration/access_management/user-team-membership-team-edition.png#team-edition-only)-->
+
+| Source             | How the user joined                                                                          |
+|--------------------|----------------------------------------------------------------------------------------------|
+| **Administrator**  | An administrator added the user manually                                                     |
+| **Auth provider**  | The authentication provider confirmed that the user belongs to a mapped group                |
+| **Default team**   | The server assigned the user automatically based on its settings                             |
+| **Unknown source** | The user already belonged to the team before the upgrade, and the original source is unknown |
 
 ### Auth methods
 

@@ -2,172 +2,204 @@
 <!-- META products: [CE] -->
 <!-- START doctoc -->
 #### Table of contents
-- [Introduction](#introduction)
-  - [What is special about CloudBeaver Community Edition compared to DBeaver?](#what-is-special-about-cloudbeaver-community-edition-compared-to-dbeaver?)
-- [Configuring drivers in DBeaver](#configuring-drivers-in-dbeaver)
-  - [Adding driver definition in UI (optional).](#adding-driver-definition-in-ui-(optional).)
-  - [Maven](#maven)
-  - [Drivers and bundles](#drivers-and-bundles)
-  - [Testing and contributing (optional)](#testing-and-contributing-(optional))
-- [Adding drivers in CloudBeaver Community Edition](#adding-drivers-in-cloudbeaver-community-edition)
-  - [Adding Maven artifact](#adding-maven-artifact)
-  - [Include driver in server configuration](#include-driver-in-server-configuration)
-- [Deploy and test](#deploy-and-test)
+- [Prepare the driver definition](#prepare-the-driver-definition)
+  - [Add a driver definition in DBeaver](#add-a-driver-definition-in-dbeaver)
+  - [Add a driver definition in the DBeaver UI](#add-a-driver-definition-in-the-dbeaver-ui)
+  - [Configure the driver libraries](#configure-the-driver-libraries)
+  - [Test the driver in DBeaver](#test-the-driver-in-dbeaver)
+- [Add the driver to CloudBeaver](#add-the-driver-to-cloudbeaver)
+  - [Add the Maven artifact](#add-the-maven-artifact)
+  - [Include the driver in the server configuration](#include-the-driver-in-the-server-configuration)
+- [Build and deploy the customized distribution](#build-and-deploy-the-customized-distribution)
 <!-- END doctoc -->
 
 
-CloudBeaver Community Edition Edition supports many popular databases out of the box. However, there are instances where you
-need to add a new driver, especially if the database is less popular or if a custom driver has been developed by your
-company.
+In CloudBeaver Community Edition, adding a database driver is a build-time customization. You configure the driver in the
+source code, build a customized CloudBeaver distribution, and deploy that distribution or package it into a Docker image.
 
-This instruction describes how you can add a custom database driver to CloudBeaver Community Edition Edition.
+> This article uses the PostgreSQL driver as an example. The same workflow applies to other drivers.
 
-## Introduction
+The paths in this article are relative to the CloudBeaver source repository unless stated otherwise. They are not paths to
+editable configuration files in a published Docker image.
 
-CloudBeaver Community Edition is based on the [DBeaver](https://github.com/dbeaver/dbeaver) platform. It reuses drivers provided by DBeaver plugins.  
-Thus, you cannot add a driver which is not configured in some DBeaver plugins.
+This procedure requires access to the build environment and deployment.
 
-Out of the box, DBeaver supports more than 50 different database drivers. Some of them are pre-configured in CloudBeaver Community Edition as well, and some are not.  
-Generally, adding a new driver in CloudBeaver Community Edition consists of two steps:
+> For administration through the web interface, including creating custom drivers and managing their libraries,
+> see [Driver Management](Drivers-Management), available in the listed PRO editions.
 
-1. Add driver in DBeaver
-2. Configure this driver in CloudBeaver Community Edition
+## Prepare the driver definition
 
-If a driver is already included in DBeaver, then you can skip the first step. 
+CloudBeaver Community Edition reuses driver definitions from [DBeaver](https://github.com/dbeaver/dbeaver) plugins. Add the
+driver definition to a DBeaver plugin before you configure it in CloudBeaver.
 
-### What is special about CloudBeaver Community Edition compared to DBeaver?
+If a driver definition already exists in DBeaver, check the following details before you continue:
 
-DBeaver downloads database drivers (JDBC) on demand (after the first attempt to connect to the database). This approach does not work in CloudBeaver Community Edition, mostly because the driver download may require some user interactions + access to external resources + some local file system permissions.  
-CloudBeaver Community Edition must have all driver jars pre-downloaded in the folder set as `driversLocation` in the [Server configuration](Server-configuration).  By default, it is a directory `drivers` in the root of CloudBeaver Community Edition deployment.
+- The definition is available in DBeaver Community Edition.
+- The definition is not a PRO-related placeholder.
+- The provider ID and driver definition ID are correct.
+- The definition includes the bundled-library entry required by this packaging approach.
+- The provider plugin is included in the CloudBeaver build.
 
-## Configuring drivers in DBeaver
+### Add a driver definition in DBeaver
 
-The driver descriptions are usually located in the DBeaver's `plugin.xml` files. You can search the string `<driver` there and find a bunch of examples. 
-Like this:
+Open the relevant DBeaver plugin's `plugin.xml` file and search for `<driver`. For example:
+
 ```xml
-    <extension point="org.jkiss.dbeaver.dataSourceProvider">
-        <datasource id="postgresql" label="PostgreSQL" ...>
-            ....
-
-            <drivers managable="true">
-                ...
-                <driver
-                    id="postgres-jdbc"
-                    label="PostgreSQL"
-                    icon="icons/postgresql_icon.png"
-                    iconBig="icons/postgresql_icon_big.png"
-                    class="org.postgresql.Driver"
-                    sampleURL="jdbc:postgresql://{host}[:{port}]/[{database}]"
-                    useURL="true"
-                    defaultPort="5432"
-                    defaultDatabase="postgres"
-                    defaultUser="postgres"
-                    webURL="https://jdbc.postgresql.org/"
-                    propertiesURL="https://jdbc.postgresql.org/documentation/head/connect.html#connection-parameters"
-                    description="%driver.postgresql.description"
-                    categories="sql">
-                    <file type="jar" path="maven:/org.postgresql:postgresql:RELEASE[42.2.25]" bundle="!drivers.postgresql"/>
-                    <file type="jar" path="drivers/postgresql" bundle="drivers.postgresql"/>
-
-                    <parameter name="serverType" value="postgresql"/>
-                    <property name="loginTimeout" value="20"/>
-                    <property name="connectTimeout" value="20"/>
-                </driver>
-                ...
-            </drivers>
-        </datasource>
-    </extension>
+<datasource
+    id="postgresql"
+    label="PostgreSQL">
+    <drivers managable="true">
+        <driver
+            id="postgres-jdbc"
+            label="PostgreSQL"
+            class="org.postgresql.Driver">
+            <file type="jar"
+                path="maven:/org.postgresql:postgresql:RELEASE[42.7.15]"
+                bundle="!drivers.postgresql"/>
+            <file type="jar"
+                path="drivers/postgresql"
+                bundle="drivers.postgresql"/>
+        </driver>
+    </drivers>
+</datasource>
 ```
-It is the actual PostgreSQL driver definition (irrelevant configuration elements were skipped).  
-The full driver ID is `postgresql.postgres-jdbc`. It is made up of two parts: the data source provider ID and the driver definition ID.   
 
-Note: for most non-standard drivers, you must add a new driver definition to the Generic plugin (`org.jkiss.dbeaver.ext.generic`) because it only works with plain JDBC API.
+The CloudBeaver enabled-driver ID uses this syntax:
 
-### Adding driver definition in UI (optional).
-
-You can add a new driver configuration manually in the plugin.xml. But you can also generate this configuration in the DBeaver user interface.  
-
-Adding custom driver configuration in the UI is described here: [Database Drivers](https://github.com/dbeaver/dbeaver/wiki/Database-drivers).  
-After that, you can find your driver definition in the `drivers.xml` (see [Administering drivers](https://github.com/dbeaver/dbeaver/wiki/Admin-Manage-Drivers) ). Then, you can copy it into the appropriate plugin.xml file.
-
-### Maven
-
-All drivers need some 3rd party jar files (actual driver executable code).  
-For CloudBeaver Community Edition, 3rd party jars must be in a public Maven repository (Maven Central is preferred). Line
-```xml
-<file type="jar" path="maven:/org.postgresql:postgresql:RELEASE[42.2.25]">
+```text
+<provider-id>:<driver-definition-id>
 ```
-refers to an external Maven artifact that must contain the driver jar files.
 
-### Drivers and bundles
+Find both parts in the DBeaver plugin:
 
-In the driver definition example (see above), you can see two lines: 
+- Find the provider ID in the `id` attribute of the `<datasource>` element.
+- Find the driver definition ID in the `id` attribute of the `<driver>` element.
+- Join the values with `:`.
+
+> **Example**: The full driver ID is `postgresql:postgres-jdbc`. Use the provider ID from the actual
+> driver definition. Do not infer it from the database name or assume it is `generic`.
+
+For most non-standard drivers, add a new driver definition to the Generic plugin (`org.jkiss.dbeaver.ext.generic`) because
+it uses the plain JDBC API.
+
+### Add a driver definition in the DBeaver UI
+
+You can add a driver configuration manually in `plugin.xml` or generate it in the DBeaver user interface.
+
+> For information on adding custom driver configurations, see [Database Drivers](https://github.com/dbeaver/dbeaver/wiki/Database-drivers).
+
+Copy the generated definition from `drivers.xml` into the appropriate `plugin.xml` file.
+
+### Configure the driver libraries
+
+CloudBeaver Community Edition must have all driver JAR files available in the directory set as `driversLocation` in the
+[Server configuration](Server-configuration). By default, this directory is `drivers` in the CloudBeaver deployment root.
+
+For CloudBeaver Community Edition, third-party `JAR` files must be available from a public Maven repository. Maven Central is
+preferred. This entry refers to an external Maven artifact:
+
 ```xml
-<file type="jar" path="maven:/org.postgresql:postgresql:RELEASE[42.2.25]" bundle="!drivers.postgresql"/>
+<file type="jar" path="maven:/org.postgresql:postgresql:RELEASE[42.7.15]" bundle="!drivers.postgresql"/>
+```
+
+The bundled-library entry identifies the directory that CloudBeaver packages with the server:
+
+```xml
 <file type="jar" path="drivers/postgresql" bundle="drivers.postgresql"/>
 ```
-The first one refers to the actual Maven artifact. The Second one refers to some weird path `drivers/postgresql`. What does it mean?  
-The DBeaver Community does not contain any drivers' jars. It downloads them on demand. But DBeaver EE and CloudBeaver Community Edition, and other products may contain drivers out of the box, so users will not need to download them.  
-These two lines configure the driver for these two different situations. If you do not plan to include your driver configuration in DBeaver, then you may skip the first line.
 
-### Testing and contributing (optional)
+Keep the bundled-library entry when you use this packaging approach.
 
-After you add your new driver in plugin.xml, you must be able to connect to your database in DBeaver UI by choosing your new driver in the new connection wizard:
+### Test the driver in DBeaver
 
-- Build the DBeaver desktop app (run `mvn clean package` in the root folder).
-- Run the dbeaver executable in the product/standalone/target/products/.../dbeaver folder (path differs for different OSes).
-- Open the "New Connection" wizard. Configure your connection and click the "Test Connection" button.
+After you add the driver to `plugin.xml`, test it in DBeaver:
 
-If everything is fine then you can create a Pull Request and contribute your changes in the main DBeaver repository. This part is optional, you can leave everything in your local version or your forked version of DBeaver. In this case, you will need to fix the CloudBeaver Community Edition build script (the default build script uses the main dbeaver repository as a platform source code).
+1. Build the DBeaver desktop application with `mvn clean package` from the repository root.
+2. Run the DBeaver executable from the generated `product/standalone/target/products/.../dbeaver` directory.
+3. Open the new connection wizard, select the driver, configure the connection, and select **Test Connection**.
 
-> **Tip**: For detailed guidelines, see [Contribution Guide](https://github.com/dbeaver/dbeaver/wiki/Contribute-your-code).
+You can keep the changes in your local DBeaver repository or fork. In that case, update the CloudBeaver build script to use
+your DBeaver repository as its platform source.
 
-## Adding drivers in CloudBeaver Community Edition
+## Add the driver to CloudBeaver
 
-You need to configure the driver in CloudBeaver Community Edition separately because it does not include all existing drivers from DBeaver.
+Configure the driver in CloudBeaver separately because the CloudBeaver build includes only selected DBeaver drivers.
 
-### Adding Maven artifact
+### Add the Maven artifact
 
-You must include a driver in the server build. All 3rd party jars must be available for the server during the startup. By default, the CloudBeaver Community Edition build script downloads 3rd party jars from Maven Central, but you can add a custom logic there.
+The CloudBeaver server build downloads third-party `JAR` files from Maven Central by default.
 
-- Explore directory [server/drivers](https://github.com/dbeaver/cloudbeaver/tree/devel/server/drivers).  
-- Create a new sub-folder `new-driver-id`. You can copy-paste some existing driver directory for simplification.
-- Add the `pom.xml` file to the new directory. It is a standard Maven pom. It can look like this:
+1. Open the [server/drivers](https://github.com/dbeaver/cloudbeaver/tree/devel/server/drivers) directory.
+2. Create a subfolder for the bundled driver libraries. For example, use `postgresql`.
+3. Add a `pom.xml` file to the new directory. Use an existing driver directory as a template:
+
+   ```xml
+   <project xmlns="http://maven.apache.org/POM/4.0.0"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+       <modelVersion>4.0.0</modelVersion>
+       <artifactId>drivers.postgresql</artifactId>
+       <version>1.0.0</version>
+       <parent>
+           <groupId>io.cloudbeaver</groupId>
+           <artifactId>drivers</artifactId>
+           <version>1.0.0</version>
+           <relativePath>../</relativePath>
+       </parent>
+       <properties>
+           <deps.output.dir>postgresql</deps.output.dir>
+       </properties>
+       <dependencies>
+           <dependency>
+               <groupId>org.postgresql</groupId>
+               <artifactId>postgresql</artifactId>
+               <version>42.7.15</version>
+           </dependency>
+       </dependencies>
+   </project>
+   ```
+
+4. Add the library directory name to the `<modules>` section of the main
+   [server/drivers/pom.xml](https://github.com/dbeaver/cloudbeaver/blob/devel/server/drivers/pom.xml).
+
+### Include the driver in the server configuration
+
+Open [server/bundles/io.cloudbeaver.resources.drivers.base/plugin.xml](https://github.com/dbeaver/cloudbeaver/blob/devel/server/bundles/io.cloudbeaver.resources.drivers.base/plugin.xml)
+and add the following entries:
+
 ```xml
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-    <modelVersion>4.0.0</modelVersion>
-    <artifactId>drivers.postgresql</artifactId>
-    <version>1.0.0</version>
-    <parent>
-        <groupId>io.cloudbeaver</groupId>
-        <artifactId>drivers</artifactId>
-        <version>1.0.0</version>
-        <relativePath>../</relativePath>
-    </parent>
-    <properties>
-        <deps.output.dir>new-driver-id</deps.output.dir>
-    </properties>
-    <dependencies>
-        <dependency>
-            <groupId>new.driver.vendor</groupId>
-            <artifactId>new-driver-artifact.id</artifactId>
-            <version>new-driver-artifact-version</version>
-        </dependency>
-    </dependencies>
-</project>
+<resource name="drivers/postgresql"/>
+<bundle id="drivers.postgresql" label="PostgreSQL drivers"/>
+<driver id="postgresql:postgres-jdbc"/>
 ```
-- Add your new driver id (equal to the new directory name) to the main [server/drivers/pom.xml](https://github.com/dbeaver/cloudbeaver/blob/devel/server/drivers/pom.xml) in the `<modules>` section.  
 
-### Include driver in server configuration
+Add the resource to the resource references, the bundle to the bundle list, and the driver to the enabled drivers list.
+The resource name and bundle ID must match the library directory and bundle you configured. The enabled-driver ID must match
+the provider and driver definition IDs from DBeaver.
 
-- Open file [server/bundles/io.cloudbeaver.resources.drivers.base/plugin.xml](https://github.com/dbeaver/cloudbeaver/blob/devel/server/bundles/io.cloudbeaver.resources.drivers.base/plugin.xml)
-- Add line `<resource name="drivers/new-driver-id"/>` in the end of other resource references. It will tell CloudBeaver where to find your new driver's jars.
-- Add line `<bundle id="drivers.new-driver-id" label="New driver files"/>` in the end of bundle list. See <a href="#Drivers-and-bundles">bundle configuration description</a> for explanation.
-- Add line `<driver id="full-driver-id"/>` in the end of the enabled drivers list. Usually, your full driver ID will be something like `generic.new-driver-id`, and the new-driver-id **must match** the ID in DBeaver's plugin.xml file.
+## Build and deploy the customized distribution
 
-That's it.
+1. Build the distribution from the CloudBeaver repository root:
 
-## Deploy and test
+   ```bash
+   cd deploy
+   ./build.sh
+   ```
 
-See [Build and deploy](Build-and-deploy). Then just run the `deploy.sh` script in the `deploy` folder. You will get your brand new driver included in the CloudBeaver server configuration.  
-Start the server. Examine log files - if something goes wrong, you will see warnings or error messages in the server log.  
+   The build creates the distribution in `deploy/cloudbeaver`. It includes the server, configuration, and `drivers`
+   directory.
+
+   > For more information, see [Build and deploy](Build-and-deploy).
+
+2. Run the distribution locally:
+
+   ```bash
+   cd cloudbeaver
+   ./run-cloudbeaver-server.sh
+   ```
+
+3. Package the distribution into a Docker image by copying `deploy/cloudbeaver` into the image and using
+   `run-cloudbeaver-server.sh` as the container command. Mount the `drivers` directory when you need to replace bundled
+   libraries without rebuilding the image.
+
+4. [Connect to the database](Create-Connection) with the new driver and check the server log for warnings or errors.

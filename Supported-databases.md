@@ -58,7 +58,7 @@ with different systems and business needs.
 | Cassandra                     |           ✓           |
 | ClickHouse (Legacy)           |                       |
 | Cloudberry                    |           ✓           |
-| Cloudflare D1                 |                       |
+| Cloudflare D1                 |           ✓           |
 | CloudSQL - MySQL              |                       |
 | CloudSQL - PostgreSQL         |           ✓           |
 | CloudSQL - SQL Server         |           ✓           |

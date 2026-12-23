@@ -5,8 +5,9 @@
 - [Team creation](#team-creation)
   - [Predefined Team types](#predefined-team-types)
 - [User management](#user-management)
+  - [Check who assigned a membership](#check-who-assigned-a-membership)
 - [Connection management](#connection-management)
-  - [Updating Team memberships](#updating-team-memberships)
+  - [Synchronize team memberships](#synchronize-team-memberships)
   - [Troubleshooting mismatches](#troubleshooting-mismatches)
 <!-- END doctoc -->
 
@@ -53,14 +54,23 @@ CloudBeaver includes two predefined Team types:
 
 ## User management
 
-In the **Users** tab, you can manage Team memberships:
+To change team memberships, open the team's **Users** tab:
 
-- To add a user to the Team, click **Edit**, select the desired users, and then click **Add**.
-- To remove a user from the Team, select the user and click **Delete**.
+1. Select the users whose membership you want to change.
+2. Select **Grant** to add them to the team or **Revoke** to remove them.
+3. Select **Save**.
 
 ![](images/team_creation/add-users-to-the-team.png)
 
 > **Tip**: One user can be a member of a multiple Teams.
+
+### Check who assigned a membership
+
+As an administrator, go to **Settings -> Administration -> Users and Teams -> Teams**. Select a team and open its
+**Users** tab. The **Granted by** column shows who assigned each membership. For the default team, the tab shows an
+automatic membership message instead of the user list.
+
+> For information on the membership labels, see [Check a user's team memberships](Users#check-a-users-team-memberships).
 
 ## Connection management
 
@@ -107,9 +117,6 @@ defaults. Teams with custom permissions set by an administrator are not affected
 You can link Teams to external identity providers. This allows CloudBeaver to assign users to Teams automatically based
 on group or role information provided at login.
 
-Team membership is managed entirely by your identity provider. There’s no need to manually assign users - CloudBeaver
-reads group claims from the authentication token and maps users to Teams based on matching parameters.
-
 ### Configuration steps
 
 1. In the Identity Providers settings, specify the attribute or value used to identify user groups or roles.
@@ -150,15 +157,20 @@ reads group claims from the authentication token and maps users to Teams based o
 -->
 <!-- PRO versions: [EE, AWS] end -->
 
-### Updating Team memberships
+### Synchronize team memberships
 
-For the changes to take effect, especially in cases where group memberships are updated:
+When a user signs in through an identity provider configured for team mapping, CloudBeaver adds them to teams that
+match the groups the provider reports. If the provider supplies a complete group list, CloudBeaver removes memberships
+from that provider when the user no longer belongs to the mapped groups. Manual assignments stay in place and keep the
+**Administrator** label, even when the provider reports a matching group.
 
-- Users may need to log off and log back in through the Single Sign-On (SSO).
-- Alternatively, users can wait for the session to timeout.
+After an upgrade, some existing memberships show **Unknown source**. When the provider confirms a matching group at sign-in,
+CloudBeaver changes the membership source to **Auth provider**. If the provider doesn't confirm a match, CloudBeaver
+keeps the membership as **Unknown source**.
 
-These actions ensure that the updated claims from the identity provider are received by CloudBeaver, thereby
-refreshing the Team memberships.
+> **Example**: Two users belong to the same group mapped to the `Analysts` team. An administrator adds one user to the
+> team before they sign in. The provider assigns the other user's membership. If both users leave the group, the next
+> sign-in with an updated group list removes only the provider-assigned membership.
 
 ### Troubleshooting mismatches
 
@@ -172,5 +184,4 @@ If users aren't assigned to a Team after login, check the following:
   provider settings.
 - **Group limit**: Azure AD and some other providers may limit the number of groups included in the token (e.g., 150).
   Users beyond the limit won’t be mapped.
-- **Session not refreshed**: Changes in group membership take effect only after the user logs out and logs in again (or
-  after session timeout).
+- **Session not refreshed**: Ask the user to sign out and sign back in through the identity provider.

@@ -50,7 +50,7 @@ Install packages:
 
 ```bash
 sudo apt update
-sudo apt install openjdk-21-jdk maven yarn nodejs npm
+sudo apt install openjdk-25-jdk maven yarn nodejs npm
 ```
 
 ### Install prerequisites on Windows
